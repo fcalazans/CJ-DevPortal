@@ -11,7 +11,7 @@ next:
 # Front-end tracking solutions
 
 <Cards columns={3}>
-  <Card title="Universal Tag" href="/overview#/" icon="fa-home" target="_blank">
+  <Card title="Universal Tag" href="/overview#/" icon="fa-home">
     CLICK HERE FOR UT
   </Card>
 
