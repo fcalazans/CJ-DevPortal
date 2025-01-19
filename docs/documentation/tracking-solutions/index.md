@@ -33,7 +33,7 @@ next:
     
     <!-- Image for the card, top half of the card -->
     <div style="height: 150px; width: 100%; overflow: hidden; border-top-left-radius: 12px; border-top-right-radius: 12px;">
-      <img src="https://images.pexels.com/photos/270404/pexels-photo-270404.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Universal Tag" style="width: 100%; height: 100%; object-fit: cover;"/>
+      <img src="https://i.imgur.com/0HUAsE5.png" alt="Universal Tag" style="width: 100%; height: 100%; object-fit: cover;"/>
     </div>
 
     <!-- Card Content -->
@@ -51,7 +51,7 @@ next:
     
     <!-- Image for the card, top half of the card -->
     <div style="height: 150px; width: 100%; overflow: hidden; border-top-left-radius: 12px; border-top-right-radius: 12px;">
-      <img src="https://via.placeholder.com/300x150" alt="Google Tag Manager" style="width: 100%; height: 100%; object-fit: cover;"/>
+      <img src="https://www.optizent.com/wp-content/uploads/2019/05/gtm-accounts-768x385.png" alt="Google Tag Manager" style="width: 100%; height: 100%; object-fit: cover;"/>
     </div>
 
     <!-- Card Content -->
@@ -69,7 +69,7 @@ next:
     
     <!-- Image for the card, top half of the card -->
     <div style="height: 150px; width: 100%; overflow: hidden; border-top-left-radius: 12px; border-top-right-radius: 12px;">
-      <img src="https://via.placeholder.com/300x150" alt="Tealium" style="width: 100%; height: 100%; object-fit: cover;"/>
+      <img src="https://images.g2crowd.com/cdn-cgi/image/width=1200,height=1200,fit=scale-down,format=auto,onerror=redirect,/https://images.g2crowd.com/uploads/attachment/file/105058/Tealium-UDH-AudienceStream-Dashboard.png" alt="Tealium" style="width: 100%; height: 100%; object-fit: cover;"/>
     </div>
 
     <!-- Card Content -->
