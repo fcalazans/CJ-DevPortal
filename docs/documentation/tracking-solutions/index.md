@@ -16,11 +16,11 @@ next:
   </Card>
 
   <Card title="Google Tag Manager" href="/docs/google-tag-manager#/" icon="fa-g">
-    *Lorem ipsum dolor sit amet, consectetur adipiscing elit*
+    CLICK HERE FOR GTM
   </Card>
 
   <Card title="Tealium" href="/docs/tealium#/" icon="fa-t">
-    > Ut enim ad minim veniam, quis nostrud ullamco
+    CLICK HERE FOR TEALIUM
   </Card>
 </Cards>
 
@@ -40,11 +40,7 @@ next:
   </Card>
 </Cards>
 
-## Server-to-Server (S2S)
-
-## API
-
-## New Orders Batch data file
+<br />
 
 # Five Steps to CJ Integration
 
