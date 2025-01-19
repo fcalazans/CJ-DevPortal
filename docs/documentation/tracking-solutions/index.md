@@ -27,15 +27,15 @@ next:
 # Back-end tracking solutions
 
 <Cards columns={3}>
-  <Card title="Server-to-Server" href="/docs/overview#/" icon="fa-home">
+  <Card title="Server-to-Server" href="/docs/overview#/" icon="fa-s">
     CLICK HERE FOR S2S
   </Card>
 
-  <Card title="API" icon="fa-user">
+  <Card title="API" icon="fa-a">
     CLICK HERE FOR API
   </Card>
 
-  <Card title="New Orders Batch" icon="fa-star">
+  <Card title="New Orders Batch" icon="fa-n">
     CLICK HERE FOR BATCH
   </Card>
 </Cards>
@@ -43,15 +43,15 @@ next:
 # Plugins
 
 <Cards columns={3}>
-  <Card title="Shopify" href="/docs/shopify#/" icon="fa-brands fa-shopify">
+  <Card title="Shopify" href="/docs/shopify#/" icon="fa-s">
     CLICK HERE FOR SHOPIFY
   </Card>
 
-  <Card title="Magento" icon="fa-user">
+  <Card title="Magento" href="/docs/magento#/" icon="fa-m">
     CLICK HERE FOR MAGENTO
   </Card>
 
-  <Card title="WooCommerce" icon="fa-star">
+  <Card title="WooCommerce" href="/docs/woocommerce#/" icon="fa-w">
     CLICK HERE FOR WOOCOMMERCE
   </Card>
 </Cards>
