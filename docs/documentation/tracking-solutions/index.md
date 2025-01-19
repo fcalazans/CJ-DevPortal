@@ -44,14 +44,14 @@ next:
 
 <Cards columns={3}>
   <Card title="Shopify" href="/docs/shopify#/" icon="fa-brands fa-shopify">
-    CLICK HERE FOR UT
+    CLICK HERE FOR SHOPIFY
   </Card>
 
   <Card title="Magento" icon="fa-user">
-    *Lorem ipsum dolor sit amet, consectetur adipiscing elit*
+    CLICK HERE FOR MAGENTO
   </Card>
 
   <Card title="WooCommerce" icon="fa-star">
-    > Ut enim ad minim veniam, quis nostrud ullamco
+    CLICK HERE FOR WOOCOMMERCE
   </Card>
 </Cards>
