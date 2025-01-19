@@ -1,6 +1,6 @@
 ---
-title: Tracking Solutions
-excerpt: List of Tracking Solutions available on CJ
+title: Tracking solutions
+excerpt: List of Tracking solutions available on CJ
 deprecated: false
 hidden: false
 metadata:
@@ -8,7 +8,7 @@ metadata:
 next:
   description: Test Test
 ---
-# Five Steps to CJ Integration:
+# Five Steps to CJ Integration
 
 1. Capture \[CJ's click ID (cjevent)] (../cj's-click-id-(cjevent)/overview).
 2. Add \[Site Page tags] (../advertiser-site-tracking/universal-tag-(site-page)) on all pages except the confirmation page.
