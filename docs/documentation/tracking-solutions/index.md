@@ -11,7 +11,23 @@ next:
 # Front-end tracking solutions
 
 <Cards columns={3}>
-  <Card title="Universal Tag" href="/docs/overview#/" icon="fa-home">
+  <Card title="Universal Tag" href="/docs/overview#/" icon="infinity">
+    CLICK HERE FOR UT
+  </Card>
+
+  <Card title="Google Tag Manager" href="/docs/" icon="google">
+    *Lorem ipsum dolor sit amet, consectetur adipiscing elit*
+  </Card>
+
+  <Card title="Tealium" icon="fa-star">
+    > Ut enim ad minim veniam, quis nostrud ullamco
+  </Card>
+</Cards>
+
+# Back-end tracking solutions
+
+<Cards columns={3}>
+  <Card title="Server-to-Server" href="/docs/overview#/" icon="fa-home">
     CLICK HERE FOR UT
   </Card>
 
@@ -23,10 +39,6 @@ next:
     > Ut enim ad minim veniam, quis nostrud ullamco
   </Card>
 </Cards>
-
-<br />
-
-# Back-end tracking solutions
 
 ## Server-to-Server (S2S)
 
