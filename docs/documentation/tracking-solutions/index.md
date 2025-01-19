@@ -1,6 +1,6 @@
 ---
 title: Tracking solutions
-excerpt: List of Tracking solutions available on CJ
+excerpt: List of tracking solutions available on CJ
 deprecated: false
 hidden: false
 metadata:
