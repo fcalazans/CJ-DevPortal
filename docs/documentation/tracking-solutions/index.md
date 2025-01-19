@@ -10,7 +10,7 @@ next:
 ---
 # Front-end tracking solutions
 
-<Cards columns={4}>
+<Cards columns={3}>
   <Card title="Universal Tag" href="https://readme.com" icon="fa-home" target="_blank">
     Neque porro quisquam est qui dolorem ipsum quia
   </Card>
@@ -24,9 +24,7 @@ next:
   </Card>
 </Cards>
 
-## Google Tag Manager
-
-## Tealium
+<br />
 
 # Back-end tracking solutions
 
