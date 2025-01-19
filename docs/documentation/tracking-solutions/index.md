@@ -8,6 +8,22 @@ metadata:
 next:
   description: Test Test
 ---
+# Front-end tracking solutions
+
+## Universal Tag
+
+## Google Tag Manager
+
+## Tealium
+
+# Back-end tracking solutions
+
+## Server-to-Server (S2S)
+
+## API
+
+## New Orders Batch data file
+
 # Five Steps to CJ Integration
 
 1. Capture \[CJ's click ID (cjevent)] (../cj's-click-id-(cjevent)/overview).
