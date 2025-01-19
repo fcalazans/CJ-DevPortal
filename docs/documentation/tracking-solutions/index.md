@@ -37,7 +37,7 @@ next:
     </div>
 
     <!-- Card Content -->
-    <div style="padding: 20px;">
+    <div>
       <h3>Universal Tag</h3>
       <p>CLICK HERE FOR UT</p>
       <a href="/docs/overview#/" style="color: white; text-decoration: none; font-weight: bold;">Go to Docs</a>
