@@ -51,7 +51,7 @@ next:
     
     <!-- Image for the card, top half of the card -->
     <div style="height: 50%; overflow: hidden; border-radius: 8px 8px 0 0; position: relative;">
-      <img src="https://via.placeholder.com/300x150" alt="Google Tag Manager" style="width: 100%; height: 100%; object-fit: cover;"/>
+      <img src="https://savvy.co.il/wp-content/uploads/2022/03/google-tag-manager-main-dashboard.png" alt="Google Tag Manager" style="width: 100%; height: 100%; object-fit: cover;"/>
     </div>
 
     <!-- Card Content -->
