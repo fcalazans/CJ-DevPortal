@@ -39,6 +39,7 @@ next:
     <!-- Card Content -->
     <div>
       <h3>Universal Tag</h3>
+      <p>TEXT</p>
       <a href="/docs/overview#/" style="color: white; text-decoration: none; font-weight: bold;">
     </div>
   </div>
@@ -56,6 +57,7 @@ next:
     <!-- Card Content -->
     <div>
       <h3>Google Tag Manager</h3>
+      <p>TEXT</p>
       <a href="/docs/google-tag-manager#/" style="color: white; text-decoration: none; font-weight: bold;">
     </div>
   </div>
@@ -73,6 +75,7 @@ next:
     <!-- Card Content -->
     <div>
       <h3>Tealium</h3>
+      <p>TEXT</p>
       <a href="/docs/tealium#/" style="color: white; text-decoration: none; font-weight: bold;">
     </div>
   </div>
