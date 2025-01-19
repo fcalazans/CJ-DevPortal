@@ -76,23 +76,35 @@ next:
   </Card>
 </Cards>
 
-<Card
-  title="Universal Tag"
-  href="/docs/overview#/"
-  icon="fa-u"
-  style={{ 
-    backgroundColor: '#4CAF50', 
-    color: 'white', 
-    borderRadius: '8px', 
-    padding: '20px', 
-    boxShadow: '0 4px 8px rgba(0, 0, 0, 0.1)', 
-    textAlign: 'center' 
-  }}
->
-  <i className="fa fa-u" style={{ fontSize: '40px', marginBottom: '10px' }} />
+<HTMLBlock>{`
+<div style="display: flex; flex-wrap: wrap; gap: 20px;">
+  <!-- Universal Tag Card -->
+  <div style="background-color: #4CAF50; color: white; border-radius: 8px; padding: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+    <i class="fa fa-u" style="font-size: 40px; margin-bottom: 10px;"></i>
+    <h3>Universal Tag</h3>
+    <p>CLICK HERE FOR UT</p>
+    <a href="/docs/overview#/" style="color: white; text-decoration: none; font-weight: bold;">Go to Docs</a>
+  </div>
 
-  <p>CLICK HERE FOR UT</p>
-</Card>
+  <!-- Google Tag Manager Card -->
+  <div style="background-color: #4285F4; color: white; border-radius: 8px; padding: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+    <i class="fa fa-g" style="font-size: 40px; margin-bottom: 10px;"></i>
+    <h3>Google Tag Manager</h3>
+    <p>CLICK HERE FOR GTM</p>
+    <a href="/docs/google-tag-manager#/" style="color: white; text-decoration: none; font-weight: bold;">Go to Docs</a>
+  </div>
+
+  <!-- Tealium Card -->
+  <div style="background-color: #00A9E0; color: white; border-radius: 8px; padding: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+    <i class="fa fa-t" style="font-size: 40px; margin-bottom: 10px;"></i>
+    <h3>Tealium</h3>
+    <p>CLICK HERE FOR TEALIUM</p>
+    <a href="/docs/tealium#/" style="color: white; text-decoration: none; font-weight: bold;">Go to Docs</a>
+  </div>
+</div>
+`}</HTMLBlock>
+
+<br />
 
 # Back-end tracking solutions
 
