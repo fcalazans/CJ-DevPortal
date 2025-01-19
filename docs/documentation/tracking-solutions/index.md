@@ -12,14 +12,20 @@ next:
 
 <Cards columns={3}>
   <Card title="Universal Tag" href="/docs/overview#/" icon="fa-u">
+    <img src="https://images.pexels.com/photos/270404/pexels-photo-270404.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Universal Tag" style={{ width: '100%', borderRadius: '8px', marginBottom: '15px' }} />
+
     CLICK HERE FOR UT
   </Card>
 
   <Card title="Google Tag Manager" href="/docs/google-tag-manager#/" icon="fa-g">
+    <img src="https://example.com/gtm-image.jpg" alt="Google Tag Manager" style={{ width: '100%', borderRadius: '8px', marginBottom: '15px' }} />
+
     CLICK HERE FOR GTM
   </Card>
 
   <Card title="Tealium" href="/docs/tealium#/" icon="fa-t">
+    <img src="https://example.com/tealium-image.jpg" alt="Tealium" style={{ width: '100%', borderRadius: '8px', marginBottom: '15px' }} />
+
     CLICK HERE FOR TEALIUM
   </Card>
 </Cards>
