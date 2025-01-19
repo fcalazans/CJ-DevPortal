@@ -27,7 +27,7 @@ next:
 <HTMLBlock>{`
 <div style="display: flex; flex-wrap: wrap; gap: 20px;">
   <!-- Universal Tag Card -->
-  <div style="background-color: #4CAF50; color: white; border-radius: 8px; padding: 0; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
+  <div style="background-color: #025450; color: white; border-radius: 8px; padding: 0; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
     onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 6px 12px rgba(0, 0, 0, 0.2)'" 
     onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)'">
     
