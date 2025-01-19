@@ -11,15 +11,15 @@ next:
 # Front-end tracking solutions
 
 <Cards columns={3}>
-  <Card title="Universal Tag" href="/docs/overview#/" icon="infinity">
+  <Card title="Universal Tag" href="/docs/overview#/" icon="u">
     CLICK HERE FOR UT
   </Card>
 
-  <Card title="Google Tag Manager" href="/docs/" icon="google">
+  <Card title="Google Tag Manager" href="/docs/google-tag-manager#/" icon="g">
     *Lorem ipsum dolor sit amet, consectetur adipiscing elit*
   </Card>
 
-  <Card title="Tealium" icon="fa-star">
+  <Card title="Tealium" href="/docs/tealium#/" icon="t">
     > Ut enim ad minim veniam, quis nostrud ullamco
   </Card>
 </Cards>
