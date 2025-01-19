@@ -76,6 +76,24 @@ next:
   </Card>
 </Cards>
 
+<Card
+  title="Universal Tag"
+  href="/docs/overview#/"
+  icon="fa-u"
+  style={{ 
+    backgroundColor: '#4CAF50', 
+    color: 'white', 
+    borderRadius: '8px', 
+    padding: '20px', 
+    boxShadow: '0 4px 8px rgba(0, 0, 0, 0.1)', 
+    textAlign: 'center' 
+  }}
+>
+  <i className="fa fa-u" style={{ fontSize: '40px', marginBottom: '10px' }} />
+
+  <p>CLICK HERE FOR UT</p>
+</Card>
+
 # Back-end tracking solutions
 
 <Cards columns={3}>
