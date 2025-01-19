@@ -45,7 +45,7 @@ next:
   </div>
 
   <!-- Google Tag Manager Card -->
-  <div style="background-color: #4285F4; color: white; border-radius: 12px; padding: 0; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
+  <div style="background-color: #246fdb; color: white; border-radius: 12px; padding: 0; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
     onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 6px 12px rgba(0, 0, 0, 0.2)'" 
     onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)'">
     
@@ -63,7 +63,7 @@ next:
   </div>
 
   <!-- Tealium Card -->
-  <div style="background-color: #00A9E0; color: white; border-radius: 12px; padding: 0; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
+  <div style="background-color: #0ab7c9; color: white; border-radius: 12px; padding: 0; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
     onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 6px 12px rgba(0, 0, 0, 0.2)'" 
     onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)'">
     
