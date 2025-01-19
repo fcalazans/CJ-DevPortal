@@ -11,15 +11,15 @@ next:
 # Front-end tracking solutions
 
 <Cards columns={3}>
-  <Card title="Universal Tag" href="/docs/overview#/" icon="u">
+  <Card title="Universal Tag" href="/docs/overview#/" icon="fa-u">
     CLICK HERE FOR UT
   </Card>
 
-  <Card title="Google Tag Manager" href="/docs/google-tag-manager#/" icon="g">
+  <Card title="Google Tag Manager" href="/docs/google-tag-manager#/" icon="fa-google">
     *Lorem ipsum dolor sit amet, consectetur adipiscing elit*
   </Card>
 
-  <Card title="Tealium" href="/docs/tealium#/" icon="t">
+  <Card title="Tealium" href="/docs/tealium#/" icon="fa-t">
     > Ut enim ad minim veniam, quis nostrud ullamco
   </Card>
 </Cards>
@@ -31,11 +31,11 @@ next:
     CLICK HERE FOR UT
   </Card>
 
-  <Card title="Google Tag Manager" icon="fa-user">
+  <Card title="API" icon="fa-user">
     *Lorem ipsum dolor sit amet, consectetur adipiscing elit*
   </Card>
 
-  <Card title="Tealium" icon="fa-star">
+  <Card title="New Orders Batch" icon="fa-star">
     > Ut enim ad minim veniam, quis nostrud ullamco
   </Card>
 </Cards>
