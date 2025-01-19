@@ -27,17 +27,17 @@ next:
 <HTMLBlock>{`
 <div style="display: flex; flex-wrap: wrap; gap: 20px;">
   <!-- Universal Tag Card -->
-  <div style="background-color: #4CAF50; color: white; border-radius: 8px; padding: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
+  <div style="background-color: #4CAF50; color: white; border-radius: 8px; padding: 0; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
     onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 6px 12px rgba(0, 0, 0, 0.2)'" 
     onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)'">
     
     <!-- Image for the card, top half of the card -->
-    <div style="height: 50%; overflow: hidden; border-radius: 8px 8px 0 0; position: relative;">
+    <div style="height: 150px; width: 100%; overflow: hidden;">
       <img src="https://images.pexels.com/photos/270404/pexels-photo-270404.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Universal Tag" style="width: 100%; height: 100%; object-fit: cover;"/>
     </div>
 
     <!-- Card Content -->
-    <div style="padding-top: 10px;">
+    <div style="padding: 20px;">
       <h3>Universal Tag</h3>
       <p>CLICK HERE FOR UT</p>
       <a href="/docs/overview#/" style="color: white; text-decoration: none; font-weight: bold;">Go to Docs</a>
@@ -45,17 +45,17 @@ next:
   </div>
 
   <!-- Google Tag Manager Card -->
-  <div style="background-color: #4285F4; color: white; border-radius: 8px; padding: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
+  <div style="background-color: #4285F4; color: white; border-radius: 8px; padding: 0; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
     onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 6px 12px rgba(0, 0, 0, 0.2)'" 
     onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)'">
     
     <!-- Image for the card, top half of the card -->
-    <div style="height: 50%; overflow: hidden; border-radius: 8px 8px 0 0; position: relative;">
-      <img src="https://savvy.co.il/wp-content/uploads/2022/03/google-tag-manager-main-dashboard.png" alt="Google Tag Manager" style="width: 100%; height: 100%; object-fit: cover;"/>
+    <div style="height: 150px; width: 100%; overflow: hidden;">
+      <img src="https://via.placeholder.com/300x150" alt="Google Tag Manager" style="width: 100%; height: 100%; object-fit: cover;"/>
     </div>
 
     <!-- Card Content -->
-    <div style="padding-top: 10px;">
+    <div style="padding: 20px;">
       <h3>Google Tag Manager</h3>
       <p>CLICK HERE FOR GTM</p>
       <a href="/docs/google-tag-manager#/" style="color: white; text-decoration: none; font-weight: bold;">Go to Docs</a>
@@ -63,17 +63,17 @@ next:
   </div>
 
   <!-- Tealium Card -->
-  <div style="background-color: #00A9E0; color: white; border-radius: 8px; padding: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
+  <div style="background-color: #00A9E0; color: white; border-radius: 8px; padding: 0; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
     onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 6px 12px rgba(0, 0, 0, 0.2)'" 
     onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)'">
     
     <!-- Image for the card, top half of the card -->
-    <div style="height: 50%; overflow: hidden; border-radius: 8px 8px 0 0; position: relative;">
+    <div style="height: 150px; width: 100%; overflow: hidden;">
       <img src="https://via.placeholder.com/300x150" alt="Tealium" style="width: 100%; height: 100%; object-fit: cover;"/>
     </div>
 
     <!-- Card Content -->
-    <div style="padding-top: 10px;">
+    <div style="padding: 20px;">
       <h3>Tealium</h3>
       <p>CLICK HERE FOR TEALIUM</p>
       <a href="/docs/tealium#/" style="color: white; text-decoration: none; font-weight: bold;">Go to Docs</a>
