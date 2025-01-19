@@ -33,7 +33,7 @@ next:
     
     <!-- Image for the card, top half of the card -->
     <div style="height: 150px; width: 100%; overflow: hidden;">
-      <img src="https://images.pexels.com/photos/270404/pexels-photo-270404.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Universal Tag" style="width: 100%; height: 100%; object-fit: cover;"/>
+      <img src="https://i.imgur.com/0HUAsE5.png" alt="Universal Tag" style="width: 100%; height: 100%; object-fit: cover;"/>
     </div>
 
     <!-- Card Content -->
