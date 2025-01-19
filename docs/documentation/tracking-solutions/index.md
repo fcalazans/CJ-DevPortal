@@ -11,10 +11,10 @@ next:
 # Front-end tracking solutions
 
 <HTMLBlock>{`
-<div class="card" style="border: 1px solid #ddd; padding: 20px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); width: 300px; background-color: black;">
-  <img src="https://images.pexels.com/photos/270404/pexels-photo-270404.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Image Description" style="width: 100%; height: auto; border-radius: 8px;">
-  <h3 style="margin-top: 15px;">Card Title</h3>
-  <p>This is the content inside the card. You can describe the image, add more text, or insert links here.</p>
+<div style="border: 1px solid #ddd; padding: 20px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
+  <img src="https://images.pexels.com/photos/270404/pexels-photo-270404.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Tealium" style="width: 100%; height: auto; border-radius: 8px;">
+  <h3>Tealium Card</h3>
+  <p>This card includes an image hosted externally.</p>
 </div>
 `}</HTMLBlock>
 
