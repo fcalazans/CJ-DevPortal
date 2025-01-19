@@ -40,7 +40,7 @@ next:
     <div>
       <h3>Universal Tag</h3>
       <p>CLICK HERE FOR UT</p>
-      <a href="/docs/overview#/" style="color: white; text-decoration: none; font-weight: bold;">Go to Docs</a>
+      <a href="/docs/overview#/" style="color: white; text-decoration: none; font-weight: bold;">
     </div>
   </div>
 
