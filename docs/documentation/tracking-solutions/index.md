@@ -18,6 +18,8 @@ next:
 
 If additional assistance is needed, you can contact a member of the Client Development team directly or create a case in the Support Center for further support.
 
+!!! info
+
 ## Capturing cjevent
 
 1. Setup a Reverse Proxy
