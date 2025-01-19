@@ -58,7 +58,7 @@ next:
     <div>
       <h3>Google Tag Manager</h3>
       <p>CLICK HERE FOR GTM</p>
-      <a href="/docs/google-tag-manager#/" style="color: white; text-decoration: none; font-weight: bold;">Go to Docs</a>
+      <a href="/docs/google-tag-manager#/" style="color: white; text-decoration: none; font-weight: bold;">
     </div>
   </div>
 
@@ -76,7 +76,7 @@ next:
     <div>
       <h3>Tealium</h3>
       <p>CLICK HERE FOR TEALIUM</p>
-      <a href="/docs/tealium#/" style="color: white; text-decoration: none; font-weight: bold;">Go to Docs</a>
+      <a href="/docs/tealium#/" style="color: white; text-decoration: none; font-weight: bold;">
     </div>
   </div>
 </div>
