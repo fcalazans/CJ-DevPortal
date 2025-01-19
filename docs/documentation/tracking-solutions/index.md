@@ -27,7 +27,9 @@ next:
 <HTMLBlock>{`
 <div style="display: flex; flex-wrap: wrap; gap: 20px;">
   <!-- Universal Tag Card -->
-  <div style="background-color: #4CAF50; color: white; border-radius: 8px; padding: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+  <div style="background-color: #4CAF50; color: white; border-radius: 8px; padding: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
+    onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 6px 12px rgba(0, 0, 0, 0.2)'" 
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)'">
     <i class="fa fa-u" style="font-size: 40px; margin-bottom: 10px;"></i>
     <h3>Universal Tag</h3>
     <p>CLICK HERE FOR UT</p>
@@ -35,7 +37,9 @@ next:
   </div>
 
   <!-- Google Tag Manager Card -->
-  <div style="background-color: #4285F4; color: white; border-radius: 8px; padding: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+  <div style="background-color: #4285F4; color: white; border-radius: 8px; padding: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
+    onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 6px 12px rgba(0, 0, 0, 0.2)'" 
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)'">
     <i class="fa fa-g" style="font-size: 40px; margin-bottom: 10px;"></i>
     <h3>Google Tag Manager</h3>
     <p>CLICK HERE FOR GTM</p>
@@ -43,7 +47,9 @@ next:
   </div>
 
   <!-- Tealium Card -->
-  <div style="background-color: #00A9E0; color: white; border-radius: 8px; padding: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+  <div style="background-color: #00A9E0; color: white; border-radius: 8px; padding: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
+    onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 6px 12px rgba(0, 0, 0, 0.2)'" 
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)'">
     <i class="fa fa-t" style="font-size: 40px; margin-bottom: 10px;"></i>
     <h3>Tealium</h3>
     <p>CLICK HERE FOR TEALIUM</p>
