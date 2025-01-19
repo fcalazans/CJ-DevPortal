@@ -62,7 +62,6 @@ next:
   </Card>
 </Cards>
 
-<HTMLBlock>{`
 <Cards columns={3}>
   <Card title="Universal Tag" href="/docs/overview#/" icon="fa-u">
     CLICK HERE FOR UT
@@ -76,9 +75,6 @@ next:
     CLICK HERE FOR TEALIUM
   </Card>
 </Cards>
-`}</HTMLBlock>
-
-<br />
 
 # Back-end tracking solutions
 
