@@ -15,7 +15,7 @@ next:
     CLICK HERE FOR UT
   </Card>
 
-  <Card title="Google Tag Manager" href="/docs/google-tag-manager#/" icon="fa-google">
+  <Card title="Google Tag Manager" href="/docs/google-tag-manager#/" icon="fa-g">
     *Lorem ipsum dolor sit amet, consectetur adipiscing elit*
   </Card>
 
