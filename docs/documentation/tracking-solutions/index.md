@@ -51,7 +51,7 @@ next:
     
     <!-- Image for the card, top half of the card -->
     <div style="height: 150px; width: 100%; overflow: hidden;">
-      <img src="https://via.placeholder.com/300x150" alt="Google Tag Manager" style="width: 100%; height: 100%; object-fit: cover;"/>
+      <img src="https://savvy.co.il/wp-content/uploads/2022/03/google-tag-manager-main-dashboard.png" alt="Google Tag Manager" style="width: 100%; height: 100%; object-fit: cover;"/>
     </div>
 
     <!-- Card Content -->
@@ -69,7 +69,7 @@ next:
     
     <!-- Image for the card, top half of the card -->
     <div style="height: 150px; width: 100%; overflow: hidden;">
-      <img src="https://via.placeholder.com/300x150" alt="Tealium" style="width: 100%; height: 100%; object-fit: cover;"/>
+      <img src="https://images.g2crowd.com/cdn-cgi/image/width=1200,height=1200,fit=scale-down,format=auto,onerror=redirect,/https://images.g2crowd.com/uploads/attachment/file/105058/Tealium-UDH-AudienceStream-Dashboard.png" alt="Tealium" style="width: 100%; height: 100%; object-fit: cover;"/>
     </div>
 
     <!-- Card Content -->
