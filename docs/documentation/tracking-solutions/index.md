@@ -11,8 +11,8 @@ next:
 # Front-end tracking solutions
 
 <Cards columns={3}>
-  <Card title="Universal Tag" href="https://readme.com" icon="fa-home" target="_blank">
-    Neque porro quisquam est qui dolorem ipsum quia
+  <Card title="Universal Tag" href="https://developer-portal-example.readme.io/update/docs/overview#/" icon="fa-home" target="_blank">
+    CLICK HERE FOR UT
   </Card>
 
   <Card title="Google Tag Manager" icon="fa-user">
