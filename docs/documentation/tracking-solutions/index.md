@@ -10,58 +10,6 @@ next:
 ---
 # Front-end tracking solutions
 
-<br />
-
-<Cards columns={3}>
-  <Card
-    title="Universal Tag"
-    href="/docs/overview#/"
-    icon="fa-u"
-    style={{ 
-      backgroundColor: '#4CAF50', 
-      color: 'white', 
-      borderRadius: '8px', 
-      padding: '20px', 
-      boxShadow: '0 4px 8px rgba(0, 0, 0, 0.1)', 
-      textAlign: 'center' 
-    }}
-  >
-    <p style={{ marginBottom: '10px' }}>CLICK HERE FOR UT</p>
-  </Card>
-
-  <Card
-    title="Google Tag Manager"
-    href="/docs/google-tag-manager#/"
-    icon="fa-g"
-    style={{ 
-      backgroundColor: '#4285F4', 
-      color: 'white', 
-      borderRadius: '8px', 
-      padding: '20px', 
-      boxShadow: '0 4px 8px rgba(0, 0, 0, 0.1)', 
-      textAlign: 'center' 
-    }}
-  >
-    <p style={{ marginBottom: '10px' }}>CLICK HERE FOR GTM</p>
-  </Card>
-
-  <Card
-    title="Tealium"
-    href="/docs/tealium#/"
-    icon="fa-t"
-    style={{ 
-      backgroundColor: '#00A9E0', 
-      color: 'white', 
-      borderRadius: '8px', 
-      padding: '20px', 
-      boxShadow: '0 4px 8px rgba(0, 0, 0, 0.1)', 
-      textAlign: 'center' 
-    }}
-  >
-    <p style={{ marginBottom: '10px' }}>CLICK HERE FOR TEALIUM</p>
-  </Card>
-</Cards>
-
 <Cards columns={3}>
   <Card title="Universal Tag" href="/docs/overview#/" icon="fa-u">
     CLICK HERE FOR UT
@@ -104,7 +52,7 @@ next:
 </div>
 `}</HTMLBlock>
 
-<br />
+d
 
 # Back-end tracking solutions
 
