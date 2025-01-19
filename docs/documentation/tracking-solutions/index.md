@@ -10,6 +10,16 @@ next:
 ---
 # Front-end tracking solutions
 
+<HTMLBlock>{`
+<div class="card" style="border: 1px solid #ddd; padding: 20px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); width: 300px; background-color: #fff;">
+  <img src="https://example.com/image.jpg" alt="Image Description" style="width: 100%; height: auto; border-radius: 8px;">
+  <h3 style="margin-top: 15px;">Card Title</h3>
+  <p>This is the content inside the card. You can describe the image, add more text, or insert links here.</p>
+</div>
+`}</HTMLBlock>
+
+<br />
+
 <Cards columns={3}>
   <Card title="Universal Tag" href="/docs/overview#/" icon="fa-u">
     CLICK HERE FOR UT
