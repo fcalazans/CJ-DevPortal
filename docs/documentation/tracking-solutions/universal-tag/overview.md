@@ -29,6 +29,6 @@ Before implementing the Universal Tag solution, developers should collaborate cl
 
 3. Configure the [Conversion Page Tag](/docs/conversion-page-tag#/): Place the Conversion Tag on the confirmation page to capture completed transaction details.
 
-4. Set Up Concurrent tracking (optional): Implement a parallel tracking method, such as [server-to-server](/docs/server-to-server-\(s2s\)#/)server-to-server postbacks or the Advertiser Tracking API, alongside the Universal Tag to ensure accurate attribution and reduce tracking loss due to browser restrictions or ad blockers.
+4. Set Up Concurrent tracking (optional): Implement a parallel tracking method, such as [server-to-server](/docs/server-to-server-\(s2s\)#/)postbacks or the [Advertiser Tracking API](/docs/api#/), alongside the Universal Tag to ensure accurate attribution and reduce tracking loss due to browser restrictions or ad blockers.
 
 5. [Test and validate](/docs/validating-tracking-solutions#/): Collaborate with your integration engineer to ensure the tags are firing correctly, the cjevent is captured, and the data (e.g., page type, transaction details) is accurate.
