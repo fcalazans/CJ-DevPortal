@@ -5,7 +5,9 @@ hidden: false
 metadata:
   robots: index
 ---
-The CJ Universal Tag streamlines tracking customer journeys and conversions, enabling seamless measurement of affiliate traffic, data capture, and compliance with privacy regulations. This guide covers integration steps like site tagging, conversion tracking and concurrent tracking for accurate and scalable insights.
+he **CJ Universal Tag** streamlines tracking customer journeys and conversions, enabling seamless measurement of affiliate traffic, data capture, and compliance with privacy regulations.
+
+This guide covers integration steps like site tagging, conversion tracking and concurrent tracking for accurate and scalable insights.
 
 ## How does it work?
 
@@ -29,4 +31,4 @@ Before implementing the Universal Tag solution, developers should collaborate cl
 
 4. Set Up Concurrent tracking (optional): Implement a parallel tracking method, such as server-to-server postbacks or the Advertiser Tracking API, alongside the Universal Tag to ensure accurate attribution and reduce tracking loss due to browser restrictions or ad blockers.
 
-5. Test and validate the implementation: Collaborate with your integration engineer to ensure the tags are firing correctly, the cjevent is captured, and the data (e.g., page type, transaction details) is accurate. \[REFERENCE TO VALIDATION PAGE HERE]
+5. \[Test and validate the implementation]: Collaborate with your integration engineer to ensure the tags are firing correctly, the cjevent is captured, and the data (e.g., page type, transaction details) is accurate.
