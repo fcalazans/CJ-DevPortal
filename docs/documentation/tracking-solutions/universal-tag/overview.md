@@ -1,13 +1,11 @@
 ---
 title: Overview
 excerpt: >-
-  The CJ Universal Tag simplifies tracking customer journeys and conversions
-  across your website. By implementing this tag, clients gain a seamless way to
-  measure affiliate-driven traffic, capture critical conversion data, and ensure
-  compliance with privacy regulations. This high-level guide outlines the steps
-  needed for integration, including reverse proxy configuration, site tagging,
-  and concurrent tracking options, providing a scalable solution for accurate
-  data collection and performance insights.
+  The CJ Universal Tag streamlines tracking customer journeys and conversions,
+  enabling seamless measurement of affiliate traffic, data capture, and
+  compliance with privacy regulations. This guide covers integration steps like
+  reverse proxy setup, site tagging, and concurrent tracking for accurate and
+  scalable insights.
 deprecated: false
 hidden: false
 metadata:
