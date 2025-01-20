@@ -25,9 +25,9 @@ Before implementing the Universal Tag solution, developers should collaborate cl
 
 1. Capture CJ’s Click ID (cjevent): Ensure the **cjevent** parameter is captured when a customer lands on your website. Store it in a first-party [HTTP cookie](/docs/http-response-cookie#/) **HTTP cookie** for accurate tracking and attribution.
 
-2. Implement the Site Page tag: Add the Site Page Tag to all website pages to track customer journey and pass key data (e.g., page type, cart details) via a structured data layer.
+2. Implement the [Site Page Tag](/docs/site-page-tag#/): Add the Site Page Tag to all website pages to track customer journey and pass key data (e.g., page type, cart details) via a structured data layer.
 
-3. Configure the Conversion Page tag: Place the Conversion Tag on the confirmation/thank-you page to capture completed transaction details.
+3. Configure the Conversion Page Tag: Place the Conversion Tag on the confirmation page to capture completed transaction details.
 
 4. Set Up Concurrent tracking (optional): Implement a parallel tracking method, such as server-to-server postbacks or the Advertiser Tracking API, alongside the Universal Tag to ensure accurate attribution and reduce tracking loss due to browser restrictions or ad blockers.
 
