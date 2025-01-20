@@ -23,7 +23,7 @@ This guide covers integration steps like site tagging, conversion tracking and c
 
 Before implementing the Universal Tag solution, developers should collaborate closely with their integration engineer who will provide essential guidance, including configuration details, validation support, and best practices.
 
-1. Capture CJ’s Click ID (cjevent): Ensure the **cjevent** parameter is captured when a customer lands on your website. Store it in a first-party [HTTP cookie](/docs/http-response-cookie#/) **HTTP cookie** for accurate tracking and attribution.
+1. Capture CJ’s Click ID (cjevent): Ensure the **cjevent** parameter is captured when a customer lands on your website. Store it in a first-party **[HTTP cookie](/docs/http-response-cookie#/)** for accurate tracking and attribution.
 
 2. Implement the [Site Page Tag](/docs/site-page-tag#/): Add the Site Page Tag to all website pages to track customer journey and pass key data (e.g., page type, cart details) via a structured data layer.
 
