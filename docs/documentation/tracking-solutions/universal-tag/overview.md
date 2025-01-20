@@ -11,4 +11,6 @@ The CJ Universal Tag streamlines tracking customer journeys and conversions, ena
 
 * **Full-Funnel Tracking**: The Universal Tag consists of a **Site Page Tag** for tracking user activity across all pages and a **Conversion Tag** for capturing completed transactions on confirmation pages, ensuring comprehensive attribution.
 * **Data Layer Integration**: Developers must set up structured data layer objects (`cj.sitePage` and` cj.order`) to pass critical information like page type, user channel, cart details, and order specifics to our servers.
-* **Script Deployment**: Both tags require asynchronous JavaScript scripts that load CJ’s tracking library. These scripts must be placed after the data layers within `<body>` of the respective pages for accurate tracking.
+* **Script Deployment**: Both tags require asynchronous JavaScript scripts that load CJ’s tracking library. These scripts must be placed after the data layers within the respective pages for accurate tracking.
+
+> 📘 Both Site Page & Conversion Tags are required to be implemented in order to use the Universal Tag as a tracking solution.
