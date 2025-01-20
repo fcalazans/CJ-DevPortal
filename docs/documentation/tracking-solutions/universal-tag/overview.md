@@ -15,4 +15,14 @@ The CJ Universal Tag streamlines tracking customer journeys and conversions, ena
 
 * **Script Deployment**: Both tags require asynchronous JavaScript scripts that load CJ’s tracking library. These scripts must be placed after the data layers within the respective pages for accurate tracking.
 
-> 📘 Both Site Page & Conversion Tags are required to be implemented in order to use the Universal Tag as a tracking solution.
+> 📘 Both Site Page & Conversion tags are required in order to use the Universal Tag as a tracking solution.
+
+## Steps required
+
+Before implementing the Universal Tag solution, developers should collaborate closely with their integration engineer who will provide essential guidance, including configuration details, validation support, and best practices.
+
+1. Capture CJ’s Click ID (cjevent): Ensure the **cjevent** parameter is captured when a customer lands on your website. Store it in a first-party **HTTP cookie** for accurate tracking and attribution.
+2. Implement the Site Page tag: Add the Site Page Tag to all website pages to track customer journey and pass key data (e.g., page type, cart details) via a structured data layer.
+3. Configure the Conversion Page tag: Place the Conversion Tag on the confirmation/thank-you page to capture completed transaction details.
+4. Set Up Concurrent tracking (optional): Implement a parallel tracking method, such as server-to-server postbacks or the Advertiser Tracking API, alongside the Universal Tag to ensure accurate attribution and reduce tracking loss due to browser restrictions or ad blockers.
+5. Test and validate the implementation: Collaborate with your integration engineer to ensure the tags are firing correctly, the cjevent is captured, and the data (e.g., page type, transaction details) is accurate. \[REFERENCE TO VALIDATION PAGE HERE]
