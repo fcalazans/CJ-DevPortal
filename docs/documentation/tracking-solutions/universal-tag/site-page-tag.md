@@ -14,7 +14,7 @@ Important notes for configuring your Site Page tag:
 * Place the cj.sitePage data layer near the top of the page, within the opening and closing tags with no visible line breaks.
 * The cj.sitePage data layer must be placed **before** the Universal Tag script.
 * The *tagId* and *enterpriseId* values will be provided to you by a member of CJ’s Client Integration team.
-* Please reference the \[Universal Tag validation] (../advertiser-site-tracking/validating-universal-tag) page for instructions on how to validate the Site Page tag.
+* Please reference the [validating tracking solutions](/docs/validating_tracking_solutions#/) page for instructions on how to validate the Site Page tag.
 
 ### Cross Channel Journey
 
