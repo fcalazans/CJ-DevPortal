@@ -5,27 +5,27 @@ hidden: false
 metadata:
   robots: index
 ---
-## Site Page Tag
+The Site Page tag is a JavaScript-based tracking mechanism required for monitoring user activity across all pages of your website. This tag captures essential data, such as page type, cart details, and referring channels, to track customer behavior.
 
 This section contains example code for your Site Page tag which will go on all pages of your site that are not transaction confirmation or purchase confirmation pages. This section also contains the list of required and optional parameters you can send in your Site Page tag.
 
 Important notes for configuring your Site Page tag:
 
-* Place the cj.sitePage data layer near the top of the page, within the opening and closing tags with no visible line breaks.
-* The cj.sitePage data layer must be placed **before** the Universal Tag script.
-* The *tagId* and *enterpriseId* values will be provided to you by a member of CJ’s Client Integration team.
+* Place the `cj.sitePage` data layer near the top of the page, within the opening and closing tags with no visible line breaks.
+* The `cj.sitePage` data layer must be placed **before** the Universal Tag script.
+* The `tagId` and `enterpriseId` values will be provided to you by a member of CJ’s Client Integration team.
 * Please reference the [validating tracking solutions](/docs/validating-tracking-solutions#/) page for instructions on how to validate the Site Page tag.
 
-### Cross Channel Journey
+## Cross Channel Journey
 
 Cross Channel Journey (CCJ) is the full picture of a shopper’s journey measuring all the touchpoints a person has prior to making a purchase. Customer journey is not limited to consumers who made a purchase, but also includes those that had touchpoints but did not end up purchasing. Please ensure your integration meets the integration requirements noted below:
 
 * Universal Tag Integration, including deploying our tracking solution for customers completing purchases through CJ and non-CJ channels.
 * *referringChannel* parameter, passed upon a shopper arriving on your site.
 
-### Universal Tag (Site Page) example
+## Example
 
-```html
+```javascript
 <!-- BEGIN CJ TRACKING CODE -->
 <script type='text/javascript'>
 if (!window.cj) window.cj = {};
@@ -45,7 +45,7 @@ cj.sitePage = {
 
 <script type='text/javascript'>
 (function(a,b,c,d){
-    a='https://www.mczbf.com/tags/<tagId>/tag.js';
+    a='https://www.mczbf.com/tags/[tagId]/tag.js';
     b=document;c='script';d=b.createElement(c);d.src=a;
     d.type='text/java'+c;d.async=true;
     d.id='cjapitag';
@@ -55,14 +55,14 @@ cj.sitePage = {
 <!-- END CJ TRACKING CODE -->
 ```
 
-`These coding examples are provided as a courtesy and for your reference only. These examples may not work for your specific shopping cart or web site. CJ does not guarantee the accuracy of these coding examples.`
+> ⚠️ These coding examples are provided as a courtesy and for your reference only. These examples may not work for your specific shopping cart or website. CJ does not guarantee the accuracy of these coding examples.
 
 ### SITE PAGE TAG PARAMETERS
 
 | Parameter        | Type                        | Description                                                                                                                                                                                                                                                                                                                              |
 | ---------------- | --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | enterpriseId     | Id                          | This value is set to your CJ Enterprise ID, which is a static value provided by CJ.                                                                                                                                                                                                                                                      |
-| pageType         | See 'Page Type' table       | See 'Page Type' table for a list of accepted values.                                                                                                                                                                                                                                                                                     |
+| pageType         | See 'Page Type' table       | See 'Page Type' table below for a list of accepted values.                                                                                                                                                                                                                                                                               |
 | referringChannel | See list of expected values | Marketing channel the user was referred by before arriving at your site. This value only needs to be populated on the landing page where the user first arrives. This parameter must be passed in order to utilize CJ’s Cross Channel Journey insights. `Expected values: Affiliate, Display, Social, Search, Email, Direct_Navigation.` |
 | cartSubtotal     | Decimal                     | Subtotal of the shopping cart. This should only be populated when the user is on a shopping cart page. It should not include taxes or shipping costs.                                                                                                                                                                                    |
 | items            | Array                       | Include all items in the shopping cart. This should only be populate when the user is on a shopping cart page. This should not include taxes or shipping costs.                                                                                                                                                                          |
