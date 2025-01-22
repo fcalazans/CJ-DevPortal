@@ -1,10 +1,10 @@
 ---
-title: GraphQL Voyager (COPY)
+title: GraphiQL
 deprecated: false
 hidden: false
 link:
   new_tab: true
-  url: https://developers.cj.com/graphql/voyager/Promotional%20Properties
+  url: https://developers.cj.com/graphql/graphiql/Promotional%20Properties
 metadata:
   robots: index
 ---
