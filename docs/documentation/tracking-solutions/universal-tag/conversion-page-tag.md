@@ -5,7 +5,7 @@ hidden: false
 metadata:
   robots: index
 ---
-The Conversion Tag is a JavaScript-based tracking tag designed to capture transaction data on your website’s confirmation page. It records key details such as order ID, transaction amount, currency, and item-level details, ensuring accurate attribution of conversions. This tag must fire only once per transaction and adhere to CJ’s guidelines to maintain data accuracy and prevent duplicate tracking.
+The Conversion Page Tag is a JavaScript-based tracking tag designed to capture transaction data on your website’s confirmation page. It records key details such as order ID, transaction amount, currency, and item-level details, ensuring accurate attribution of conversions. This tag must fire only once per transaction and adhere to CJ’s guidelines to maintain data accuracy and prevent duplicate tracking.
 
 * `cj.order` near the top of the confirmation page following the order process, within the opening and closing tags with no visible line breaks.
 * `cj.order` must only be placed on the conversion page.
