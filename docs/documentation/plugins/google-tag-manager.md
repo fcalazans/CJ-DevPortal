@@ -280,6 +280,6 @@ This section contains steps for your CJ Conversion Tag that will report transact
 
 <Image align="center" className="border" border={true} src="https://files.readme.io/ca427aad957760c6f516c896461c1f6ca6506c56e453194f7508037be2eeadde-GTM-Tag3-step11.png" />
 
-9. Select Save.
+12. Select Save.
 
 Once you have successfully set up all three tags in GTM, please work with the CJ Client Integration Engineering team to place test orders and ensure the integration is working correctly.
