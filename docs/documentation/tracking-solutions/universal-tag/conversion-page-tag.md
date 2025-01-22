@@ -19,32 +19,32 @@ The Conversion Tag is a JavaScript-based tracking tag designed to capture transa
 <!-- BEGIN CJ CONVERSION TAG  -->
 <script type="text/javascript">
 if (!window.cj) window.cj = {};    
-	cj.order = {
-		enterpriseId: <enterpriseId>,
-		pageType: 'conversionConfirmation',
-		orderId: '<orderId>',
-		actionTrackerId: '<actionTrackerId>',
-		currency: '<currency>',
-		amount: '<amount>',
-		discount: '<cartDiscount>',
-		coupon: '<coupon>',
-		cjeventOrder: '<cjeCookieValue>',
-		customerStatus: '<customerStatus>',
-		items: [
-			{ 'unitPrice': 9.99, 'itemId': 'M223-02', 'quantity': 20, 'discount': 0 }, 
-			{ 'unitPrice': 24.99, 'itemId': 'B00138C', 'quantity': 4, 'discount': 1.00 }, 
-			{ 'unitPrice': 1449.00, 'itemId': 'MWHA', 'quantity': 1, 'discount': 50.00 }
-	]
+cj.order = {
+ enterpriseId: <enterpriseId>,
+ pageType: 'conversionConfirmation',
+ orderId: '<orderId>',
+ actionTrackerId: '<actionTrackerId>',
+ currency: '<currency>',
+ amount: '<amount>',
+ discount: '<cartDiscount>',
+ coupon: '<coupon>',
+ cjeventOrder: '<cjeCookieValue>',
+ customerStatus: '<customerStatus>',
+ items: [
+  { 'unitPrice': 9.99, 'itemId': 'M223-02', 'quantity': 20, 'discount': 0 }, 
+  { 'unitPrice': 24.99, 'itemId': 'B00138C', 'quantity': 4, 'discount': 1.00 }, 
+  { 'unitPrice': 1449.00, 'itemId': 'MWHA', 'quantity': 1, 'discount': 50.00 }
+ ]
 };
 </script>
 
 <script type='text/javascript'>
 (function(a,b,c,d){
-	a='https://www.mczbf.com/tags/<tagId>/tag.js';
-	b=document;c='script';d=b.createElement(c);d.src=a;
-	d.type='text/java'+c;d.async=true;
-	d.id='cjapitag';
-	a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
+ a='https://www.mczbf.com/tags/<tagId>/tag.js';
+ b=document;c='script';d=b.createElement(c);d.src=a;
+ d.type='text/java'+c;d.async=true;
+ d.id='cjapitag';
+ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 })();
 </script>
 <!-- END CJ CONVERSION TAG -->
