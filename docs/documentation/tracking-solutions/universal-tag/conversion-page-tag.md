@@ -18,25 +18,25 @@ The Conversion Tag is a JavaScript-based tracking tag designed to capture transa
 ```javascript
 <!-- BEGIN CJ CONVERSION TAG -->
 <script type="text/javascript">
-    if (!window.cj) window.cj = {};
-    
-    cj.order = {
-			enterpriseId: <enterpriseId>,
-			pageType: 'conversionConfirmation',
-			orderId: '<orderId>',
-			actionTrackerId: '<actionTrackerId>',
-			currency: '<currency>',
-			amount: '<amount>',
-			discount: '<cartDiscount>',
-			coupon: '<coupon>',
-			cjeventOrder: '<cjeCookieValue>',
-			customerStatus: '<customerStatus>',
-			items: [
-				{ 'unitPrice': 9.99, 'itemId': 'M223-02', 'quantity': 20, 'discount': 0 }, 
-				{ 'unitPrice': 24.99, 'itemId': 'B00138C', 'quantity': 4, 'discount': 1.00 }, 
-				{ 'unitPrice': 1449.00, 'itemId': 'MWHA', 'quantity': 1, 'discount': 50.00 }
-					]
-    	};
+	if (!window.cj) window.cj = {};
+  
+	cj.order = {
+  	enterpriseId: <enterpriseId>,
+    pageType: 'conversionConfirmation',
+		orderId: '<orderId>',
+		actionTrackerId: '<actionTrackerId>',
+		currency: '<currency>',
+		amount: '<amount>',
+		discount: '<cartDiscount>',
+		coupon: '<coupon>',
+		cjeventOrder: '<cjeCookieValue>',
+		customerStatus: '<customerStatus>',
+		items: [
+			{ 'unitPrice': 9.99, 'itemId': 'M223-02', 'quantity': 20, 'discount': 0 }, 
+			{ 'unitPrice': 24.99, 'itemId': 'B00138C', 'quantity': 4, 'discount': 1.00 }, 
+			{ 'unitPrice': 1449.00, 'itemId': 'MWHA', 'quantity': 1, 'discount': 50.00 }
+				]
+    };
 </script>
 
 <script type='text/javascript'>
