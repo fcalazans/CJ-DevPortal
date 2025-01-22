@@ -41,7 +41,7 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 <!-- END CJ TRACKING CODE --> 
 ```
 
-> ⚠️ Before you copy and paste
+> ⚠️ Wait - before you copy and paste
 >
 > The `tagId` will be provided to you by a member of CJ's Client Integration team.
 
