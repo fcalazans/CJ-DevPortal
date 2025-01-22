@@ -21,7 +21,7 @@ The Conversion Tag is a JavaScript-based tracking tag designed to capture transa
 	if (!window.cj) window.cj = {};
   
 	cj.order = {
-  	enterpriseId: <enterpriseId>,
+    enterpriseId: <enterpriseId>,
 		pageType: 'conversionConfirmation',
 		orderId: '<orderId>',
 		actionTrackerId: '<actionTrackerId>',
