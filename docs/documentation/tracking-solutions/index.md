@@ -24,64 +24,6 @@ next:
   </Card>
 </Cards>
 
-<HTMLBlock>{`
-<div style="display: flex; flex-wrap: wrap; gap: 20px;">
-  <!-- Universal Tag Card -->
-  <div style="background-color: #025450; color: white; border-radius: 12px; padding: 0; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
-    onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 6px 12px rgba(0, 0, 0, 0.2)'" 
-    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)'">
-    
-    <!-- Image for the card, top half of the card -->
-    <div style="height: 150px; width: 100%; overflow: hidden; border-top-left-radius: 12px; border-top-right-radius: 12px;">
-      <img src="https://i.imgur.com/0HUAsE5.png" href="/docs/overview#" alt="Universal Tag" style="width: 100%; height: 100%; object-fit: cover;"/>
-    </div>
-
-    <!-- Card Content -->
-    <div>
-      <h3>Universal Tag</h3>
-      <p>TEXT</p>
-      <a href="/docs/overview#/" style="color: white; text-decoration: none; font-weight: bold;">
-    </div>
-  </div>
-
-  <!-- Google Tag Manager Card -->
-  <div style="background-color: #246fdb; color: white; border-radius: 12px; padding: 0; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
-    onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 6px 12px rgba(0, 0, 0, 0.2)'" 
-    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)'">
-    
-    <!-- Image for the card, top half of the card -->
-    <div style="height: 150px; width: 100%; overflow: hidden; border-top-left-radius: 12px; border-top-right-radius: 12px;">
-      <img src="https://www.optizent.com/wp-content/uploads/2019/05/gtm-accounts-768x385.png" alt="Google Tag Manager" style="width: 100%; height: 100%; object-fit: cover;"/>
-    </div>
-
-    <!-- Card Content -->
-    <div>
-      <h3>Google Tag Manager</h3>
-      <p>TEXT</p>
-      <a href="/docs/google-tag-manager#/" style="color: white; text-decoration: none; font-weight: bold;">
-    </div>
-  </div>
-
-  <!-- Tealium Card -->
-  <div style="background-color: #0ab7c9; color: white; border-radius: 12px; padding: 0; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;" 
-    onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 6px 12px rgba(0, 0, 0, 0.2)'" 
-    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0, 0, 0, 0.1)'">
-    
-    <!-- Image for the card, top half of the card -->
-    <div style="height: 150px; width: 100%; overflow: hidden; border-top-left-radius: 12px; border-top-right-radius: 12px;">
-      <img src="https://images.g2crowd.com/cdn-cgi/image/width=1200,height=1200,fit=scale-down,format=auto,onerror=redirect,/https://images.g2crowd.com/uploads/attachment/file/105058/Tealium-UDH-AudienceStream-Dashboard.png" alt="Tealium" style="width: 100%; height: 100%; object-fit: cover;"/>
-    </div>
-
-    <!-- Card Content -->
-    <div>
-      <h3>Tealium</h3>
-      <p>TEXT</p>
-      <a href="/docs/tealium#/" style="color: white; text-decoration: none; font-weight: bold;">
-    </div>
-  </div>
-</div>
-`}</HTMLBlock>
-
 ### Universal Tag
 
 * [Universal Tag - Site Page Tag & Conversion Tag](/docs/overview#/)
