@@ -333,7 +333,7 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 
     <tr>
       <td style={{ textAlign: "left" }}>
-        quantity
+        `quantity`
       </td>
 
       <td style={{ textAlign: "left" }}>
@@ -357,7 +357,7 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 
     <tr>
       <td style={{ textAlign: "left" }}>
-        discount
+        `discount`
       </td>
 
       <td style={{ textAlign: "left" }}>
