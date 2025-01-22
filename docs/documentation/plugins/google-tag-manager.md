@@ -5,7 +5,7 @@ hidden: false
 metadata:
   robots: index
 ---
-## Overview
+# Overview
 
 CJ Affiliate’s integration through Google Tag Manager requires three tags to be hosted within your GTM container. The first tag is a hardcoded Custom HTML container that calls our tracking server. The second two tags leverage CJ’s tag template to map your data objects and variables to our tracking parameters for both site pages and the confirmation page. The instructions below outline the steps required to set up all three tags.
 
@@ -15,7 +15,7 @@ For a more detailed walkthrough, please watch the following video:
 
 <br />
 
-### Tag #1 - Custom HTML
+## Tag #1 - Custom HTML
 
 This section contains the hardcoded script tag for the network call to CJ’s tracking server.
 
@@ -45,7 +45,7 @@ This section contains the hardcoded script tag for the network call to CJ’s tr
 
 <Image align="center" className="border" border={true} src="https://files.readme.io/38c503897a0e9b72d17dc34df2577b78a07a435fd925248f2d9dad9b29dd6aaa-GTM-Tag1-step5.png" />
 
-### Tag #2 – Site Page Tag
+## Tag #2 – Site Page Tag
 
 This section contains example code for your Site Page Tag that will go on all pages of your site that are not transaction confirmation or purchase confirmation pages. This section also contains the list of required and optional parameters you can send in your Site Page Tag.
 
@@ -91,7 +91,7 @@ This section contains example code for your Site Page Tag that will go on all pa
    b. Detailed descriptions of attributes for Advanced Tracking are listed in the Item Level Details section of this page.
    c. Detailed descriptions of the optional attributes in the Additional Parameters section of the template are available on [this page](https://developers.cj.com/docs/advertiser-site-tracking/vertical-parameters).
 
-SITE PAGE TAG PARAMETERS
+**Site Page Tag parameters**
 
 | Parameter         | Type                        | Description                                                                                                                                                                                                                                                                                                                             |
 | ----------------- | --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -111,7 +111,7 @@ SITE PAGE TAG PARAMETERS
 
 <Image align="center" className="border" border={true} src="https://files.readme.io/6456926095f12c76ee0c78e34bd8765428b8c4b7f51b9c48b52e2fe0d5109edc-GTM-Tag2-step14.png" />
 
-### Tag #3 – Conversion Tag
+## Tag #3 – Conversion Tag
 
 This section contains steps for your CJ Conversion Tag that will report transactions that occur on your website to CJ. This section also contains the list of required and optional parameters you will send in your conversion tag.
 
@@ -127,7 +127,7 @@ This section contains steps for your CJ Conversion Tag that will report transact
 
 <Image align="center" className="border" border={true} src="https://files.readme.io/128574299c2eb88c546754e179042bd6e2d2f9dec3ae82c492d0100ef4e97c6b-GTM-Tag3-step7.png" />
 
-CONVERSION TAG PROPERTIES
+**Conversion Tag parameters**
 
 | Tag Property         | Description & Examples                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Expected Format   | Requisite                    |
 | -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- | ---------------------------- |
@@ -142,24 +142,135 @@ CONVERSION TAG PROPERTIES
 | User Id              | Unique user ID you have assigned to the customer (i.e., membership ID, customer ID). This should not contain any Personally Identifiable Information.                                                                                                                                                                                                                                                                                                                                                    | String            | Optional                     |
 | Email Hash           | SHA-256 hash of customer’s email address. Remove leading/trailing spaces and convert the email address to lowercase before hashing.                                                                                                                                                                                                                                                                                                                                                                      | String            | Optional                     |
 
-8. Map the remaining attributes listed in the template to your own variables.\
-   a. If your action requires item-level parameters, create a custom GTM variable that calls the product array level in your data layer.
-   b. Under Advanced Tracking, check 'I would like to track item level data'. If your action does not require item-level parameters, please contact your Client Integration Engineer.
-   c. Call the custom variable you created in the Product Array field
-   d. In the subsequent fields-- Product Array, SKU/Product ID, Product Price, Product Quantity, Product Discount-- type in the key of the key:value pair for each field. Do not include the quotes around the string.
-   e. Detailed descriptions of the optional attributes in the Additional Parameters section of the template are available on [this page](https://developers.cj.com/docs/advertiser-site-tracking/vertical-parameters)
-   f. Save changes
+8. Map the remaining attributes listed in the template to your own variables.
+   1. If your action requires item-level parameters, create a custom GTM variable that calls the product array level in your data layer.
+   2. Under Advanced Tracking, check 'I would like to track item level data'. If your action does not require item-level parameters, please contact your Client Integration Engineer.
+   3. Call the custom variable you created in the Product Array field
+   4. In the subsequent fields-- Product Array, SKU/Product ID, Product Price, Product Quantity, Product Discount-- type in the key of the key:value pair for each field. Do not include the quotes around the string.
+   5. Detailed descriptions of the optional attributes in the Additional Parameters section of the template are available on [this page](https://developers.cj.com/docs/advertiser-site-tracking/vertical-parameters)
+   6. Save changes
 
 <Image align="center" className="border" border={true} src="https://files.readme.io/66207df756638dad14ca42de8287c17c001eb4bdb289c27622e76e69b335e83f-GTM-Tag3-step8.png" />
 
-ITEM LEVEL DETAILS
+**Item-level details**
 
-| Tag Property     | Description & Examples                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Expected Format | Requisite                  |
-| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------- | -------------------------- |
-| SKU/Product ID   | Identifier for the item purchased.  A maximum of 100 sets of item-based values is supported for each order. The system supports an alphanumeric string with dashes or underscores only. Spaces and other characters are not permitted.  Item SKU values must be less than or equal to 100 characters.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | Alphanumeric    | Mandatory                  |
-| Product Price    | Amount parameter that corresponds to each individual item in the transaction.  The corresponding value (e.g., 13.49) must be in the format of numbers, and may have a decimal point. No other characters, such as dollar signs ("$") or commas (","), are supported by the CJ system.  A maximum of 100 sets of item-based values is supported for each order.  If the currency parameter is omitted from the tag or if the value is empty, products default to the program's functional currency.  The system assumes the unitPrice value is in the currency specified in the currency parameter. If the tag specifies a currency other than the functional currency, the system converts the unitPrice value to an amount in the functional currency using a current conversion rate.  Do not adjust the amount when the quantity is greater than one (e.g., do not provide `unitPrice=6.00` for two items at 3.00 each—see quantity below). | Decimal         | Mandatory                  |
-| Product Quantity | Quantity parameter that corresponds to each item in the transaction. The quantity value is multiplied by the unitPrice value to determine the total for a given item (e.g., quantity 2 of unitPrice 3.00 would result in 6.00 being recorded in our system).  A maximum of 100 sets of item-based values is supported for each order.  The quantity field does not recognize decimal amounts. For example, `quantity=1.0` is read by the system as `quantity=10`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | Integer         | Mandatory                  |
-| Product Discount | Discount parameter that corresponds to each itemId in the transaction. The discount value represents the discount applied for the associated item. The item-level discount amount is spread across all items in the series, which gives you the new individual item amount. That new amount is then multiplied by the quantity to get the subtotal for that item: `(unitPrice - (discount/quantity)) * quantity`  For example, if `unitPrice=10`, `quantity=2`, and `discount=5`, the new amount for each item is 7.50 and the subtotal for the item would be 15.00.                                                                                                                                                                                                                                                                                                                                                                           | Decimal         | Mandatory where applicable |
+<Table>
+  <thead>
+    <tr>
+      <th>
+        Tag Property
+      </th>
+
+      <th>
+        Description & Examples
+      </th>
+
+      <th>
+        Expected Format
+      </th>
+
+      <th>
+        Requisite
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        SKU/Product ID
+      </td>
+
+      <td>
+        Identifier for the item purchased.
+
+        <br />
+
+        A maximum of 100 sets of item-based values is supported for each order. The system supports an alphanumeric string with dashes or underscores only. Spaces and other characters are not permitted.  Item SKU values must be less than or equal to 100 characters.
+      </td>
+
+      <td>
+        Alphanumeric
+      </td>
+
+      <td>
+        Mandatory
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Product Price
+      </td>
+
+      <td>
+        Amount parameter that corresponds to each individual item in the transaction.
+
+        <br />
+
+        The corresponding value (e.g., 13.49) must be in the format of numbers, and may have a decimal point. No other characters, such as dollar signs ("$") or commas (","), are supported by the CJ system.\
+        A maximum of 100 sets of item-based values is supported for each order.  If the currency parameter is omitted from the tag or if the value is empty, products default to the program's functional currency.\
+        The system assumes the unitPrice value is in the currency specified in the currency parameter.\
+        If the tag specifies a currency other than the functional currency, the system converts the unitPrice value to an amount in the functional currency using a current conversion rate.\
+        Do not adjust the amount when the quantity is greater than one (e.g., do not provide `unitPrice=6.00` for two items at 3.00 each—see quantity below).
+      </td>
+
+      <td>
+        Decimal
+      </td>
+
+      <td>
+        Mandatory
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Product Quantity
+      </td>
+
+      <td>
+        Quantity parameter that corresponds to each item in the transaction.
+
+        <br />
+
+        The quantity value is multiplied by the unitPrice value to determine the total for a given item (e.g., quantity 2 of unitPrice 3.00 would result in 6.00 being recorded in our system).  A maximum of 100 sets of item-based values is supported for each order.  The quantity field does not recognize decimal amounts. For example, `quantity=1.0` is read by the system as `quantity=10`.
+      </td>
+
+      <td>
+        Integer
+      </td>
+
+      <td>
+        Mandatory
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        Product Discount
+      </td>
+
+      <td>
+        Discount parameter that corresponds to each itemId in the transaction.
+
+        <br />
+
+        The discount value represents the discount applied for the associated item.\
+        The item-level discount amount is spread across all items in the series, which gives you the new individual item amount.
+        That new amount is then multiplied by the quantity to get the subtotal for that item: `(unitPrice - (discount/quantity)) * quantity`  For example, if `unitPrice=10`, `quantity=2`, and `discount=5`, the new amount for each item is 7.50 and the subtotal for the item would be 15.00.
+      </td>
+
+      <td>
+        Decimal
+      </td>
+
+      <td>
+        Mandatory where applicable
+      </td>
+    </tr>
+  </tbody>
+</Table>
 
 9. Click on the drop down for Advanced Settings to view additional options.
 
