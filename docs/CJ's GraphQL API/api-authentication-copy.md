@@ -1,5 +1,5 @@
 ---
-title: API Authentication (COPY)
+title: Commission Detail API
 deprecated: false
 hidden: false
 metadata:
