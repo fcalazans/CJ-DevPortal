@@ -86,10 +86,10 @@ This section contains example code for your Site Page Tag that will go on all pa
 | storeLocator           | Retail and Network Services Only           |                                                                                                  |
 | subCategory            | Retail, Network Services, and Finance Only |                                                                                                  |
 
-8. Map the remaining attributes listed in the template to your own variables.\
-   a. To receive Cross Channel Journey reporting from CJ, be sure to map all attributes listed in the Site Page Tag Parameters table below. Detailed descriptions of attributes for Cross Channel Tracking are listed in the Referring Channel section of this page.
-   b. Detailed descriptions of attributes for Advanced Tracking are listed in the Item Level Details section of this page.
-   c. Detailed descriptions of the optional attributes in the Additional Parameters section of the template are available on [this page](https://developers.cj.com/docs/advertiser-site-tracking/vertical-parameters).
+8. Map the remaining attributes listed in the template to your own variables.
+   1. To receive Cross Channel Journey reporting from CJ, be sure to map all attributes listed in the Site Page Tag Parameters table below. Detailed descriptions of attributes for Cross Channel Tracking are listed in the Referring Channel section of this page.
+   2. Detailed descriptions of attributes for Advanced Tracking are listed in the Item Level Details section of this page.
+   3. Detailed descriptions of the optional attributes in the Additional Parameters section of the template are available on [this page](https://developers.cj.com/docs/advertiser-site-tracking/vertical-parameters).
 
 **Site Page Tag parameters**
 
@@ -121,9 +121,9 @@ This section contains steps for your CJ Conversion Tag that will report transact
 4. Click on the search icon and search for CJ Affiliate - Universal Tag
 5. Click on the tag template and then select Choose Template
 6. Under Data Type enable the toggle for Order Data
-7. Enter your account-specific fields below. These values should be provided by your CJ team member.\
-   a. Company ID: Please contact your CJ team member to receive the Company ID value.
-   b. Action Tracker Id: Please contact your CJ team member to receive the Action Tracker ID value.
+7. Enter your account-specific fields below. These values should be provided by your CJ team member.
+   1. Company ID: Please contact your CJ team member to receive the Company ID value.
+   2. Action Tracker Id: Please contact your CJ team member to receive the Action Tracker ID value.
 
 <Image align="center" className="border" border={true} src="https://files.readme.io/128574299c2eb88c546754e179042bd6e2d2f9dec3ae82c492d0100ef4e97c6b-GTM-Tag3-step7.png" />
 
@@ -154,22 +154,22 @@ This section contains steps for your CJ Conversion Tag that will report transact
 
 **Item-level details**
 
-<Table>
+<Table align={["left","left","left","left"]}>
   <thead>
     <tr>
-      <th>
+      <th style={{ textAlign: "left" }}>
         Tag Property
       </th>
 
-      <th>
+      <th style={{ textAlign: "left" }}>
         Description & Examples
       </th>
 
-      <th>
+      <th style={{ textAlign: "left" }}>
         Expected Format
       </th>
 
-      <th>
+      <th style={{ textAlign: "left" }}>
         Requisite
       </th>
     </tr>
@@ -177,11 +177,11 @@ This section contains steps for your CJ Conversion Tag that will report transact
 
   <tbody>
     <tr>
-      <td>
+      <td style={{ textAlign: "left" }}>
         SKU/Product ID
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Identifier for the item purchased.
 
         <br />
@@ -189,47 +189,47 @@ This section contains steps for your CJ Conversion Tag that will report transact
         A maximum of 100 sets of item-based values is supported for each order. The system supports an alphanumeric string with dashes or underscores only. Spaces and other characters are not permitted.  Item SKU values must be less than or equal to 100 characters.
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Alphanumeric
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Mandatory
       </td>
     </tr>
 
     <tr>
-      <td>
+      <td style={{ textAlign: "left" }}>
         Product Price
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Amount parameter that corresponds to each individual item in the transaction.
 
         <br />
 
         The corresponding value (e.g., 13.49) must be in the format of numbers, and may have a decimal point. No other characters, such as dollar signs ("$") or commas (","), are supported by the CJ system.\
-        A maximum of 100 sets of item-based values is supported for each order.  If the currency parameter is omitted from the tag or if the value is empty, products default to the program's functional currency.\
-        The system assumes the unitPrice value is in the currency specified in the currency parameter.\
-        If the tag specifies a currency other than the functional currency, the system converts the unitPrice value to an amount in the functional currency using a current conversion rate.\
+        A maximum of 100 sets of item-based values is supported for each order.  If the currency parameter is omitted from the tag or if the value is empty, products default to the program's functional currency.
+        The system assumes the unitPrice value is in the currency specified in the currency parameter.
+        If the tag specifies a currency other than the functional currency, the system converts the unitPrice value to an amount in the functional currency using a current conversion rate.
         Do not adjust the amount when the quantity is greater than one (e.g., do not provide `unitPrice=6.00` for two items at 3.00 each—see quantity below).
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Decimal
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Mandatory
       </td>
     </tr>
 
     <tr>
-      <td>
+      <td style={{ textAlign: "left" }}>
         Product Quantity
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Quantity parameter that corresponds to each item in the transaction.
 
         <br />
@@ -237,21 +237,21 @@ This section contains steps for your CJ Conversion Tag that will report transact
         The quantity value is multiplied by the unitPrice value to determine the total for a given item (e.g., quantity 2 of unitPrice 3.00 would result in 6.00 being recorded in our system).  A maximum of 100 sets of item-based values is supported for each order.  The quantity field does not recognize decimal amounts. For example, `quantity=1.0` is read by the system as `quantity=10`.
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Integer
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Mandatory
       </td>
     </tr>
 
     <tr>
-      <td>
+      <td style={{ textAlign: "left" }}>
         Product Discount
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Discount parameter that corresponds to each itemId in the transaction.
 
         <br />
@@ -261,11 +261,11 @@ This section contains steps for your CJ Conversion Tag that will report transact
         That new amount is then multiplied by the quantity to get the subtotal for that item: `(unitPrice - (discount/quantity)) * quantity`  For example, if `unitPrice=10`, `quantity=2`, and `discount=5`, the new amount for each item is 7.50 and the subtotal for the item would be 15.00.
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Decimal
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Mandatory where applicable
       </td>
     </tr>
