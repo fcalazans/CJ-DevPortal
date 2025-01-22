@@ -278,7 +278,7 @@ This section contains steps for your CJ Conversion Tag that will report transact
 
 11. Under Triggering, select the Trigger used on **the confirmation page** of your site for this action. We recommend firing the tag on DOM ready to ensure it triggers promptly and prevents any loss of traffic from the tag firing too late or the consumer leaving the page before it fires.
 
-<Image align="center" className="border" border={true} src="https://files.readme.io/7c238ba721526e233811ac3e4cbfa0ea5a31e5570f0470f00a1008c707753666-GTM-Tag3-step11.png" />
+<Image align="center" className="border" border={true} src="https://files.readme.io/ca427aad957760c6f516c896461c1f6ca6506c56e453194f7508037be2eeadde-GTM-Tag3-step11.png" />
 
 9. Select Save.
 
