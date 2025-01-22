@@ -88,7 +88,7 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
   <tbody>
     <tr>
       <td style={{ textAlign: "left" }}>
-        enterpriseId
+        `enterpriseId`
       </td>
 
       <td style={{ textAlign: "left" }}>
@@ -106,7 +106,7 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 
     <tr>
       <td style={{ textAlign: "left" }}>
-        pageType
+        `pageType`
       </td>
 
       <td style={{ textAlign: "left" }}>
@@ -124,7 +124,7 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 
     <tr>
       <td style={{ textAlign: "left" }}>
-        orderId
+        `orderId`
       </td>
 
       <td style={{ textAlign: "left" }}>
@@ -142,7 +142,7 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 
     <tr>
       <td style={{ textAlign: "left" }}>
-        actionTrackerId
+        `actionTrackerId`
       </td>
 
       <td style={{ textAlign: "left" }}>
@@ -160,7 +160,7 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 
     <tr>
       <td style={{ textAlign: "left" }}>
-        currency
+        `currency`
       </td>
 
       <td style={{ textAlign: "left" }}>
@@ -178,7 +178,7 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 
     <tr>
       <td style={{ textAlign: "left" }}>
-        amount
+        `amount`
       </td>
 
       <td style={{ textAlign: "left" }}>
@@ -200,11 +200,11 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 
     <tr>
       <td style={{ textAlign: "left" }}>
-        discount
+        `discount`
       </td>
 
       <td style={{ textAlign: "left" }}>
-        The whole order discount value (e.g. 50% entire order).
+        The whole order discount value (e.g. 50% off entire order).
 
         **CJ uses both the whole order discount value and item level discount value when calculating the final commissionable subtotal**.
 
@@ -212,17 +212,17 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
       </td>
 
       <td>
-        Optional
+        Numeric
       </td>
 
       <td>
-
+        Recommended
       </td>
     </tr>
 
     <tr>
       <td style={{ textAlign: "left" }}>
-        coupon
+        `coupon`
       </td>
 
       <td style={{ textAlign: "left" }}>
@@ -240,7 +240,7 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 
     <tr>
       <td style={{ textAlign: "left" }}>
-        cjeventOrder
+        `cjeventOrder`
       </td>
 
       <td style={{ textAlign: "left" }}>
