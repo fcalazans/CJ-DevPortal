@@ -181,7 +181,11 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
       </td>
 
       <td style={{ textAlign: "left" }}>
-        The final subtotal of the order - please do not include shipping or tax. CJ assumes the amount value is in the currency specified in the currency parameter. If you specify a currency other than your functional currency, the system converts the amount value to an amount in your functional currency using a current conversion rate.
+        The final subtotal of the order - please do not include shipping or tax.
+
+        <br />
+
+        CJ assumes the amount value is in the currency specified in the currency parameter. If you specify a currency other than your functional currency, the system converts the amount value to an amount in your functional currency using a current conversion rate.
       </td>
 
       <td>
@@ -283,7 +287,11 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
       </td>
 
       <td style={{ textAlign: "left" }}>
-        A unique identifier for the item (such as a product code or SKU). A maximum of 100 sets of item-based values is supported for each order. `itemId` values must be less than or equal to 100 characters.
+        A unique identifier for the item (such as a product code or SKU).
+
+        <br />
+
+        A maximum of 100 sets of item-based values is supported for each order. `itemId` values must be less than or equal to 100 characters.
       </td>
 
       <td>
@@ -302,7 +310,10 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 
       <td style={{ textAlign: "left" }}>
         The price per single unit of the item.
-        The corresponding value must be in the format of numbers, and may have a decimal point.
+
+        <br />
+
+        The corresponding value must be in the format of numbers, and may have a decimal point.\
         No other characters, such as dollar signs ("$") or commas (","), are supported by the CJ system.
         A maximum of 100 sets of item-based values is supported for each order.
         If the currency parameter is omitted from the tag or if the value is empty, products default to the program's functional currency.
@@ -329,7 +340,7 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 
         <br />
 
-        The quantity value is multiplied by the `unitPrice` value to determine the total for a given item (e.g. `'quantity': 2`, `'unitPrice': 2.99` would result in 5.98 being recorded in our system).
+        The quantity value is multiplied by the `unitPrice` value to determine the total for a given item (e.g. `'quantity': 2`, `'unitPrice': 2.99` would result in 5.98 being recorded in our system).\
         A maximum of 100 sets of item-based values is supported for each order.
         The quantity field does not recognize decimal amounts. For example, quantity=1.0 is read by the system as quantity=10.
       </td>
@@ -349,7 +360,17 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
       </td>
 
       <td style={{ textAlign: "left" }}>
-        The discount applied per unit for that item. The discount value represents the discount applied for the associated item. The item level discount amount is spread across all items in the series, which gives you the new individual item amount. That new amount is then multiplied by the quantity to get the subtotal for that item: `((unitPrice - (discount/quantity)) * quantity)` For example, if `'unitPrice': 10`, `'quantity': 2` and `'discount': 5` the new amount for each item is 7.50 and the subtotal for the item would be 15.00.
+        The discount applied per unit for that item.
+
+        <br />
+
+        The discount value represents the discount applied for the associated item.\
+        The item level discount amount is spread across all items in the series, which gives you the new individual item amount.
+        That new amount is then multiplied by the quantity to get the subtotal for that item: `((unitPrice - (discount/quantity)) * quantity)`
+
+        <br />
+
+        For example, if `'unitPrice': 10`, `'quantity': 2` and `'discount': 5` the new amount for each item is 7.50 and the subtotal for the item would be 15.00.
       </td>
 
       <td>
@@ -367,4 +388,4 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 
 CJ offers a variety of vertical attributes that you can pass to CJ at the time of transaction. Please review the list of available [vertical parameters](/docs/additional-vertical-parameters#/) to select the attributes that you would like to pass through.
 
-All parameter values need to be available at the time of transaction and passed back when conversion data is sent back to CJ's tracking servers.As best practice, values passed in each parameter should adhere to CJ's standardized Expected Values (outlined in the parameter list), where applicable. Passing values in CJ's recommended format enables standardized reporting and allows publishers to better interpret transaction-level reporting.
+All parameter values need to be available at the time of transaction and passed back when conversion data is sent back to CJ's tracking servers. As best practice, values passed in each parameter should adhere to CJ's standardized Expected Values (outlined in the parameter list), where applicable. Passing values in CJ's recommended format enables standardized reporting and allows publishers to better interpret transaction-level reporting.
