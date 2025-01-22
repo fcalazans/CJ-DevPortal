@@ -1,10 +1,10 @@
 ---
-title: API Reference (COPY)
+title: GraphiQL
 deprecated: false
 hidden: false
 link:
   new_tab: true
-  url: https://developers.cj.com/graphql/reference/Product%20Feed
+  url: https://developers.cj.com/graphql/graphiql/Product%20Feed
 metadata:
   robots: index
 ---
