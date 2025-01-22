@@ -36,7 +36,7 @@ The Conversion Tag is a JavaScript-based tracking tag designed to capture transa
 			{ 'unitPrice': 24.99, 'itemId': 'B00138C', 'quantity': 4, 'discount': 1.00 }, 
 			{ 'unitPrice': 1449.00, 'itemId': 'MWHA', 'quantity': 1, 'discount': 50.00 }
 			]
-    	};
+    };
 </script>
 
 <script type='text/javascript'>
