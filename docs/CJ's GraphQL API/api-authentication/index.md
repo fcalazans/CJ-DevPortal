@@ -1,7 +1,7 @@
 ---
 title: API Authentication
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---
