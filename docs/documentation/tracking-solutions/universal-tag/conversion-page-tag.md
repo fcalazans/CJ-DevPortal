@@ -29,7 +29,7 @@ cj.order = {
 	discount: '<cartDiscount>',
 	coupon: '<coupon>',
 	cjeventOrder: '<cjeCookieValue>',
-  customerStatus: '<customerStatus>',
+	customerStatus: '<customerStatus>',
 	items: [
   { 'unitPrice': 9.99, 'itemId': 'M223-02', 'quantity': 20, 'discount': 0 }, 
   { 'unitPrice': 24.99, 'itemId': 'B00138C', 'quantity': 4, 'discount': 1.00 }, 
