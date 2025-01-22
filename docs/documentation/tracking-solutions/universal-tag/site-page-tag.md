@@ -11,8 +11,8 @@ This section contains example code for your Site Page tag which will go on all p
 
 Important notes for configuring your Site Page tag:
 
-* Place the `cj.sitePage` data layer near the top of the page, within the opening and closing tags with no visible line breaks.
-* The `cj.sitePage` data layer must be placed **before** the Universal Tag script.
+* Place `cj.sitePage` near the top of the page, within the opening and closing tags with no visible line breaks.
+* `cj.sitePage` must be placed **before** the Universal Tag script.
 * Please reference the [validating tracking solutions](/docs/validating-tracking-solutions#/) page for instructions on how to validate the Site Page tag.
 
 ## Cross Channel Journey
@@ -20,7 +20,7 @@ Important notes for configuring your Site Page tag:
 Cross Channel Journey (CCJ) is the full picture of a shopper’s journey measuring all the touchpoints a person has prior to making a purchase. Customer journey is not limited to consumers who made a purchase, but also includes those that had touchpoints but did not end up purchasing. Please ensure your integration meets the integration requirements noted below:
 
 * Universal Tag Integration, including deploying our tracking solution for customers completing purchases through CJ and non-CJ channels.
-* *referringChannel* parameter, passed upon a shopper arriving on your site.
+* `referringChannel` parameter, passed upon a shopper arriving on your site.
 
 ## Example
 
@@ -58,17 +58,100 @@ cj.sitePage = {
 >
 > The `tagId` and `enterpriseId` will be provided to you by a member of CJ's Client Integration team.
 
-### SITE PAGE TAG PARAMETERS
+### Parameters
 
-| Parameter        | Type                        | Description                                                                                                                                                                                                                                                                                                                              |
-| ---------------- | --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| enterpriseId     | Id                          | This value is set to your CJ Enterprise ID, which is a static value provided by CJ.                                                                                                                                                                                                                                                      |
-| pageType         | See 'Page Type' table       | See 'Page Type' table below for a list of accepted values.                                                                                                                                                                                                                                                                               |
-| referringChannel | See list of expected values | Marketing channel the user was referred by before arriving at your site. This value only needs to be populated on the landing page where the user first arrives. This parameter must be passed in order to utilize CJ’s Cross Channel Journey insights. `Expected values: Affiliate, Display, Social, Search, Email, Direct_Navigation.` |
-| cartSubtotal     | Decimal                     | Subtotal of the shopping cart. This should only be populated when the user is on a shopping cart page. It should not include taxes or shipping costs.                                                                                                                                                                                    |
-| items            | Array                       | Include all items in the shopping cart. This should only be populate when the user is on a shopping cart page. This should not include taxes or shipping costs.                                                                                                                                                                          |
+<Table>
+  <thead>
+    <tr>
+      <th>
+        Parameter
+      </th>
 
-### PAGE TYPE ACCEPTED VALUES
+      <th>
+        Type
+      </th>
+
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        `enterpriseId`
+      </td>
+
+      <td>
+        Id
+      </td>
+
+      <td>
+        This value is set to your CJ Enterprise ID, which is a static value provided by CJ.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `pageType`
+      </td>
+
+      <td>
+        See 'Page Type' table
+      </td>
+
+      <td>
+        See 'Page Type' table below for a list of accepted values.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `referringChannel`
+      </td>
+
+      <td>
+        See list of expected values
+      </td>
+
+      <td>
+        Marketing channel the user was referred by before arriving at your site. This value only needs to be populated on the landing page where the user first arrives. This parameter must be passed in order to utilize CJ’s Cross Channel Journey insights.
+        `Expected values: Affiliate, Display, Social, Search, Email, Direct_Navigation.`
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `cartSubtotal`
+      </td>
+
+      <td>
+        Decimal
+      </td>
+
+      <td>
+        Subtotal of the shopping cart. This should only be populated when the user is on a shopping cart page. It should not include taxes or shipping costs.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        `items`
+      </td>
+
+      <td>
+        Array
+      </td>
+
+      <td>
+        Include all items in the shopping cart. This should only be populate when the user is on a shopping cart page. This should not include taxes or shipping costs.
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
+### `pageType` accepted values
 
 This section contains the accepted values for the pageType parameter in the Site Page Tag. This list is organized by business vertical.
 
