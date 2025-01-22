@@ -54,7 +54,9 @@ cj.sitePage = {
 <!-- END CJ TRACKING CODE -->
 ```
 
-> 📘 The `tagId` and `enterpriseId` values will be provided to you by a member of CJ’s Client Integration team.
+> ⚠️ Wait - before you copy and paste
+>
+> The `tagId` and `enterpriseId` will be provided to you by a member of CJ's Client Integration team.
 
 ### SITE PAGE TAG PARAMETERS
 
