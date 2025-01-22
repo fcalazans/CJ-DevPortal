@@ -58,12 +58,18 @@ The Conversion Tag is a JavaScript-based tracking tag designed to capture transa
 
 ## Conversion Tag Parameters
 
-&#x20;
+| Parameter  | Description & Examples  | Expected Format | Requisite    |
+|:------------|:-----------------------|----------------|------------|
+| enterpriseId      | This value is set to your CJ Enterprise ID, which is a static value provided by CJ.     | Numeric      | Mandatory |
+| pageType          | Will always be `pageType: 'conversionConfirmation'` on conversion pages.   | Alphanumeric | Mandatory |
+| orderId           | The orderId is a unique identifier, such as an order identifier or invoice number, which must be populated for each action. It is used to reconcile orders in the your system with CJ in order to validate each sale or lead.<li>This value will be truncated after the 96th character.</li><li>Only alphanumeric characters, dashes, and underscores can be included in the orderId field.</li><li>CJ prohibits the submission of directly identifiable information in the orderId field, such as a full or partial email address.</li> | Alphanumeric | Mandatory | 
+| actionTrackerId   | This is a static value provided by CJ - each event will have a unique actionTrackerId.   | Numeric | Mandatory |
+| currency          | Identifies the currency used to determine the amount value for the order. If a code is not specified, product prices display in your functional currency. For a list of supported currencies and codes, please visit CJ's Support Center. | ISO Currency Code | Mandatory |
+| amount            | The final subtotal of the order - please do not include shipping or tax. CJ assumes the amount value is in the currency specified in the currency parameter. If you specify a currency other than your functional currency, the system converts the amount value to an amount in your functional currency using a current conversion rate. | Numeric | Mandatory |
+| discount          | The whole order discount value (e.g. 50% entire order). **CJ uses both the whole order discount value and item level discount value when calculating the final commissionable subtotal**. If you are returning both discount parameters, ensure that each discount type is accurately represented in the corresponding parameter. | Optional | 
+| coupon            | The coupon/voucher code used in the transaction. | String | Recommended where applicable | 
+| cjeventOrder      | Contains the click ID (cjevent) value stored in the [HTTP Response] (../cj's-click-id-(cjevent)/http-response-cookie) cookie. This is required for CJ to attribute the conversion back to affiliate partners. | Alphanumeric | Required |
 
-| Parameter | Description & Examples | Expected Format | Requisite |
-| :-------- | :--------------------- | :-------------- | :-------- |
-|           |                        |                 |           |
-|           |                        |                 |           |
 
 ## Item Level Parameters
 
