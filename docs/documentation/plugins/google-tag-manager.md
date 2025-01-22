@@ -23,13 +23,15 @@ This section contains the hardcoded script tag for the network call to CJ’s tr
 
 2. Under Tag Configuration Select Custom HTML Tag by clicking on the “pencil” icon and follow the next steps
 
-3. Insert the "script" tag below if you plan to use server-side cookie integration, and include the Tag ID specific to your account. Please contact your CJ team member to receive the Tag ID value.
+<Image align="center" className="border" border={true} src="https://files.readme.io/091b0dadd1b3a0303b8c4819da0c59b4c4113ea25955e89f87cfe925817cc90d-GTM-Tag1-step2.png" />
 
-```html
+1. Insert the "script" tag below if you plan to use server-side cookie integration, and include the Tag ID specific to your account.
+
+```javascript
 <!-- BEGIN CJ TRACKING CODE --> 
 <script type='text/javascript'> 
 (function(a,b,c,d){ 
-a='https://www.mczbf.com/tags/TAG_ID_FOR_YOUR_ACCOUNT/tag.js'; 
+a='https://www.mczbf.com/tags/<tagId>/tag.js'; 
 b=document;c='script';d=b.createElement(c);d.src=a; 
 d.type='text/java'+c;d.async=true; 
 d.id='cjapitag'; 
@@ -39,7 +41,11 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 <!-- END CJ TRACKING CODE --> 
 ```
 
+> 📘 CJ
+
 4. Click "Save"
+
+<Image align="center" className="border" border={true} src="https://files.readme.io/38c503897a0e9b72d17dc34df2577b78a07a435fd925248f2d9dad9b29dd6aaa-GTM-Tag1-step5.png" />
 
 ### Tag #2 – Site Page Tag
 
@@ -53,13 +59,15 @@ This section contains example code for your Site Page Tag that will go on all pa
 
 4. Click on the search icon and search for CJ Affiliate - Universal Tag
 
-5. Click on the tag template and then select Add to workspace
+<Image align="center" className="border" border={true} src="https://files.readme.io/aefa3296c8720b974e52dd44e5989d7b41c7f0cf6ee65cd0ffb6a00ce9670620-GTM-Tag2-step4.png" />
 
-6. Under Data Type enable the toggle for Page Data
+1. Click on the tag template and then select Add to workspace
 
-7. Map the Page Type field to a variable for identifying the page the customer is on. In other words, for the Page Type settings, you need to create different categories based on their functional role. For example, for the home page, you can use 'homepage', for the shopping cart 'cart', etc. Please see below for the full list of accepted Page Type values and apply as many as possible that are applicable to your site.
+2. Under Data Type enable the toggle for Page Data
 
-PAGE TYPE ACCEPTED VALUES
+3. Map the Page Type field to a variable for identifying the page the customer is on. In other words, for the Page Type settings, you need to create different categories based on their functional role. For example, for the home page, you can use 'homepage', for the shopping cart 'cart', etc. Please see below for the full list of accepted Page Type values and apply as many as possible that are applicable to your site.
+
+**`pageType`accepted values**
 
 | Page Type              | Advertiser Vertical                        | Additional Notes                                                                                 |
 | ---------------------- | ------------------------------------------ | ------------------------------------------------------------------------------------------------ |
