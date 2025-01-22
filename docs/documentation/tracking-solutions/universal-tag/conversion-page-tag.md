@@ -9,7 +9,7 @@ The Conversion Tag is a JavaScript-based tracking tag designed to capture transa
 
 * `cj.order` near the top of the confirmation page following the order process, within the opening and closing tags with no visible line breaks.
 * `cj.order` must only be placed on the conversion page.
-* The `cj.order` data layer must be placed **before** the Universal Tag script.
+* `cj.order` must be placed **before** the Universal Tag script.
 * Please ensure no directly identifiable information (DII) is passed in the conversion tag (including URL).
 * Please reference the [validating tracking](/docs/validating-tracking-solutions#/) page for step-by-step testing instructions.
 
