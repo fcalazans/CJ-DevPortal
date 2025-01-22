@@ -82,8 +82,6 @@ next:
 </div>
 `}</HTMLBlock>
 
-de
-
 # Back-end tracking solutions
 
 <Cards columns={3}>
