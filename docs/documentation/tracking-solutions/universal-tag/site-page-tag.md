@@ -5,7 +5,7 @@ hidden: false
 metadata:
   robots: index
 ---
-The Site Page tag is a JavaScript-based tracking mechanism required for monitoring user activity across all pages of your website. This tag captures essential data, such as page type, cart details, and referring channels, to track customer behavior.
+The Site Page Tag is a JavaScript-based tracking mechanism required for monitoring user activity across all pages of your website. This tag captures essential data, such as page type, cart details, and referring channels, to track customer behavior.
 
 This section contains example code for your Site Page tag which will go on all pages of your site that are not transaction confirmation or purchase confirmation pages. This section also contains the list of required and optional parameters you can send in your Site Page tag.
 
@@ -60,18 +60,18 @@ cj.sitePage = {
 
 ### Parameters
 
-<Table>
+<Table align={["left","left","left"]}>
   <thead>
     <tr>
-      <th>
+      <th style={{ textAlign: "left" }}>
         Parameter
       </th>
 
-      <th>
+      <th style={{ textAlign: "left" }}>
         Type
       </th>
 
-      <th>
+      <th style={{ textAlign: "left" }}>
         Description
       </th>
     </tr>
@@ -79,72 +79,72 @@ cj.sitePage = {
 
   <tbody>
     <tr>
-      <td>
+      <td style={{ textAlign: "left" }}>
         `enterpriseId`
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Id
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         This value is set to your CJ Enterprise ID, which is a static value provided by CJ.
       </td>
     </tr>
 
     <tr>
-      <td>
+      <td style={{ textAlign: "left" }}>
         `pageType`
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         See 'Page Type' table
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         See 'Page Type' table below for a list of accepted values.
       </td>
     </tr>
 
     <tr>
-      <td>
+      <td style={{ textAlign: "left" }}>
         `referringChannel`
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         See list of expected values
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Marketing channel the user was referred by before arriving at your site. This value only needs to be populated on the landing page where the user first arrives. This parameter must be passed in order to utilize CJ’s Cross Channel Journey insights.
         `Expected values: Affiliate, Display, Social, Search, Email, Direct_Navigation.`
       </td>
     </tr>
 
     <tr>
-      <td>
+      <td style={{ textAlign: "left" }}>
         `cartSubtotal`
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Decimal
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Subtotal of the shopping cart. This should only be populated when the user is on a shopping cart page. It should not include taxes or shipping costs.
       </td>
     </tr>
 
     <tr>
-      <td>
+      <td style={{ textAlign: "left" }}>
         `items`
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Array
       </td>
 
-      <td>
+      <td style={{ textAlign: "left" }}>
         Include all items in the shopping cart. This should only be populate when the user is on a shopping cart page. This should not include taxes or shipping costs.
       </td>
     </tr>
