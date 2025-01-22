@@ -55,6 +55,20 @@ The Conversion Tag is a JavaScript-based tracking tag designed to capture transa
 
 > 🤚 Third-party checkout processes on a separate domain may require custom coding. If your site uses one of these services or changes domains during customer navigation, please contact the Third-party platform for assistance with implementation.
 
+```cplusplus
+		cjeventOrder: '<cjeCookieValue>',
+		customerStatus: '<customerStatus>',
+		items: [
+			{ 'unitPrice': 9.99, 'itemId': 'M223-02', 'quantity': 20, 'discount': 0 }, 
+			{ 'unitPrice': 24.99, 'itemId': 'B00138C', 'quantity': 4, 'discount': 1.00 }, 
+			{ 'unitPrice': 1449.00, 'itemId': 'MWHA', 'quantity': 1, 'discount': 50.00 }
+			]
+    };
+</script>
+```
+
+<br />
+
 ## Conversion Tag Parameters
 
 | Parameter       | Description & Examples                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Expected Format   | Requisite                    |
