@@ -109,6 +109,8 @@ SITE PAGE TAG PARAMETERS
 13. Choose or create an exception that doesn't fire the page tag on the confirmation page
 14. Select Save
 
+<Image align="center" className="border" border={true} src="https://files.readme.io/6456926095f12c76ee0c78e34bd8765428b8c4b7f51b9c48b52e2fe0d5109edc-GTM-Tag2-step14.png" />
+
 ### Tag #3 – Conversion Tag
 
 This section contains steps for your CJ Conversion Tag that will report transactions that occur on your website to CJ. This section also contains the list of required and optional parameters you will send in your conversion tag.
@@ -123,6 +125,8 @@ This section contains steps for your CJ Conversion Tag that will report transact
    a. Company ID: Please contact your CJ team member to receive the Company ID value.
    b. Action Tracker Id: Please contact your CJ team member to receive the Action Tracker ID value.
 
+<Image align="center" className="border" border={true} src="https://files.readme.io/128574299c2eb88c546754e179042bd6e2d2f9dec3ae82c492d0100ef4e97c6b-GTM-Tag3-step7.png" />
+
 CONVERSION TAG PROPERTIES
 
 | Tag Property         | Description & Examples                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Expected Format   | Requisite                    |
@@ -131,7 +135,7 @@ CONVERSION TAG PROPERTIES
 | Company ID           | This value is set to your CJ Enterprise ID, which is a static value provided by CJ.                                                                                                                                                                                                                                                                                                                                                                                                                      | Numeric           | Mandatory                    |
 | Order ID             | The orderId is a unique identifier, such as an order identifier or invoice number, which must be populated for each action. It is used to reconcile orders in your system with CJ to validate each sale or lead.  This value will be truncated after the 96th character.  Only alphanumeric characters, dashes, and underscores can be included in the orderId field.  CJ prohibits the submission of personally identifiable information in the orderId field, such as a full or partial email address. | Alphanumeric      | Mandatory                    |
 | Order Subtotal       | The amount value should not include shipping or tax. CJ assumes the amount value is in the currency specified in the currency parameter. If you specify a currency other than your functional currency, the system converts the amount value to an amount in your functional currency using a current conversion rate.                                                                                                                                                                                   | Decimal           | Mandatory                    |
-| Whole Order Discount | Discount associated with the order in the currency parameter.                                                                                                                                                                                                                                                                                                                                                                                                                                            | Decimal           | Mandatory                    |
+| Whole Order Discount | Discount associated with the order in the currency parameter.                                                                                                                                                                                                                                                                                                                                                                                                                                            | Decimal           | Optional                     |
 | Currency             | Identifies the currency used to determine the amount value for the order. This three-letter code is static and can be hard-coded into the `cj.order` object. If a code is not specified, product prices display in your functional currency. If a blank value is submitted (`cj.order.currency`, with no specified value), a transaction error will occur. For a list of supported currencies and codes, please visit the Support Center.                                                                | ISO Currency Code | Mandatory                    |
 | Coupon               | The coupon/voucher code used in the transaction.                                                                                                                                                                                                                                                                                                                                                                                                                                                         | String            | Recommended where applicable |
 | Page Type            | Should always be 'conversionConfirmation' on transaction/conversion confirmation pages.                                                                                                                                                                                                                                                                                                                                                                                                                  | Alphanumeric      | Mandatory                    |
@@ -145,6 +149,8 @@ CONVERSION TAG PROPERTIES
    d. In the subsequent fields-- Product Array, SKU/Product ID, Product Price, Product Quantity, Product Discount-- type in the key of the key:value pair for each field. Do not include the quotes around the string.
    e. Detailed descriptions of the optional attributes in the Additional Parameters section of the template are available on [this page](https://developers.cj.com/docs/advertiser-site-tracking/vertical-parameters)
    f. Save changes
+
+<Image align="center" className="border" border={true} src="https://files.readme.io/66207df756638dad14ca42de8287c17c001eb4bdb289c27622e76e69b335e83f-GTM-Tag3-step8.png" />
 
 ITEM LEVEL DETAILS
 
@@ -161,6 +167,8 @@ ITEM LEVEL DETAILS
 
 11. Under Triggering, select the Trigger used on **the confirmation page** of your site for this action. We recommend firing the tag on DOM ready to ensure it triggers promptly and prevents any loss of traffic from the tag firing too late or the consumer leaving the page before it fires.
 
-12. Select Save.
+<Image align="center" className="border" border={true} src="https://files.readme.io/7c238ba721526e233811ac3e4cbfa0ea5a31e5570f0470f00a1008c707753666-GTM-Tag3-step11.png" />
+
+9. Select Save.
 
 Once you have successfully set up all three tags in GTM, please work with the CJ Client Integration Engineering team to place test orders and ensure the integration is working correctly.
