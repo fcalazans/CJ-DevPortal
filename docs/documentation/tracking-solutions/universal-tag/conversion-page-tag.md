@@ -29,11 +29,10 @@ cj.order = {
 	discount: '<cartDiscount>',
 	coupon: '<coupon>',
 	cjeventOrder: '<cjeCookieValue>',
-	customerStatus: '<customerStatus>',
+	customerStatus: 'New/Lapsed/Return',
 	items: [
-  	{ 'unitPrice': 9.99, 'itemId': 'M223-02', 'quantity': 20, 'discount': 0 }, 
-  	{ 'unitPrice': 24.99, 'itemId': 'B00138C', 'quantity': 4, 'discount': 1.00 }, 
-  	{ 'unitPrice': 1449.00, 'itemId': 'MWHA', 'quantity': 1, 'discount': 50.00 }
+  	{ 'unitPrice': 59.87, 'itemId': 'CJ_432-1', 'quantity': 5, 'discount': 0 }, 
+  	{ 'unitPrice': 19.99, 'itemId': 'CJ-421', 'quantity': 4, 'discount': 51.00 }
 	]
 };
 </script>
@@ -60,17 +59,195 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 
 ## Conversion Tag Parameters
 
-| Parameter       | Description & Examples                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Expected Format   | Requisite                    |
-| :-------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- | ---------------------------- |
-| enterpriseId    | This value is set to your CJ Enterprise ID, which is a static value provided by CJ.                                                                                                                                                                                                                                                                                                                                                                                                                                                      | Numeric           | Mandatory                    |
-| pageType        | Will always be `pageType: 'conversionConfirmation'` on conversion pages.                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | Alphanumeric      | Mandatory                    |
-| orderId         | The orderId is a unique identifier, such as an order identifier or invoice number, which must be populated for each action. It is used to reconcile orders in the your system with CJ in order to validate each sale or lead.<li>This value will be truncated after the 96th character.</li><li>Only alphanumeric characters, dashes, and underscores can be included in the orderId field.</li><li>CJ prohibits the submission of directly identifiable information in the orderId field, such as a full or partial email address.</li> | Alphanumeric      | Mandatory                    |
-| actionTrackerId | This is a static value provided by CJ - each event will have a unique actionTrackerId.                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Numeric           | Mandatory                    |
-| currency        | Identifies the currency used to determine the amount value for the order. If a code is not specified, product prices display in your functional currency. For a list of supported currencies and codes, please visit CJ's Support Center.                                                                                                                                                                                                                                                                                                | ISO Currency Code | Mandatory                    |
-| amount          | The final subtotal of the order - please do not include shipping or tax. CJ assumes the amount value is in the currency specified in the currency parameter. If you specify a currency other than your functional currency, the system converts the amount value to an amount in your functional currency using a current conversion rate.                                                                                                                                                                                               | Numeric           | Mandatory                    |
-| discount        | The whole order discount value (e.g. 50% entire order). **CJ uses both the whole order discount value and item level discount value when calculating the final commissionable subtotal**. If you are returning both discount parameters, ensure that each discount type is accurately represented in the corresponding parameter.                                                                                                                                                                                                        | Optional          |                              |
-| coupon          | The coupon/voucher code used in the transaction.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | String            | Recommended where applicable |
-| cjeventOrder    | Contains the click ID (cjevent) value stored in the \[HTTP Response] (../cj's-click-id-(cjevent)/http-response-cookie) cookie. This is required for CJ to attribute the conversion back to affiliate partners.                                                                                                                                                                                                                                                                                                                           | Alphanumeric      | Required                     |
+<Table align={["left","left",null,null]}>
+  <thead>
+    <tr>
+      <th style={{ textAlign: "left" }}>
+        Parameter
+      </th>
+
+      <th style={{ textAlign: "left" }}>
+        Description & Examples
+      </th>
+
+      <th>
+        Expected Format
+      </th>
+
+      <th>
+        Requisite
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        enterpriseId
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        This value is set to your CJ Enterprise ID, which is a static value provided by CJ.
+      </td>
+
+      <td>
+        Numeric
+      </td>
+
+      <td>
+        Mandatory
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        pageType
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Will always be `pageType: 'conversionConfirmation'` on conversion pages.
+      </td>
+
+      <td>
+        Alphanumeric
+      </td>
+
+      <td>
+        Mandatory
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        orderId
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        The orderId is a unique identifier, such as an order identifier or invoice number, which must be populated for each action. It is used to reconcile orders in the your system with CJ in order to validate each sale or lead.
+      </td>
+
+      <td>
+        Alphanumeric
+      </td>
+
+      <td>
+        Mandatory
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        actionTrackerId
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        This is a static value provided by CJ - each event will have a unique actionTrackerId.
+      </td>
+
+      <td>
+        Numeric
+      </td>
+
+      <td>
+        Mandatory
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        currency
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Identifies the currency used to determine the amount value for the order. If a code is not specified, product prices display in your functional currency. For a list of supported currencies and codes, please visit CJ's Support Center.
+      </td>
+
+      <td>
+        ISO Currency Code
+      </td>
+
+      <td>
+        Mandatory
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        amount
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        The final subtotal of the order - please do not include shipping or tax. CJ assumes the amount value is in the currency specified in the currency parameter. If you specify a currency other than your functional currency, the system converts the amount value to an amount in your functional currency using a current conversion rate.
+      </td>
+
+      <td>
+        Numeric
+      </td>
+
+      <td>
+        Mandatory
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        discount
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        The whole order discount value (e.g. 50% entire order).
+
+        **CJ uses both the whole order discount value and item level discount value when calculating the final commissionable subtotal**.
+
+        If you are returning both discount parameters, ensure that each discount type is accurately represented in the corresponding parameter.
+      </td>
+
+      <td>
+        Optional
+      </td>
+
+      <td>
+
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        coupon
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        The coupon/voucher code used in the transaction.
+      </td>
+
+      <td>
+        String
+      </td>
+
+      <td>
+        Recommended where applicable
+      </td>
+    </tr>
+
+    <tr>
+      <td style={{ textAlign: "left" }}>
+        cjeventOrder
+      </td>
+
+      <td style={{ textAlign: "left" }}>
+        Contains the click ID (cjevent) value stored in the cookie. This is required for CJ to attribute the conversion back to affiliate partners.
+      </td>
+
+      <td>
+        Alphanumeric
+      </td>
+
+      <td>
+        Required
+      </td>
+    </tr>
+  </tbody>
+</Table>
 
 ## Item Level Parameters
 
