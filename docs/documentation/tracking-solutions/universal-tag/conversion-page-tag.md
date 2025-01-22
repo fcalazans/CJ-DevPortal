@@ -10,7 +10,7 @@ The Conversion Tag is a JavaScript-based tracking tag designed to capture transa
 * Place the cj.order data layer near the top of the confirmation page following the order/application process, within the opening and closing tags with no visible line breaks.
 * The cj.order data layer should only be placed on the conversion page.
 * The cj.order data layer must be placed **before** the Universal Tag script.
-* The `tagId`, `enterpriseId`, and `actionTrackerId` values will be provided to you by a member of CJ’s Client Integration team.
+* <br />
 * Please ensure no directly identifiable information (DII) is passed in the conversion tag (including URL).
 * Please reference the [validating tracking](/docs/validating-tracking-solutions#/) page for step by step testing instructions.
 
@@ -51,6 +51,8 @@ The Conversion Tag is a JavaScript-based tracking tag designed to capture transa
 </script>
 <!-- END CJ CONVERSION TAG -->
 ```
+
+> 📘 The `tagId`, `enterpriseId`, and `actionTrackerId` values will be provided to you by a member of CJ’s Client Integration team.
 
 > 🤚 Third-party checkout processes on a separate domain may require custom coding. If your site uses one of these services or changes domains during customer navigation, please contact the Third-party platform for assistance with implementation.
 
