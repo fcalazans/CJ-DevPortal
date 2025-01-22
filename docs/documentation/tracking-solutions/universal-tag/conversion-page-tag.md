@@ -27,7 +27,7 @@ cj.order = {
 	actionTrackerId: '<actionTrackerId>',
 	currency: 'USD',
 	amount: '<amount>',
-	discount: '50',
+	discount: 50,
 	coupon: 'USECJ',
 	cjeventOrder: '<cjeCookieValue>',
 	customerStatus: 'New|Lapsed|Return',
