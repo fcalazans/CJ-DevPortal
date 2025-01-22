@@ -1,5 +1,5 @@
 ---
-title: Commission Detail API Reference
+title: API Reference
 deprecated: false
 hidden: false
 link:
