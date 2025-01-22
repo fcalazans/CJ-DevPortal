@@ -1,5 +1,5 @@
 ---
-title: Program Terms API (COPY)
+title: Promotional Properties API
 deprecated: false
 hidden: false
 metadata:
