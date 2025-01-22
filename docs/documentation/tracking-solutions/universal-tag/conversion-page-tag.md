@@ -55,7 +55,9 @@ The Conversion Tag is a JavaScript-based tracking tag designed to capture transa
 >
 > The `tagId`, `enterpriseId`, and `actionTrackerId` values will be provided to you by a member of CJ’s Client Integration team.
 
-> 🤚 Third-party checkout processes on a separate domain may require custom coding. If your site uses one of these services or changes domains during customer navigation, please contact the Third-party platform for assistance with implementation.
+> ❗️ Third-party & Separate Domains
+>
+> Third-party checkout processes on a separate domain may require custom coding. If your site uses one of these services or changes domains during customer navigation, please contact the third-party platform for assistance with implementation.
 
 ## Conversion Tag Parameters
 
