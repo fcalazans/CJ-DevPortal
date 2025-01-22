@@ -17,7 +17,9 @@ This guide covers integration steps like site tagging, conversion tracking and c
 
 * **Script Deployment**: Both tags require asynchronous JavaScript scripts that load CJ’s tracking library. These scripts must be placed after the data layers within the respective pages for accurate tracking.
 
-> 📘 Both Site Page & Conversion tags are required in order to use the Universal Tag as a tracking solution.
+> 📘 Note
+>
+> Both `cj.sitePage` and `cj.order` are required to be setup in order to use the Universal Tag as a tracking solution.
 
 ## Steps required
 
