@@ -28,17 +28,15 @@ This section contains the hardcoded script tag for the network call to CJ’s tr
 1. Insert the "script" tag below if you plan to use server-side cookie integration, and include the Tag ID specific to your account.
 
 ```javascript
-<!-- BEGIN CJ TRACKING CODE --> 
 <script type='text/javascript'> 
 (function(a,b,c,d){ 
-a='https://www.mczbf.com/tags/<tagId>/tag.js'; 
-b=document;c='script';d=b.createElement(c);d.src=a; 
-d.type='text/java'+c;d.async=true; 
-d.id='cjapitag'; 
-a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a) 
+	a='https://www.mczbf.com/tags/<tagId>/tag.js'; 
+	b=document;c='script';d=b.createElement(c);d.src=a; 
+	d.type='text/java'+c;d.async=true; 
+	d.id='cjapitag'; 
+	a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a) 
 })(); 
 </script> 
-<!-- END CJ TRACKING CODE --> 
 ```
 
 > ⚠️ Wait - before you copy and paste
