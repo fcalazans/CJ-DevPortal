@@ -32,7 +32,7 @@ cj.order = {
 	cjeventOrder: '<cjeCookieValue>',
 	customerStatus: 'New|Lapsed|Return',
 	items: [
-  		{ 'unitPrice': 59.87, 'itemId': 'CJ_432-1', 'quantity': 5, 'discount': 0 }, 
+  		{ 'unitPrice': 59.87, 'itemId': 'CJ_432-1', 'quantity': 2, 'discount': 0 }, 
   		{ 'unitPrice': 19.99, 'itemId': 'CJ-421', 'quantity': 4, 'discount': 51.00 }
 	]
 };
