@@ -1,5 +1,5 @@
 ---
-title: Overview (COPY)
+title: Server-to-Server Implementation
 deprecated: false
 hidden: false
 metadata:
