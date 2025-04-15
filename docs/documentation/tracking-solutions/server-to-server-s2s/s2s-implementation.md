@@ -1,5 +1,5 @@
 ---
-title: S2S Implementation
+title: Server-to-Server Implementation
 deprecated: false
 hidden: false
 metadata:
