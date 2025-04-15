@@ -11,12 +11,6 @@ Upon a click on an affiliate link, CJ passes a unique tracking parameter called 
 
 In concurrent tracking setups, this S2S postback occurs after the browser-based Universal Tag fires. CJ deduplicates transactions based on `Order ID (OID)` to ensure accurate attribution without duplication.
 
-***
-
-<br />
-
-
-
 ### Required Parameters for Inbound S2S Call
 
 | Postback Property | Description & Examples                                                                                                                                                                                                                                                                                                                                                                                | Expected Format       | Requisite           |
@@ -31,3 +25,64 @@ In concurrent tracking setups, this S2S postback occurs after the browser-based 
 | COUPON            | If a coupon is used, this enables coupon control features and reporting. This field supports letters, numbers, dashes, and underscores. Multiple codes can be passed, separated by commas.                                                                                                                                                                                                            | Alphanumeric          | Mandatory           |
 | DISCOUNT          | Total amount of discount applied to the order. If not applicable, use DISCOUNT=0 or omit the parameter. Do not pass DISCOUNT= without a value.                                                                                                                                                                                                                                                        | Numeric               | Mandatory           |
 | AMOUNT            | The pre-tax, pre-shipping sales amount of the order. If using DISCOUNT, do not subtract it from AMOUNT.                                                                                                                                                                                                                                                                                               | Numeric               | Mandatory           |
+
+<br />
+
+### Item-Level Parameters (Recommended for Granular Tracking)
+
+Passing item-level parameters enables detailed reporting on product performance and enhances your tracking precision. These parameters are required **only for advanced actions**.
+
+***
+
+### Item-Level Parameter Reference
+
+| Parameter | Description & Notes                                                                                                                                                                                        | Format       |
+| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
+| **ITEMx** | Product SKU or item identifier. Replace "x" with sequential numbering (e.g., ITEM1, ITEM2, etc.). Use alphanumeric characters, dashes, or underscores. Must correspond numerically with `AMTx` and `QTYx`. | Alphanumeric |
+| **AMTx**  | Individual item price amount (pre-tax, pre-shipping, and excluding discounts). Numerically matches `ITEMx` and `QTYx`.                                                                                     | Numeric      |
+| **QTYx**  | Quantity of items purchased per SKU. Must align numerically with `ITEMx` and `AMTx`.                                                                                                                       | Numeric      |
+
+***
+
+### Example S2S Postback Call (with Item-Level Parameters)
+
+[https://www.emjcd.com/u?CID=\[YOUR\_ACCOUNT\_NUMBER\]\&TYPE=\[YOUR\_ACTION\_ID\]\&METHOD=S2S\&CJEVENT=\[INBOUNDVALUE\]\&eventTime=\[purchaseTime\]\&OID=\[OID\]\&CURRENCY=\[CURRENCY\]\&COUPON=\[couponcode\]\&ITEMx=\[ItemSku\]\&AMTx=\[AmountOfItem\]\&QTYx=\[Quantity\]\&DCNTx=\[ItemDiscount\]\&DISCOUNT=\[DiscountAmount](https://www.emjcd.com/u?CID=\[YOUR_ACCOUNT_NUMBER]\&TYPE=\[YOUR_ACTION_ID]\&METHOD=S2S\&CJEVENT=\[INBOUNDVALUE]\&eventTime=\[purchaseTime]\&OID=\[OID]\&CURRENCY=\[CURRENCY]\&COUPON=\[couponcode]\&ITEMx=\[ItemSku]\&AMTx=\[AmountOfItem]\&QTYx=\[Quantity]\&DCNTx=\[ItemDiscount]\&DISCOUNT=\[DiscountAmount)]
+
+> Replace `x` with a number (e.g., ITEM1, AMT1, QTY1, etc.) for each individual item in the order.
+
+<br />
+
+### Important Implementation Notes
+
+* **Capture and Store`CJEVENT`**\
+  Must be captured on all landing pages and updated with each new affiliate click.
+
+* **Parameter Flexibility**\
+  The order of parameters in the postback does not matter. Parameters are not case-sensitive.
+
+* **Exclude Shipping and Tax**\
+  Ensure that shipping and tax amounts are not included in the `AMOUNT` parameter.
+
+* **Timing for Concurrent Tracking**\
+  In concurrent setups, send the S2S call **after** the browser-based Universal Tag fires.
+
+* **Event Time Precision**\
+  Use proper ISO 8601 formatting for the `eventTime` value and ensure it is URL encoded.
+
+* **Currency Hardcoding**\
+  Only hardcode `USD` if your site exclusively handles transactions in USD.
+
+***
+
+### Frequent Mistakes to Avoid
+
+* Missing `CJEVENT` value
+* Incorrect or improperly formatted `EVENTTIME`
+* Duplicate, invalid, or PII-containing `OID`
+* Omitting or incorrectly populating mandatory parameters
+* Misalignment or missing item-level parameters (`ITEMx`, `AMTx`, `QTYx`)
+* Incorrect timing of S2S postback in concurrent tracking setups
+
+***
+
+Implementing S2S tracking—either independently or concurrently—positions your brand to maintain **resilient**, **accurate**, and **future-proof** affiliate tracking, ensuring your marketing efforts are reliably measured and properly rewarded.
