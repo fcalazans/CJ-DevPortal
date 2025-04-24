@@ -1,5 +1,5 @@
 ---
-title: Returns/Cancellations
+title: Returns and Cancellations
 deprecated: false
 hidden: false
 metadata:
