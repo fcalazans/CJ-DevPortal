@@ -102,7 +102,7 @@ stored_click_id = request.cookies.get('cje')
 
 Include the retrieved Click ID in your conversion tracking call:
 
-```javascript JavaScript
+```javascript Universal Tag (frontend)
 <script type="text/javascript">
     cj.order({
         // Other conversion parameters
@@ -111,6 +111,10 @@ Include the retrieved Click ID in your conversion tracking call:
     }
 )
 </script>
+```
+```Text API (backend)
+```
+```Text Data File (backend)
 ```
 
 ## Cookie Specifications
