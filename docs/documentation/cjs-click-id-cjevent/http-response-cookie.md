@@ -37,3 +37,64 @@ click\_id = request.args.get('cjevent')\`
 2. **Set the HTTP cookie**
 
 Once you've captured the click ID, set a cookie with appropriate attributes:
+
+```php PHP
+// Example using PHP
+if ($clickId) {
+    setcookie('cje', $clickId, [
+        'expires' => time() + (30 * 24 * 60 * 60), // 30 days
+        'path' => '/',
+        'domain' => '.yoursite.com', // Include subdomain with leading dot
+        'secure' => true,
+        'httponly' => true,
+        'samesite' => 'Lax'
+    ]);
+}
+```
+```Text Node.js
+// Example using Node.js/Express
+if (clickId) {
+    res.cookie('cje', clickId, {
+        maxAge: 30 * 24 * 60 * 60 * 1000, // 30 days in milliseconds
+        path: '/',
+        domain: '.yoursite.com', // Include subdomain with leading dot
+        secure: true,
+        httpOnly: true,
+        sameSite: 'lax'
+    });
+}
+```
+```python Python
+```
+
+3. **Retrieve cookie value during conversion**
+
+When a conversion occurs, retrieve the Click ID from the HTTP cookie:
+
+```Text PHP
+// Example using PHP
+$storedClickId = $_COOKIE['cje'] ?? null;
+```
+```node Node.js
+// Example using Node.js/Express
+const storedClickId = req.cookies.cje || null;
+```
+```python Python
+// Example using Python/Flask
+stored_click_id = request.cookies.get('cje')
+```
+
+4. **Include in Conversion Tracking**
+
+Include the retrieved Click ID in your conversion tracking call:
+
+```javascript JavaScript
+<script type="text/javascript">
+    cj.order({
+        // Other conversion parameters
+  			...
+        'cjeventOrder': '<cjeCookie>' // Dynamic server-side value
+    }
+)
+</script>
+```
