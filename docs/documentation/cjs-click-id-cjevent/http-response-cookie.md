@@ -21,12 +21,12 @@ HTTP cookies provide a reliable mechanism for capturing and storing CJ's Click I
 
 When users arrive at your domain from a CJ affiliate link, they'll have a URL parameter containing the click ID named **cjevent**. First, extract this parameter in your server-side code:
 
-```Text PHP
+```php PHP
 // Example using PHP
 $clickId = $\_GET\['cjevent'] ?? null;
 ```
-```Text Node.js
-// Example using Node.js/Express\
+```node Node.js
+Example using Node.js/Express
 const clickId = req.query.cjevent || null;
 ```
 ```python Python
