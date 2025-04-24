@@ -1,5 +1,5 @@
 ---
-title: HTTP (Response) Cookie setup for tracking
+title: HTTP cookie setup for tracking
 deprecated: false
 hidden: false
 metadata:
@@ -98,3 +98,33 @@ Include the retrieved Click ID in your conversion tracking call:
 )
 </script>
 ```
+
+## Cookie Specifications
+
+* **Name**: `cje` (recommended) / Required if using **Google Tag Manager**
+* **Value**: The Click ID value from the `cjevent` URL parameter
+* **Expiration**: 13 months (recommended)
+* **Domain**: Your main domain with leading dot to include subdomains (e.g., `.yoursite.com`)
+* **Path**: `/` (to make the cookie available across entire site)
+* **Secure**: Set to `true`
+* **HttpOnly**: Set to `false`
+
+## Important Considerations
+
+* **GDPR/CCPA Compliance**: Ensure your cookie implementation and data processing comply with applicable privacy regulations
+* **First-Party Context**: These cookies are set in your first-party context
+* **Cookie Size**: Click IDs are typically under 100 characters, well within cookie size limits
+* **Cross-Domain Tracking**: For multi-domain scenarios, additional implementation may be required
+
+## Troubleshooting
+
+If tracking isn't working properly:
+
+1. Verify the click ID is present in incoming URLs
+2. Confirm the cookie is being set correctly (check browser dev tools)
+3. Ensure the cookie value is successfully retrieved during conversion
+4. Check that the cookie hasn't expired before conversion
+
+## Additional Resources
+
+For implementation questions or advanced configurations, please contact CJ support through your account manager.
