@@ -85,7 +85,7 @@ if click_id:
 
 When a conversion occurs, retrieve the Click ID from the HTTP cookie:
 
-```Text PHP
+```php PHP
 // Example using PHP
 $storedClickId = $_COOKIE['cje'] ?? null;
 ```
