@@ -42,7 +42,7 @@ Once you've captured the click ID, set a cookie with appropriate attributes:
 // Example using PHP
 if ($clickId) {
     setcookie('cje', $clickId, [
-        'expires' => time() + (30 * 24 * 60 * 60), // 30 days
+        'expires' => time() + (13 * 30 * 24 * 60 * 60), // 13 months
         'path' => '/',
         'domain' => '.yoursite.com', // Include subdomain with leading dot
         'secure' => true,
@@ -51,11 +51,11 @@ if ($clickId) {
     ]);
 }
 ```
-```Text Node.js
+```node Node.js
 // Example using Node.js/Express
 if (clickId) {
     res.cookie('cje', clickId, {
-        maxAge: 30 * 24 * 60 * 60 * 1000, // 30 days in milliseconds
+        maxAge: 13 * 30 * 24 * 60 * 60 * 1000, // 13 months in milliseconds
         path: '/',
         domain: '.yoursite.com', // Include subdomain with leading dot
         secure: true,
@@ -65,6 +65,20 @@ if (clickId) {
 }
 ```
 ```python Python
+// Example using Python/Flask
+if click_id:
+    response = make_response(redirect(url_for('home')))  # Or your appropriate response
+    response.set_cookie(
+        'cje',
+        click_id,
+        max_age=13 * 30 * 24 * 60 * 60,  # 13 months in seconds
+        path='/',
+        domain='.yoursite.com',  # Include subdomain with leading dot
+        secure=True,
+        httponly=True,
+        samesite='Lax'
+    )
+    return response
 ```
 
 3. **Retrieve cookie value during conversion**
