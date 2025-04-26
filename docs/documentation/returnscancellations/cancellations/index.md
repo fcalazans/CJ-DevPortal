@@ -9,7 +9,7 @@ metadata:
 
 ## Purpose of Cancellations
 
-Cancellations serve
+Cancellations serve several important purposes:
 
 * **Accurate Commission Management**: Ensures that canceled orders are properly reported, preventing incorrect commission payouts to publishers.​
 * **Data Integrity Maintenance**: Helps maintain accurate transaction records, which is crucial for reliable reporting and analytics.​
