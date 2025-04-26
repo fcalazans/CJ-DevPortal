@@ -24,5 +24,3 @@ Cancellations are typically applied when:
 * **Order Processing Errors**: A sale was recorded by mistake (e.g., duplicate transactions, system glitches) and needs to be canceled for accuracy.
 * **Out-of-Stock or Fulfillment Failures**: The merchant cannot fulfill an order due to inventory issues and must cancel the associated transaction.
 * **Customer Chargebacks**: When a customer disputes a charge with their bank and wins, the transaction must be canceled and the commission reversed to reflect the loss of revenue.
-
-Partial Cancellations with Full Reversals: Even if only part of an order is canceled, the advertiser may choose to reverse the full commission amount for transparency or policy reasons.
