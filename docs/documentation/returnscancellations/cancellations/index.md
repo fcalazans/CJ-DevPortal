@@ -5,7 +5,7 @@ hidden: false
 metadata:
   robots: index
 ---
-Order Cancellations is crucial for advertisers and publishers to accurately track and reconcile cancelled transactions, ensuring that commissions and sales data remain up-to-date and accurate.
+Order cancellations are a critical feature in the CJ affiliate marketing system that allow advertisers to fully cancel affiliate orders. This functionality ensures accurate tracking, proper commission payments, and maintains transparency between advertisers and publishers.
 
 ## Purpose of Cancellations
 
