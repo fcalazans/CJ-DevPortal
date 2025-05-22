@@ -1,5 +1,5 @@
 ---
-title: Accessing Restatements via API
+title: Submitting Restatements via API
 deprecated: false
 hidden: false
 metadata:
