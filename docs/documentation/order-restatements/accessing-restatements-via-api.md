@@ -1,5 +1,5 @@
 ---
-title: Submitting Restatements via API
+title: API - Submitting Restatements
 deprecated: false
 hidden: false
 metadata:
