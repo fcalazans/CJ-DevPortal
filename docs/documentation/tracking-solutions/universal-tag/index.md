@@ -10,11 +10,7 @@ hidden: false
 metadata:
   robots: index
 ---
-## Overview
-
-<br />
-
-### What You'll Accomplish
+## What You'll Accomplish
 
 After completing this integration, you'll have:
 
@@ -34,7 +30,7 @@ Before starting, ensure you have:
 * [ ] **GDPR Compliance**: Ability to accept `cjdata` URL parameter
 * [ ] **Content Security Policy**: Updated to allow CJ domains
 
-### Required Domain Allowlist
+## Required Domain Allowlist
 
 If your site uses Content Security Policy, add these domains to your allowlist:
 
