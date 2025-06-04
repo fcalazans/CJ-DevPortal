@@ -63,16 +63,24 @@ Replace the placeholder values with your actual data:
 
 Use these values for the `pageType` parameter:
 
-| Page Type       | When to Use               | Business Vertical                 |
-| --------------- | ------------------------- | --------------------------------- |
-| `homepage`      | Homepage/landing page     | All                               |
-| `category`      | Category listing pages    | Retail, Network Services, Finance |
-| `subCategory`   | Subcategory pages         | Retail, Network Services, Finance |
-| `productDetail` | Individual product pages  | Retail, Network Services, Finance |
-| `cart`          | Shopping cart page        | Retail, Network Services, Travel  |
-| `searchResults` | Search results page       | All                               |
-| `accountCenter` | Account/profile pages     | All                               |
-| `accountSignup` | Registration/signup pages | All                               |
+| Page Type                | When to Use               | Business Vertical                 |
+| ------------------------ | ------------------------- | --------------------------------- |
+| `homepage`               | Homepage/landing page     | All                               |
+| `category`               | Category listing pages    | Retail, Network Services, Finance |
+| `subCategory`            | Subcategory pages         | Retail, Network Services, Finance |
+| `department`             | Department pages          | Retail, Network Services, Finance |
+| `productDetail`          | Individual product pages  | Retail, Network Services, Finance |
+| `cart`                   | Shopping cart page        | Retail, Network Services, Travel  |
+| `searchResults`          | Search results page       | All                               |
+| `accountCenter`          | Account/profile pages     | All                               |
+| `accountSignup`          | Registration/signup pages | All                               |
+| `applicationStart`       | Application start pages   | Finance Only                      |
+| `branchLocator`          | Branch/location finder    | Finance Only                      |
+| `storeLocator`           | Store location finder     | Retail, Network Services Only     |
+| `information`            | Information/content pages | Travel Only                       |
+| `propertyDetail`         | Individual property pages | Travel Only                       |
+| `propertyResults`        | Property search results   | Travel Only                       |
+| `conversionConfirmation` | Order/conversion complete | All                               |
 
 ### 1.4 Referring Channel Values
 
