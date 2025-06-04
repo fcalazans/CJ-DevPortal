@@ -42,6 +42,10 @@ cj.sitePage = {
 <!-- END CJ TRACKING CODE -->
 ```
 
+📋 Note
+
+The YOUR\_TAG\_ID value required in the script URL will be provided by your CJ Client Integration Engineer during the setup process.
+
 ### 1.2 Configure Page Visit Parameters
 
 Replace the placeholder values with your actual data:
