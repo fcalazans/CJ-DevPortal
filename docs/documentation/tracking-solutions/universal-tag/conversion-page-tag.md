@@ -1,5 +1,10 @@
 ---
 title: Conversion Page Tag
+excerpt: >-
+  The Conversion Page Tag is designed to be placed exclusively on transaction
+  completion or confirmation pages, to accurately report conversions and
+  attribute them back to affiliate partners. On this page, developers will
+  implement the conversion tracking script, configure essential parameters.
 deprecated: false
 hidden: false
 metadata:
