@@ -32,7 +32,7 @@ cj.sitePage = {
 </script>
 <script type='text/javascript'>
 (function(a,b,c,d){
-    a='https://YOUR_DOMAIN.com/proxydirectory/tags/YOUR_TAG_ID/tag.js';
+    a='https://www.mczbf.com/tags/[TAG_ID]/tag.js';
     b=document;c='script';d=b.createElement(c);d.src=a;
     d.type='text/java'+c;d.async=true;
     d.id='cjapitag';
