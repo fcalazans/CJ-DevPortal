@@ -11,46 +11,28 @@ hidden: false
 metadata:
   robots: index
 ---
-The Site Page Tag is a JavaScript-based tracking mechanism required for monitoring user activity across all pages of your website. This tag captures essential data, such as page type, cart details, and referring channels, to track customer behavior.
+## Step 1: Implement Page Visit Tracking
 
-This section contains example code for your Site Page tag which will go on all pages of your site that are not transaction confirmation or purchase confirmation pages. This section also contains the list of required and optional parameters you can send in your Site Page tag.
+### 1.1 Add the CJ Script to All Pages
 
-Important notes for configuring your Site Page tag:
+Place this script on **every page** of your website, including homepage, product pages, category pages, and cart pages (but **not** on conversion confirmation pages).
 
-* Place `cj.sitePage` near the top of the page, within the opening and closing tags with no visible line breaks.
-* `cj.sitePage` must be placed **before** the Universal Tag script.
-* Please reference the [validating tracking solutions](/docs/validating-tracking-solutions#/) page for instructions on how to validate the Site Page tag.
-
-## Cross Channel Journey
-
-Cross Channel Journey (CCJ) is the full picture of a shopper’s journey measuring all the touchpoints a person has prior to making a purchase. Customer journey is not limited to consumers who made a purchase, but also includes those that had touchpoints but did not end up purchasing. Please ensure your integration meets the integration requirements noted below:
-
-* Universal Tag Integration, including deploying our tracking solution for customers completing purchases through CJ and non-CJ channels.
-* `referringChannel` parameter, passed upon a shopper arriving on your site.
-
-## Example
-
-```javascript
+```html
 <!-- BEGIN CJ TRACKING CODE -->
 <script type='text/javascript'>
 if (!window.cj) window.cj = {};
-
 cj.sitePage = {
-    enterpriseId: <enterpriseId>,
-    pageType: '<SEE PAGE TYPE TABLE BELOW>',
-    referringChannel: '<referringChannel>', // required for Cross Channel Journey
-    cartSubtotal: <cartSubtotal>,
-    items: [
-        { 'unitPrice': 9.99, 'itemId': 'M223-02-001', 'quantity': 20, 'discount': 0 },
-        { 'unitPrice': 24.99, 'itemId': 'B00138CTNY', 'quantity': 4, 'discount': 1.00 },
-        { 'unitPrice': 1449.00, 'itemId': 'MWHA2LLA', 'quantity': 1, 'discount': 350.00 },
-    ]
+    enterpriseId: YOUR_ENTERPRISE_ID,
+    pageType: 'PAGE_TYPE_VALUE',
+    userId: 'USER_ID_VALUE',
+    emailHash: 'SHA256_EMAIL_HASH',
+    referringChannel: 'REFERRING_CHANNEL', // required for Cross Channel Journey
+    cartSubtotal: CART_SUBTOTAL_VALUE
 };
 </script>
-
 <script type='text/javascript'>
 (function(a,b,c,d){
-    a='https://www.mczbf.com/tags/[tagId]/tag.js';
+    a='https://YOUR_DOMAIN.com/proxydirectory/tags/YOUR_TAG_ID/tag.js';
     b=document;c='script';d=b.createElement(c);d.src=a;
     d.type='text/java'+c;d.async=true;
     d.id='cjapitag';
@@ -60,121 +42,43 @@ cj.sitePage = {
 <!-- END CJ TRACKING CODE -->
 ```
 
-> ⚠️ Wait - before you copy and paste
->
-> The `tagId` and `enterpriseId` will be provided to you by a member of CJ's Client Integration team.
+### 1.2 Configure Page Visit Parameters
 
-### Parameters
+Replace the placeholder values with your actual data:
 
-<Table align={["left","left","left"]}>
-  <thead>
-    <tr>
-      <th style={{ textAlign: "left" }}>
-        Parameter
-      </th>
+| Parameter          | Type   | Description                               | Required     |
+| ------------------ | ------ | ----------------------------------------- | ------------ |
+| `enterpriseId`     | Number | Your CJ Enterprise ID (provided by CJ)    | ✅ Yes        |
+| `pageType`         | String | Type of page (see Page Types table below) | ✅ Yes        |
+| `userId`           | String | Unique customer identifier (no PII)       | ⚪ Optional   |
+| `emailHash`        | String | SHA-256 hash of customer email            | ⚪ Optional   |
+| `referringChannel` | String | Marketing channel source                  | ⚪ Optional\* |
+| `cartSubtotal`     | Number | Cart subtotal (cart pages only)           | ⚪ Optional   |
 
-      <th style={{ textAlign: "left" }}>
-        Type
-      </th>
+\*Required for Cross Channel Journey insights
 
-      <th style={{ textAlign: "left" }}>
-        Description
-      </th>
-    </tr>
-  </thead>
+### 1.3 Page Types Reference
 
-  <tbody>
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `enterpriseId`
-      </td>
+Use these values for the `pageType` parameter:
 
-      <td style={{ textAlign: "left" }}>
-        Id
-      </td>
+| Page Type       | When to Use               | Business Vertical                 |
+| --------------- | ------------------------- | --------------------------------- |
+| `homepage`      | Homepage/landing page     | All                               |
+| `category`      | Category listing pages    | Retail, Network Services, Finance |
+| `subCategory`   | Subcategory pages         | Retail, Network Services, Finance |
+| `productDetail` | Individual product pages  | Retail, Network Services, Finance |
+| `cart`          | Shopping cart page        | Retail, Network Services, Travel  |
+| `searchResults` | Search results page       | All                               |
+| `accountCenter` | Account/profile pages     | All                               |
+| `accountSignup` | Registration/signup pages | All                               |
 
-      <td style={{ textAlign: "left" }}>
-        This value is set to your CJ Enterprise ID, which is a static value provided by CJ.
-      </td>
-    </tr>
+### 1.4 Referring Channel Values
 
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `pageType`
-      </td>
+For Cross Channel Journey tracking, use these exact values:
 
-      <td style={{ textAlign: "left" }}>
-        See 'Page Type' table
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        See 'Page Type' table below for a list of accepted values.
-      </td>
-    </tr>
-
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `referringChannel`
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        See list of expected values
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        Marketing channel the user was referred by before arriving at your site. This value only needs to be populated on the landing page where the user first arrives. This parameter must be passed in order to utilize CJ’s Cross Channel Journey insights.
-        `Expected values: Affiliate, Display, Social, Search, Email, Direct_Navigation.`
-      </td>
-    </tr>
-
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `cartSubtotal`
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        Decimal
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        Subtotal of the shopping cart. This should only be populated when the user is on a shopping cart page. It should not include taxes or shipping costs.
-      </td>
-    </tr>
-
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `items`
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        Array
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        Include all items in the shopping cart. This should only be populate when the user is on a shopping cart page. This should not include taxes or shipping costs.
-      </td>
-    </tr>
-  </tbody>
-</Table>
-
-### `pageType` accepted values
-
-This section contains the accepted values for the pageType parameter in the Site Page Tag. This list is organized by business vertical.
-
-| Page Type        | Advertiser Vertical                        | Additional Notes                                                                                      |
-| ---------------- | ------------------------------------------ | ----------------------------------------------------------------------------------------------------- |
-| accountCenter    | All Verticals                              | Any pages within the account center after the user has logged in                                      |
-| accountSignup    | All Verticals                              |                                                                                                       |
-| applicationStart | Finance Only                               |                                                                                                       |
-| branchLocator    | Finance Only                               |                                                                                                       |
-| cart             | Retail, Network Services, and Travel Only  | Pass all items in the cart, if possible. Follow the format outlined in the Site Page tag code example |
-| category         | Retail, Network Services, and Finance Only |                                                                                                       |
-| department       | Retail, Network Services, and Finance Only |                                                                                                       |
-| homepage         | All Verticals                              |                                                                                                       |
-| information      | Travel Only                                |                                                                                                       |
-| productDetail    | Retail, Network Services, and Finance Only |                                                                                                       |
-| propertyDetail   | Travel Only                                |                                                                                                       |
-| propertyResults  | Travel Only                                |                                                                                                       |
-| searchResults    | All Verticals                              |                                                                                                       |
-| storeLocator     | Retail and Network Services Only           |                                                                                                       |
-| subCategory      | Retail, Network Services, and Finance Only |                                                                                                       |
+* `Affiliate`
+* `Display`
+* `Social`
+* `Search`
+* `Email`
+* `Direct_Navigation`
