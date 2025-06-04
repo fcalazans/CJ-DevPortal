@@ -9,6 +9,11 @@ deprecated: false
 hidden: false
 metadata:
   robots: index
+next:
+  pages:
+    - slug: site-page-tag
+      title: Site Page Tag
+      type: basic
 ---
 ## What You'll Accomplish
 
