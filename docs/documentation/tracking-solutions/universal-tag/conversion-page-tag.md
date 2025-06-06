@@ -47,7 +47,7 @@ cj.order = {
 </script>
 <!-- END CJ CONVERSION TAG -->
 ```
-```html Simple ()
+```html Simple (Order Subtotal Only)
 <!-- BEGIN CJ CONVERSION TAG -->
 <script type="text/javascript">
 if (!window.cj) window.cj = {};
