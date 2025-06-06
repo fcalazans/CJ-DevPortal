@@ -95,7 +95,7 @@ cj.order = {
 | `discount`        | Total discount amount                 | ⚪ Optional |
 | `coupon`          | Coupon/promo code used                | ⚪ Optional |
 
-### Item Parameters
+#### Item Parameters
 
 | Parameter   | Type    | Description                                                         | Required   |
 | ----------- | ------- | ------------------------------------------------------------------- | ---------- |
