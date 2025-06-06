@@ -45,3 +45,20 @@ If your site uses Content Security Policy, add these domains to your allowlist:
 * `emjcd.com`
 * `idsync.rlcdn.com`
 * `.cj.com`
+
+## Best Practices
+
+### ✅ Do's
+
+* \*\*Tags should be closer to top\*\* within the opening and closing \<body> tags.&#x20;
+* **Test on all page types** before going live
+* **Use consistent parameter formatting** across all pages
+* **Validate all dynamic values** are populating correctly
+
+### ❌ Don'ts
+
+* **Never include PII** in userId or orderId fields
+* **Don't place conversion tags** on non-conversion pages
+* **Avoid special characters** in itemId (use only alphanumeric, dashes, underscores)
+* **Don't include tax or shipping** in amount calculations
+* **Never hardcode test values** in production
