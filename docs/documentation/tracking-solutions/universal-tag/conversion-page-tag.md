@@ -79,8 +79,9 @@ cj.order = {
 >
 > The `TAG_ID` value required in the script URL will be provided by your Client Integration Engineer during the setup process.
 
-⚠️ Important\
-The above code is an example template. You must replace all placeholder values (shown in ALL\_CAPS) with your actual dynamic values before implementing on your website. See the parameter configuration table below for specific requirements.
+> ⚠️ **Note**
+>
+> The above code is an example template. You must replace all placeholder values (shown in ALL\_CAPS) with your actual dynamic values before implementing on your website. See the parameter configuration table below for specific requirements.
 
 ### 2.2 Configure Conversion Parameters
 
