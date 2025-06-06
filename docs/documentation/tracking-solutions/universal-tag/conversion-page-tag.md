@@ -95,32 +95,6 @@ cj.order = {
 | `discount`        | Total discount amount                 | ⚪ Optional |
 | `coupon`          | Coupon/promo code used                | ⚪ Optional |
 
-***
-
-## Step 3: Advanced Implementation (Item-Level Tracking)
-
-For advanced conversion tracking with item-level details, extend the `cj.order` object:
-
-```javascript
-cj.order = {
-    // ... standard parameters above ...
-    items: [
-        {
-            itemId: 'PRODUCT_SKU_1',
-            unitPrice: 29.99,
-            quantity: 2,
-            discount: 5.00
-        },
-        {
-            itemId: 'PRODUCT_SKU_2', 
-            unitPrice: 15.50,
-            quantity: 1,
-            discount: 0
-        }
-    ]
-};
-```
-
 ### Item Parameters
 
 | Parameter   | Type    | Description                                                         | Required   |
