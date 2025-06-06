@@ -50,7 +50,7 @@ If your site uses Content Security Policy, add these domains to your allowlist:
 
 ### ✅ Do's
 
-* \*\*Tags should be closer to top\*\* within the opening and closing \<body> tags.&#x20;
+* **Tags should be closer to top** within the opening and closing \<body> tags.
 * **Test on all page types** before going live
 * **Use consistent parameter formatting** across all pages
 * **Validate all dynamic values** are populating correctly
