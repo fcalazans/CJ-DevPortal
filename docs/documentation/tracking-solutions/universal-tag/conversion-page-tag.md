@@ -31,18 +31,8 @@ cj.order = {
     discount: 'DISCOUNT_AMOUNT',
     coupon: 'COUPON_CODE',
 		items: [
-        {
-            itemId: 'PRODUCT_SKU_1',
-            unitPrice: 29.99,
-            quantity: 2,
-            discount: 5.00
-        },
-        {
-            itemId: 'PRODUCT_SKU_2', 
-            unitPrice: 15.50,
-            quantity: 1,
-            discount: 0
-        }
+        { itemId: 'PRODUCT_SKU_1', unitPrice: 29.99, quantity: 2, discount: 5.00},
+        { itemId: 'PRODUCT_SKU_2', unitPrice: 15.50, quantity: 1, discount: 0}
     ]
 };
 </script>
