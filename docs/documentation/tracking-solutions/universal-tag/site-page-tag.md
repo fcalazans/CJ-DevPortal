@@ -22,12 +22,12 @@ Place this script on **every page** of your website, including homepage, product
 <script type='text/javascript'>
 if (!window.cj) window.cj = {};
 cj.sitePage = {
-    enterpriseId: YOUR_ENTERPRISE_ID,
+    enterpriseId: 'YOUR_ENTERPRISE_ID',
     pageType: 'PAGE_TYPE_VALUE',
     userId: 'USER_ID_VALUE',
     emailHash: 'SHA256_EMAIL_HASH',
     referringChannel: 'REFERRING_CHANNEL', // required for Cross Channel Journey
-    cartSubtotal: CART_SUBTOTAL_VALUE
+    cartSubtotal: 'CART_SUBTOTAL_VALUE'
 };
 </script>
 <script type='text/javascript'>
