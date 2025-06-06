@@ -10,388 +10,95 @@ hidden: false
 metadata:
   robots: index
 ---
-The Conversion Page Tag is a JavaScript-based tracking tag designed to capture transaction data on your website’s confirmation page. It records key details such as order ID, transaction amount, currency, and item-level details, ensuring accurate attribution of conversions. This tag must fire only once per transaction and adhere to CJ’s guidelines to maintain data accuracy and prevent duplicate tracking.
+## Step 2: Implement Conversion Tracking
 
-* `cj.order` near the top of the confirmation page following the order process, within the opening and closing tags with no visible line breaks.
-* `cj.order` must only be placed on the conversion page.
-* `cj.order` must be placed **before** the Universal Tag script.
-* Please ensure no directly identifiable information (DII) is passed in the conversion tag (including URL).
-* Please reference the [validating tracking](/docs/validating-tracking-solutions#/) page for step-by-step testing instructions.
+### 2.1 Add Conversion Tag to Confirmation Pages
 
-## Example
+Place this code **only** on order confirmation, thank you, or conversion complete pages:
 
-```javascript
-<!-- BEGIN CJ CONVERSION TAG  -->
+```html
+<!-- BEGIN CJ CONVERSION TAG -->
 <script type="text/javascript">
 if (!window.cj) window.cj = {};
-
 cj.order = {
-	enterpriseId: <enterpriseId>,
-	pageType: 'conversionConfirmation',
-	orderId: '<orderId>',
-	actionTrackerId: '<actionTrackerId>',
-	currency: 'USD',
-	amount: '<amount>',
-	discount: 50,
-	coupon: 'USECJ',
-	cjeventOrder: '<cjeCookieValue>',
-	customerStatus: 'New|Lapsed|Return',
-	items: [
-  		{ 'unitPrice': 59.87, 'itemId': 'CJ_432-1', 'quantity': 2, 'discount': 0 }, 
-  		{ 'unitPrice': 19.99, 'itemId': 'CJ-421', 'quantity': 4, 'discount': 51.00 }
-	]
+    enterpriseId: 'YOUR_ENTERPRISE_ID',
+    pageType: 'conversionConfirmation',
+    userId: 'USER_ID_VALUE',
+    emailHash: 'SHA256_EMAIL_HASH',
+    orderId: 'UNIQUE_ORDER_ID',
+    actionTrackerId: 'ACTION_TRACKER_ID',
+    currency: 'USD',
+    amount: 'ORDER_AMOUNT',
+    discount: 'DISCOUNT_AMOUNT',
+    coupon: 'COUPON_CODE',
+    cjeventOrder: 'CJE_COOKIE_VALUE'
 };
 </script>
-
 <script type='text/javascript'>
 (function(a,b,c,d){
-a='https://www.mczbf.com/tags/<tagId>/tag.js';
-b=document;c='script';d=b.createElement(c);d.src=a;
-d.type='text/java'+c;d.async=true;
-d.id='cjapitag';
-a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
+    a='https://YOUR_DOMAIN.com/proxydirectory/tags/YOUR_TAG_ID/tag.js';
+    b=document;c='script';d=b.createElement(c);d.src=a;
+    d.type='text/java'+c;d.async=true;
+    d.id='cjapitag';
+    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 })();
 </script>
 <!-- END CJ CONVERSION TAG -->
 ```
 
-> ⚠️ Wait - before you copy and paste
+> 📋 **Note**
 >
-> The `tagId`, `enterpriseId`, and `actionTrackerId` values will be provided to you by a member of CJ’s Client Integration team.
->
-> The `cjeventOrder` must return the `cje` cookie value.
-
-> ❗️ Third-party & Separate Domains
->
-> Third-party checkout processes on a separate domain may require custom coding. If your site uses one of these services or changes domains during customer navigation, please contact the third-party platform for assistance with implementation.
-
-<br />
-
-## Conversion Tag Parameters
-
-<Table align={["left","left",null,null]}>
-  <thead>
-    <tr>
-      <th style={{ textAlign: "left" }}>
-        Parameter
-      </th>
-
-      <th style={{ textAlign: "left" }}>
-        Description & Examples
-      </th>
-
-      <th>
-        Expected Format
-      </th>
-
-      <th>
-        Requisite
-      </th>
-    </tr>
-  </thead>
-
-  <tbody>
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `enterpriseId`
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        This value is set to your CJ Enterprise ID, which is a static value provided by CJ.
-      </td>
-
-      <td>
-        Numeric
-      </td>
-
-      <td>
-        Mandatory
-      </td>
-    </tr>
-
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `pageType`
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        Will always be `pageType: 'conversionConfirmation'` on conversion pages.
-      </td>
-
-      <td>
-        Alphanumeric
-      </td>
-
-      <td>
-        Mandatory
-      </td>
-    </tr>
-
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `orderId`
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        The orderId is a unique identifier, such as an order identifier or invoice number, which must be populated for each action. It is used to reconcile orders in the your system with CJ in order to validate each sale or lead.
-      </td>
-
-      <td>
-        Alphanumeric
-      </td>
-
-      <td>
-        Mandatory
-      </td>
-    </tr>
-
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `actionTrackerId`
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        This is a static value provided by CJ - each event will have a unique actionTrackerId.
-      </td>
-
-      <td>
-        Numeric
-      </td>
-
-      <td>
-        Mandatory
-      </td>
-    </tr>
-
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `currency`
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        Identifies the currency used to determine the amount value for the order. If a code is not specified, product prices display in your functional currency. For a list of supported currencies and codes, please visit CJ's Support Center.
-      </td>
-
-      <td>
-        ISO Currency Code
-      </td>
-
-      <td>
-        Mandatory
-      </td>
-    </tr>
-
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `amount`
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        The final subtotal of the order - please do not include shipping or tax.
-
-        <br />
-
-        CJ assumes the amount value is in the currency specified in the currency parameter. If you specify a currency other than your functional currency, the system converts the amount value to an amount in your functional currency using a current conversion rate.
-      </td>
-
-      <td>
-        Numeric
-      </td>
-
-      <td>
-        Mandatory
-      </td>
-    </tr>
-
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `discount`
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        The whole order discount value (e.g. 50% off entire order).
-
-        **CJ uses both the whole order discount value and item level discount value when calculating the final commissionable subtotal**.
-
-        If you are returning both discount parameters, ensure that each discount type is accurately represented in the corresponding parameter.
-      </td>
-
-      <td>
-        Numeric
-      </td>
-
-      <td>
-        Recommended
-      </td>
-    </tr>
-
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `coupon`
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        The coupon/voucher code used in the transaction.
-      </td>
-
-      <td>
-        String
-      </td>
-
-      <td>
-        Recommended where applicable
-      </td>
-    </tr>
-
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `cjeventOrder`
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        Contains the click ID (cjevent) value stored in the cookie. This is required for CJ to attribute the conversion back to affiliate partners.
-      </td>
-
-      <td>
-        Alphanumeric
-      </td>
-
-      <td>
-        Required
-      </td>
-    </tr>
-  </tbody>
-</Table>
-
-## Item Level Parameters
-
-<Table align={["left","left",null,null]}>
-  <thead>
-    <tr>
-      <th style={{ textAlign: "left" }}>
-        Parameter
-      </th>
-
-      <th style={{ textAlign: "left" }}>
-        Description & Examples
-      </th>
-
-      <th>
-        Expected Format
-      </th>
-
-      <th>
-        Requisite
-      </th>
-    </tr>
-  </thead>
-
-  <tbody>
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `itemId`
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        A unique identifier for the item (such as a product code or SKU).
-
-        <br />
-
-        A maximum of 100 sets of item-based values is supported for each order. `itemId` values must be less than or equal to 100 characters.
-      </td>
-
-      <td>
-        Alphanumeric
-      </td>
-
-      <td>
-        Mandatory
-      </td>
-    </tr>
-
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `unitPrice`
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        The price per single unit of the item.
-
-        <br />
-
-        The corresponding value must be in the format of numbers, and may have a decimal point.\
-        No other characters, such as dollar signs ("$") or commas (","), are supported by the CJ system.
-        A maximum of 100 sets of item-based values is supported for each order.
-        If the currency parameter is omitted from the tag or if the value is empty, products default to the program's functional currency.
-        The system assumes the `unitPrice` value is in the currency specified in the currency parameter. If the tag specifies a currency other than the functional currency, the system converts the `unitPrice` value to an amount in the functional currency using a current conversion rate.
-        **Do not adjust the amount when the quantity is greater than one** (e.g. do not provide `unitPrice`: 5.98 for two items at 2.99 each — see quantity below).
-      </td>
-
-      <td>
-        Numeric
-      </td>
-
-      <td>
-        Mandatory
-      </td>
-    </tr>
-
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `quantity`
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        The number of units of the item being purchased.
-
-        <br />
-
-        The quantity value is multiplied by the `unitPrice` value to determine the total for a given item (e.g. `'quantity': 2`, `'unitPrice': 2.99` would result in 5.98 being recorded in our system).\
-        A maximum of 100 sets of item-based values is supported for each order.
-        The quantity field does not recognize decimal amounts. For example, quantity=1.0 is read by the system as quantity=10.
-      </td>
-
-      <td>
-        Numeric
-      </td>
-
-      <td>
-        Mandatory
-      </td>
-    </tr>
-
-    <tr>
-      <td style={{ textAlign: "left" }}>
-        `discount`
-      </td>
-
-      <td style={{ textAlign: "left" }}>
-        The discount applied per unit for that item.
-
-        <br />
-
-        The discount value represents the discount applied for the associated item.\
-        The item level discount amount is spread across all items in the series, which gives you the new individual item amount.
-        That new amount is then multiplied by the quantity to get the subtotal for that item: `((unitPrice - (discount/quantity)) * quantity)`
-
-        <br />
-
-        For example, if `'unitPrice': 10`, `'quantity': 2` and `'discount': 5` the new amount for each item is 7.50 and the subtotal for the item would be 15.00.
-      </td>
-
-      <td>
-        Numeric
-      </td>
-
-      <td>
-        Mandatory
-      </td>
-    </tr>
-  </tbody>
-</Table>
-
-## Vertical Parameters
-
-CJ offers a variety of vertical attributes that you can pass to CJ at the time of transaction. Please review the list of available [vertical parameters](/docs/additional-vertical-parameters#/) to select the attributes that you would like to pass through.
-
-All parameter values need to be available at the time of transaction and passed back when conversion data is sent back to CJ's tracking servers. As best practice, values passed in each parameter should adhere to CJ's standardized Expected Values (outlined in the parameter list), where applicable. Passing values in CJ's recommended format enables standardized reporting and allows publishers to better interpret transaction-level reporting.
+> The `YOUR_TAG_ID` value required in the script URL will be provided by your CJ Client Integration Engineer during the setup process.
+
+### 2.2 Configure Conversion Parameters
+
+| Parameter         | Type   | Description                           | Required   |
+| ----------------- | ------ | ------------------------------------- | ---------- |
+| `enterpriseId`    | String | Your CJ Enterprise ID                 | ✅ Yes      |
+| `pageType`        | String | Always `'conversionConfirmation'`     | ✅ Yes      |
+| `orderId`         | String | Unique order identifier (no PII)      | ✅ Yes      |
+| `actionTrackerId` | String | Conversion action ID (provided by CJ) | ✅ Yes      |
+| `currency`        | String | ISO currency code (e.g., 'USD')       | ✅ Yes      |
+| `amount`          | String | Order total (excluding tax/shipping)  | ✅ Yes      |
+| `cjeventOrder`    | String | Value from 'cje' cookie               | ✅ Yes      |
+| `discount`        | String | Total discount amount                 | ⚪ Optional |
+| `coupon`          | String | Coupon/promo code used                | ⚪ Optional |
+| `userId`          | String | Unique customer identifier            | ⚪ Optional |
+| `emailHash`       | String | SHA-256 hash of customer email        | ⚪ Optional |
+
+***
+
+## Step 3: Advanced Implementation (Item-Level Tracking)
+
+For advanced conversion tracking with item-level details, extend the `cj.order` object:
+
+```javascript
+cj.order = {
+    // ... standard parameters above ...
+    items: [
+        {
+            itemId: 'PRODUCT_SKU_1',
+            unitPrice: 29.99,
+            quantity: 2,
+            discount: 5.00
+        },
+        {
+            itemId: 'PRODUCT_SKU_2', 
+            unitPrice: 15.50,
+            quantity: 1,
+            discount: 0
+        }
+    ]
+};
+```
+
+### Item Parameters
+
+| Parameter   | Type    | Description                                                         | Required   |
+| ----------- | ------- | ------------------------------------------------------------------- | ---------- |
+| `itemId`    | String  | Product SKU/ID (≤100 chars, alphanumeric + dashes/underscores only) | ✅ Yes      |
+| `unitPrice` | Number  | Price per individual item                                           | ✅ Yes      |
+| `quantity`  | Integer | Number of items (no decimals)                                       | ✅ Yes      |
+| `discount`  | Number  | Discount per item                                                   | ⚪ Optional |
+
+***
