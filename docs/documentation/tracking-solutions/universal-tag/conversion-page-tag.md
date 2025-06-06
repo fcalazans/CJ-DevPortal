@@ -16,22 +16,61 @@ metadata:
 
 Place this code **only** on order confirmation, thank you, or conversion complete pages:
 
-```html
+```html Item Level Details (Advanced)
 <!-- BEGIN CJ CONVERSION TAG -->
 <script type="text/javascript">
 if (!window.cj) window.cj = {};
 cj.order = {
     enterpriseId: 'YOUR_ENTERPRISE_ID',
     pageType: 'conversionConfirmation',
-    userId: 'USER_ID_VALUE',
-    emailHash: 'SHA256_EMAIL_HASH',
     orderId: 'UNIQUE_ORDER_ID',
+    cjeventOrder: 'CJE_COOKIE_VALUE',
     actionTrackerId: 'ACTION_TRACKER_ID',
-    currency: 'USD',
+    currency: 'CURRENCY',
     amount: 'ORDER_AMOUNT',
     discount: 'DISCOUNT_AMOUNT',
     coupon: 'COUPON_CODE',
-    cjeventOrder: 'CJE_COOKIE_VALUE'
+		items: [
+        {
+            itemId: 'PRODUCT_SKU_1',
+            unitPrice: 29.99,
+            quantity: 2,
+            discount: 5.00
+        },
+        {
+            itemId: 'PRODUCT_SKU_2', 
+            unitPrice: 15.50,
+            quantity: 1,
+            discount: 0
+        }
+    ]
+};
+</script>
+<script type='text/javascript'>
+(function(a,b,c,d){
+    a='https://www.mczbf.com/tags/[TAG_ID]/tag.js';
+    b=document;c='script';d=b.createElement(c);d.src=a;
+    d.type='text/java'+c;d.async=true;
+    d.id='cjapitag';
+    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
+})();
+</script>
+<!-- END CJ CONVERSION TAG -->
+```
+```Text No Item Level Details (Simple)
+<!-- BEGIN CJ CONVERSION TAG -->
+<script type="text/javascript">
+if (!window.cj) window.cj = {};
+cj.order = {
+    enterpriseId: 'YOUR_ENTERPRISE_ID',
+    pageType: 'conversionConfirmation',
+    orderId: 'UNIQUE_ORDER_ID',
+    cjeventOrder: 'CJE_COOKIE_VALUE',
+    actionTrackerId: 'ACTION_TRACKER_ID',
+    currency: 'CURRENCY',
+    amount: 'ORDER_AMOUNT',
+    discount: 'DISCOUNT_AMOUNT',
+    coupon: 'COUPON_CODE'
 };
 </script>
 <script type='text/javascript'>
@@ -48,7 +87,10 @@ cj.order = {
 
 > 📋 **Note**
 >
-> The `YOUR_TAG_ID` value required in the script URL will be provided by your CJ Client Integration Engineer during the setup process.
+> The `TAG_ID` value required in the script URL will be provided by your Client Integration Engineer during the setup process.
+
+⚠️ Important\
+The above code is an example template. You must replace all placeholder values (shown in ALL\_CAPS) with your actual dynamic values before implementing on your website. See the parameter configuration table below for specific requirements.
 
 ### 2.2 Configure Conversion Parameters
 
