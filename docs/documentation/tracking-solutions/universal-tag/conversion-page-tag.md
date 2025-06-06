@@ -75,9 +75,7 @@ cj.order = {
 <!-- END CJ CONVERSION TAG -->
 ```
 
-> 📋 **Note**
->
-> The `TAG_ID` value required in the script URL will be provided by your Client Integration Engineer during the setup process.
+> 📋 The `TAG_ID` value required in the script URL will be provided by your Client Integration Engineer during the setup process.
 
 > ⚠️ **Note**
 >
