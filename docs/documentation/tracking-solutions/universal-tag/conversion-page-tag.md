@@ -16,7 +16,7 @@ metadata:
 
 Place this code **only** on order confirmation, thank you, or conversion complete pages:
 
-```html Item Level Details (Advanced)
+```html Advanced (Item Level)
 <!-- BEGIN CJ CONVERSION TAG -->
 <script type="text/javascript">
 if (!window.cj) window.cj = {};
@@ -47,7 +47,7 @@ cj.order = {
 </script>
 <!-- END CJ CONVERSION TAG -->
 ```
-```html No Item Level Details (Simple)
+```html Simple ()
 <!-- BEGIN CJ CONVERSION TAG -->
 <script type="text/javascript">
 if (!window.cj) window.cj = {};
