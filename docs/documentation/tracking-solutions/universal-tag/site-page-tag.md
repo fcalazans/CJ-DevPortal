@@ -24,8 +24,6 @@ if (!window.cj) window.cj = {};
 cj.sitePage = {
     enterpriseId: 'YOUR_ENTERPRISE_ID',
     pageType: 'PAGE_TYPE_VALUE',
-    userId: 'USER_ID_VALUE',
-    emailHash: 'SHA256_EMAIL_HASH',
     referringChannel: 'REFERRING_CHANNEL', // required for Cross Channel Journey
     cartSubtotal: 'CART_SUBTOTAL_VALUE'
 };
@@ -52,8 +50,6 @@ Replace the placeholder values with your actual data:
 | ------------------ | ----------------------------------------- | ------------ |
 | `enterpriseId`     | Your CJ Enterprise ID (provided by CJ)    | ✅ Yes        |
 | `pageType`         | Type of page (see Page Types table below) | ✅ Yes        |
-| `userId`           | Unique customer identifier (no PII)       | ⚪ Optional   |
-| `emailHash`        | SHA-256 hash of customer email            | ⚪ Optional   |
 | `referringChannel` | Marketing channel source                  | ⚪ Optional\* |
 | `cartSubtotal`     | Cart subtotal (cart pages only)           | ⚪ Optional   |
 
