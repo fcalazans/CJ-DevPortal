@@ -48,14 +48,14 @@ cj.sitePage = {
 
 Replace the placeholder values with your actual data:
 
-| Parameter          | Type   | Description                               | Required     |
-| ------------------ | ------ | ----------------------------------------- | ------------ |
-| `enterpriseId`     | Number | Your CJ Enterprise ID (provided by CJ)    | ✅ Yes        |
-| `pageType`         | String | Type of page (see Page Types table below) | ✅ Yes        |
-| `userId`           | String | Unique customer identifier (no PII)       | ⚪ Optional   |
-| `emailHash`        | String | SHA-256 hash of customer email            | ⚪ Optional   |
-| `referringChannel` | String | Marketing channel source                  | ⚪ Optional\* |
-| `cartSubtotal`     | Number | Cart subtotal (cart pages only)           | ⚪ Optional   |
+| Parameter          | Description                               | Required     |
+| ------------------ | ----------------------------------------- | ------------ |
+| `enterpriseId`     | Your CJ Enterprise ID (provided by CJ)    | ✅ Yes        |
+| `pageType`         | Type of page (see Page Types table below) | ✅ Yes        |
+| `userId`           | Unique customer identifier (no PII)       | ⚪ Optional   |
+| `emailHash`        | SHA-256 hash of customer email            | ⚪ Optional   |
+| `referringChannel` | Marketing channel source                  | ⚪ Optional\* |
+| `cartSubtotal`     | Cart subtotal (cart pages only)           | ⚪ Optional   |
 
 \*Required for Cross Channel Journey insights
 
