@@ -94,8 +94,6 @@ cj.order = {
 | `cjeventOrder`    | Value from 'cje' cookie               | ✅ Yes      |
 | `discount`        | Total discount amount                 | ⚪ Optional |
 | `coupon`          | Coupon/promo code used                | ⚪ Optional |
-| `userId`          | Unique customer identifier            | ⚪ Optional |
-| `emailHash`       | SHA-256 hash of customer email        | ⚪ Optional |
 
 ***
 
