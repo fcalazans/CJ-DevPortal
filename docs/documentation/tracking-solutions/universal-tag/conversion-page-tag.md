@@ -83,19 +83,19 @@ cj.order = {
 
 ### 2.2 Configure Conversion Parameters
 
-| Parameter         | Type   | Description                           | Required   |
-| ----------------- | ------ | ------------------------------------- | ---------- |
-| `enterpriseId`    | String | Your CJ Enterprise ID                 | ✅ Yes      |
-| `pageType`        | String | Always `'conversionConfirmation'`     | ✅ Yes      |
-| `orderId`         | String | Unique order identifier (no PII)      | ✅ Yes      |
-| `actionTrackerId` | String | Conversion action ID (provided by CJ) | ✅ Yes      |
-| `currency`        | String | ISO currency code (e.g., 'USD')       | ✅ Yes      |
-| `amount`          | String | Order total (excluding tax/shipping)  | ✅ Yes      |
-| `cjeventOrder`    | String | Value from 'cje' cookie               | ✅ Yes      |
-| `discount`        | String | Total discount amount                 | ⚪ Optional |
-| `coupon`          | String | Coupon/promo code used                | ⚪ Optional |
-| `userId`          | String | Unique customer identifier            | ⚪ Optional |
-| `emailHash`       | String | SHA-256 hash of customer email        | ⚪ Optional |
+| Parameter         | Description                           | Required   |
+| ----------------- | ------------------------------------- | ---------- |
+| `enterpriseId`    | Your CJ Enterprise ID                 | ✅ Yes      |
+| `pageType`        | Always `'conversionConfirmation'`     | ✅ Yes      |
+| `orderId`         | Unique order identifier (no PII)      | ✅ Yes      |
+| `actionTrackerId` | Conversion action ID (provided by CJ) | ✅ Yes      |
+| `currency`        | ISO currency code (e.g., 'USD')       | ✅ Yes      |
+| `amount`          | Order total (excluding tax/shipping)  | ✅ Yes      |
+| `cjeventOrder`    | Value from 'cje' cookie               | ✅ Yes      |
+| `discount`        | Total discount amount                 | ⚪ Optional |
+| `coupon`          | Coupon/promo code used                | ⚪ Optional |
+| `userId`          | Unique customer identifier            | ⚪ Optional |
+| `emailHash`       | SHA-256 hash of customer email        | ⚪ Optional |
 
 ***
 
