@@ -57,7 +57,7 @@ cj.order = {
 </script>
 <!-- END CJ CONVERSION TAG -->
 ```
-```Text No Item Level Details (Simple)
+```html No Item Level Details (Simple)
 <!-- BEGIN CJ CONVERSION TAG -->
 <script type="text/javascript">
 if (!window.cj) window.cj = {};
