@@ -88,3 +88,76 @@ For Cross Channel Journey tracking, use these exact values:
 * `Search`
 * `Email`
 * `Direct_Navigation`
+
+## Implementation Examples
+
+```html Home Page
+<script type='text/javascript'>
+if (!window.cj) window.cj = {};
+cj.sitePage = {
+    enterpriseId: '1564227',
+    pageType: 'homepage',
+    referringChannel: 'Affiliate'
+};
+</script>
+<script type='text/javascript'>
+(function(a,b,c,d){
+    a='https://www.mczbf.com/tags/[TAG_ID]/tag.js';
+    b=document;c='script';d=b.createElement(c);d.src=a;
+    d.type='text/java'+c;d.async=true;
+    d.id='cjapitag';
+    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
+})();
+</script>
+```
+```html Product Page
+<script type='text/javascript'>
+if (!window.cj) window.cj = {};
+cj.sitePage = {
+    enterpriseId: '1564227',
+    pageType: 'productDetail',
+		referringChannel: 'Search'
+};
+</script>
+<script type='text/javascript'>
+(function(a,b,c,d){
+    a='https://www.mczbf.com/tags/[TAG_ID]/tag.js';
+    b=document;c='script';d=b.createElement(c);d.src=a;
+    d.type='text/java'+c;d.async=true;
+    d.id='cjapitag';
+    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
+})();
+</script>
+```
+```html Cart Page
+<script type='text/javascript'>
+if (!window.cj) window.cj = {};
+cj.sitePage = {
+    enterpriseId: '1564227',
+    pageType: 'cart',
+  	referringChannel: 'Affiliate',
+    cartSubtotal: 89.97,
+    items: [
+        {
+            itemId: 'PROD-001',
+            unitPrice: 29.99,
+            quantity: 2
+        },
+        {
+            itemId: 'PROD-002',
+            unitPrice: 29.99,
+            quantity: 1
+        }
+    ]
+};
+</script>
+<script type='text/javascript'>
+(function(a,b,c,d){
+    a='https://www.mczbf.com/tags/[TAG_ID]/tag.js';
+    b=document;c='script';d=b.createElement(c);d.src=a;
+    d.type='text/java'+c;d.async=true;
+    d.id='cjapitag';
+    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
+})();
+</script>
+```
