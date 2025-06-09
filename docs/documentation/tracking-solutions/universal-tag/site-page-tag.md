@@ -46,12 +46,13 @@ cj.sitePage = {
 
 Replace the placeholder values with your actual data:
 
-| Parameter          | Description                               | Required     |
-| ------------------ | ----------------------------------------- | ------------ |
-| `enterpriseId`     | Your CJ Enterprise ID (provided by CJ)    | ✅ Yes        |
-| `pageType`         | Type of page (see Page Types table below) | ⚪ Optional\* |
-| `referringChannel` | Marketing channel source                  | ⚪ Optional\* |
-| `cartSubtotal`     | Cart subtotal (cart pages only)           | ⚪ Optional   |
+| Parameter          | Description                                                                                                                                                             | Required     |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
+| `enterpriseId`     | Your CJ Enterprise ID                                                                                                                                                   | ✅ Yes        |
+| `pageType`         | Type of page (see Page Types table below)                                                                                                                               | ⚪ Optional\* |
+| `referringChannel` | Marketing channel source                                                                                                                                                | ⚪ Optional\* |
+| `cartSubtotal`     | Cart subtotal (cart pages only)                                                                                                                                         | ⚪ Optional   |
+| `items`            | Include all items in the shopping cart. Should only be populated when the user is on a shopping cart page. Should not include taxes or shipping costs (cart pages only) | ⚪ Optional   |
 
 \*Required for Cross Channel Journey insights
 
