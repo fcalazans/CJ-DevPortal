@@ -25,7 +25,7 @@ cj.sitePage = {
     enterpriseId: 'YOUR_ENTERPRISE_ID',
     pageType: 'PAGE_TYPE_VALUE',
     referringChannel: 'REFERRING_CHANNEL', // required for Cross Channel Journey
-    cartSubtotal: 'CART_SUBTOTAL_VALUE',
+    cartSubtotal: CART_SUBTOTAL_VALUE,
     items: [
       { itemId: 'sku1', unitPrice: 9.99, quantity: 2, discount: 0 },
       { itemId: 'sku2', unitPrice: 5.99, quantity: 1, discount: 0 }
