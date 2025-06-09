@@ -49,7 +49,7 @@ Replace the placeholder values with your actual data:
 | Parameter          | Description                               | Required     |
 | ------------------ | ----------------------------------------- | ------------ |
 | `enterpriseId`     | Your CJ Enterprise ID (provided by CJ)    | ✅ Yes        |
-| `pageType`         | Type of page (see Page Types table below) | ✅ Yes        |
+| `pageType`         | Type of page (see Page Types table below) | ⚪ Optional\* |
 | `referringChannel` | Marketing channel source                  | ⚪ Optional\* |
 | `cartSubtotal`     | Cart subtotal (cart pages only)           | ⚪ Optional   |
 
