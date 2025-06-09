@@ -1,7 +1,7 @@
 ---
 title: Network Profile
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 next:
