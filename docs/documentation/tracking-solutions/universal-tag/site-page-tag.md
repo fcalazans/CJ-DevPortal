@@ -7,7 +7,7 @@ excerpt: >-
   the tag script, configure necessary parameters, and ensure proper tracking
   implementation across their site
 deprecated: false
-hidden: true
+hidden: false
 metadata:
   robots: index
 ---
