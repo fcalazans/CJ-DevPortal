@@ -114,6 +114,6 @@ curl 'https://tracking.api.cj.com/graphql' \
 **Where to check:**
 
 1. **Commission Detail Report** in CJ Account Manager
-   2. **Commission Detail API** for programmatic access
+2. **Commission Detail API** for programmatic access
 
 > **Note:** Only successfully processed orders appear in these reports. If your order doesn't appear, it may have encountered an error during processing.
