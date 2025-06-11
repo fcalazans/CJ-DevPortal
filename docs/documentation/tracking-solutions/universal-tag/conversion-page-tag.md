@@ -169,7 +169,7 @@ cj.order = {
 </script>
 <!-- CJ script tag here -->
 ```
-```Text Simple (Order Subtotal Only)
+```html Simple (Order Subtotal Only)
 <script type="text/javascript">
 if (!window.cj) window.cj = {};
 cj.order = {
