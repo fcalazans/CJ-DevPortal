@@ -48,15 +48,16 @@ If you don't have the CJ Event ID, you can use:
 
 ### Required Information for Every Order
 
-Your spreadsheet needs these columns (headers): 
-| Column Name                                                                                                    | What It Is                  | Example |
-| :---------------------------------------------- | :------------------------------------------------------------------------------------------------------------------- | :-------------------------- | :------ |
-| enterpriseId                                    | Your CJ account number                                                                                               | 112233                      |         |
-| actionTrackerId                                 | Action ID for commissionable sale or lead                                                                            | 6653                        |         |
-| orderId                                         | Order ID for the commissionable event, duplicate order IDs in the same file will result in only one being processed. | ORDER123                    |         |
-| eventTime                                       | When the order was placed                                                                                            | 2021-05-12T03:04:05.6-07:00 |         |
-| amount                                          | Total order value                                                                                                    | 49.33                       |         |
-| currency                                        | Currency code                                                                                                        | USD                         |         |
+Your spreadsheet needs these columns (headers):
+ 
+| Column Name| What It Is| Example |
+| :--------- | :---------| :-------|
+| enterpriseId | Your CJ account number | 112233  |
+| actionTrackerId | Action ID for commissionable sale or lead  | 6653   |
+| orderId | Order ID for the commissionable event, duplicate order IDs in the same file will result in only one being processed. | ORDER123  | 
+| eventTime | When the order was placed                                                                                            | 2021-05-12T03:04:05.6-07:00 |
+| amount   | Total order value      | 49.33    | 
+| currency    Currency code      | USD       | 
 
 ### Parameter Details
 
