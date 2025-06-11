@@ -121,7 +121,7 @@ if (!window.cj) window.cj = {};
 cj.sitePage = {
     enterpriseId: '1564227',
     pageType: 'productDetail',
-		referringChannel: 'Search'
+    referringChannel: 'Search'
 };
 </script>
 <script type='text/javascript'>
@@ -140,7 +140,7 @@ if (!window.cj) window.cj = {};
 cj.sitePage = {
     enterpriseId: '1564227',
     pageType: 'cart',
-  	referringChannel: 'Affiliate',
+    referringChannel: 'Affiliate',
     cartSubtotal: 89.97,
     items: [
         {
