@@ -83,17 +83,17 @@ cj.order = {
 
 ### 2.2 Conversion Parameters
 
-| Parameter         | Description                            | Required   |
-| ----------------- | -------------------------------------- | ---------- |
-| `enterpriseId`    | Your CJ Enterprise ID (provided by CJ) | ✅ Yes      |
-| `pageType`        | Always `'conversionConfirmation'`      | ✅ Yes      |
-| `orderId`         | Unique order identifier (no PII)       | ✅ Yes      |
-| `actionTrackerId` | Conversion action ID (provided by CJ)  | ✅ Yes      |
-| `currency`        | ISO currency code (e.g., 'USD')        | ✅ Yes      |
-| `amount`          | Order total (excluding tax/shipping)   | ✅ Yes      |
-| `cjeventOrder`    | Value from 'cje' cookie                | ✅ Yes      |
-| `discount`        | Total discount amount                  | ⚪ Optional |
-| `coupon`          | Coupon/promo code used                 | ⚪ Optional |
+| Parameter         | Description                                     | Required   |
+| ----------------- | ----------------------------------------------- | ---------- |
+| `enterpriseId`    | Your CJ Enterprise ID (provided by CJ)          | ✅ Yes      |
+| `pageType`        | Always `'conversionConfirmation'`               | ✅ Yes      |
+| `orderId`         | Unique order identifier (no PII)                | ✅ Yes      |
+| `actionTrackerId` | Conversion action ID (provided by CJ)           | ✅ Yes      |
+| `currency`        | ISO currency code (e.g., 'USD')                 | ✅ Yes      |
+| `amount`          | Order total (excluding tax/shipping)            | ✅ Yes      |
+| `cjeventOrder`    | Value from 'cje' cookie                         | ✅ Yes      |
+| `discount`        | Cart-Level discount (e.g. 50% off entire order) | ⚪ Optional |
+| `coupon`          | Coupon/promo code used                          | ⚪ Optional |
 
 ### 2.3 Item Parameters
 
@@ -102,7 +102,7 @@ cj.order = {
 | `itemId`    | String  | Product SKU/ID (≤100 chars, alphanumeric + dashes/underscores only) | ✅ Yes      |
 | `unitPrice` | Number  | Price per individual item                                           | ✅ Yes      |
 | `quantity`  | Integer | Number of items (no decimals)                                       | ✅ Yes      |
-| `discount`  | Number  | Discount per item                                                   | ⚪ Optional |
+| `discount`  | Number  | Item-Level discount (e.g. 20% off PRODUCT\_SKU\_1)                  | ⚪ Optional |
 
 ***
 
@@ -110,17 +110,9 @@ cj.order = {
 
 When using item-level tracking, the order subtotal is automatically calculated from the individual item data using the following formula:
 
-**For each item:**
+**For each item:** `Item Subtotal = (unitPrice × quantity) - itemDiscount`
 
-```
-Item Subtotal = (unitPrice × quantity) - discount
-```
-
-**For the complete order:**
-
-```
-Order Total = Sum of all Item Subtotals
-```
+**For the complete order:** `Order Total = ((Sum of all Item Subtotals) - cartDiscount`
 
 #### Calculation Example
 
@@ -128,18 +120,8 @@ Using the item array from the example above:
 
 ```javascript
 items: [
-    {
-        itemId: 'PRODUCT_SKU_1',
-        unitPrice: 29.99,
-        quantity: 2,
-        discount: 5.00
-    },
-    {
-        itemId: 'PRODUCT_SKU_2', 
-        unitPrice: 15.50,
-        quantity: 1,
-        discount: 0
-    }
+  { itemId: 'PRODUCT_SKU_1', unitPrice: 29.99, quantity: 2, discount: 5.00},
+  { itemId: 'PRODUCT_SKU_2', unitPrice: 15.50, quantity: 1, discount: 0}
 ]
 ```
 
