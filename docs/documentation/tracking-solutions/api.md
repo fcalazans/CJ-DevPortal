@@ -31,8 +31,9 @@ You'll need a Personal Access Token to authenticate your API requests. If you do
 
 Before starting, ensure you have:
 
-* \[] **Enterprise ID** - Your unique CJ enterprise identifier (provided by CJ)
-* \[] **Action Tracker ID** - Your tracking action identifier (provided by CJ)
+* **Enterprise ID** - Your unique CJ enterprise identifier (provided by CJ)
+* **Action Tracker ID** - Your tracking action identifier (provided by CJ)
+* **GraphQL** - The schema utilized is GraphQL
 
 ### Required Attribution Data
 
