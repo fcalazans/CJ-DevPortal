@@ -136,7 +136,7 @@ cj.order = {
 //Base total: $15.50 × 1 = $15.50
 //With discount: $15.50 - $0 = $15.50
 
-//Final Commissionable Subtotal: $54.98 + $15.50 = $70.48
+Final Commissionable Subtotal: $54.98 + $15.50 = $70.48
 ```
 ```javascript Only Cart-Level Discount
 cj.order = {
@@ -156,8 +156,8 @@ cj.order = {
 //Base total: $15.50 × 1 = $15.50
 //With discount: $15.50 - $0 = $15.50
 
-//Order Total: $59.98 + $15.50 = $75.48
-//Final Commissionable Subtotal: $75.48 - $50 = $25.48
+Order Total: $59.98 + $15.50 = $75.48
+Final Commissionable Subtotal: $75.48 - $50 = $25.48
 ```
 ```javascript Both Item-Level & Cart-Level Discounts
 cj.order = {
@@ -177,11 +177,9 @@ cj.order = {
 //Base total: $15.50 × 1 = $15.50
 //With discount: $15.50 - $0 = $15.50
 
-//Order Total: $54.98 + $15.50 = $70.48
-//Final Commissionable Subtotal: $70.48 - $50 = $20.48
+Order Total: $54.98 + $15.50 = $70.48
+Final Commissionable Subtotal: $70.48 - $50 = $20.48
 ```
-
-<br />
 
 > 💡 **Important Notes**
 >
