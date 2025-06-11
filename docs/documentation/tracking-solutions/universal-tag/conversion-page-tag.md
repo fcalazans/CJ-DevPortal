@@ -81,7 +81,7 @@ cj.order = {
 >
 > The above code is an example template. You must replace all placeholder values (shown in ALL\_CAPS) with your actual dynamic values before implementing on your website. See the parameter configuration table below for specific requirements.
 
-### 2.2 Configure Conversion Parameters
+### 2.2 Conversion Parameters
 
 | Parameter         | Description                           | Required   |
 | ----------------- | ------------------------------------- | ---------- |
@@ -103,6 +103,63 @@ cj.order = {
 | `unitPrice` | Number  | Price per individual item                                           | ✅ Yes      |
 | `quantity`  | Integer | Number of items (no decimals)                                       | ✅ Yes      |
 | `discount`  | Number  | Discount per item                                                   | ⚪ Optional |
+
+***
+
+### Order Total Calculation
+
+When using item-level tracking, the order subtotal is automatically calculated from the individual item data using the following formula:
+
+**For each item:**
+
+```
+Item Subtotal = (unitPrice × quantity) - discount
+```
+
+**For the complete order:**
+
+```
+Order Total = Sum of all Item Subtotals
+```
+
+#### Calculation Example
+
+Using the item array from the example above:
+
+```javascript
+items: [
+    {
+        itemId: 'PRODUCT_SKU_1',
+        unitPrice: 29.99,
+        quantity: 2,
+        discount: 5.00
+    },
+    {
+        itemId: 'PRODUCT_SKU_2', 
+        unitPrice: 15.50,
+        quantity: 1,
+        discount: 0
+    }
+]
+```
+
+**Item 1 Calculation:**
+
+* Base total: $29.99 × 2 = $59.98
+* Less discount: $59.98 - $5.00 = $54.98
+
+**Item 2 Calculation:**
+
+* Base total: $15.50 × 1 = $15.50
+* Less discount: $15.50 - $0 = $15.50
+
+**Final Order Total:**$54.98 + $15.50 = **$70.48**
+
+> 💡 **Important Notes**
+>
+> * The `discount` field represents the total discount amount applied to that specific item (not per-unit discount)
+> * When item-level data is provided, ensure the top-level `amount` parameter matches the calculated total
+> * Tax and shipping should **not** be included in item prices or the final amount calculation
 
 ***
 
