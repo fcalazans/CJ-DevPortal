@@ -48,7 +48,8 @@ If you don't have the CJ Event ID, you can use:
 
 ### Required Information for Every Order
 
-| Your spreadsheet needs these columns (headers): | Column Name                                                                                                          | What It Is                  | Example |
+Your spreadsheet needs these columns (headers): 
+| Column Name                                                                                                    | What It Is                  | Example |
 | :---------------------------------------------- | :------------------------------------------------------------------------------------------------------------------- | :-------------------------- | :------ |
 | enterpriseId                                    | Your CJ account number                                                                                               | 112233                      |         |
 | actionTrackerId                                 | Action ID for commissionable sale or lead                                                                            | 6653                        |         |
@@ -59,14 +60,14 @@ If you don't have the CJ Event ID, you can use:
 
 ### Parameter Details
 
-| Column Header Name | Description | Format | Example | Required |
-|--------------------|-------------|--------|---------|----------|
-| enterpriseId | Advertiser account number | Numeric | 112233 | Yes |
-| actionTrackerId | Action ID for commissionable sale or lead | Numeric | 6653 | Yes |
-| orderId | Order ID for the commissionable event, duplicate order IDs in the same file will result in only one being processed | Alphanumeric | ORDER123 | Yes |
-| eventTime | NEED TO REWRITE THIS SECTION | Yes |
-| amount | All values must be in decimal format with no symbols (e.g., $, commas). If not specified, prices default to the advertiser's functional currency.<br></br>Simple Sale Actions: Represents the subtotal of a sale or lead-based action. | Decimal Format | 49.33 | Yes |
-| currency | Three-character code representing the currency in which your transaction should be processed. | ISO 4217 | USD | Yes |
+| Column Header Name | Description                                                                                                                                                                                                                         | Format         | Example  | Required |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- | -------- | -------- |
+| enterpriseId       | Advertiser account number                                                                                                                                                                                                           | Numeric        | 112233   | Yes      |
+| actionTrackerId    | Action ID for commissionable sale or lead                                                                                                                                                                                           | Numeric        | 6653     | Yes      |
+| orderId            | Order ID for the commissionable event, duplicate order IDs in the same file will result in only one being processed                                                                                                                 | Alphanumeric   | ORDER123 | Yes      |
+| eventTime          | NEED TO REWRITE THIS SECTION                                                                                                                                                                                                        | Yes            |          |          |
+| amount             | All values must be in decimal format with no symbols (e.g., $, commas). If not specified, prices default to the advertiser's functional currency.<br />Simple Sale Actions: Represents the subtotal of a sale or lead-based action. | Decimal Format | 49.33    | Yes      |
+| currency           | Three-character code representing the currency in which your transaction should be processed.                                                                                                                                       | ISO 4217       | USD      | Yes      |
 
 ### Item Level Details **NEED TO REWRITE THIS SECTION**
 
@@ -76,19 +77,18 @@ If you need to track individual products within orders (for advanced commission 
 
 #### Item-Level Column Options
 
-| Column Name | Description | Format | Example |
-|-------------|-------------|--------|---------|
-| itemSku | Product SKU or identifier | Alphanumeric | SHOE-001 |
-| itemUnitPrice | Price per individual item | Decimal Format | 79.99 |
-| itemQuantity | Number of items purchased | Numeric | 2 |
-| itemDiscount | Discount applied to this item | Decimal Format | 15.00 |
+| Column Name   | Description                   | Format         | Example  |
+| ------------- | ----------------------------- | -------------- | -------- |
+| itemSku       | Product SKU or identifier     | Alphanumeric   | SHOE-001 |
+| itemUnitPrice | Price per individual item     | Decimal Format | 79.99    |
+| itemQuantity  | Number of items purchased     | Numeric        | 2        |
+| itemDiscount  | Discount applied to this item | Decimal Format | 15.00    |
 
 **Items (Combined)**
 
-| Column Name | Description | Format | Example | Required |
-|-------------|-------------|--------|---------|----------|
-| Items (combined) | Encodes all item data in one field. Includes SKU, unit price, quantity, and optional discount. Use in place of separate fields. Separate items with ;;. | sku;unitPrice;quantity[;discount] **Multiple items**: join each item string with ;; | sku123;19.99;1 sku123;19.99;1;1.99 sku123;19.99;1;;sku456;10.47;3;2.99 | Yes (if using this format instead of separate fields) |
-
+| Column Name      | Description                                                                                                                                             | Format                                                                               | Example                                                                | Required                                              |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ---------------------------------------------------------------------- | ----------------------------------------------------- |
+| Items (combined) | Encodes all item data in one field. Includes SKU, unit price, quantity, and optional discount. Use in place of separate fields. Separate items with ;;. | sku;unitPrice;quantity\[;discount] **Multiple items**: join each item string with ;; | sku123;19.99;1 sku123;19.99;1;1.99 sku123;19.99;1;;sku456;10.47;3;2.99 | Yes (if using this format instead of separate fields) |
 
 ### Optional
 
