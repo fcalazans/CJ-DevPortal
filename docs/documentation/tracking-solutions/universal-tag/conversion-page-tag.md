@@ -138,7 +138,7 @@ cj.order = {
 
 //Final Commissionable Subtotal: $54.98 + $15.50 = $70.48
 ```
-```Text Only Cart-Level Discount
+```javascript Only Cart-Level Discount
 cj.order = {
     ...
     discount: 50,
@@ -159,7 +159,7 @@ cj.order = {
 //Order Total: $59.98 + $15.50 = $75.48
 //Final Commissionable Subtotal: $75.48 - $50 = $25.48
 ```
-```Text Both Item-Level & Cart-Level Discounts
+```javascript Both Item-Level & Cart-Level Discounts
 cj.order = {
     ...
     discount: 50,
