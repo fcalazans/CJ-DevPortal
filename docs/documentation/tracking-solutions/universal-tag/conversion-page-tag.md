@@ -27,8 +27,8 @@ cj.order = {
     cjeventOrder: 'CJE_COOKIE_VALUE',
     actionTrackerId: 'ACTION_TRACKER_ID',
     currency: 'CURRENCY',
-    amount: 'ORDER_AMOUNT',
-    discount: 'DISCOUNT_AMOUNT',
+    amount: ORDER_AMOUNT,
+    discount: DISCOUNT_AMOUNT,
     coupon: 'COUPON_CODE',
     items: [
         { itemId: 'PRODUCT_SKU_1', unitPrice: 29.99, quantity: 2, discount: 5.00},
@@ -110,15 +110,9 @@ cj.order = {
 
 When using item-level tracking, the order subtotal is automatically calculated from the individual item data using the following formula:
 
-**For each item:** `Item Subtotal = (unitPrice × quantity) - itemDiscount`
+**For each item:** `Item Subtotal = ((unitPrice × quantity) - itemDiscount)`
 
-**For the complete order:** `Order Total = ((Sum of all Item Subtotals) - cartDiscount`
-
-> 💡 **Important Notes**
->
-> * The `discount` field **in the items array** represents the total discount amount applied to that specific item (not per-unit discount)
-> * When item-level data is provided, ensure the top-level `amount` parameter matches the calculated total
-> * Tax and shipping should **not** be included in item prices or the final amount calculation
+**For the complete order:** `Order Total = ((Sum of all Item Subtotals) - cartDiscount)`
 
 #### Calculation Example
 
@@ -130,19 +124,57 @@ items: [
   { itemId: 'PRODUCT_SKU_2', unitPrice: 15.50, quantity: 1, discount: 0}
 ]
 
-Item 1 Calculation:
-Base total: $29.99 × 2 = $59.98
-With discount: $59.98 - $5.00 = $54.98
+//Item 1 Calculation:
+//Base total: $29.99 × 2 = $59.98
+//With discount: $59.98 - $5.00 = $54.98
 
-Item 2 Calculation:
-Base total: $15.50 × 1 = $15.50
-Less discount: $15.50 - $0 = $15.50
+//Item 2 Calculation:
+//Base total: $15.50 × 1 = $15.50
+//With discount: $15.50 - $0 = $15.50
 
-Final Order Total:$54.98 + $15.50 = $70.48
+//Final Commissionable Subtotal: $54.98 + $15.50 = $70.48
 ```
 ```Text Only Cart-Level Discount
+cj.order = {
+    ...
+    discount: 50,
+    items: [
+        { itemId: 'PRODUCT_SKU_1', unitPrice: 29.99, quantity: 2, discount: 0},
+        { itemId: 'PRODUCT_SKU_2', unitPrice: 15.50, quantity: 1, discount: 0}
+    ]
+};
+
+//Item 1 Calculation:
+//Base total: $29.99 × 2 = $59.98
+//With discount: $59.98 - $0 = $59.98
+
+//Item 2 Calculation:
+//Base total: $15.50 × 1 = $15.50
+//With discount: $15.50 - $0 = $15.50
+
+//Order Total: $59.98 + $15.50 = $75.48
+//Final Commissionable Subtotal: $75.48 - $50 = $25.48
 ```
 ```Text Both Item-Level & Cart-Level Discounts
+cj.order = {
+    ...
+    discount: 50,
+    items: [
+        { itemId: 'PRODUCT_SKU_1', unitPrice: 29.99, quantity: 2, discount: 5.00},
+        { itemId: 'PRODUCT_SKU_2', unitPrice: 15.50, quantity: 1, discount: 0}
+    ]
+};
+
+//Item 1 Calculation:
+//Base total: $29.99 × 2 = $59.98
+//With discount: $59.98 - $5 = $54.98
+
+//Item 2 Calculation:
+//Base total: $15.50 × 1 = $15.50
+//With discount: $15.50 - $0 = $15.50
+
+//Order Total: $54.98 + $15.50 = $70.48
+//Final Commissionable Subtotal: $70.48 - $50 = $20.48
 ```
 
 <br />
