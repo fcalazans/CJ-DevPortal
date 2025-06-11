@@ -85,8 +85,10 @@ If you need to track individual products within orders (for advanced commission 
 
 **Items (Combined)**
 
-\| Column Name | Description | Format | Example | Required ||-------------|-------------|--------|---------|----------|\
-\| Items (combined) | Encodes all item data in one field. Includes SKU, unit price, quantity, and optional discount. Use in place of separate fields. Separate items with ;;. | sku;unitPrice;quantity\[;discount]\<br>\<br>**Multiple items**: join each item string with ;; | sku123;19.99;1\<br>\<br>sku123;19.99;1;1.99\<br>\<br>sku123;19.99;1;;sku456;10.47;3;2.99 | Yes (if using this format instead of separate fields) |
+| Column Name | Description | Format | Example | Required |
+|-------------|-------------|--------|---------|----------|
+| Items (combined) | Encodes all item data in one field. Includes SKU, unit price, quantity, and optional discount. Use in place of separate fields. Separate items with ;;. | sku;unitPrice;quantity[;discount] **Multiple items**: join each item string with ;; | sku123;19.99;1 sku123;19.99;1;1.99 sku123;19.99;1;;sku456;10.47;3;2.99 | Yes (if using this format instead of separate fields) |
+
 
 ### Optional
 
