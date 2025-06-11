@@ -68,7 +68,7 @@ If you don't have the CJ Event ID, you can use:
 | amount | All values must be in decimal format with no symbols (e.g., $, commas). If not specified, prices default to the advertiser's functional currency.<br></br>Simple Sale Actions: Represents the subtotal of a sale or lead-based action. | Decimal Format | 49.33 | Yes |
 | currency | Three-character code representing the currency in which your transaction should be processed. | ISO 4217 | USD | Yes |
 
-### Item Level Details
+### Item Level Details **NEED TO REWRITE THIS SECTION**
 
 ### Item-Level Details (Advanced)
 
