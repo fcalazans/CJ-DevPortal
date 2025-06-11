@@ -45,3 +45,21 @@ When customers make purchases through your affiliate program, you will need to u
 * [ ] Prepare attribution information (tracking codes)
 * [ ] Create your CSV file
 * [ ] Upload your file
+
+***
+
+## Best Practices
+
+### Data Quality
+
+1. **Double-check attribution data** - This is what pays your publishers
+2. **Validate order amounts** - Ensure they match your actual sales
+3. **Use consistent formatting** - Especially for dates and currencies
+4. **Test with small files first** - Before uploading large batches
+
+### Workflow Efficiency
+
+1. **Set calendar reminders** if manually uploading
+2. **Create templates** for your CSV files
+3. **Document your process** so team members can help
+4. **Keep backup copies** of uploaded files
