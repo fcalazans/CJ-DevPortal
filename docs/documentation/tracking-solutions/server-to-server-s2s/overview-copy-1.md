@@ -35,18 +35,18 @@ Deploy S2S tracking alongside existing browser-based methods for comprehensive c
 
 ### Mandatory Parameters
 
-| Parameter | Description | Format | Example | 
-|-----------|-------------|---------|---------| 
-| `CID` | Your CJ Enterprise ID (static value) | Numeric | `1234567` | 
-| `TYPE` | Action ID for the specific conversion type | Numeric | `89` | 
-| `METHOD` | Tracking method identifier | String | `S2S` | 
-| `CJEVENT` | Unique tracking identifier from affiliate link | Alphanumeric | `XBMn0HYfI5Ky3Yt6AU7I` | 
-| `EVENTTIME` | Conversion timestamp | ISO 8601 | `2024-05-25T15%3A53%3A00%2D07%3A00` | 
-| `OID` | Unique Order ID for the transaction | Alphanumeric | `ORDER_12345` | 
-| `CURRENCY` | Transaction currency | ISO 4217 | `USD` | 
-| `COUPON` | Coupon code used (if applicable) | Alphanumeric | `SAVE20` | 
-| `DISCOUNT` | Total discount amount applied | Numeric | `10.00` | 
-| `AMOUNT` | Pre-tax, pre-shipping order total | Numeric | `99.99` | 
+| Parameter   | Description                                    | Format       | Example                             |
+| ----------- | ---------------------------------------------- | ------------ | ----------------------------------- |
+| `CID`       | Your CJ Enterprise ID (static value)           | Numeric      | `1234567`                           |
+| `TYPE`      | Action ID for the specific conversion type     | Numeric      | `89`                                |
+| `METHOD`    | Tracking method identifier                     | String       | `S2S`                               |
+| `CJEVENT`   | Unique tracking identifier from affiliate link | Alphanumeric | `XBMn0HYfI5Ky3Yt6AU7I`              |
+| `EVENTTIME` | Conversion timestamp                           | ISO 8601     | `2024-05-25T15%3A53%3A00%2D07%3A00` |
+| `OID`       | Unique Order ID for the transaction            | Alphanumeric | `ORDER_12345`                       |
+| `CURRENCY`  | Transaction currency                           | ISO 4217     | `USD`                               |
+| `COUPON`    | Coupon code used (if applicable)               | Alphanumeric | `SAVE20`                            |
+| `DISCOUNT`  | Total discount amount applied                  | Numeric      | `10.00`                             |
+| `AMOUNT`    | Pre-tax, pre-shipping order total              | Numeric      | `99.99`                             |
 
 ### Parameter Details
 
@@ -66,13 +66,12 @@ Supports two ISO 8601 formats:
 
 **Local time with UTC offset:**
 
-```Text Local time with UTC offset
-
+```javascript Local time with UTC offset
 yyyy-mm-ddThh24:mm:ss+/-hh:mm 
 
 Example: 2024-05-25T15:53:00-07:00 
 ```
-```Text UTC coordinated time
+```javascript UTC coordinated time
 yyyy-mm-ddThh24:mm:ss.000Z 
 
 Example: 2024-05-25T17:06:50.000Z
@@ -100,11 +99,11 @@ Example: 2024-05-25T17:06:50.000Z
 
 For granular product tracking and enhanced reporting, include item-level parameters:
 
-| Parameter | Description | Format |
-|-----------|-------------|---------|
-| `ITEMx` | Product SKU or identifier | Alphanumeric |
-| `AMTx` | Individual item price (pre-tax, pre-shipping) | Numeric |
-| `QTYx` | Quantity purchased | Numeric |
+| Parameter | Description                                   | Format       |
+| --------- | --------------------------------------------- | ------------ |
+| `ITEMx`   | Product SKU or identifier                     | Alphanumeric |
+| `AMTx`    | Individual item price (pre-tax, pre-shipping) | Numeric      |
+| `QTYx`    | Quantity purchased                            | Numeric      |
 
 **Sequential Numbering**: Replace `x` with sequential numbers starting with index 1 when looping through your items array (ITEM1, ITEM2, etc.). For example, if you have 3 items in your order, you would use ITEM1/AMT1/QTY1 for the first item, ITEM2/AMT2/QTY2 for the second item, and ITEM3/AMT3/QTY3 for the third item.
 
