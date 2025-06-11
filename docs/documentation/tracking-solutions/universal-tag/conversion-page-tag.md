@@ -119,10 +119,14 @@ When using item-level tracking, the order subtotal is automatically calculated f
 Using the item array from the example above:
 
 ```javascript Only Item-Level Discount
-items: [
-  { itemId: 'PRODUCT_SKU_1', unitPrice: 29.99, quantity: 2, discount: 5.00},
-  { itemId: 'PRODUCT_SKU_2', unitPrice: 15.50, quantity: 1, discount: 0}
-]
+cj.order = {
+    ...
+    discount: 0,
+    items: [
+        { itemId: 'PRODUCT_SKU_1', unitPrice: 29.99, quantity: 2, discount: 5.00},
+        { itemId: 'PRODUCT_SKU_2', unitPrice: 15.50, quantity: 1, discount: 0}
+    ]
+};
 
 //Item 1 Calculation:
 //Base total: $29.99 × 2 = $59.98
