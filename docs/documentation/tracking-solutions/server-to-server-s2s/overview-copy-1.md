@@ -5,219 +5,157 @@ hidden: false
 metadata:
   robots: index
 ---
-## Implementation Methods 
+## Implementation Methods
 
-### Standalone S2S Tracking 
+### Standalone S2S Tracking
 
-Replace browser-based tracking entirely with server-side implementation. Use this method when client-side tracking is unreliable or when maximum data accuracy is required. 
+Replace browser-based tracking entirely with server-side implementation. Use this method when client-side tracking is unreliable or when maximum data accuracy is required.
 
- 
+### Concurrent S2S Tracking (Recommended)
 
-### Concurrent S2S Tracking (Recommended) 
+Deploy S2S tracking alongside existing browser-based methods for comprehensive coverage. This approach:
 
-Deploy S2S tracking alongside existing browser-based methods for comprehensive coverage. This approach: 
+* Maintains existing frontend tracking
 
-- Maintains existing frontend tracking 
+* Adds server-side backup for missed conversions
 
-- Adds server-side backup for missed conversions 
+* Provides redundancy without duplication through Order ID deduplication
 
-- Provides redundancy without duplication through Order ID deduplication 
+### Implementation Flow
 
- 
+1. **Capture CJEVENT**: When users click affiliate links, CJ appends a unique `CJEVENT` parameter to your landing page URL
 
-### Implementation Flow 
+2. **Store Tracking Data**: Your server captures and stores the `CJEVENT` value for the duration of the referral period ([See implementation guide](#store-tracking-data))
 
- 
+3. **Send Conversion Data**: Upon conversion, your server sends a postback call directly to CJ's tracking servers
 
-1. **Capture CJEVENT**: When users click affiliate links, CJ appends a unique `CJEVENT` parameter to your landing page URL 
+4. **Deduplication**: CJ uses Order ID (OID) to prevent duplicate transactions in concurrent setups
 
-2. **Store Tracking Data**: Your server captures and stores the `CJEVENT` value for the duration of the referral period ([See implementation guide](#store-tracking-data)) 
+## Required Parameters
 
- 
+### Mandatory Parameters
 
-3. **Send Conversion Data**: Upon conversion, your server sends a postback call directly to CJ's tracking servers 
+\| Parameter | Description | Format | Example |
 
-4. **Deduplication**: CJ uses Order ID (OID) to prevent duplicate transactions in concurrent setups 
+\|-----------|-------------|---------|---------|
 
- 
+\| `CID` | Your CJ Enterprise ID (static value) | Numeric | `1234567` |
 
-## Required Parameters 
+\| `TYPE` | Action ID for the specific conversion type | Numeric | `89` |
 
- 
+\| `METHOD` | Tracking method identifier | String | `S2S` |
 
-### Mandatory Parameters 
+\| `CJEVENT` | Unique tracking identifier from affiliate link | Alphanumeric | `XBMn0HYfI5Ky3Yt6AU7I` |
 
- 
+\| `EVENTTIME` | Conversion timestamp | ISO 8601 | `2024-05-25T15%3A53%3A00%2D07%3A00` |
 
-| Parameter | Description | Format | Example | 
+\| `OID` | Unique Order ID for the transaction | Alphanumeric | `ORDER_12345` |
 
-|-----------|-------------|---------|---------| 
+\| `CURRENCY` | Transaction currency | ISO 4217 | `USD` |
 
-| `CID` | Your CJ Enterprise ID (static value) | Numeric | `1234567` | 
+\| `COUPON` | Coupon code used (if applicable) | Alphanumeric | `SAVE20` |
 
-| `TYPE` | Action ID for the specific conversion type | Numeric | `89` | 
+\| `DISCOUNT` | Total discount amount applied | Numeric | `10.00` |
 
-| `METHOD` | Tracking method identifier | String | `S2S` | 
+\| `AMOUNT` | Pre-tax, pre-shipping order total | Numeric | `99.99` |
 
-| `CJEVENT` | Unique tracking identifier from affiliate link | Alphanumeric | `XBMn0HYfI5Ky3Yt6AU7I` | 
+### Parameter Details
 
-| `EVENTTIME` | Conversion timestamp | ISO 8601 | `2024-05-25T15%3A53%3A00%2D07%3A00` | 
+#### CJEVENT
 
-| `OID` | Unique Order ID for the transaction | Alphanumeric | `ORDER_12345` | 
+* **Critical**: Must be captured from every affiliate link click
 
-| `CURRENCY` | Transaction currency | ISO 4217 | `USD` | 
+* **Storage**: Store for the entire referral period
 
-| `COUPON` | Coupon code used (if applicable) | Alphanumeric | `SAVE20` | 
+* **Updates**: New clicks overwrite previous CJEVENT values
 
-| `DISCOUNT` | Total discount amount applied | Numeric | `10.00` | 
+* **Required**: Essential for affiliate attribution
 
-| `AMOUNT` | Pre-tax, pre-shipping order total | Numeric | `99.99` | 
+#### EVENTTIME
 
- 
+Supports two ISO 8601 formats:
 
-### Parameter Details 
+**Local time with UTC offset:**
 
- 
-
-#### CJEVENT 
-
-- **Critical**: Must be captured from every affiliate link click 
-
-- **Storage**: Store for the entire referral period 
-
-- **Updates**: New clicks overwrite previous CJEVENT values 
-
-- **Required**: Essential for affiliate attribution 
-
- 
-
-#### EVENTTIME 
-
-Supports two ISO 8601 formats: 
-
- 
-
-**Local time with UTC offset:** 
-
-``` 
+```Text Local time with UTC offset
 
 yyyy-mm-ddThh24:mm:ss+/-hh:mm 
 
 Example: 2024-05-25T15:53:00-07:00 
-
-URL Encoded: 2024-05-25T15%3A53%3A00%2D07%3A00 
-
-``` 
-
- 
-
-**UTC coordinated time:** 
-
-``` 
-
+```
+```Text UTC coordinated time
 yyyy-mm-ddThh24:mm:ss.000Z 
 
-Example: 2024-05-25T17:06:50.000Z   
+Example: 2024-05-25T17:06:50.000Z
+```
 
-URL Encoded: 2024-05-25T17%3A06%3A50%2E000Z 
+#### OID (Order ID)
 
-``` 
+* **Uniqueness**: Must be unique for each transaction
 
- 
+* **Characters**: Alphanumeric, dashes, underscores only
 
-#### OID (Order ID) 
+* **Length**: Maximum 96 characters
 
-- **Uniqueness**: Must be unique for each transaction 
+* **Privacy**: No personally identifiable information (PII)
 
-- **Characters**: Alphanumeric, dashes, underscores only 
+#### AMOUNT vs DISCOUNT
 
-- **Length**: Maximum 96 characters 
+* **AMOUNT**: Order total before tax and shipping
 
-- **Privacy**: No personally identifiable information (PII) 
+* **DISCOUNT**: If using DISCOUNT parameter, exclude discounts from AMOUNT
 
- 
+* **Zero Discounts**: Use `DISCOUNT=0` or omit parameter entirely
 
-#### AMOUNT vs DISCOUNT 
+## Item-Level Parameters (Optional)
 
-- **AMOUNT**: Order total before tax and shipping 
+For granular product tracking and enhanced reporting, include item-level parameters:
 
-- **DISCOUNT**: If using DISCOUNT parameter, exclude discounts from AMOUNT 
+\| Parameter | Description | Format |
 
-- **Zero Discounts**: Use `DISCOUNT=0` or omit parameter entirely 
+\|-----------|-------------|---------|
 
- 
+\| `ITEMx` | Product SKU or identifier | Alphanumeric |
 
-## Item-Level Parameters (Optional) 
+\| `AMTx` | Individual item price (pre-tax, pre-shipping) | Numeric |
 
- 
+\| `QTYx` | Quantity purchased | Numeric |
 
-For granular product tracking and enhanced reporting, include item-level parameters: 
+**Sequential Numbering**: Replace `x` with sequential numbers (ITEM1, ITEM2, etc.)
 
- 
+**Sequential Numbering**: Replace `x` with sequential numbers starting with index 1 when looping through your items array (ITEM1, ITEM2, etc.). For example, if you have 3 items in your order, you would use ITEM1/AMT1/QTY1 for the first item, ITEM2/AMT2/QTY2 for the second item, and ITEM3/AMT3/QTY3 for the third item.
 
-| Parameter | Description | Format | 
+## Postback URL Structure
 
-|-----------|-------------|---------| 
+### Basic Structure
 
-| `ITEMx` | Product SKU or identifier | Alphanumeric | 
-
-| `AMTx` | Individual item price (pre-tax, pre-shipping) | Numeric | 
-
-| `QTYx` | Quantity purchased | Numeric | 
-
- 
-
-**Sequential Numbering**: Replace `x` with sequential numbers (ITEM1, ITEM2, etc.) 
-
- 
-
-**Sequential Numbering**: Replace `x` with sequential numbers starting with index 1 when looping through your items array (ITEM1, ITEM2, etc.). For example, if you have 3 items in your order, you would use ITEM1/AMT1/QTY1 for the first item, ITEM2/AMT2/QTY2 for the second item, and ITEM3/AMT3/QTY3 for the third item. 
-
- 
-
- 
-
-## Postback URL Structure 
-
- 
-
-### Basic Structure 
-
-``` 
+```
 
 https://www.emjcd.com/u?[PARAMETERS] 
 
-``` 
+```
 
- 
+### Complete Example
 
-### Complete Example 
-
-``` 
+```
 
 https://www.emjcd.com/u?CID=1234567&TYPE=89&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-05-25T15%3A53%3A00%2D07%3A00&OID=ORDER_12345&CURRENCY=USD&COUPON=SAVE20&DISCOUNT=10.00&AMOUNT=99.99 
 
-``` 
+```
 
- 
+### With Item-Level Parameters
 
-### With Item-Level Parameters 
-
-``` 
+```
 
 https://www.emjcd.com/u?CID=1234567&TYPE=89&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-05-25T15%3A53%3A00%2D07%3A00&OID=ORDER_12345&CURRENCY=USD&COUPON=SAVE20&DISCOUNT=10.00&AMOUNT=99.99&ITEM1=SKU123&AMT1=49.99&QTY1=1&ITEM2=SKU456&AMT2=49.99&QTY2=1 
 
-``` 
+```
 
- 
+## HTTP Response Cookie
 
-## HTTP Response Cookie 
+### Sending S2S Postback (Node.js Example)
 
- 
-
-### Sending S2S Postback (Node.js Example) 
-
-```javascript 
+```javascript
 
 const sendS2SPostback = async (conversionData) => { 
 
@@ -265,44 +203,38 @@ const sendS2SPostback = async (conversionData) => {
 
 }; 
 
-``` 
+```
 
- 
+### Development
 
-### Development 
+* [ ] Implement CJEVENT capture on all landing pages
 
-- [ ] Implement CJEVENT capture on all landing pages 
+* [ ] Set HTTP Response Cookie to capture CJEVENT
 
-- [ ] Set HTTP Response Cookie to capture CJEVENT  
+* [ ] Build postback URL construction logic
 
-- [ ] Build postback URL construction logic 
+* [ ] Implement proper URL encoding for all parameters
 
-- [ ] Implement proper URL encoding for all parameters 
+* [ ] Add error handling and retry logic for failed postbacks
 
-- [ ] Add error handling and retry logic for failed postbacks 
+### Testing
 
- 
+* [ ] Test CJEVENT capture and storage
 
-### Testing 
+* [ ] Verify postback URL construction
 
-- [ ] Test CJEVENT capture and storage 
+* [ ] Test with sample conversion data
 
-- [ ] Verify postback URL construction 
+* [ ] Validate parameter formatting (especially EVENTTIME)
 
-- [ ] Test with sample conversion data 
+* [ ] Test concurrent tracking deduplication (if applicable)
 
-- [ ] Validate parameter formatting (especially EVENTTIME) 
+### Production
 
-- [ ] Test concurrent tracking deduplication (if applicable) 
+* [ ] Monitor postback success rates
 
- 
+* [ ] Set up logging for debugging
 
-### Production 
+* [ ] Implement alerting for failed postbacks
 
-- [ ] Monitor postback success rates 
-
-- [ ] Set up logging for debugging 
-
-- [ ] Implement alerting for failed postbacks 
-
-- [ ] Regular validation of tracking accuracy 
+* [ ] Regular validation of tracking accuracy
