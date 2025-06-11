@@ -108,7 +108,29 @@ cj.order = {
 
 ### Example 4: Conversion Page Implementation
 
-```html
+```html Advanced (Item Level)
+<script type="text/javascript">
+if (!window.cj) window.cj = {};
+cj.order = {
+    enterpriseId: '1588519',
+    pageType: 'conversionConfirmation',
+    userId: 'user123',
+    orderId: 'ORD-2024-001234',
+    actionTrackerId: '494152',
+    currency: 'USD',
+    amount: '89.97',
+    discount: '10.00',
+    coupon: 'SAVE10',
+    cjeventOrder: getCookieValue('cje'),
+    items: [
+        { itemId: 'cj-sku1', unitPrice: 29.99, quantity: 2, discount: 5.00},
+        { itemId: 'cj-sku2', unitPrice: 15.50, quantity: 1, discount: 0}
+    ]
+};
+</script>
+<!-- CJ script tag here -->
+```
+```Text Simple (Order Subtotal Only)
 <script type="text/javascript">
 if (!window.cj) window.cj = {};
 cj.order = {
