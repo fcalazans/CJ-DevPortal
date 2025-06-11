@@ -1,5 +1,5 @@
 ---
-title: Server-to-Server Implementation
+title: Implementation
 deprecated: false
 hidden: false
 metadata:
