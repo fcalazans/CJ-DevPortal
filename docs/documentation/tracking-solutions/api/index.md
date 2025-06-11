@@ -8,6 +8,11 @@ deprecated: false
 hidden: false
 metadata:
   robots: index
+next:
+  pages:
+    - slug: implementation
+      title: Implementation
+      type: basic
 ---
 ## What Counts as a "New Order"?
 
