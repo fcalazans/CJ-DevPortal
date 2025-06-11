@@ -134,7 +134,7 @@ items: [
 
 //Final Commissionable Subtotal: $54.98 + $15.50 = $70.48
 ```
-```Text Only Cart-Level Discount
+```html Only Cart-Level Discount
 cj.order = {
     ...
     discount: 50,
