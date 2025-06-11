@@ -35,29 +35,18 @@ Deploy S2S tracking alongside existing browser-based methods for comprehensive c
 
 ### Mandatory Parameters
 
-\| Parameter | Description | Format | Example |
-
-\|-----------|-------------|---------|---------|
-
-\| `CID` | Your CJ Enterprise ID (static value) | Numeric | `1234567` |
-
-\| `TYPE` | Action ID for the specific conversion type | Numeric | `89` |
-
-\| `METHOD` | Tracking method identifier | String | `S2S` |
-
-\| `CJEVENT` | Unique tracking identifier from affiliate link | Alphanumeric | `XBMn0HYfI5Ky3Yt6AU7I` |
-
-\| `EVENTTIME` | Conversion timestamp | ISO 8601 | `2024-05-25T15%3A53%3A00%2D07%3A00` |
-
-\| `OID` | Unique Order ID for the transaction | Alphanumeric | `ORDER_12345` |
-
-\| `CURRENCY` | Transaction currency | ISO 4217 | `USD` |
-
-\| `COUPON` | Coupon code used (if applicable) | Alphanumeric | `SAVE20` |
-
-\| `DISCOUNT` | Total discount amount applied | Numeric | `10.00` |
-
-\| `AMOUNT` | Pre-tax, pre-shipping order total | Numeric | `99.99` |
+| Parameter | Description | Format | Example | 
+|-----------|-------------|---------|---------| 
+| `CID` | Your CJ Enterprise ID (static value) | Numeric | `1234567` | 
+| `TYPE` | Action ID for the specific conversion type | Numeric | `89` | 
+| `METHOD` | Tracking method identifier | String | `S2S` | 
+| `CJEVENT` | Unique tracking identifier from affiliate link | Alphanumeric | `XBMn0HYfI5Ky3Yt6AU7I` | 
+| `EVENTTIME` | Conversion timestamp | ISO 8601 | `2024-05-25T15%3A53%3A00%2D07%3A00` | 
+| `OID` | Unique Order ID for the transaction | Alphanumeric | `ORDER_12345` | 
+| `CURRENCY` | Transaction currency | ISO 4217 | `USD` | 
+| `COUPON` | Coupon code used (if applicable) | Alphanumeric | `SAVE20` | 
+| `DISCOUNT` | Total discount amount applied | Numeric | `10.00` | 
+| `AMOUNT` | Pre-tax, pre-shipping order total | Numeric | `99.99` | 
 
 ### Parameter Details
 
