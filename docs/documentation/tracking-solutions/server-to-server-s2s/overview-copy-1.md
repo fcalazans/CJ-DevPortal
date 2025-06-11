@@ -121,87 +121,16 @@ For granular product tracking and enhanced reporting, include item-level paramet
 
 \| `QTYx` | Quantity purchased | Numeric |
 
-**Sequential Numbering**: Replace `x` with sequential numbers (ITEM1, ITEM2, etc.)
-
 **Sequential Numbering**: Replace `x` with sequential numbers starting with index 1 when looping through your items array (ITEM1, ITEM2, etc.). For example, if you have 3 items in your order, you would use ITEM1/AMT1/QTY1 for the first item, ITEM2/AMT2/QTY2 for the second item, and ITEM3/AMT3/QTY3 for the third item.
 
 ## Postback URL Structure
 
-### Basic Structure
-
+```Text Advanced (Item Level)
+https://www.emjcd.com/u?CID=1234567&TYPE=89&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-05-25T15%3A53%3A00%2D07%3A00&OID=ORDER_12345&CURRENCY=USD&COUPON=SAVE20&DISCOUNT=10.00&AMOUNT=99.99&ITEM1=SKU123&AMT1=49.99&QTY1=1&ITEM2=SKU456&AMT2=49.99&QTY2=1
 ```
-
-https://www.emjcd.com/u?[PARAMETERS] 
-
-```
-
-### Complete Example
-
-```
+```text Simple (Order Subtotal Only)
 
 https://www.emjcd.com/u?CID=1234567&TYPE=89&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-05-25T15%3A53%3A00%2D07%3A00&OID=ORDER_12345&CURRENCY=USD&COUPON=SAVE20&DISCOUNT=10.00&AMOUNT=99.99 
-
-```
-
-### With Item-Level Parameters
-
-```
-
-https://www.emjcd.com/u?CID=1234567&TYPE=89&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-05-25T15%3A53%3A00%2D07%3A00&OID=ORDER_12345&CURRENCY=USD&COUPON=SAVE20&DISCOUNT=10.00&AMOUNT=99.99&ITEM1=SKU123&AMT1=49.99&QTY1=1&ITEM2=SKU456&AMT2=49.99&QTY2=1 
-
-```
-
-## HTTP Response Cookie
-
-### Sending S2S Postback (Node.js Example)
-
-```javascript
-
-const sendS2SPostback = async (conversionData) => { 
-
-    const params = new URLSearchParams({ 
-
-        CID: process.env.CJ_ENTERPRISE_ID, 
-
-        TYPE: conversionData.actionId, 
-
-        METHOD: 'S2S', 
-
-        CJEVENT: conversionData.cjevent, 
-
-        eventTime: new Date().toISOString(), 
-
-        OID: conversionData.orderId, 
-
-        CURRENCY: conversionData.currency, 
-
-        COUPON: conversionData.coupon || '', 
-
-        DISCOUNT: conversionData.discount || '0', 
-
-        AMOUNT: conversionData.amount 
-
-    }); 
-
-     
-
-    const postbackUrl = `https://www.emjcd.com/u?${params.toString()}`; 
-
-     
-
-    try { 
-
-        const response = await fetch(postbackUrl); 
-
-        console.log('S2S postback sent successfully:', response.status); 
-
-    } catch (error) { 
-
-        console.error('S2S postback failed:', error); 
-
-    } 
-
-}; 
 
 ```
 
