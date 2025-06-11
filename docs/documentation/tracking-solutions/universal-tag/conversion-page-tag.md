@@ -145,7 +145,7 @@ items: [
 
 ***
 
-### Example 4: Conversion Page Implementation
+### Example: Conversion Page Implementation
 
 ```html Advanced (Item Level)
 <script type="text/javascript">
