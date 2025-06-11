@@ -130,17 +130,15 @@ items: [
   { itemId: 'PRODUCT_SKU_2', unitPrice: 15.50, quantity: 1, discount: 0}
 ]
 
-**Item 1 Calculation:**
-
+Item 1 Calculation:
 * Base total: $29.99 × 2 = $59.98
 * With discount: $59.98 - $5.00 = $54.98
 
-**Item 2 Calculation:**
+Item 2 Calculation:
+Base total: $15.50 × 1 = $15.50
+Less discount: $15.50 - $0 = $15.50
 
-* Base total: $15.50 × 1 = $15.50
-* Less discount: $15.50 - $0 = $15.50
-
-**Final Order Total:**$54.98 + $15.50 = **$70.48**
+Final Order Total:**$54.98 + $15.50 = **$70.48**
 ```
 ```Text Only Cart-Level Discount
 ```
