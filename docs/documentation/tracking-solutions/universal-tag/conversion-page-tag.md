@@ -114,21 +114,26 @@ When using item-level tracking, the order subtotal is automatically calculated f
 
 **For the complete order:** `Order Total = ((Sum of all Item Subtotals) - cartDiscount`
 
+> 💡 **Important Notes**
+>
+> * The `discount` field **in the items array** represents the total discount amount applied to that specific item (not per-unit discount)
+> * When item-level data is provided, ensure the top-level `amount` parameter matches the calculated total
+> * Tax and shipping should **not** be included in item prices or the final amount calculation
+
 #### Calculation Example
 
 Using the item array from the example above:
 
-```javascript
+```javascript Only Item-Level Discount
 items: [
   { itemId: 'PRODUCT_SKU_1', unitPrice: 29.99, quantity: 2, discount: 5.00},
   { itemId: 'PRODUCT_SKU_2', unitPrice: 15.50, quantity: 1, discount: 0}
 ]
-```
 
 **Item 1 Calculation:**
 
 * Base total: $29.99 × 2 = $59.98
-* Less discount: $59.98 - $5.00 = $54.98
+* With discount: $59.98 - $5.00 = $54.98
 
 **Item 2 Calculation:**
 
@@ -136,10 +141,17 @@ items: [
 * Less discount: $15.50 - $0 = $15.50
 
 **Final Order Total:**$54.98 + $15.50 = **$70.48**
+```
+```Text Only Cart-Level Discount
+```
+```Text Both Item-Level & Cart-Level Discounts
+```
+
+<br />
 
 > 💡 **Important Notes**
 >
-> * The `discount` field represents the total discount amount applied to that specific item (not per-unit discount)
+> * The `discount` field **in the items array** represents the total discount amount applied to that specific item (not per-unit discount)
 > * When item-level data is provided, ensure the top-level `amount` parameter matches the calculated total
 > * Tax and shipping should **not** be included in item prices or the final amount calculation
 
