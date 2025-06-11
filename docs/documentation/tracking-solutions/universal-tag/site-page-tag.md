@@ -58,7 +58,7 @@ Replace the placeholder values with your actual data:
 | `cartSubtotal`     | Cart subtotal (cart pages only)                                                                                                                                         | ⚪ Optional  |
 | `items`            | Include all items in the shopping cart. Should only be populated when the user is on a shopping cart page. Should not include taxes or shipping costs (cart pages only) | ⚪ Optional  |
 
-\*Required for Cross Channel Journey insights
+\***Required for Cross Channel Journey insights**
 
 ### 1.3 Page Types Reference
 
