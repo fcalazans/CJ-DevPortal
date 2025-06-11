@@ -10,6 +10,11 @@ deprecated: false
 hidden: false
 metadata:
   robots: index
+next:
+  pages:
+    - slug: conversion-page-tag
+      title: Conversion Page Tag
+      type: basic
 ---
 ## Step 1: Implement Page Visit Tracking
 
