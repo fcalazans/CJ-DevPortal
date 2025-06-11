@@ -40,7 +40,7 @@ Switch to Live Mode when:
 
 ### Basic Request Structure
 
-```graphql
+```graphql Standard
 mutation { 
   createOrders(newOrders:[{ 
     enterpriseId: YOUR_ENTERPRISE_ID, 
@@ -69,6 +69,12 @@ mutation {
     } 
   } 
 } 
+```
+```Text Retail
+```
+```Text Travel
+```
+```Text Finance
 ```
 
 ### cURL Example
