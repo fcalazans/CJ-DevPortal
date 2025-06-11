@@ -5,84 +5,304 @@ hidden: false
 metadata:
   robots: index
 ---
-# How S2S Tracking Works
+## Implementation Methods 
 
-Upon a click on an affiliate link, CJ passes a unique tracking parameter called `CJEVENT` via the landing page URL. Your system captures and stores this value. Upon conversion, your server sends a Server-to-Server (S2S) postback directly to CJ’s tracking server.
+### Standalone S2S Tracking 
 
-In concurrent tracking setups, this S2S postback occurs after the browser-based Universal Tag fires. CJ deduplicates transactions based on `Order ID (OID)` to ensure accurate attribution without duplication.
+Replace browser-based tracking entirely with server-side implementation. Use this method when client-side tracking is unreliable or when maximum data accuracy is required. 
 
-### Required Parameters for Inbound S2S Call
+ 
 
-| Postback Property | Description & Examples                                                                                                                                                                                                                                                                                                                                                                                | Expected Format       | Requisite           |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------- | ------------------- |
-| CID               | This value is set to your CJ Enterprise ID, which is a static value provided by CJ.                                                                                                                                                                                                                                                                                                                   | Numeric               | Mandatory           |
-| TYPE              | This is also called an Action ID in the Account Manager, which is a static value provided by CJ. Each action will have a unique TYPE value. Your account may have multiple actions, such as a sale and a lead, and each will be referenced by a different TYPE value.                                                                                                                                 | Numeric               | Mandatory           |
-| METHOD            | Hardcoded value indicating tracking method for Server to Server. Must be set to “S2S” in the Server to Server postback URL.                                                                                                                                                                                                                                                                           | S2S                   | Mandatory           |
-| CJEVENT           | Example: CJEVENT=XBMn0HYfI5Ky3Yt6AU7I. This value is provided by CJ in a URL parameter on the customer’s landing page. It must be stored and resubmitted in the server to server postback call. The value must be stored for the duration of the action’s referral period. When there is a new link click, a new CJEVENT value will be provided on the landing page and must overwrite the old value. | Alphanumeric          | Required when known |
-| EVENTTIME         | This value is to state the desired event date in the S2S call query string. If the date is malformed or more than 24 hours in the future, the transaction will error out. If sent but empty, we’ll use the received timestamp. Must be in ISO 8601 format and URL encoded. Example: eventTime=2021-05-25T17%3A06%3A50%2E000Z                                                                          | ISO 8601              | Mandatory           |
-| OID               | Unique alphanumeric Order ID for the transaction or event. Include only alphanumeric characters, dashes, or underscores. Do not include special characters or spaces. This value truncates after 96 characters and is used to cross-reference with CJ’s system. PII such as email addresses is prohibited.                                                                                            | Alphanumeric          | Mandatory           |
-| CURRENCY          | Currency of the value in the AMTx or AMOUNT parameter. If a blank value is submitted (e.g., CURRENCY=), a transaction error will occur.                                                                                                                                                                                                                                                               | ISO 4217 alpha 3 code | Mandatory           |
-| COUPON            | If a coupon is used, this enables coupon control features and reporting. This field supports letters, numbers, dashes, and underscores. Multiple codes can be passed, separated by commas.                                                                                                                                                                                                            | Alphanumeric          | Mandatory           |
-| DISCOUNT          | Total amount of discount applied to the order. If not applicable, use DISCOUNT=0 or omit the parameter. Do not pass DISCOUNT= without a value.                                                                                                                                                                                                                                                        | Numeric               | Mandatory           |
-| AMOUNT            | The pre-tax, pre-shipping sales amount of the order. If using DISCOUNT, do not subtract it from AMOUNT.                                                                                                                                                                                                                                                                                               | Numeric               | Mandatory           |
+### Concurrent S2S Tracking (Recommended) 
 
-<br />
+Deploy S2S tracking alongside existing browser-based methods for comprehensive coverage. This approach: 
 
-### Item-Level Parameters (Recommended for Granular Tracking)
+- Maintains existing frontend tracking 
 
-Passing item-level parameters enables detailed reporting on product performance and enhances your tracking precision. These parameters are required **only for advanced actions**.
+- Adds server-side backup for missed conversions 
 
-***
+- Provides redundancy without duplication through Order ID deduplication 
 
-### Item-Level Parameter Reference
+ 
 
-| Parameter | Description & Notes                                                                                                                                                                                        | Format       |
-| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
-| **ITEMx** | Product SKU or item identifier. Replace "x" with sequential numbering (e.g., ITEM1, ITEM2, etc.). Use alphanumeric characters, dashes, or underscores. Must correspond numerically with `AMTx` and `QTYx`. | Alphanumeric |
-| **AMTx**  | Individual item price amount (pre-tax, pre-shipping, and excluding discounts). Numerically matches `ITEMx` and `QTYx`.                                                                                     | Numeric      |
-| **QTYx**  | Quantity of items purchased per SKU. Must align numerically with `ITEMx` and `AMTx`.                                                                                                                       | Numeric      |
+### Implementation Flow 
 
-***
+ 
 
-### Example S2S Postback Call (with Item-Level Parameters)
+1. **Capture CJEVENT**: When users click affiliate links, CJ appends a unique `CJEVENT` parameter to your landing page URL 
 
-[https://www.emjcd.com/u?CID=\[YOUR\_ACCOUNT\_NUMBER\]\&TYPE=\[YOUR\_ACTION\_ID\]\&METHOD=S2S\&CJEVENT=\[INBOUNDVALUE\]\&eventTime=\[purchaseTime\]\&OID=\[OID\]\&CURRENCY=\[CURRENCY\]\&COUPON=\[couponcode\]\&ITEMx=\[ItemSku\]\&AMTx=\[AmountOfItem\]\&QTYx=\[Quantity\]\&DCNTx=\[ItemDiscount\]\&DISCOUNT=\[DiscountAmount](https://www.emjcd.com/u?CID=\[YOUR_ACCOUNT_NUMBER]\&TYPE=\[YOUR_ACTION_ID]\&METHOD=S2S\&CJEVENT=\[INBOUNDVALUE]\&eventTime=\[purchaseTime]\&OID=\[OID]\&CURRENCY=\[CURRENCY]\&COUPON=\[couponcode]\&ITEMx=\[ItemSku]\&AMTx=\[AmountOfItem]\&QTYx=\[Quantity]\&DCNTx=\[ItemDiscount]\&DISCOUNT=\[DiscountAmount)]
+2. **Store Tracking Data**: Your server captures and stores the `CJEVENT` value for the duration of the referral period ([See implementation guide](#store-tracking-data)) 
 
-> Replace `x` with a number (e.g., ITEM1, AMT1, QTY1, etc.) for each individual item in the order.
+ 
 
-<br />
+3. **Send Conversion Data**: Upon conversion, your server sends a postback call directly to CJ's tracking servers 
 
-### Important Implementation Notes
+4. **Deduplication**: CJ uses Order ID (OID) to prevent duplicate transactions in concurrent setups 
 
-* **Capture and Store`CJEVENT`**\
-  Must be captured on all landing pages and updated with each new affiliate click.
+ 
 
-* **Parameter Flexibility**\
-  The order of parameters in the postback does not matter. Parameters are not case-sensitive.
+## Required Parameters 
 
-* **Exclude Shipping and Tax**\
-  Ensure that shipping and tax amounts are not included in the `AMOUNT` parameter.
+ 
 
-* **Timing for Concurrent Tracking**\
-  In concurrent setups, send the S2S call **after** the browser-based Universal Tag fires.
+### Mandatory Parameters 
 
-* **Event Time Precision**\
-  Use proper ISO 8601 formatting for the `eventTime` value and ensure it is URL encoded.
+ 
 
-* **Currency Hardcoding**\
-  Only hardcode `USD` if your site exclusively handles transactions in USD.
+| Parameter | Description | Format | Example | 
 
-***
+|-----------|-------------|---------|---------| 
 
-### Frequent Mistakes to Avoid
+| `CID` | Your CJ Enterprise ID (static value) | Numeric | `1234567` | 
 
-* Missing `CJEVENT` value
-* Incorrect or improperly formatted `EVENTTIME`
-* Duplicate, invalid, or PII-containing `OID`
-* Omitting or incorrectly populating mandatory parameters
-* Misalignment or missing item-level parameters (`ITEMx`, `AMTx`, `QTYx`)
-* Incorrect timing of S2S postback in concurrent tracking setups
+| `TYPE` | Action ID for the specific conversion type | Numeric | `89` | 
 
-***
+| `METHOD` | Tracking method identifier | String | `S2S` | 
 
-Implementing S2S tracking—either independently or concurrently—positions your brand to maintain **resilient**, **accurate**, and **future-proof** affiliate tracking, ensuring your marketing efforts are reliably measured and properly rewarded.
+| `CJEVENT` | Unique tracking identifier from affiliate link | Alphanumeric | `XBMn0HYfI5Ky3Yt6AU7I` | 
+
+| `EVENTTIME` | Conversion timestamp | ISO 8601 | `2024-05-25T15%3A53%3A00%2D07%3A00` | 
+
+| `OID` | Unique Order ID for the transaction | Alphanumeric | `ORDER_12345` | 
+
+| `CURRENCY` | Transaction currency | ISO 4217 | `USD` | 
+
+| `COUPON` | Coupon code used (if applicable) | Alphanumeric | `SAVE20` | 
+
+| `DISCOUNT` | Total discount amount applied | Numeric | `10.00` | 
+
+| `AMOUNT` | Pre-tax, pre-shipping order total | Numeric | `99.99` | 
+
+ 
+
+### Parameter Details 
+
+ 
+
+#### CJEVENT 
+
+- **Critical**: Must be captured from every affiliate link click 
+
+- **Storage**: Store for the entire referral period 
+
+- **Updates**: New clicks overwrite previous CJEVENT values 
+
+- **Required**: Essential for affiliate attribution 
+
+ 
+
+#### EVENTTIME 
+
+Supports two ISO 8601 formats: 
+
+ 
+
+**Local time with UTC offset:** 
+
+``` 
+
+yyyy-mm-ddThh24:mm:ss+/-hh:mm 
+
+Example: 2024-05-25T15:53:00-07:00 
+
+URL Encoded: 2024-05-25T15%3A53%3A00%2D07%3A00 
+
+``` 
+
+ 
+
+**UTC coordinated time:** 
+
+``` 
+
+yyyy-mm-ddThh24:mm:ss.000Z 
+
+Example: 2024-05-25T17:06:50.000Z   
+
+URL Encoded: 2024-05-25T17%3A06%3A50%2E000Z 
+
+``` 
+
+ 
+
+#### OID (Order ID) 
+
+- **Uniqueness**: Must be unique for each transaction 
+
+- **Characters**: Alphanumeric, dashes, underscores only 
+
+- **Length**: Maximum 96 characters 
+
+- **Privacy**: No personally identifiable information (PII) 
+
+ 
+
+#### AMOUNT vs DISCOUNT 
+
+- **AMOUNT**: Order total before tax and shipping 
+
+- **DISCOUNT**: If using DISCOUNT parameter, exclude discounts from AMOUNT 
+
+- **Zero Discounts**: Use `DISCOUNT=0` or omit parameter entirely 
+
+ 
+
+## Item-Level Parameters (Optional) 
+
+ 
+
+For granular product tracking and enhanced reporting, include item-level parameters: 
+
+ 
+
+| Parameter | Description | Format | 
+
+|-----------|-------------|---------| 
+
+| `ITEMx` | Product SKU or identifier | Alphanumeric | 
+
+| `AMTx` | Individual item price (pre-tax, pre-shipping) | Numeric | 
+
+| `QTYx` | Quantity purchased | Numeric | 
+
+ 
+
+**Sequential Numbering**: Replace `x` with sequential numbers (ITEM1, ITEM2, etc.) 
+
+ 
+
+**Sequential Numbering**: Replace `x` with sequential numbers starting with index 1 when looping through your items array (ITEM1, ITEM2, etc.). For example, if you have 3 items in your order, you would use ITEM1/AMT1/QTY1 for the first item, ITEM2/AMT2/QTY2 for the second item, and ITEM3/AMT3/QTY3 for the third item. 
+
+ 
+
+ 
+
+## Postback URL Structure 
+
+ 
+
+### Basic Structure 
+
+``` 
+
+https://www.emjcd.com/u?[PARAMETERS] 
+
+``` 
+
+ 
+
+### Complete Example 
+
+``` 
+
+https://www.emjcd.com/u?CID=1234567&TYPE=89&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-05-25T15%3A53%3A00%2D07%3A00&OID=ORDER_12345&CURRENCY=USD&COUPON=SAVE20&DISCOUNT=10.00&AMOUNT=99.99 
+
+``` 
+
+ 
+
+### With Item-Level Parameters 
+
+``` 
+
+https://www.emjcd.com/u?CID=1234567&TYPE=89&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-05-25T15%3A53%3A00%2D07%3A00&OID=ORDER_12345&CURRENCY=USD&COUPON=SAVE20&DISCOUNT=10.00&AMOUNT=99.99&ITEM1=SKU123&AMT1=49.99&QTY1=1&ITEM2=SKU456&AMT2=49.99&QTY2=1 
+
+``` 
+
+ 
+
+## HTTP Response Cookie 
+
+ 
+
+### Sending S2S Postback (Node.js Example) 
+
+```javascript 
+
+const sendS2SPostback = async (conversionData) => { 
+
+    const params = new URLSearchParams({ 
+
+        CID: process.env.CJ_ENTERPRISE_ID, 
+
+        TYPE: conversionData.actionId, 
+
+        METHOD: 'S2S', 
+
+        CJEVENT: conversionData.cjevent, 
+
+        eventTime: new Date().toISOString(), 
+
+        OID: conversionData.orderId, 
+
+        CURRENCY: conversionData.currency, 
+
+        COUPON: conversionData.coupon || '', 
+
+        DISCOUNT: conversionData.discount || '0', 
+
+        AMOUNT: conversionData.amount 
+
+    }); 
+
+     
+
+    const postbackUrl = `https://www.emjcd.com/u?${params.toString()}`; 
+
+     
+
+    try { 
+
+        const response = await fetch(postbackUrl); 
+
+        console.log('S2S postback sent successfully:', response.status); 
+
+    } catch (error) { 
+
+        console.error('S2S postback failed:', error); 
+
+    } 
+
+}; 
+
+``` 
+
+ 
+
+### Development 
+
+- [ ] Implement CJEVENT capture on all landing pages 
+
+- [ ] Set HTTP Response Cookie to capture CJEVENT  
+
+- [ ] Build postback URL construction logic 
+
+- [ ] Implement proper URL encoding for all parameters 
+
+- [ ] Add error handling and retry logic for failed postbacks 
+
+ 
+
+### Testing 
+
+- [ ] Test CJEVENT capture and storage 
+
+- [ ] Verify postback URL construction 
+
+- [ ] Test with sample conversion data 
+
+- [ ] Validate parameter formatting (especially EVENTTIME) 
+
+- [ ] Test concurrent tracking deduplication (if applicable) 
+
+ 
+
+### Production 
+
+- [ ] Monitor postback success rates 
+
+- [ ] Set up logging for debugging 
+
+- [ ] Implement alerting for failed postbacks 
+
+- [ ] Regular validation of tracking accuracy 
