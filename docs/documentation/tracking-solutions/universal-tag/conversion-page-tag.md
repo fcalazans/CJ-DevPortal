@@ -83,17 +83,17 @@ cj.order = {
 
 ### 2.2 Conversion Parameters
 
-| Parameter         | Description                           | Required   |
-| ----------------- | ------------------------------------- | ---------- |
-| `enterpriseId`    | Your CJ Enterprise ID                 | ✅ Yes      |
-| `pageType`        | Always `'conversionConfirmation'`     | ✅ Yes      |
-| `orderId`         | Unique order identifier (no PII)      | ✅ Yes      |
-| `actionTrackerId` | Conversion action ID (provided by CJ) | ✅ Yes      |
-| `currency`        | ISO currency code (e.g., 'USD')       | ✅ Yes      |
-| `amount`          | Order total (excluding tax/shipping)  | ✅ Yes      |
-| `cjeventOrder`    | Value from 'cje' cookie               | ✅ Yes      |
-| `discount`        | Total discount amount                 | ⚪ Optional |
-| `coupon`          | Coupon/promo code used                | ⚪ Optional |
+| Parameter         | Description                            | Required   |
+| ----------------- | -------------------------------------- | ---------- |
+| `enterpriseId`    | Your CJ Enterprise ID (provided by CJ) | ✅ Yes      |
+| `pageType`        | Always `'conversionConfirmation'`      | ✅ Yes      |
+| `orderId`         | Unique order identifier (no PII)       | ✅ Yes      |
+| `actionTrackerId` | Conversion action ID (provided by CJ)  | ✅ Yes      |
+| `currency`        | ISO currency code (e.g., 'USD')        | ✅ Yes      |
+| `amount`          | Order total (excluding tax/shipping)   | ✅ Yes      |
+| `cjeventOrder`    | Value from 'cje' cookie                | ✅ Yes      |
+| `discount`        | Total discount amount                  | ⚪ Optional |
+| `coupon`          | Coupon/promo code used                 | ⚪ Optional |
 
 ### 2.3 Item Parameters
 
