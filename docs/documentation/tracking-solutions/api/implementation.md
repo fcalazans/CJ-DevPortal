@@ -19,10 +19,10 @@ Use Test Mode to:
 
 **What Test Mode does:**
 
-✅ Validates your request structure
-✅ Processes orders through the system
-❌ Does NOT post to production reports
-❌ Does NOT validate order lock status
+- ✅ Validates your request structure
+- ✅ Processes orders through the system
+- ❌ Does NOT post to production reports
+- ❌ Does NOT validate order lock status
 
 ### Live Mode (Production)
 
@@ -82,4 +82,4 @@ curl 'https://tracking.api.cj.com/graphql' \
  }' 
 ``` 
 
---- 
+---
