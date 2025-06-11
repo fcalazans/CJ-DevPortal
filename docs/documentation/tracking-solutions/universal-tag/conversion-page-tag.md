@@ -116,8 +116,6 @@ When using item-level tracking, the order subtotal is automatically calculated f
 
 #### Calculation Example
 
-Using the item array from the example above:
-
 ```javascript Only Item-Level Discount
 cj.order = {
     ...
