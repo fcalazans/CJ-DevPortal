@@ -131,14 +131,14 @@ items: [
 ]
 
 Item 1 Calculation:
-* Base total: $29.99 × 2 = $59.98
-* With discount: $59.98 - $5.00 = $54.98
+Base total: $29.99 × 2 = $59.98
+With discount: $59.98 - $5.00 = $54.98
 
 Item 2 Calculation:
 Base total: $15.50 × 1 = $15.50
 Less discount: $15.50 - $0 = $15.50
 
-Final Order Total:**$54.98 + $15.50 = **$70.48**
+Final Order Total:$54.98 + $15.50 = $70.48
 ```
 ```Text Only Cart-Level Discount
 ```
@@ -150,8 +150,8 @@ Final Order Total:**$54.98 + $15.50 = **$70.48**
 > 💡 **Important Notes**
 >
 > * The `discount` field **in the items array** represents the total discount amount applied to that specific item (not per-unit discount)
-> * When item-level data is provided, ensure the top-level `amount` parameter matches the calculated total
-> * Tax and shipping should **not** be included in item prices or the final amount calculation
+> * The `discount` field **outside the items array** represents the total discount amount applied to the total order amount
+> * The final commissionable subtotal takes into consideration **both discount fields** so please ensure you are returning the discount values to each respective field to ensure the final commissionable subtotal is accurate
 
 ***
 
