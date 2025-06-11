@@ -59,15 +59,14 @@ If you don't have the CJ Event ID, you can use:
 
 ### Parameter Details
 
-\| Column Header Name | Description | Format | Example | Required |&#x20;&#x20;
-\|--------------------|-------------|--------|---------|----------|
-\| enterpriseId | Advertiser account number | Numeric | 112233 | Yes |
-\| actionTrackerId | Action ID for commissionable sale or lead | Numeric | 6653 | Yes |
-\| orderId | Order ID for the commissionable event, duplicate order IDs in the same file will result in only one being processed | Alphanumeric | ORDER123 | Yes |
-\| eventTime | Use ISO 8601 format with a Z for UTC or a timezone offset:\<br>- yyyy-mm-ddThh:mm:ssZ\<br>- yyyy-mm-ddThh:mm:ss+/-hh:mm\<br>\<br>\*Future dates are not accepted. If no offset is given, UTC is assumed.\*\<br>\<br>CJ also accepts the following UTC-assumed formats (no timezone allowed):\<br>- MM/DD/YYYY HH:MM:SS\<br>- MM/DD/YYYY HH:MM AM/PM\<br>- YYYY-MM-DD HH:MM:SS\<br>- DD-MMM-YYYY HH:MM | ISO 8601 format | - 1970-03-27T12:13:14-05:00\<br>- 1970-03-27T12:18:14Z\<br>- 09/15/2023 14:30:45\<br>- 09/15/2023 02:30 PM\<br>- 2023-09-15 14:30:45\<br>- 15-Sep-2023 14:30 | Yes |
-\| amount | All values must be in decimal format with no symbols (e.g., $, commas). If not specified, prices default to the advertiser's functional currency.\<br>\<br>Simple Sale Actions: Represents the subtotal of a sale or lead-based action. | Decimal Format | 49.33 | Yes |
-\| currency | Three-character code representing the currency in which your transaction should be processed. | ISO 4217 | USD | Yes |
-
+| Column Header Name | Description | Format | Example | Required |
+|--------------------|-------------|--------|---------|----------|
+| enterpriseId | Advertiser account number | Numeric | 112233 | Yes |
+| actionTrackerId | Action ID for commissionable sale or lead | Numeric | 6653 | Yes |
+| orderId | Order ID for the commissionable event, duplicate order IDs in the same file will result in only one being processed | Alphanumeric | ORDER123 | Yes |
+| eventTime | NEED TO REWRITE THIS SECTION | Yes |
+| amount | All values must be in decimal format with no symbols (e.g., $, commas). If not specified, prices default to the advertiser's functional currency.<br></br>Simple Sale Actions: Represents the subtotal of a sale or lead-based action. | Decimal Format | 49.33 | Yes |
+| currency | Three-character code representing the currency in which your transaction should be processed. | ISO 4217 | USD | Yes |
 
 ### Item Level Details
 
@@ -77,11 +76,12 @@ If you need to track individual products within orders (for advanced commission 
 
 #### Item-Level Column Options
 
-\| Column Name | Description | Format | Example ||-------------|-------------|--------|---------|\
-\| itemSku | Product SKU or identifier | Alphanumeric | SHOE-001 |
-\| itemUnitPrice | Price per individual item | Decimal Format | 79.99 |
-\| itemQuantity | Number of items purchased | Numeric | 2 |
-\| itemDiscount | Discount applied to this item | Decimal Format | 15.00 |
+| Column Name | Description | Format | Example |
+|-------------|-------------|--------|---------|
+| itemSku | Product SKU or identifier | Alphanumeric | SHOE-001 |
+| itemUnitPrice | Price per individual item | Decimal Format | 79.99 |
+| itemQuantity | Number of items purchased | Numeric | 2 |
+| itemDiscount | Discount applied to this item | Decimal Format | 15.00 |
 
 **Items (Combined)**
 
