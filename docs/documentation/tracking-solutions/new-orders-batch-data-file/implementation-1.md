@@ -150,44 +150,34 @@ To ensure timely tracking and reduce the risk of missing or delayed commissions,
 
 ### Suggested Schedule
 
-&#x20;&#x20;
-
 * **Daily Uploads:** Ideal for programs with high order volume or time-sensitive reporting needs.
 * **Weekly Uploads:** Suitable for moderate order volume or internal batch processing workflows.
 
 ### Why This Schedule Works
 
-&#x20;&#x20;
-
 * Provides near real-time visibility into performance
-  * Supports more accurate and timely commission reporting
+* Supports more accurate and timely commission reporting
 
 ### Monthly Checklist
 
-&#x20;&#x20;
-
 * [ ] Export order data from your e-commerce system
-  * [ ] Filter for affiliate-driven orders
-    * [ ] Create CSV file with proper attribution
-      * [ ] Upload to CJ Affiliate
-        * [ ] Check processing notifications
-          * [ ] Address any errors or failures
+* [ ] Filter for affiliate-driven orders
+* [ ] Create CSV file with proper attribution
+* [ ] Upload to CJ Affiliate
+* [ ] Check processing notifications
+* [ ] Address any errors or failures
 
 ## Monitoring Your Uploads
-
-&#x20;&#x20;
 
 ### What to Expect After Upload
 
 You'll receive two emails:
 
 1. **Receipt Confirmation**: "We got your file"
-   2. **Processing Results**: "Here's what happened"
+2. **Processing Results**: "Here's what happened"
 
 ### Processing Results Explained
 
-&#x20;&#x20;
-
 * **Success**: All orders processed correctly ✅
-  * **Partial Failure**: Some orders worked, some didn't ⚠️
-    * **Failure**: Nothing worked, check your file ❌
+* **Partial Failure**: Some orders worked, some didn't ⚠️
+* **Failure**: Nothing worked, check your file ❌
