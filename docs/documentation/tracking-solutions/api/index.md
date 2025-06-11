@@ -52,3 +52,27 @@ To attribute an order to a publisher partner, every new order **must** include d
 * ❌ Maximum 10,000 orders per submission
 
 ***
+
+## Best Practices
+
+### Development Workflow
+
+1. **Start in Test Mode** - Validate your integration
+2. **Use small batches** - Begin with 1-10 orders
+3. **Monitor Commission Reports** - Verify orders appear correctly
+4. **Scale gradually** - Increase batch sizes once stable
+
+### Data Quality
+
+   * **Consistent formatting** - Use the same date/time format throughout
+   * **Accurate attribution** - Always include valid cjEvent when possible
+   * **Complete item data** - Include all required fields for items
+         
+### Performance
+
+   * **Batch efficiently** - Send up to 10,000 orders per request
+   * **Handle errors gracefully** - Implement retry logic for failed requests
+   * **Monitor processing times** - Allow up to 2 hours for order processing
+<br />
+
+***
