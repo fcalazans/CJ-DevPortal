@@ -1,0 +1,188 @@
+---
+title: Implementation
+deprecated: false
+hidden: false
+metadata:
+  robots: index
+---
+## Step 1: Understanding Your Order Data
+
+### What Makes an Order "New"?
+
+A new order is one you haven't entered before. Each order needs three pieces of information to be unique:
+
+* **Your Order ID**: The order number from your system
+* **Action Tracker ID**: Action ID for commissionable sale or lead
+* **Your Enterprise ID**: Your account number
+
+### Order Limits
+
+* Maximum 100 products per order
+* Orders must be from the past (no future dates)
+* Each order can only be submitted once
+
+## Step 2: Connecting Orders to Publishers
+
+This is the most critical step — determining which publisher should receive credit for each sale.
+
+### Best Method: CJ Event ID (Recommended)
+
+The **CJ Event ID** is a unique code created when someone clicks an affiliate link. This is the most accurate way to attribute orders.
+
+**Example**: 5b1a8148b3a811eb80e89e3f0a1c0e12
+
+### Alternative Methods
+
+If you don't have the CJ Event ID, you can use:
+
+* **Ad ID (AID)**: Returned in the adId column; identifies the specific ad or link associated with the order.
+* **Publisher ID (PID)**: Returned in the promotionalPropertyId column; identifies which publisher's site the customer originated from.
+
+### Important Rules
+
+1. If you have the CJ Event ID, use it (other IDs will be ignored)
+2. If you don't have CJ Event ID, include both Ad ID and Publisher ID
+3. If you don't have any of these, the order will fail to process
+
+## Step 3: Creating Your CSV File
+### Required Information for Every Order
+
+| Your spreadsheet needs these columns (headers): | Column Name                                                                                                          | What It Is                  | Example |
+| :---------------------------------------------- | :------------------------------------------------------------------------------------------------------------------- | :-------------------------- | :------ |
+| enterpriseId                                    | Your CJ account number                                                                                               | 112233                      |         |
+| actionTrackerId                                 | Action ID for commissionable sale or lead                                                                            | 6653                        |         |
+| orderId                                         | Order ID for the commissionable event, duplicate order IDs in the same file will result in only one being processed. | ORDER123                    |         |
+| eventTime                                       | When the order was placed                                                                                            | 2021-05-12T03:04:05.6-07:00 |         |
+| amount                                          | Total order value                                                                                                    | 49.33                       |         |
+| currency                                        | Currency code                                                                                                        | USD                         |         |
+
+### Parameter Details
+
+\| Column Header Name | Description | Format | Example | Required ||--------------------|-------------|--------|---------|----------|
+\| enterpriseId | Advertiser account number | Numeric | 112233 | Yes |
+\| actionTrackerId | Action ID for commissionable sale or lead | Numeric | 6653 | Yes |
+\| orderId | Order ID for the commissionable event, duplicate order IDs in the same file will result in only one being processed | Alphanumeric | ORDER123 | Yes |
+\| eventTime | Use ISO 8601 format with a Z for UTC or a timezone offset:\<br>- yyyy-mm-ddThh:mm:ssZ\<br>- yyyy-mm-ddThh:mm:ss+/-hh:mm\<br>\<br>*Future dates are not accepted. If no offset is given, UTC is assumed.*\<br>\<br>CJ also accepts the following UTC-assumed formats (no timezone allowed):\<br>- MM/DD/YYYY HH:MM:SS\<br>- MM/DD/YYYY HH:MM AM/PM\<br>- YYYY-MM-DD HH:MM:SS\<br>- DD-MMM-YYYY HH:MM | ISO 8601 format | - 1970-03-27T12:13:14-05:00\<br>- 1970-03-27T12:18:14Z\<br>- 09/15/2023 14:30:45\<br>- 09/15/2023 02:30 PM\<br>- 2023-09-15 14:30:45\<br>- 15-Sep-2023 14:30 | Yes |
+\| amount | All values must be in decimal format with no symbols (e.g., $, commas). If not specified, prices default to the advertiser's functional currency.\<br>\<br>Simple Sale Actions: Represents the subtotal of a sale or lead-based action. | Decimal Format | 49.33 | Yes |
+\| currency | Three-character code representing the currency in which your transaction should be processed. | ISO 4217 | USD | Yes |
+
+### Item Level Details
+
+### Item-Level Details (Advanced)
+
+If you need to track individual products within orders (for advanced commission structures), you can include item-level information. This is useful when different products have different commission rates or when you need detailed product reporting.
+
+#### Item-Level Column Options
+
+\| Column Name | Description | Format | Example ||-------------|-------------|--------|---------|
+\| itemSku | Product SKU or identifier | Alphanumeric | SHOE-001 |
+\| itemUnitPrice | Price per individual item | Decimal Format | 79.99 |
+\| itemQuantity | Number of items purchased | Numeric | 2 |
+\| itemDiscount | Discount applied to this item | Decimal Format | 15.00 |
+
+**Items (Combined)**
+
+\| Column Name | Description | Format | Example | Required ||-------------|-------------|--------|---------|----------|
+\| Items (combined) | Encodes all item data in one field. Includes SKU, unit price, quantity, and optional discount. Use in place of separate fields. Separate items with ;;. | sku;unitPrice;quantity\[;discount]\<br>\<br>**Multiple items**: join each item string with ;; | sku123;19.99;1\<br>\<br>sku123;19.99;1;1.99\<br>\<br>sku123;19.99;1;;sku456;10.47;3;2.99 | Yes (if using this format instead of separate fields) |
+
+### Optional
+
+| Column Name | What It Is            | Example |
+| ----------- | --------------------- | ------- |
+| discount    | Any discounts applied | 12.76   |
+| coupon      | Coupon code used      | SAVE20  |
+
+### Adding Custom Information
+
+You can track additional details by adding cp. before the column name:
+
+* cp.customer\_type for customer segment
+* cp.marketing\_channel for traffic source
+* cp.campaign\_name for specific campaigns
+
+### Important Formatting Tips
+
+* Save as CSV (Comma Separated Values) format
+* Don't include commas in your data (they break the format)
+* Use empty cells for missing optional information
+* Keep date format consistent
+
+### Key Things to Notice
+
+* ✅ **Header row with exact column names**
+* ✅ **Each order on its own row**
+* ✅ **Unique Order IDs for each transaction**
+* ✅ **CJ Event IDs for proper attribution**
+* ✅ **Consistent date format**
+* ✅ **Empty cells for missing optional data (like coupon in row 3)**
+* ✅ **Custom parameters with "cp." prefix**
+
+## Step 5: Uploading Your File
+
+### Method 1: Manual Upload (Recommended for Most Users)
+
+This is more of a manual approach:
+
+1. Log into your CJ Affiliate account
+2. Navigate to **Account** → **Subscriptions**
+3. Select **Upload a File**
+4. Choose your CSV file
+5. Click **Upload**
+
+### Method 2: SFTP Upload (For Advanced Users)
+
+This can be used to set up an automated approach for uploading new order files via SFTP. If you do not have your CJ SFTP login credentials, please reach out to your CJ Client Integration Engineer. If you have SFTP credentials:
+
+1. Connect to CJ's SFTP server
+2. Upload your CSV file to the root folder
+3. File will be processed automatically
+
+## Step 6: Setting Your Upload Schedule
+
+### Recommended Upload Frequency
+
+To ensure timely tracking and reduce the risk of missing or delayed commissions, we recommend uploading new order files on a **daily or weekly basis**.
+
+### Suggested Schedule
+
+&#x20;&#x20;
+
+* **Daily Uploads:** Ideal for programs with high order volume or time-sensitive reporting needs.
+* **Weekly Uploads:** Suitable for moderate order volume or internal batch processing workflows.
+
+### Why This Schedule Works
+
+&#x20;&#x20;
+
+* Provides near real-time visibility into performance
+  * Supports more accurate and timely commission reporting
+
+### Monthly Checklist
+
+&#x20;&#x20;
+
+* [ ] Export order data from your e-commerce system
+  * [ ] Filter for affiliate-driven orders
+    * [ ] Create CSV file with proper attribution
+      * [ ] Upload to CJ Affiliate
+        * [ ] Check processing notifications
+          * [ ] Address any errors or failures
+
+## Monitoring Your Uploads
+
+&#x20;&#x20;
+
+### What to Expect After Upload
+
+You'll receive two emails:
+
+1. **Receipt Confirmation**: "We got your file"
+   2. **Processing Results**: "Here's what happened"
+
+### Processing Results Explained
+
+&#x20;&#x20;
+
+* **Success**: All orders processed correctly ✅
+  * **Partial Failure**: Some orders worked, some didn't ⚠️
+    * **Failure**: Nothing worked, check your file ❌
