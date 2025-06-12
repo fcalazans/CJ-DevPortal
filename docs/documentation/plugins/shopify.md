@@ -21,9 +21,7 @@ metadata:
 Contact your CJ Client Integration Engineer (CIE) to obtain:
 
 * **Enterprise ID**
-
 * **Action ID**
-
 * **Tag ID**
 
 ### Required Permissions
@@ -31,9 +29,7 @@ Contact your CJ Client Integration Engineer (CIE) to obtain:
 Before starting the installation, ensure you have the following Shopify permissions:
 
 * **View customer events**
-
 * **Manage and add custom pixels**
-
 * **Install apps**
 
 #### For Shopify Partners or Collaborators
