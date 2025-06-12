@@ -42,3 +42,9 @@ If you're working as a Partner or Collaborator, request these permissions from t
 4. Enable:
    1. View customer events
    2. Manage and add custom pixels
+
+<Image align="center" src="https://files.readme.io/fc0bfaa3a05b372915c2f074663b0674933f901b3ac216752b6624019e408c61-sc-1.png" />
+
+Test Test Test
+
+Test TEst
