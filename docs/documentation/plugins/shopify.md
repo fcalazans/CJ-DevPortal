@@ -43,8 +43,14 @@ If you're working as a Partner or Collaborator, request these permissions from t
    1. View customer events
    2. Manage and add custom pixels
 
-<Image align="center" src="https://files.readme.io/fc0bfaa3a05b372915c2f074663b0674933f901b3ac216752b6624019e408c61-sc-1.png" />
+<Image align="center" width="500px" src="https://files.readme.io/fc0bfaa3a05b372915c2f074663b0674933f901b3ac216752b6624019e408c61-sc-1.png" />
 
-Test Test Test
+### Browser Setup
 
-Test TEst
+* **Recommended browser:** Google Chrome
+
+* **Required settings:** Allow pop-ups and redirects for Shopify Admin
+
+* Check your browser's pop-up blocker settings if the plugin doesn't load
+
+<Image align="center" src="https://files.readme.io/4fad9df9bf099c2d5d9dd7bfce07297e9982d61d4e9ce5c78e0bb83a1a99bc22-sc-2.png" />
