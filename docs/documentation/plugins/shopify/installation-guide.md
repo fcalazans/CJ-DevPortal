@@ -93,7 +93,9 @@ You can review the data CJ collects, the method for collection, the purpose of d
 1. Delete any pre-populated instructions in the **"Code"** input field
 2. Paste the custom script copied in Step 5
 
-<Image align="center" className="border" border={true} width="500px" src="https://files.readme.io/8ac6bf2b2fae3f93c24c83cb66d7a9569bf185f50f1889434ad21685a5fdf8f4-sc-9.png" />
+<Image align="center" className="border" border={true} width="500px" src="https://files.readme.io/6c13ca70eb0e717ffdd2e5c76298e07e0dbaf9f6d2763b81079c9e979c873e72-sc-9.png" />
+
+3. Click **"Save"** in the top right corner of the menu bar at the top of the page.
 
 > ❗️ Important
 >
