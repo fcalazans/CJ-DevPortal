@@ -47,7 +47,6 @@ If you're working as a Partner or Collaborator, request these permissions from t
 3. Scroll to **Store permissions > Store settings**
 
 4. Enable:
-
-* View customer events
+View customer events
 
 * Manage and add custom pixels
