@@ -41,12 +41,8 @@ Before starting the installation, ensure you have the following Shopify permissi
 If you're working as a Partner or Collaborator, request these permissions from the store admin:
 
 1. Navigate to **Settings > Users and Permissions**
-
 2. Select your collaborator account
-
 3. Scroll to **Store permissions > Store settings**
-
 4. Enable:
-View customer events
-
-* Manage and add custom pixels
+   1. View customer events
+   2. Manage and add custom pixels
