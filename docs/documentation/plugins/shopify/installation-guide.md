@@ -84,7 +84,7 @@ You can review the data CJ collects, the method for collection, the purpose of d
 * [Global Privacy Policy](https://www.cj.com/legal/privacy-policy-services)
 * [Europe and UK-specific Privacy Policy](https://www.cj.com/legal/privacy-policy-services-uk)
 
-Picture 1123391530, Picture
+<Image align="center" className="border" border={true} width="600px" src="https://files.readme.io/82498d36fe4cd8323910d9649ac73179559b0a7e155776ef3a734f68d3fdb944-sc-8.png" />
 
 > **Important:** CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements.
 
@@ -92,3 +92,6 @@ Picture 1123391530, Picture
 
 1. Delete any pre-populated instructions in the **"Code"** input field
 2. Paste the custom script copied in Step 5
+
+<Image align="center" className="border" border={true} width="500px" src="https://files.readme.io/8ac6bf2b2fae3f93c24c83cb66d7a9569bf185f50f1889434ad21685a5fdf8f4-sc-9.png" />
+
