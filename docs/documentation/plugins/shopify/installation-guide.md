@@ -125,16 +125,26 @@ After connecting your pixel, it's important to verify that it's loading correctl
 
 You can perform a quick test using Shopify's built-in "Pixel helper" to confirm the pixel container is active on your site.
 
-* Navigate to the cj-network-integration-pixel in your Shopify Admin under Settings > Customer events.
-* Click the Test button.
+1. Navigate to the cj-network-integration-pixel in your Shopify Admin under Settings > Customer events.
+2. Click the Test button.
 
 <Image align="center" className="border" border={true} width="600px" src="https://files.readme.io/3145201ea926de4a12638d68d96a7819c54c47c013d5b96202f810b4d2223be0-sc-14.png" />
 
 <br />
 
-* A new browser tab will open with your live store, and a "Pixel helper" window will appear in the corner.
-* Confirm that the helper shows the cj-network-integration-pixel with a green "Loaded" status on all pages. This means the pixel is firing correctly.
+3. A new browser tab will open with your live store, and a "Pixel helper" window will appear in the corner.
+4. Confirm that the helper shows the cj-network-integration-pixel with a green "Loaded" status on all pages. This means the pixel is firing correctly.
 
 <Image align="center" className="border" border={true} width="300px" src="https://files.readme.io/753c17b37a4e14f3a13e1d474f17be7122a16d4548061c3467ddcdade9c1b11a-image.png" />
 
 > **Note:** This test only confirms that the pixel container is loading on your site. It does not test for conversion event data.
+
+### 7.2. End-to-End Testing with Your CJ Team
+
+Once you've confirmed the pixel is loading, the next step is to test the full data flow.
+
+**Critical**: Work with your CJ CIE team to:
+
+* Place test orders
+* Confirm successful tracking
+* Verify data accuracy
