@@ -11,7 +11,8 @@ metadata:
 2. Click on [this installation link](https://apps.shopify.com/cj-network-integration)
 3. Select **"Install"**
 4. On the "Install app" screen, click **"Install"** again
-<Image align="center" width="500px" src="https://files.readme.io/37524eac0aa828d978de32c0b469637b89938bca8e2b6b57467a3bda72a521d1-sc-3.png" />
+
+<Image align="center" className="border" border={true} width="500px" src="https://files.readme.io/37524eac0aa828d978de32c0b469637b89938bca8e2b6b57467a3bda72a521d1-sc-3.png" />
 
 > **Troubleshooting:** If the plugin doesn't load, check for pop-up blockers in your browser's address bar and ensure pop-ups and redirects are allowed.
 
@@ -34,31 +35,39 @@ Determine the correct tax setting based on the guidance below:
 
 * **Check the tax exclusion box** if your Shopify product prices include taxes
 * **Leave unchecked** if your product prices exclude taxes
+
 > **Important:** CJ calculates commissions based on pre-tax amounts. The tax exclusion setting ensures accurate commission calculations.
 
 ### 2.3. Save Configuration
 
 1. Scroll to the bottom of the screen
 2. Click **"Save"**
-Picture 1317600059, Picture
+
+<Image align="center" className="border" border={true} width="600px" src="https://files.readme.io/3e6956d8d467cafe2a4b73b07368f5f3480383cdb9ebbce208c100242ee8ad07-sc-4.png" />
 
 ### 2.4. Copy Tracking Code
 
 1. Click **"Copy To Clipboard"** in the CJ Tracking code snippet section
-Picture 1000392743, Picture
 
-2. Keep this code ready for the next steps
+<Image align="center" className="border" border={true} width="700px" src="https://files.readme.io/ab111ba198082c1c546a0d823e287b69757847f3463b80744665b4f85ba217cf-sc-5.png" />
+
+1. Keep this code ready for the next steps
+
 > **Note:** If you need custom tracking code modifications, use the script provided by your CJ CIE team instead.
 
 ## Step 3: Create Custom Pixel
 
 1. Navigate to **Settings > Customer events**
 2. Click **"Add custom pixel"** (or use the link provided in 'Next Steps')
-Picture 708761243, Picture
-3. Click **"Add custom pixel"** button
-Picture 1684558657, Picture
-4. Create a pixel named: `cj-network-integration-pixel`
-5. Click **"Add Pixel"**
+
+<Image align="center" className="border" border={true} width="600px" src="https://files.readme.io/da7da73c97fa9a7d5dbd18195d3226075eb029e2e85db7c93ab63ecb966b1d3c-sc-6.png" />
+
+1. Click **"Add custom pixel"** button
+
+<Image align="center" className="border" border={true} width="600px" src="https://files.readme.io/1866a43ac1f6c1b3eff80d1295b7cc7d794fc25db7fe7a10f9e4e7b424acce04-sc-7.png" />
+
+1. Create a pixel named: `cj-network-integration-pixel`
+2. Click **"Add Pixel"**
 
 ## Step 4: Configure Privacy Settings
 
