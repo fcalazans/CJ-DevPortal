@@ -95,8 +95,18 @@ You can review the data CJ collects, the method for collection, the purpose of d
 
 <Image align="center" className="border" border={true} width="500px" src="https://files.readme.io/6c13ca70eb0e717ffdd2e5c76298e07e0dbaf9f6d2763b81079c9e979c873e72-sc-9.png" />
 
-3. Click **"Save"** in the top right corner of the menu bar at the top of the page.
-
 > ❗️ Important
 >
 > The above screenshot is for visual reference only; DO NOT copy the example code, as your unique tracking script must be copied directly from the CJ Tracking section in the CJ Network App within your Shopify Admin.
+
+3. Click **"Save"** in the top right corner of the menu bar at the top of the page.
+
+<Image align="center" className="border" border={true} width="700px" src="https://files.readme.io/36bc092e73683f3dbdf88b09046584d4a28b81002ebdb7ee2468b6d65e336069-sc-10.png" />
+
+<br />
+
+## Step 6: Activate Custom Pixel
+
+1. After saving, click **"Connect"** to initialize the Custom Pixel
+
+<Image align="center" className="border" border={true} width="700px" src="https://files.readme.io/715f6e18d8845595885706909924a0071d4df64b8f0de4c45a2d8baa4baaf23f-sc-11.png" />
