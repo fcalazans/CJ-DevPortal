@@ -48,9 +48,7 @@ If you're working as a Partner or Collaborator, request these permissions from t
 ### Browser Setup
 
 * **Recommended browser:** Google Chrome
-
 * **Required settings:** Allow pop-ups and redirects for Shopify Admin
-
 * Check your browser's pop-up blocker settings if the plugin doesn't load
 
 <Image align="center" width="700px" src="https://files.readme.io/4fad9df9bf099c2d5d9dd7bfce07297e9982d61d4e9ce5c78e0bb83a1a99bc22-sc-2.png" />
