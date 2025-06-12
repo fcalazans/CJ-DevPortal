@@ -52,3 +52,17 @@ If you're working as a Partner or Collaborator, request these permissions from t
 * Check your browser's pop-up blocker settings if the plugin doesn't load
 
 <Image align="center" width="700px" src="https://files.readme.io/4fad9df9bf099c2d5d9dd7bfce07297e9982d61d4e9ce5c78e0bb83a1a99bc22-sc-2.png" />
+
+## Important Notes & Best Practices
+
+### Data Collection & Privacy
+
+* **No personal data storage:** The plugin does not store customer addresses, phone numbers, or other personal information
+
+* **Customer status tracking:** Only uses order count to determine new vs. returning customer status
+
+* **Pseudonymized data:** All tracking uses non-identifiable customer data
+
+### Custom Pixels Requirement
+
+All new plugin installations must use Shopify's Custom Pixels feature. This ensures secure, sandbox-based tracking that complies with Shopify's latest standards.
