@@ -1,5 +1,5 @@
 ---
-title: Step 1 - Do this
+title: Program Description
 deprecated: false
 hidden: true
 metadata:
