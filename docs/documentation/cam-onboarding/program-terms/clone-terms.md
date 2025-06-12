@@ -1,7 +1,7 @@
 ---
 title: Clone Terms
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---
