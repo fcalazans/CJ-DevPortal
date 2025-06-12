@@ -95,3 +95,6 @@ You can review the data CJ collects, the method for collection, the purpose of d
 
 <Image align="center" className="border" border={true} width="500px" src="https://files.readme.io/8ac6bf2b2fae3f93c24c83cb66d7a9569bf185f50f1889434ad21685a5fdf8f4-sc-9.png" />
 
+> ❗️ Important
+>
+> The code snippet shown in the screenshot above is for **visual reference only**. It shows you **where to find your script** in the Shopify App interface. **DO NOT copy the example code from this document.** Your actual tracking script is **uniquely generated for your store** and will be different. Using the example script will cause your tracking to fail. You **must** copy the script provided to you directly from the `CJ Tracking` section within the CJ Network App in your Shopify Admin, as instructed in Step 5.
