@@ -2,7 +2,7 @@
 title: 'Program Terms '
 excerpt: Create Default Program Terms
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---
