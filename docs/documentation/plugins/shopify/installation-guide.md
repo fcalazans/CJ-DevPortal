@@ -103,10 +103,38 @@ You can review the data CJ collects, the method for collection, the purpose of d
 
 <Image align="center" className="border" border={true} width="700px" src="https://files.readme.io/36bc092e73683f3dbdf88b09046584d4a28b81002ebdb7ee2468b6d65e336069-sc-10.png" />
 
-<br />
-
 ## Step 6: Activate Custom Pixel
 
 1. After saving, click **"Connect"** to initialize the Custom Pixel
 
 <Image align="center" className="border" border={true} width="700px" src="https://files.readme.io/715f6e18d8845595885706909924a0071d4df64b8f0de4c45a2d8baa4baaf23f-sc-11.png" />
+
+2. Click **"Connect"** again
+
+<Image align="center" className="border" border={true} width="600px" src="https://files.readme.io/632d14be7a2fc3df1fc9a1e05fdc518fa62a8d42c39b3f71f924aa23edafcb66-sc-12.png" />
+
+3. Your integration is now active
+
+<Image align="center" className="border" border={true} width="600px" src="https://files.readme.io/7b97282035feae0c066cd9ecafd9df18397dbbab8e6e4a679d5eee918d23cfc8-sc-13.png" />
+
+## Step 7: Test Integration
+
+After connecting your pixel, it's important to verify that it's loading correctly on your storefront before proceeding to full end-to-end testing.
+
+### 7.1. Verify Pixel Installation
+
+You can perform a quick test using Shopify's built-in "Pixel helper" to confirm the pixel container is active on your site.
+
+* Navigate to the cj-network-integration-pixel in your Shopify Admin under Settings > Customer events.
+* Click the Test button.
+
+<Image align="center" className="border" border={true} width="600px" src="https://files.readme.io/3145201ea926de4a12638d68d96a7819c54c47c013d5b96202f810b4d2223be0-sc-14.png" />
+
+<br />
+
+* A new browser tab will open with your live store, and a "Pixel helper" window will appear in the corner.
+* Confirm that the helper shows the cj-network-integration-pixel with a green "Loaded" status on all pages. This means the pixel is firing correctly.
+
+<Image align="center" className="border" border={true} width="300px" src="https://files.readme.io/753c17b37a4e14f3a13e1d474f17be7122a16d4548061c3467ddcdade9c1b11a-image.png" />
+
+> **Note:** This test only confirms that the pixel container is loading on your site. It does not test for conversion event data.
