@@ -1,0 +1,123 @@
+---
+title: 'Program Terms '
+excerpt: Create Default Program Terms
+deprecated: false
+hidden: false
+metadata:
+  robots: index
+---
+Program Term and Policies serve as the contract between you and each of your active publishers. They include details on your commission rates, SEM and other marketing policies, as well as any performance incentives you may offer.
+
+For more info and best practices, please review the video below:
+
+<Embed typeOfEmbed="youtube" url="https://www.youtube.com/watch?v=CjtjC-2rQKc" html="%3Ciframe%20class%3D%22embedly-embed%22%20src%3D%22%2F%2Fcdn.embedly.com%2Fwidgets%2Fmedia.html%3Fsrc%3Dhttps%253A%252F%252Fwww.youtube.com%252Fembed%252FCjtjC-2rQKc%253Ffeature%253Doembed%26display_name%3DYouTube%26url%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DCjtjC-2rQKc%26image%3Dhttps%253A%252F%252Fi.ytimg.com%252Fvi%252FCjtjC-2rQKc%252Fhqdefault.jpg%26type%3Dtext%252Fhtml%26schema%3Dyoutube%22%20width%3D%22854%22%20height%3D%22480%22%20scrolling%3D%22no%22%20title%3D%22YouTube%20embed%22%20frameborder%3D%220%22%20allow%3D%22autoplay%3B%20fullscreen%3B%20encrypted-media%3B%20picture-in-picture%3B%22%20allowfullscreen%3D%22true%22%3E%3C%2Fiframe%3E" href="https://www.youtube.com/watch?v=CjtjC-2rQKc" providerUrl="https://www.youtube.com/" providerName="YouTube" />
+
+<br />
+
+<Image align="center" className="border" border={true} width="700px" src="https://files.readme.io/095c8a885fde0830a68c7ddf6513845b7491d4f7d5bcc2cd52fded3c6667270f-2025-06-12_09-11-30.png" />
+
+<br />
+
+## Default Commission Rate
+
+**Program Term Name:** Use names that describe whether a term is Default, Custom by Partner, or Custom by Business Model
+
+**Default Commission Rate:** Use % based rates or flat $ amount payout models
+
+**Referral Period (cookie window):** Up to 120 days. The recommended duration is 45 days.
+
+**# of Referrals (within the referral period, per customer):** Can be unlimited, or set to a maximum. For *lead-based* programs, setting this limit to one may be appropriate since commissions are generally only paid once per lead. Programs paying on *sales* generally have this set as unlimited.
+
+**Action Lifecycle** *(select 1 of 2 options below. This typically depends on your return policy and frequency of order corrections/returns/cancellations)*
+
+* **Standard:** Actions will lock on the 10th of the following month and are then closed for payment to publishers, unless the transaction locking is extended (must be logged in on CJ for link to work) by one month, prior to the 10th.
+
+* **Custom Locking:** Select between 7-60 days, if you would like your actions to automatically lock at an earlier or later date than the "Standard" option. The "Custom" option cannot be extended.
+
+**Policies:** Include policies that are unique to your program goals, and approved marketing tactics for your partners
+
+* **Search Campaign** -- Is paid search allowed and, if so, state which tactics are approved.
+* **Website** -- Acceptable sites, allowable content, use of trademarks.
+* **Additional Promotional Methods** -- Confirming that you allow or don't allow unique promotional models and tactics in the program.
+* **Miscellaneous** -- Notable or custom policies covering coupon usage or non-commissionable items.
+
+## Search Campaign
+
+**Protected SEM Bidding keywords:** Keywords that publishers are prohibited from bidding on for search marketing campaigns.
+
+**Negative Matching for Protected Keywords:** You can use negative match to filter out irrelevant searches and thus prevent unwanted clicks. Your ad won't show if a search query contains the keyword term you define as negative keywords. Specify if publishers are required to negative match your keywords.
+
+**Non-compete SEM Bidding keywords:** Keywords on which publishers are prohibited from outranking you in their search marketing campaigns.
+
+**Recommended SEM Bidding keywords:** High-performing keywords that publishers are permitted to bid on for their search marketing campaigns
+
+**Prohibited SEM Display URL Content:** Content that publishers are prohibited from using in the display URLs of search marketing campaigns
+
+**Limited Use SEM Display URL Content:** Content that publishers are permitted to use in the display URL of search marketing campaigns
+
+**Prohibited SEM Ad Copy Content:** Content that publishers are prohibited from using in the ad copy of their search marketing campaigns
+
+**Limited use SEM Ad Copy Content:** Content that publishers are permitted to use in the ad copy of their search marketing campaigns.
+
+**Direct Linking:** Are publishers allowed to link directly to my Web site from search marketing campaigns?
+
+**Special Instructions for Search Marketing Publishers:** Any additional usage instructions or limitations for search marketing. This includes rules for broad, exact, phrase or negative matching. If there are any sections of the Special Terms and Conditions that you would like publishers to be aware of, you may reference any relevant sections in the content for this policy.
+
+## Website
+
+**Web Site - Prohibited Web Site Domain Keywords**\
+Keywords that publishers are prohibited from using in the top-level domain of their Web site
+
+**Web Site - Prohibited Web Site URL Keywords**\
+Keywords that publishers are prohibited from using in any part of the URLs of their Web site
+
+**Web Site - Prohibited Web Site Content**\
+Keywords or types of content that publishers are prohibited from using in Web site content or meta data
+
+**Web Site - Unacceptable Web Sites**\
+Types of Web site content that will not be accepted into the affiliated program
+
+**Web Site - Use of Logos and Trademarks in Web sites**\
+Usage guidelines as they relate to the use of advertisers trademarks and/or logos in ad copy and Web site content
+
+## Additional Promotional Methods
+
+**Incentivized Traffic**
+
+Publishers offer visitors compensations (cash back, membership points, miles, access to content or software) for purchase or advertiser offer completion.
+
+**Email**
+
+Publishers use email marketing to drive links to your website.
+
+**Software**
+
+Publishers develop a browser extension for consumers that display alerts via toolbar or popups, and may (depending on the distribution model) provide a link for the consumer to click, or redirects the browser through affiliate links when visiting a site where affiliate offers are available.
+
+**Sub-Affiliates**
+
+Publishers operate a network of independent websites owned by third parties that operate collectively as an individual publisher.
+
+**Social Media**
+
+Publishers promote your products or offers via social media sites, online communities or other social portals.
+
+## Miscellaneous
+
+**Non-Commissionable Items**\
+Products or services that will not qualify for publisher commissions (gift cards, gift wrapping)
+
+***
+
+## How to Clone a Program Term
+
+If you need to make a slight change to a program term, the easiest way to do that is to clone a program term. This gives you the option to edit certain settings in the program term (commission rate, search policy, etc.) and keep the rest of the settings, so you don't have to start from scratch.
+
+To clone a program term:
+
+* Navigate to *Account > Program Terms*
+* Click the arrow to the left of the Program Term that you want to clone (three dots MAKE EDIT)
+* Click *Clone*
+* Adjust the name of the program term
+* Click on the pencil icon to adjust any actions or policies that you want to change
+* Click *Create Program Term*
