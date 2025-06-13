@@ -5,3 +5,58 @@ hidden: true
 metadata:
   robots: index
 ---
+## Deposit Funds -- US/EU
+
+<br />
+
+To avoid launch delays, **please plan to make the initial Deposit within 7 days of the onboarding kickoff**. Deposits can be made via Wire Transfer. Please note, Deposits may take up to 1-2 weeks to process.
+
+<br />
+
+*\[Note: Original document contained a screenshot that cannot be converted to markdown]*
+
+<br />
+
+### Currency-Specific Remittance Information
+
+<br />
+
+**USD:** [https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU\_\_\_USD\_Remittance.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf)
+
+<br />
+
+**EUR:** [https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU\_\_\_EUR\_Remittance.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___EUR_Remittance.pdf)
+
+<br />
+
+**GBP:** [https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU\_\_\_GBP\_Remittance.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___GBP_Remittance.pdf)
+
+<br />
+
+**SEK:** [https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU\_\_\_SEK\_Remittance.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf)
+
+<br />
+
+\*\<Possibly adding: "Please let your Client Activations Manager know if you require any documents including W-9 or any New Vendor Set Up documents filled out". Thinking this can speed things up but also don't want to open a can of worms. Thoughts?>\*
+
+<br />
+
+## To Deposit Funds Online
+
+<br />
+
+* Click your name and account ID at the top right of the page and click "Deposit" from the dropdown menu.
+  * Enter the minimum amount shown of the deposit and select from the available payment options and click the Continue button.
+    * You will be redirected via a secure connection to Cybersource to complete your transaction.
+      * After completing the deposit, a receipt will be sent to the email address provided in the Billing Information in Cybersource.
+        <br />
+
+## If Your Account is Pre Pay
+
+<br />
+
+* Once your Program is live, the Advertiser Order Form (AOF) is an automated statement you can generate on demand or have sent to you automatically on a monthly basis. The statement will prompt you to make a deposit to ensure proper funding for a specified period of time. We generally recommend 30-45 days. The prompted amount is based on your historical daily activity for your selected number of days as well as your current balance and any Value-Added Services you may be responsible for. Please note, the automated AOF will only be sent to the SuperUser of the account.
+
+<br />
+
+* [Click here](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/Auto+Deposit+GTM+One+Sheeter.pdf)  to learn more about our Auto Deposit feature.
