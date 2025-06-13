@@ -5,8 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-[]()[https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099](https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099)
-
 ### Logo
 
 <br />
@@ -43,7 +41,7 @@ metadata:
 
 * Use the dropdown to select the primary category identification for your affiliate program. Publishers may search for advertisers based on category, so it's important to select a category that best represents all the products and services that you offer.
   <br />
-  &#x20; To add additional categories for your program so that your program will appear in a broader array of searches, \[contact Client Support]\(https\://cjaffiliate.my.site.com/advertiser/s/article/Contacting-Client-Support-000001175?language=en\_US\&r=0\&ui-knowledge-aloha-components-aura-components-knowledgeone.ArticleActions.handleEditPublished=1) . \*\<Is this necessary since we add the 2nd?>\*
+  To add additional categories for your program so that your program will appear in a broader array of searches, [contact Client Support](\[https://cjaffiliate.my.site.com/advertiser/s/article/Contacting-Client-Support-000001175?language=en_US\&r=0\&ui-knowledge-aloha-components-aura-components-knowledgeone.ArticleActions.handleEditPublished=1]\(https://cjaffiliate.my.site.com/advertiser/s/article/Contacting-Client-Support-000001175?language=en_US\&r=0\&ui-knowledge-aloha-components-aura-components-knowledgeone.ArticleActions.handleEditPublished=1\)) . *\<Is this necessary since we add the 2nd?>*
   <br />
 
 ### Social Media Presence
@@ -109,3 +107,5 @@ metadata:
 <br />
 
 **Attach PDF** -- "copy and paste solution"
+
+[]()[https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099](https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099)
