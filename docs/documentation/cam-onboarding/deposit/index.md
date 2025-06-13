@@ -13,7 +13,7 @@ To avoid launch delays, **please plan to make the initial Deposit within 7 days 
 
 <br />
 
-*\[Note: Original document contained a screenshot that cannot be converted to markdown]*
+<Image align="center" className="border" border={true} width="700px" src="https://files.readme.io/00ac55cc741f916cfc8956b9f051e6a3b8c70553acfa3ff3207ab57faed14caa-2025-06-13_12-58-14.png" />
 
 <br />
 
@@ -37,7 +37,7 @@ To avoid launch delays, **please plan to make the initial Deposit within 7 days 
 
 <br />
 
-\*\<Possibly adding: "Please let your Client Activations Manager know if you require any documents including W-9 or any New Vendor Set Up documents filled out". Thinking this can speed things up but also don't want to open a can of worms. Thoughts?>\*
+*\<Possibly adding: "Please let your Client Activations Manager know if you require any documents including W-9 or any New Vendor Set Up documents filled out". Thinking this can speed things up but also don't want to open a can of worms. Thoughts?>*
 
 <br />
 
