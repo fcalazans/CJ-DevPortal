@@ -1,7 +1,7 @@
 ---
 title: Keywords
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---
