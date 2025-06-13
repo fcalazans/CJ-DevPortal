@@ -1,6 +1,5 @@
 ---
 title: Program Settings
-excerpt: /
 deprecated: false
 hidden: true
 metadata:
@@ -8,4 +7,4 @@ metadata:
 ---
 []()[https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099](https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099)
 
-/
+**Logo**
