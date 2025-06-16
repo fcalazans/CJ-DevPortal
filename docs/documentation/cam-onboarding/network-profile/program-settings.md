@@ -56,8 +56,6 @@ metadata:
 * Keywords are words and phrases that publishers might use to search for your program in the CJ network. You may enter as many keywords and phrases within a 400 character limit, with each separated by a comma (e.g., marketing, business to business marketing, global). Keywords must contain two or more consonants. For example, 'mp3' is valid, whereas 'moo' is not. Include your company name as a keyword. Be sure to include any search terms potential publishers may associate with your brand as this is a great way to recruit publishers. In addition to your brand name, include nicknames for your brand, popular categories and products.
   <br />
   > **Important Note:** As a general rule, you may not use a trademark of another company (e.g., the company's name) without that company's permission. CJ prohibits the use of any company name other than your own as a keyword. Any advertisers violating this policy risk deactivation from the CJ network.
-  >
-  > <br />
 
 ### Secondary Language
 
