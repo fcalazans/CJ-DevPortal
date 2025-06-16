@@ -25,7 +25,7 @@ To avoid launch delays, **please plan to make the initial Deposit within 7 days 
 
 **USD:** [https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ\_Remittance\_Information\_USD\_Current.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_USD_Current.pdf)
 
-&#x20;
+<br />
 
 **CAD:** [https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ\_Remittance\_Information\_CAD.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_CAD.pdf)
 
