@@ -10,3 +10,4 @@ next:
       title: Step 1 - Do this
       type: basic
 ---
+The Network Profile is....
