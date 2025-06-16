@@ -49,6 +49,14 @@ To avoid launch delays, **please plan to make the initial Deposit within 7 days 
 
 <br />
 
+**W-9 Form**
+
+If you need a copy of the CJ 2025 W-9 form for your internal accounting, you can access one
+
+<Embed typeOfEmbed="pdf" url="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ%20W9%202025.pdf" html="%3Ciframe%20src%3D%22https%3A%2F%2Fdrive.google.com%2Fviewerng%2Fviewer%3Furl%3Dhttps%253A%2F%2Fimage.hi.cj.com%2Flib%2Ffe2d11747364047f7c1272%2Fm%2F1%2FCJ%252520W9%2525202025.pdf%26embedded%3Dtrue%22%20width%3D%22600%22%20height%3D%22780%22%20style%3D%22border%3A%20none%3B%22%3E%3C%2Fiframe%3E" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ%20W9%202025.pdf" providerUrl="https://image.hi.cj.com" providerName="Cj" />
+
+<br />
+
 *\<Possibly adding: "Please let your Client Activations Manager know if you require any documents including W-9 or any New Vendor Set Up documents filled out". Thinking this can speed things up but also don't want to open a can of worms. Thoughts?>*
 
 <br />
