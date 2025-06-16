@@ -17,7 +17,21 @@ To avoid launch delays, **please plan to make the initial Deposit within 7 days 
 
 ### Currency-Specific Remittance Information
 
+**US Advertisers Accepted Payment Methods:**
+
+* U.S. Bank ACH (fastest processing)
+* Check (1-2 weeks processing time)
+* Wire Transfer (1-2 weeks processing time)
+
+**USD:** [https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ\_Remittance\_Information\_USD\_Current.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_USD_Current.pdf)
+
+&#x20;
+
+**CAD:** [https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ\_Remittance\_Information\_CAD.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_CAD.pdf)
+
 <br />
+
+**Global Advertiser Accepted Payment Methods:**
 
 **USD:** [https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU\_\_\_USD\_Remittance.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf)
 
