@@ -8,35 +8,40 @@ metadata:
 ### Logo
 
 * The logo must be a 150x40 .JPG or .GIF file and will only be used as part of your *Network Profile*. The system requires a logo to save any changes to *Program Settings*, so you must have a logo to upload before you attempt to edit other fields. If you use a temporary image, remember to upload your company logo before you request *Activation*. You may change the logo at any time.
-  <br />
+
+<br />
 
 ### Website
 
 <br />
 
 * Provide the web address of your company's homepage. Please note you can only enter a single URL in the *Website* field. If your program includes multiple websites, please list additional sites in your *Program Description*.
-  <br />
+
+<br />
 
 ### Website Info URL
 
 <br />
 
 * If you have created a page on your web site that provides information about your CJ Affiliate program and links to the CJ Account Manager, enter that URL. This is a great way to promote the affiliate channel to your customers, especially those who have blogs and are interested in ways to promote your brand. If you do not have space on your company web site about your affiliate program, enter the URL of your website.
-  <br />
+
+<br />
 
 ### Primary Language
 
 <br />
 
 * Select the main language you use on your website and in the ad links you provide to publishers. Publishers can search for your program and links by language.
-  <br />
+
+<br />
 
 ## Program Categories
 
 <br />
 
 * Use the dropdown to select the primary category identification for your affiliate program. Publishers may search for advertisers based on category, so it's important to select a category that best represents all the products and services that you offer.
-  <br />
+
+<br />
 
 ### Social Media Presence
 
@@ -62,7 +67,8 @@ metadata:
 <br />
 
 * This indicates secondary languages for your affiliate program. If you offer links in additional languages or your web site supports multiple languages, select these languages from the list.
-  <br />
+
+<br />
 
 ### Currencies
 
