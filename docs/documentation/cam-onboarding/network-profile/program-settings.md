@@ -11,8 +11,6 @@ metadata:
 
 * The logo must be a 150x40 .JPG or .GIF file and will only be used as part of your *Network Profile*. The system requires a logo to save any changes to *Program Settings*, so you must have a logo to upload before you attempt to edit other fields. If you use a temporary image, remember to upload your company logo before you request *Activation*. You may change the logo at any time.
   <br />
-  As noted, this logo is not available to publishers for use on their websites. If you want to make a logo available for publishers to use on their websites, you must upload it as a banner (see "Creating New Links").
-  <br />
 
 ### Website
 
@@ -41,15 +39,15 @@ metadata:
 
 * Use the dropdown to select the primary category identification for your affiliate program. Publishers may search for advertisers based on category, so it's important to select a category that best represents all the products and services that you offer.
   <br />
-  To add additional categories for your program so that your program will appear in a broader array of searches, [contact Client Support](\[https://cjaffiliate.my.site.com/advertiser/s/article/Contacting-Client-Support-000001175?language=en_US\&r=0\&ui-knowledge-aloha-components-aura-components-knowledgeone.ArticleActions.handleEditPublished=1]\(https://cjaffiliate.my.site.com/advertiser/s/article/Contacting-Client-Support-000001175?language=en_US\&r=0\&ui-knowledge-aloha-components-aura-components-knowledgeone.ArticleActions.handleEditPublished=1\)) . *\<Is this necessary since we add the 2nd?>*
-  <br />
 
 ### Social Media Presence
 
 <br />
 
-* Provide your company's Twitter, Facebook, Blog, or LinkedIn pages so that publishers can learn more about your brand. These fields are optional.
-  <br />
+* Provide your company's X, Facebook, Blog, or LinkedIn pages so that publishers can learn more about your brand. These fields are optional.
+  * **Note:** If you do not have one of the listed social media pages, you can add Social Media pages that you have in any of the displayed sections above.
+
+<br />
 
 ### Keywords
 
