@@ -86,6 +86,8 @@ metadata:
 
 [Example Template](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/Onboarding+Guide+Program+Description.docx)  and [Article in CJ Junction](https://junction.cj.com/article/how-create-attractive-program-description)
 
+<Embed typeOfEmbed="pdf" url="" />
+
 <br />
 
 *\[Note: Original document contained a screenshot that cannot be converted to markdown]*
@@ -98,6 +100,8 @@ metadata:
 
 [Example Template](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/Onboarding+Guide+Branded+Sign-Up+Setting.docx)
 
+<Embed typeOfEmbed="pdf" url="" />
+
 <br />
 
 *\[Note: Original document contained an image that cannot be converted to markdown]*
@@ -107,3 +111,5 @@ metadata:
 **Attach PDF** -- "copy and paste solution"
 
 []()[https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099](https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099)
+
+[]()[https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/Onboarding+Guide+Program+Description.docx](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/Onboarding+Guide+Program+Description.docx)
