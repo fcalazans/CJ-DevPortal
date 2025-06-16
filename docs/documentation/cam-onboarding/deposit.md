@@ -57,8 +57,6 @@ If you need a copy of the CJ 2025 W-9 form for your internal accounting, you can
 
 <br />
 
-*\<Possibly adding: "Please let your Client Activations Manager know if you require any documents including W-9 or any New Vendor Set Up documents filled out". Thinking this can speed things up but also don't want to open a can of worms. Thoughts?>*
-
 <br />
 
 ## To Deposit Funds Online
