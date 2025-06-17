@@ -1,5 +1,5 @@
 ---
-title: Global Deposit's
+title: Global Deposits
 deprecated: false
 hidden: false
 metadata:
