@@ -51,6 +51,8 @@ Quick Links:<p>
 
 **Note:** Do not include any Links or HTML in the Text version
 
+Depending on the email client or particular settings your recipients are using, an HTML message may or may not be able to be displayed. If HTML is recognized, your recipient will see the email with images, text, and designs all displayed. If the HTML is not recognized (which may happen if the recipient is opening the email on a mobile phone, for example), it is important to have a plain text version of your email as a default.
+
 ```
 Dear {RECIPIENT_NAME},
 
