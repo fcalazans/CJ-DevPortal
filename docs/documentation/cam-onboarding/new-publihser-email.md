@@ -53,7 +53,7 @@ Quick Links:<p>
 
 ## Text Example:
 
-Note: Do not include any Links or HTML in the Text version
+**Note:** Do not include any Links or HTML in the Text version
 
 ```
 Dear {RECIPIENT_NAME},
