@@ -5,11 +5,7 @@ hidden: true
 metadata:
   robots: index
 ---
-Clarify Text Link Edits
-
-<br />
-
-# New Publisher Message
+## New Publisher Message
 
 This automated welcome email is your brand's first impression, sent automatically when a publisher joins your program or you're accepted into theirs, this message sets the tone for the partnership. Use this opportunity to make a strong impression. Introduce your brand, highlight your core offerings, and share key audience insights.
 
