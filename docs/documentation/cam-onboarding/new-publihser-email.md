@@ -58,33 +58,24 @@ Dear {RECIPIENT_NAME},
 
 Welcome to Company Name Affiliate Program! We want to thank you for your interest in promoting our products and we look forward to a long and successful relationship.
 
-**About Company Name:**
+About Company Name:
 
 Company Name specializes in custom designed furniture solutions for the home, cabin, lodge, or cottage. We offer a wide variety of styles including Rustic, Western, Mission, Cottage, Coastal and outdoor furniture not typically sold through furniture outlets. Our web site offers 2,500 different products with an average order size of $359. Orders range from $59 to $4999.
 
-**Program Overview:** (*Please update the below with information relevant to the company)*
+Program Overview: (Please update the below with information relevant to the company)
+• State Commission Rate
+• State referral cookie duration
+• State Datafeed availability
+• Target Demographic Audience
+• State Promotional Coupon Code availability or Special Offers
 
-State Commission Rate
-
-· State referral cookie duration
-
-· State Datafeed availability
-
-· Target Demographic Audience
-
-· State Promotional Coupon Code availability or Special Offers
-
-**Search Policy:** *(This is an example of common search policy languages, please update to reflect the Company's search policy)*
+Search Policy: (This is an example of common search policy languages, please update to reflect the Company's search policy)
 
 We encourage affiliates to use generic keywords in their search engine optimization. However, affiliates may not use our trademark name, our domain name or misspellings or variations of these.
 
-**Contact Us:**
-
+Contact Us:
 Company Name
-
 affiliates@companyname.com
-
 Company Phone
-
 www.CompanyName.com
 ```
