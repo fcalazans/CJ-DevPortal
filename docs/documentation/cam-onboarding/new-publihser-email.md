@@ -51,7 +51,9 @@ Quick Links:<p>
 {LINK_12345}
 ```
 
-## Text Example
+## Text Example:
+
+Note: Do not include any Links or HTML in the Text version
 
 ```
 Dear {RECIPIENT_NAME},
