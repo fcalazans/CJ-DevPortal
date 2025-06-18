@@ -6,3 +6,85 @@ metadata:
   robots: index
 ---
 Clarify Text Link Edits
+
+<br />
+
+# New Publisher Message
+
+This automated welcome email is your brand's first impression, sent automatically when a publisher joins your program or you're accepted into theirs, this message sets the tone for the partnership. Use this opportunity to make a strong impression. Introduce your brand, highlight your core offerings, and share key audience insights.
+
+Include standout promotions, important guidelines, relevant links, and your promotional calendar to help them hit the ground running. Personalize the message using variable fields, and ensure both HTML and plain text formats are provided for broad deliverability.
+
+## HTML Example
+
+```html
+Dear {RECIPIENT_NAME},<p>
+
+Welcome to the Company Name Affiliate Program! We want to thank you for your interest in promoting our products and we look forward to a long and successful relationship.<p>
+
+<b>About Company Name:</b><br>
+
+Company Name specializes in custom designed furniture solutions for the home, cabin, lodge or cottage. We offer a wide variety of styles including Rustic, Western, Mission, Cottage, Coastal and outdoor furniture not typically sold through furniture outlets. Our web site offers 2,500 different products with an average order size of $359. Orders range from $59 to $4999.<p>
+
+<b>Program Overview: <i>Please update the below with information relevant to the company</i></b>
+
+<ul>
+<li>State Commission Rate
+<li>State referral cookie duration
+<li>State Datafeed availability
+<li>Target Demographic Audience  
+<li>State Promotional Coupon Code availability or Special Offers</ul><p>
+
+<b>Search Policy:</b><br> (This is an example of common search policy language, please update to reflect the Company's search policy)
+
+We encourage affiliates to use generic keywords in their search engine optimization. However, affiliates may not use our trademark name, our domain name or misspellings or variations of these.<p>
+
+<b>Contact Us:</b><br>
+
+Company Name<br>
+
+<a href="mailto:affiliates@companyname.com">affiliates@companyname.com</a><br>
+Company Phone<br> <a href=www.Company.com>www.Company.com</a><p>
+
+Quick Links:<p>
+
+{LINK_12345}
+```
+
+## Text Example
+
+```
+Dear {RECIPIENT_NAME},
+
+Welcome to Company Name Affiliate Program! We want to thank you for your interest in promoting our products and we look forward to a long and successful relationship.
+
+**About Company Name:**
+
+Company Name specializes in custom designed furniture solutions for the home, cabin, lodge, or cottage. We offer a wide variety of styles including Rustic, Western, Mission, Cottage, Coastal and outdoor furniture not typically sold through furniture outlets. Our web site offers 2,500 different products with an average order size of $359. Orders range from $59 to $4999.
+
+**Program Overview:** (*Please update the below with information relevant to the company)*
+
+State Commission Rate
+
+· State referral cookie duration
+
+· State Datafeed availability
+
+· Target Demographic Audience
+
+· State Promotional Coupon Code availability or Special Offers
+
+**Search Policy:** *(This is an example of common search policy languages, please update to reflect the Company's search policy)*
+
+We encourage affiliates to use generic keywords in their search engine optimization. However, affiliates may not use our trademark name, our domain name or misspellings or variations of these.
+
+**Contact Us:**
+
+Company Name
+
+affiliates@companyname.com
+
+Company Phone
+
+www.CompanyName.com
+```
