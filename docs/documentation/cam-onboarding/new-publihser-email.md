@@ -42,9 +42,23 @@ Company Name<br>
 <a href="mailto:affiliates@companyname.com">affiliates@companyname.com</a><br>
 Company Phone<br> <a href=www.Company.com>www.Company.com</a><p>
 
-Quick Links:<p>
+<hr height="1">
 
-{LINK_12345}
+<!-- Text Links and Banners--> 
+<p><strong>
+<u>TEXT LINKS</u></strong>
+<br /><br />
+{LINK_}
+<br />
+{LINK_}
+</p> <hr height="1"> 
+
+<p><strong> 
+<u>BANNERS</u><br /><em>More sizes and styles in your CJ account</em></strong><br />
+
+{LINK_}
+<br />
+{LINK_}
 ```
 
 ## Text Example:
