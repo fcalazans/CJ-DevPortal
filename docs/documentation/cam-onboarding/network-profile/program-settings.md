@@ -35,7 +35,7 @@ metadata:
 
 <br />
 
-### Program Categories
+### Program Category
 
 <br />
 
