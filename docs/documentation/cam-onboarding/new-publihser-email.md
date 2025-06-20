@@ -44,7 +44,7 @@ Company Phone<br> <a href=www.Company.com>www.Company.com</a><p>
 
 <hr height="1">
 
-<!-- Text Links and Banners--> 
+<!-- Text Links and Banners: Should be Evergreen Links, not promos--> 
 <p><strong>
 <u>TEXT LINKS</u></strong>
 <br /><br />
