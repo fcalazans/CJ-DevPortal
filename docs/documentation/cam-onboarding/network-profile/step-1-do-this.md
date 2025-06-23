@@ -13,4 +13,4 @@ Go to ***Account > Network Profile > Program Description***
 
 <Image align="center" className="border" border={true} width="400px" src="https://files.readme.io/ea8897e36e9d7fa92444d23da30e96fe3a662112f0ab8743e4d1813fc7d13663-2025-06-20_08-46-25.png" />
 
-<Image align="center" width="500px" src="https://files.readme.io/0e549fc152d5f53bbf519dadcd2fd303d7d4db93f78ebd9e0dee3acc7f89764a-2025-06-20_08-47-11.png" />
+<Image align="center" className="border" border={true} width="500px" src="https://files.readme.io/0e549fc152d5f53bbf519dadcd2fd303d7d4db93f78ebd9e0dee3acc7f89764a-2025-06-20_08-47-11.png" />
