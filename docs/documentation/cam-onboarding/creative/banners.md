@@ -27,4 +27,4 @@ metadata:
 
 Sample Banners with Strong Calls To Action:
 
-*\[Note: Original document contained banner examples image that cannot be converted to markdown]*
+<Image align="center" className="border" border={true} src="https://files.readme.io/45309f9b10642593cfdce2da51656fb344f922faaaa590958b36d4554ef054a2-2025-06-23_09-04-59.png" />
