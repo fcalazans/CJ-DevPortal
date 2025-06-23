@@ -9,6 +9,8 @@ Program Description – <Anchor label="Example Template" target="_blank" href="h
 
 Information about your program for Publishers in the CJ Network. Your description is the first thing that publishers will see when evaluating your program, hence it is important that the description provide a brief information about your company (Feel free to use the “About Us” section of your site), the commission rate being offered, any special terms and conditions, any tiered commission structure, bonuses or performance incentives, or the availability of a product feed.
 
+Go to ***Account > Network Profile > Program Description***
+
 <Image align="center" className="border" border={true} width="400px" src="https://files.readme.io/ea8897e36e9d7fa92444d23da30e96fe3a662112f0ab8743e4d1813fc7d13663-2025-06-20_08-46-25.png" />
 
 <Image align="center" width="500px" src="https://files.readme.io/0e549fc152d5f53bbf519dadcd2fd303d7d4db93f78ebd9e0dee3acc7f89764a-2025-06-20_08-47-11.png" />
