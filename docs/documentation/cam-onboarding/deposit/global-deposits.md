@@ -5,3 +5,12 @@ hidden: true
 metadata:
   robots: index
 ---
+**Global Advertiser Accepted Payment Methods:**
+
+**USD:** [https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU\_\_\_USD\_Remittance.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf)
+
+**EUR:** [https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU\_\_\_EUR\_Remittance.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___EUR_Remittance.pdf)
+
+**GBP:** [https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU\_\_\_GBP\_Remittance.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___GBP_Remittance.pdf)
+
+**SEK:** [https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU\_\_\_SEK\_Remittance.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf)
