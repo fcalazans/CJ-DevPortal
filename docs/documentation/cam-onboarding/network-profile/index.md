@@ -6,14 +6,8 @@ hidden: true
 metadata:
   robots: index
 ---
-The Network Profile is....
+The Network Profile serves as your brand's comprehensive "resume" within the CJ affiliate network, functioning as a critical tool for attracting and engaging potential publishing partners. This profile provides publishers with essential information about your product or service, helping them understand your brand's value proposition and motivating them to apply to join your affiliate program.
 
-<br />
+The Network Profile is visible to all publishers across the entire CJ network, and thus represents your first, and often most important opportunity, to make a strong impression and to differentiate your program from competitors.
 
-The network profile is your brand's "resume" within the CJ network. Use this profile to help publishers understand your product or service and motivate them to apply to your program. The network profile is visible to all publishers in the network.
-
-<br />
-
-Once signed into your account, the page below is your guide throughout the onboarding process. Green checkmarks will appear as each task & deliverable is completed.
-
-The below links will take you to our templates and best practices to use to build out your profile in the CJ Account Manager. Each section is required so feel free to use the template or edit to your preferences.
+A well-crafted profile not only communicates what your brand offers but also demonstrates professionalism and commitment to the affiliate channel, ultimately determining the quality and quantity of publisher applications you receive and the success of your overall affiliate marketing efforts.
