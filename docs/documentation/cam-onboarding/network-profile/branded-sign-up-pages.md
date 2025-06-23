@@ -11,4 +11,4 @@ Your Branded Sign-up page is an application page that enables a publisher to sig
 
 <Image align="center" className="border" border={true} width="300px" src="https://files.readme.io/c4ce68d642ef623f61e52aeb407c9b6048813ed1534e676646586a3e19c2bf8a-2025-06-20_09-02-38.png" />
 
-<Image align="center" width="500px" src="https://files.readme.io/36650ae01a8802fbb14a89ee474ec5fac4324d284296a2be828c69c2e032e9aa-2025-06-20_09-03-15.png" />
+<Image align="center" className="border" border={true} width="500px" src="https://files.readme.io/36650ae01a8802fbb14a89ee474ec5fac4324d284296a2be828c69c2e032e9aa-2025-06-20_09-03-15.png" />
