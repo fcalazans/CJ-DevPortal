@@ -21,4 +21,4 @@ metadata:
 
 <br />
 
-\*Please check your agreement to determine your responsibility for your funding. Contact your Onboarding Team for confirmation if needed
+\**Please check your agreement to determine your responsibility for your funding. Contact your Onboarding Team for confirmation if needed*
