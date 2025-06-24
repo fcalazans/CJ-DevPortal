@@ -5,6 +5,8 @@ hidden: true
 metadata:
   robots: index
 ---
+### If Pre Paid program, please reach out to your Onboarding Team to request an invoice.
+
 **Global Advertiser Accepted Payment Methods:**
 
 **USD:** [https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU\_\_\_USD\_Remittance.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf)
