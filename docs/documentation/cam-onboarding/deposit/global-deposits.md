@@ -5,9 +5,9 @@ hidden: true
 metadata:
   robots: index
 ---
-### If Prepay program, please reach out to your Onboarding Team to request an invoice.\*
+Please check your legal agreement with CJ to determine your payment terms: If you are on Credit Terms, you do not need to pay in a deposit before launch, CJ will invoice you 30 days post launch.
 
-### If Credit Terms, you will receive an invoice 30 days post launch:\*
+If you are on Prepay terms, please reach out to your Client Activation Manager who can support with a set-up Invoice for the initial payment. Post launch you will need to maintain your account balance to be over the minimum threshold of £500 to avoid any issues.
 
 **Global Advertiser Accepted Payment Methods:**
 
@@ -18,7 +18,3 @@ metadata:
 **GBP:** [https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU\_\_\_GBP\_Remittance.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___GBP_Remittance.pdf)
 
 **SEK:** [https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU\_\_\_SEK\_Remittance.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf)
-
-<br />
-
-\**Please check your agreement to determine your responsibility for your funding. Contact your Onboarding Team for confirmation if needed*
