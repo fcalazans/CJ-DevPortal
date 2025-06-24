@@ -5,7 +5,9 @@ hidden: true
 metadata:
   robots: index
 ---
-### If Pre Paid program, please reach out to your Onboarding Team to request an invoice.
+### If Prepay program, please reach out to your Onboarding Team to request an invoice.
+
+### If Credit Terms, you will receive an invoice 30 days post launch:
 
 **Global Advertiser Accepted Payment Methods:**
 
