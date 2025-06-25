@@ -78,7 +78,7 @@ metadata:
 
 <br />
 
-### Servicable Areas
+### Serviceable Areas
 
 <br />
 
@@ -87,4 +87,4 @@ metadata:
 
 **Attach PDF** -- "copy and paste solution"
 
-[]()[https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099](https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099)
+[]()<Anchor label="https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099" target="_blank" href="https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099">[https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099](https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099)</Anchor>
