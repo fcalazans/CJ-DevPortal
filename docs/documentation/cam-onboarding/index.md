@@ -10,7 +10,7 @@ metadata:
 
 # [Deposit](https://developer-portal-example.readme.io/docs/deposit#/)
 
-# Network Profile
+# [Network Profile](https://developer-portal-example.readme.io/docs/network-profile#/)
 
 # Creative
 
