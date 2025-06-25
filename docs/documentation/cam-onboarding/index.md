@@ -16,4 +16,4 @@ metadata:
 
 # [New Publisher Email](https://developer-portal-example.readme.io/update/docs/new-publihser-email#/)
 
-# Program Terms
+# [Program Terms](https://developer-portal-example.readme.io/update/docs/program-terms#/)
