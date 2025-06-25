@@ -12,7 +12,7 @@ metadata:
 
 # [Network Profile](https://developer-portal-example.readme.io/docs/network-profile#/)
 
-# Creative
+# [Creative](https://developer-portal-example.readme.io/docs/creative#/)
 
 # New Publisher Email
 
