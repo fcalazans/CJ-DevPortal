@@ -14,6 +14,6 @@ metadata:
 
 # [Creative](https://developer-portal-example.readme.io/docs/creative#/)
 
-# New Publisher Email
+# [New Publisher Email](https://developer-portal-example.readme.io/update/docs/new-publihser-email#/)
 
 # Program Terms
