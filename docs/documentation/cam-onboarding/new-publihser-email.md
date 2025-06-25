@@ -11,6 +11,8 @@ This automated welcome email is your brand's first impression, sent automaticall
 
 Include standout promotions, important guidelines, relevant links, and your promotional calendar to help them hit the ground running. Personalize the message using variable fields, and ensure both HTML and plain text formats are provided for broad deliverability.
 
+<Image align="center" className="border" border={true} width="700px" src="https://files.readme.io/c0ce28ca6a8239904f0f81dac58a93171dd097ba1881c9cb393bd839429e89d6-2025-06-25_09-55-39.png" />
+
 ## HTML Example
 
 ```html
