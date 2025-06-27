@@ -85,4 +85,6 @@ metadata:
 * Use the dropdown menu to select all countries to which you provide goods and services. This provides your publishers more information about your business capabilities and will bring your profile up whenever a search in this category is executed.
   <br />
 
-[]()<Anchor label="Click Here" target="_blank" href="https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099">Click Here</Anchor> to learn more about updating your Program Settings
+<br />
+
+### <Anchor label="Click Here" target="_blank" href="https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099">Click Here</Anchor> to learn more about updating your Program Settings
