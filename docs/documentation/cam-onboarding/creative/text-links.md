@@ -29,4 +29,4 @@ metadata:
 
 <br />
 
-<Image align="center" className="border" border={true} width="600px" src="https://files.readme.io/131b37a22ada4823e11de4b9ee5dd7fa36ce565bdb2ace3a7fa639191b0ea08b-2025-06-27_09-33-47.png" />
+<Image align="center" className="border" border={true} width="600px" src="https://files.readme.io/d06e6a0120d5e29d810b41d51974cbcd9d34df1d0149ebc473c30318d51af56d-2025-06-27_09-44-12.png" />
