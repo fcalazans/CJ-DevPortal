@@ -11,10 +11,10 @@ If you are on Prepay terms, please reach out to your Client Activation Manager w
 
 **Global Advertiser Accepted Payment Methods:**
 
-**USD:** <Anchor target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf" />
+**USD:** <Anchor label="USD" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf">USD</Anchor>
 
-**EUR:** <Anchor target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___EUR_Remittance.pdf" />
+**EUR:** <Anchor label="EUR" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___EUR_Remittance.pdf">EUR</Anchor>
 
-**GBP:** <Anchor target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___GBP_Remittance.pdf" />
+**GBP:** <Anchor label="GBP" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___GBP_Remittance.pdf">GBP</Anchor>
 
-**SEK:** <Anchor target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf" />
+**SEK:** <Anchor label="SEK" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf">SEK</Anchor>
