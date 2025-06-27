@@ -1,6 +1,5 @@
 ---
 title: Network Profile
-excerpt: '**In Progress: Not Complete** '
 deprecated: false
 hidden: true
 metadata:
