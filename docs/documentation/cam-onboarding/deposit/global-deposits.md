@@ -11,10 +11,10 @@ If you are on Prepay terms, please reach out to your Client Activation Manager w
 
 **Global Advertiser Accepted Payment Methods:**
 
-**USD:** <Anchor label="[https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf)" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf" />
+**USD:** <Anchor target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf" />
 
-**EUR:** <Anchor label="[https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___EUR_Remittance.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___EUR_Remittance.pdf)" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___EUR_Remittance.pdf" />
+**EUR:** <Anchor target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___EUR_Remittance.pdf" />
 
-**GBP:** <Anchor label="[https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___GBP_Remittance.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___GBP_Remittance.pdf)" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___GBP_Remittance.pdf" />
+**GBP:** <Anchor target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___GBP_Remittance.pdf" />
 
-**SEK:** <Anchor label="[https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf)" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf" />
+**SEK:** <Anchor target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf" />
