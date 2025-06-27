@@ -26,3 +26,7 @@ metadata:
 • **Archive URL**: Your site homepage is recommended.
 
 • **Link Scheduling**: Select "Promotional" if the link includes a coupon code, discount, etc. Select the type of promotion and the dates it will be available.
+
+<br />
+
+<Image align="center" className="border" border={true} src="https://files.readme.io/131b37a22ada4823e11de4b9ee5dd7fa36ce565bdb2ace3a7fa639191b0ea08b-2025-06-27_09-33-47.png" />
