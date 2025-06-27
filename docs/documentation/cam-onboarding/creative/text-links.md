@@ -5,6 +5,10 @@ hidden: true
 metadata:
   robots: index
 ---
+<Image align="center" className="border" border={true} width="500px" src="https://files.readme.io/05e7eeaddcf3fea46a9bc0aca0e351f20c48aa9e4da84138bd7bdcaccbc25a89-2025-06-27_09-04-23.png" />
+
+<br />
+
 ## Creating Text Links
 
 • **Quantity**: 5 text links & 5 banners are required prior to program launch.
