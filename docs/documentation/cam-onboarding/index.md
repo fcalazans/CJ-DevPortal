@@ -1,12 +1,12 @@
 ---
-title: CAM Onboarding
+title: New Advertiser Onboarding Guide
 excerpt: In Progress - To Be updated
 deprecated: false
 hidden: true
 metadata:
   robots: index
 ---
-*What is a CAM? Who are we? What can the client expect? cc CAM and CIE, Contact Onboarding team for all. CS is for after launch.*
+While onboarding your new Advertiser Account on CJ you will be assigned an Onboarding Team who will be your contacts during the Integration and Setup process.
 
 # [Deposit](https://developer-portal-example.readme.io/docs/deposit#/)
 
