@@ -27,7 +27,8 @@ Your CIE is your technical specialist throughout the integration process. They p
 * Product Catalog and Correction Feed assistance (If applicable)
 * Technical review and approval
 
-Getting Started\
+**Getting Started**
+
 Don't hesitate to reach out to your Onboarding Team with any questions or concerns during your setup process. They're here to ensure your successful launch on the CJ network.
 
 # [Deposit](https://developer-portal-example.readme.io/docs/deposit#/)
