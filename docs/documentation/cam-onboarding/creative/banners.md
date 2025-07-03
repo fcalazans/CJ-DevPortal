@@ -27,4 +27,4 @@ metadata:
 
 Sample Banners with Strong Calls To Action:
 
-<Image align="center" className="border" border={true} src="https://files.readme.io/45309f9b10642593cfdce2da51656fb344f922faaaa590958b36d4554ef054a2-2025-06-23_09-04-59.png" />
+<Image align="center" className="border" border={true} src="https://files.readme.io/f26857e70e8959a3c173d50634c76519b9dd4437dfd244b6e79c54d1ff69abf7-2025-07-03_08-20-21.png" />
