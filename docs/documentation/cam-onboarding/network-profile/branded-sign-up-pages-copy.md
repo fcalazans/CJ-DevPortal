@@ -1,5 +1,5 @@
 ---
-title: Branded Sign Up Pages (COPY)
+title: Branded Sign Up Pages - Self Service
 deprecated: false
 hidden: true
 metadata:
