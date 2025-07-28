@@ -54,7 +54,10 @@ Add any additional information that sets your program apart from your competitio
 
 *Sign up today!*
 
-Once you've finished customizing your branded signup page, click Save Page located at the top right corner to apply and publish your changes.\
+Once you've finished customizing your branded signup page, click Save Page located at the top right corner to apply and publish your changes.
+
 You have now created a branded signup page. Next, click on Preview Page to see how your page looks visually before sharing it with partners.
+
 \[Note: Original document contained screenshots that cannot be converted to markdown]
+
 Using the above process, you can create multiple branded signup pages tailored to different partner groups, program terms, or campaigns!
