@@ -40,19 +40,19 @@ On this page, you can add and customize the content for your branded signup page
 **Example Template:**\
 (Please update to reflect your company's information)
 
-\_ \[Company Name] has been a leading force in the party supply and costume business since it was founded in 1994. We offer hundreds of birthday party themes, including licensed and proprietary themes that can only be found at Website.com. As an affiliate partner, you can earn commissions by sharing Website.com with your audience as a resource for creating memorable birthday parties.
+*\[Company Name] has been a leading force in the party supply and costume business since it was founded in 1994. We offer hundreds of birthday party themes, including licensed and proprietary themes that can only be found at Website.com. As an affiliate partner, you can earn commissions by sharing Website.com with your audience as a resource for creating memorable birthday parties.*
 
-Our web site offers thousands of different products. New products are added regularly.
+*Our web site offers thousands of different products. New products are added regularly.*
 
-Program Features: (Update bullets to reflect program specifics. Specify whether program details are the same for each website or indicate that they are different.)
+*Program Features: (Update bullets to reflect program specifics. Specify whether program details are the same for each website or indicate that they are different.)*
 
-State the Target Demographic Audience\
+*State the Target Demographic Audience\
 Commission Rate
 Cookie Duration
 State Datafeed availability
-Add any additional information that sets your program apart from your competition
+Add any additional information that sets your program apart from your competition*
 
-Sign up today! \_
+*Sign up today!*
 
 Once you've finished customizing your branded signup page, click Save Page located at the top right corner to apply and publish your changes.\
 You have now created a branded signup page. Next, click on Preview Page to see how your page looks visually before sharing it with partners.
