@@ -123,3 +123,94 @@ curl 'https://tracking.api.cj.com/graphql' \
 2. **Commission Detail API** for programmatic access
 
 > **Note:** Only successfully processed orders appear in these reports. If your order doesn't appear, it may have encountered an error during processing.
+
+## Industry-Specific Features
+
+### Travel Industry Example
+
+For travel bookings, you can include additional vertical parameters:
+
+```graphql
+verticalParameters: { 
+  advertiserVertical: Travel, 
+  confirmationNumber: "YN25890C", 
+  originCity: "Los Angeles", 
+  originState: "California", 
+  destinationCity: "Seattle", 
+  destinationState: "Washington", 
+  noCancellation: "true" 
+} 
+```
+
+### Other Industries and Parameters
+
+For all other verticals and additional available vertical parameters, visit the [Vertical Parameters page](https://developers.cj.com/docs/advertiser-site-tracking/vertical-parameters) on the CJ Developer Portal.
+
+***
+
+## Troubleshooting Common Issues
+
+### Order Not Appearing in Reports
+
+**Possible causes:**
+
+* Order failed validation during processing
+* Duplicate order ID detected
+* Missing or invalid attribution data (cjEvent, AID, or PID)
+* Action ID doesn't belong to your Enterprise ID
+* Incorrect eventTime submission (order occurs before the cjEvent click time)
+
+**Solutions:**
+
+1. Verify your `cjEvent` is valid and recent
+2. Ensure `orderId` is unique within your system
+3. Confirm `actionTrackerId` belongs to your account
+4. Confirm your eventTime conversion is accurate
+
+### API Request Rejected
+
+**Common issues:**
+
+* Invalid authentication token
+* Malformed GraphQL query
+* Future event times
+* More than 100 items in a single order
+
+**Quick fixes:**
+
+* Check your Authorization header format
+* Validate JSON structure
+* Ensure event times are in the past
+* Split large orders into smaller batches
+
+### Test Mode vs. Production Discrepancies
+
+Some validation rules only apply in production:
+
+* Order lock status checking
+* Open-ended locking validation
+
+Always perform final testing in production with small test orders.
+
+***
+
+## Best Practices
+
+### Development Workflow
+
+1. **Start in Test Mode** - Validate your integration
+2. **Use small batches** - Begin with 1-10 orders
+3. **Monitor Commission Reports** - Verify orders appear correctly
+4. **Scale gradually** - Increase batch sizes once stable
+
+### Data Quality
+
+* **Consistent formatting** - Use the same date/time format throughout
+* **Accurate attribution** - Always include valid cjEvent when possible
+* **Complete item data** - Include all required fields for items
+
+### Performance
+
+* **Batch efficiently** - Send up to 10,000 orders per request
+* **Handle errors gracefully** - Implement retry logic for failed requests
+* **Monitor processing times** - Allow up to 2 hours for order processing
