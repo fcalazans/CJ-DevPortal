@@ -153,14 +153,6 @@ Map your site's data to CJ's required parameters using this process:
 | **orderId**         | Unique order identifier               | Alphanumeric | `ORD-2024-001`           |
 | **pageType**        | Must be `conversionConfirmation`      | String       | `conversionConfirmation` |
 
-### Optional Fields
-
-| Property      | Description          | Format |
-| ------------- | -------------------- | ------ |
-| **promoCode** | Coupon/voucher code  | String |
-| **userId**    | Customer ID (no PII) | String |
-| **emailHash** | SHA-256 hashed email | String |
-
 ## Item-Level Tracking
 
 For each product in the order, provide:
@@ -254,7 +246,7 @@ Contact your Client Integration Engineer for:
 After successful implementation:
 
 1. **Monitor Performance**: Track conversion attribution accuracy
-2. **Optimize Variables**: Add optional fields for enhanced insights
+2. **Optimize Variables**: Add additional vertical parameters for enhanced insights
 3. **Scale Implementation**: Apply learnings to additional properties
 4. **Stay Updated**: Work with your Client Integration Engineer for ongoing optimization
 
