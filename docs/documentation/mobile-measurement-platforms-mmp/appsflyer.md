@@ -116,24 +116,25 @@ CJ's integration currently doesn't support Advanced Privacy for iOS 14.5+ users.
 1. **Add CJ IDs**: Enter the same CID and Signature (if applicable)
 2. **Enable Postbacks**:
    * Toggle **In-app event postback** to ON
-   * Set postback window ≥ your CJ Program Terms' Action Referral Period
-   **Best Practice**: Use a longer window in AppsFlyer and control the actual referral period in CJ Program Terms
+   * Set postback window ≥ your CJ Program Terms' Action Referral Period\
+     **Best Practice**: Use a longer window in AppsFlyer and control the actual referral period in CJ Program Terms
 
 <br />
 
 3. **Add Events**: Click **Add Event** for each in-app event:
 
-\| Field | Configuration |
+| Field                       | Configuration                             |
+| --------------------------- | ----------------------------------------- |
+| **AppsFlyer event**         | Select from dropdown (e.g., af\_purchase) |
+| **Mapped to partner event** | Enter CJ-provided Action ID               |
+| **For users from**          | This partner only                         |
+| **Including**               | Values & revenue                          |
 
-\|-------|---------------|
+4. Click **Save Integration**
 
-\| **AppsFlyer event** | Select from dropdown (e.g., af\_purchase) |
+![](https://files.readme.io/0927a453786e451ae6a8bf1ecf7cb94eb9be840440ded837f83976ece835d3c0-AppsFlyer6.jpg)
 
-\| **Mapped to partner event** | Enter CJ-provided Action ID |
-
-\| **For users from** | This partner only |
-
-\| **Including** | Values & revenue |
+<br />
 
 ## Step 4: Generate Attribution Link
 
@@ -144,12 +145,17 @@ CJ's integration currently doesn't support Advanced Privacy for iOS 14.5+ users.
 &#x20;&#x20;
 
 1. Navigate to the **Attribution link** tab
-   2. Select **Use OneLink** under attribution link type
-      3. Copy the URL from **Click attribution link** field
-         4. Send this URL to your CJ Integration teamThe CJ team will:
-   * Add necessary attribution parameters
-     * Include retargeting parameters if needed
-       * Provide test links for validation> **📱 Note**: OneLink ensures proper routing to desktop web, in-app, or app stores based on user context. For detailed information, see [Attribution link structure and parameters](https://support.appsflyer.com/hc/en-us/articles/207447163-Attribution-link-structure-and-parameters)
+2. Select **Use OneLink** under attribution link type
+3. Copy the URL from **Click attribution link** field
+4. Send this URL to your CJ Integration team
+
+The CJ team will:
+
+* Add necessary attribution parameters
+* Include retargeting parameters if needed
+* Provide test links for validation
+
+**📱 Note**: OneLink ensures proper routing to desktop web, in-app, or app stores based on user context. For detailed information, see [Attribution link structure and parameters](https://support.appsflyer.com/hc/en-us/articles/207447163-Attribution-link-structure-and-parameters)
 
 ## Step 5: Test Your Integration
 
@@ -160,42 +166,44 @@ CJ's integration currently doesn't support Advanced Privacy for iOS 14.5+ users.
 Perform these tests for both iOS and Android:
 
 1. **Install Test**
-   * Use the CJ-provided test link
-     * Complete a fresh app install
-       * Verify postback receipt with CJ team
-         2. **In-App Event Tests**
-         * Trigger each configured event
-           * Confirm revenue values pass correctly
-             * Validate attribution windows
+
+* Use the CJ-provided test link
+* Complete a fresh app install
+* Verify postback receipt with CJ team
+
+2. **In-App Event Tests**
+
+* Trigger each configured event
+* Confirm revenue values pass correctly
+* Validate attribution windows
 
 ### Verification Process
 
-&#x20;&#x20;
-
 1. Complete all test scenarios
-   2. Document test results including:
+2. Document test results including:
    * Device types used
-     * Event timestamps
-       * Any error messages
-         3. Notify CJ Integration team
-            4. CJ confirms postback receipt from AppsFlyer> **📖 Note**: For comprehensive testing guidance, see AppsFlyer's article on [testing integrated partners](https://support.appsflyer.com/hc/en-us/articles/4410395957521-Set-up-an-integrated-partner#test-the-integration)
-         <br />
-         <br />
+   * Event timestamps
+   * Any error messages
+3. Notify CJ Integration team
+4. CJ confirms postback receipt from AppsFlyer
+
+**📖 Note**: For comprehensive testing guidance, see AppsFlyer's article on [testing integrated partners](https://support.appsflyer.com/hc/en-us/articles/4410395957521-Set-up-an-integrated-partner#test-the-integration)
 
 ## Troubleshooting
 
-&#x20;&#x20;
+<br />
 
 ### Common Issues and Solutions
 
 &#x20;&#x20;
 
-\| Issue | Solution ||-------|----------|| **No postbacks received** | • Verify Advanced Privacy is OFF\<br>• Check CID and Action IDs are correct\<br>• Confirm integration is activated |
-\| **Missing revenue data** | • Ensure "Values & revenue" is selected\<br>• Verify SDK is passing revenue parameters |
-\| **Attribution window errors** | • Check CJ Program Terms referral period\<br>• Ensure AppsFlyer window ≥ CJ window |
-\| **iOS tracking issues** | • Confirm Advanced Privacy is disabled\<br>• Check iOS SDK implementation |
-\| **Global consent permissions for iOS** | • Configure AppsFlyerConsent for DMA/GDPR compliance\<br>• Verify user consent status is properly passed to AppsFlyer SDK\<br>• Ensure ATT (App Tracking Transparency) permissions are also configured |
-\| **Test device whitelisting issues** | • Register test devices in AppsFlyer to prevent repeated installs being recorded as reinstalls\<br>• Use "My IDFV by AppsFlyer" or "My Device ID by AppsFlyer" apps to get device IDs\<br>• Add device IDs to AppsFlyer's test whitelist\<br>• See [Registering test devices](\[https://support.appsflyer.com/hc/en-us/articles/207031996-Registering-test-devices]\(https://support.appsflyer.com/hc/en-us/articles/207031996-Registering-test-devices\))  for detailed instructions |
+\| Issue                       | Solution                                                                                                           |&#x20;&#x20;
+\|-----------------------------|-------------------------------------------------------------------------------------------------------------------|
+\| \*\*No postbacks received\*\*   | • Verify Advanced Privacy is OFF\<br>• Check CID and Action IDs are correct\<br>• Confirm integration is activated  |
+\| \*\*Missing revenue data\*\*    | • Ensure "Values & revenue" is selected\<br>• Verify SDK is passing revenue parameters                             |
+\| \*\*Attribution window errors\*\* | • Check CJ Program Terms referral period\<br>• Ensure AppsFlyer window ≥ CJ window                               |
+\| \*\*iOS tracking issues\*\*     | • Confirm Advanced Privacy is disabled\<br>• Check iOS SDK implementation                                         |
+
 
 ## Best Practices
 
