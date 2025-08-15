@@ -201,8 +201,6 @@ Perform these tests for both iOS and Android:
 
 ## Additional Resources
 
-<br />
-
 * [AppsFlyer: Set up an integrated partner](https://support.appsflyer.com/hc/en-us/articles/4410395957521-Set-up-an-integrated-partner)
 * [AppsFlyer: Attribution link structure and parameters](https://support.appsflyer.com/hc/en-us/articles/207447163-Attribution-link-structure-and-parameters)
 * [AppsFlyer: Aggregated Advanced Privacy framework](https://support.appsflyer.com/hc/en-us/articles/360018515798-Aggregated-Advanced-Privacy-framework)
