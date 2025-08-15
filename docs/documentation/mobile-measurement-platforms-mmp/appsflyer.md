@@ -44,8 +44,6 @@ CJ will provide:
 
 ## Step 2: Enable CJ Integration in AppsFlyer
 
-&#x20;&#x20;
-
 ### Access Partner Marketplace
 
 1. Navigate to **Collaboration > Partner Marketplace** in AppsFlyer
@@ -67,8 +65,6 @@ To add permissions to a specific user, use the [integrations@cj.com](mailto:inte
 
 **💡 Tip**: Enabling view permissions allows CJ to assist with troubleshooting and optimization. For more details on partner permissions, see AppsFlyer's Help Center article [Set up an integrated partner](https://support.appsflyer.com/hc/en-us/articles/4410395957521-Set-up-an-integrated-partner#permissions-tab)
 
-<br />
-
 ## Step 3: Configure Postback Settings
 
 ### Important: Disable Advanced Privacy
@@ -80,8 +76,6 @@ CJ's integration currently doesn't support Advanced Privacy for iOS 14.5+ users.
 3. To toggle Advanced Privacy off, the App Settings must have Aggregated Advanced Privacy off. Contact your AppsFlyer account administrator if you lack permissions.
 
    ![](https://files.readme.io/957f9e0d381d017950ff137f2bf17c05824572cd0c6de49c332ba09c6447e4e3-AppsFlyer_2.jpg)
-
-   <br />
 
    **⚠️ Warning**: With Advanced Privacy ON, user-level data and fraud reports won't be available for non-consenting iOS users. Learn more about [Aggregated Advanced Privacy framework](https://support.appsflyer.com/hc/en-us/articles/360018515798-Aggregated-Advanced-Privacy-framework#controlling-aap)
 
@@ -174,8 +168,6 @@ Perform these tests for both iOS and Android:
 
 ## Troubleshooting
 
-<br />
-
 ### Common Issues and Solutions
 
 | Issue                                      | Solution                                 |
@@ -191,8 +183,6 @@ Perform these tests for both iOS and Android:
 | • Check iOS SDK implementation             |                                          |
 
 ### Optimization Tips
-
-&#x20;&#x20;
 
 1. **Event Selection**: Focus on high-value events that align with your business goals
 2. **Attribution Windows**: Start with standard 30-day windows and adjust based on user behavior
