@@ -115,7 +115,7 @@ CJ's integration currently doesn't support Advanced Privacy for iOS 14.5+ users.
 
 4. Click **Save Integration**
 
-![](https://files.readme.io/0927a453786e451ae6a8bf1ecf7cb94eb9be840440ded837f83976ece835d3c0-AppsFlyer6.jpg)
+![](https://files.readme.io/738db435ceb5b7beb81e731e60cc44a0f731508a0c58a2afd43c8bb67fcf065e-AppsFlyer7.jpg)
 
 <br />
 
