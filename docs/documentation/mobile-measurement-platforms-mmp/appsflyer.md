@@ -3,6 +3,14 @@ title: AppsFlyer
 deprecated: false
 hidden: false
 metadata:
+  title: 'AppsFlyer CJ inegration '
+  description: >-
+    AppsFlyer-CJ integration guide. Set up affiliate tracking, configure
+    postbacks, test mobile app events. Step-by-step instructions
+    included."**Keywords**: appsflyer cj integration, cj appsflyer setup,
+    appsflyer affiliate tracking, appsflyer postback, in-app events cj,
+    integrate cj with appsflyer, appsflyer cj not working, configure cj
+    postbacks, test appsflyer cj, troubleshoot cj integration
   robots: index
 ---
 # AppsFlyer-CJ Integration Guide
@@ -182,8 +190,6 @@ Perform these tests for both iOS and Android:
 | **iOS tracking issues**       | Confirm Advanced Privacy is disabled     |
 |                               | Check iOS SDK implementation             |
 
-
-
 ### Optimization Tips
 
 1. **Event Selection**: Focus on high-value events that align with your business goals
@@ -197,7 +203,3 @@ Perform these tests for both iOS and Android:
 * [AppsFlyer: Attribution link structure and parameters](https://support.appsflyer.com/hc/en-us/articles/207447163-Attribution-link-structure-and-parameters)
 * [AppsFlyer: Aggregated Advanced Privacy framework](https://support.appsflyer.com/hc/en-us/articles/360018515798-Aggregated-Advanced-Privacy-framework)
 * [CJ Support Center](https://support.cj.com/)
-
-## Metadata Description
-
-**Meta Description**: "AppsFlyer-CJ integration guide. Set up affiliate tracking, configure postbacks, test mobile app events. Step-by-step instructions included."**Keywords**: appsflyer cj integration, cj appsflyer setup, appsflyer affiliate tracking, appsflyer postback, in-app events cj, integrate cj with appsflyer, appsflyer cj not working, configure cj postbacks, test appsflyer cj, troubleshoot cj integration
