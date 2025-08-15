@@ -195,14 +195,12 @@ Perform these tests for both iOS and Android:
 
 ### Common Issues and Solutions
 
-&#x20;&#x20;
-
-\| Issue                       | Solution                                                                                                           |&#x20;&#x20;
+&#x20; \| Issue                       | Solution                                                                                                           |&#x20;&#x20;
 \|-----------------------------|-------------------------------------------------------------------------------------------------------------------|
-\| \*\*No postbacks received\*\*   | • Verify Advanced Privacy is OFF\<br>• Check CID and Action IDs are correct\<br>• Confirm integration is activated  |
-\| \*\*Missing revenue data\*\*    | • Ensure "Values & revenue" is selected\<br>• Verify SDK is passing revenue parameters                             |
-\| \*\*Attribution window errors\*\* | • Check CJ Program Terms referral period\<br>• Ensure AppsFlyer window ≥ CJ window                               |
-\| \*\*iOS tracking issues\*\*     | • Confirm Advanced Privacy is disabled\<br>• Check iOS SDK implementation                                         |
+\| \*\*No postbacks received\*\*   | Verify Advanced Privacy is OFF.\<br>Check CID and Action IDs are correct.\<br>Confirm integration is activated.     |
+\| \*\*Missing revenue data\*\*    | Ensure "Values & revenue" is selected.\<br>Verify SDK is passing revenue parameters.                               |
+\| \*\*Attribution window errors\*\* | Check CJ Program Terms referral period.\<br>Ensure AppsFlyer window ≥ CJ window.                                 |
+\| \*\*iOS tracking issues\*\*     | Confirm Advanced Privacy is disabled.\<br>Check iOS SDK implementation.                                           |
 
 
 ## Best Practices
