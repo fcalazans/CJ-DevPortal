@@ -195,13 +195,17 @@ Perform these tests for both iOS and Android:
 
 ### Common Issues and Solutions
 
-&#x20; \| Issue                       | Solution                                                                                                           |&#x20;&#x20;
-\|-----------------------------|-------------------------------------------------------------------------------------------------------------------|
-\| \*\*No postbacks received\*\*   | Verify Advanced Privacy is OFF.\<br>Check CID and Action IDs are correct.\<br>Confirm integration is activated.     |
-\| \*\*Missing revenue data\*\*    | Ensure "Values & revenue" is selected.\<br>Verify SDK is passing revenue parameters.                               |
-\| \*\*Attribution window errors\*\* | Check CJ Program Terms referral period.\<br>Ensure AppsFlyer window ≥ CJ window.                                 |
-\| \*\*iOS tracking issues\*\*     | Confirm Advanced Privacy is disabled.\<br>Check iOS SDK implementation.                                           |
-
+| Issue                                      | Solution                                 |
+| ------------------------------------------ | ---------------------------------------- |
+| **No postbacks received**                  | • Verify Advanced Privacy is OFF         |
+| • Check CID and Action IDs are correct     |                                          |
+| • Confirm integration is activated         |                                          |
+| **Missing revenue data**                   | • Ensure "Values & revenue" is selected  |
+| • Verify SDK is passing revenue parameters |                                          |
+| **Attribution window errors**              | • Check CJ Program Terms referral period |
+| • Ensure AppsFlyer window ≥ CJ window      |                                          |
+| **iOS tracking issues**                    | • Confirm Advanced Privacy is disabled   |
+| • Check iOS SDK implementation             |                                          |
 
 ## Best Practices
 
@@ -209,21 +213,21 @@ Perform these tests for both iOS and Android:
 
 ### Optimization Tips
 
-&#x20;&#x20;
+&#x20;
 
 1. **Event Selection**: Focus on high-value events that align with your business goals
-   2. **Attribution Windows**: Start with standard 30-day windows and adjust based on user behavior
-      3. **Revenue Tracking**: Always include revenue data for accurate ROI calculation
-         4. **Regular Testing**: Test the integration after making any updates to your app or settings to ensure everything continues working as expected
+2. **Attribution Windows**: Start with standard 30-day windows and adjust based on user behavior
+3. **Revenue Tracking**: Always include revenue data for accurate ROI calculation
+4. **Regular Testing**: Test the integration after making any updates to your app or settings to ensure everything continues working as expected
 
 ## Additional Resources
 
-&#x20;&#x20;
+<br />
 
 * [AppsFlyer: Set up an integrated partner](https://support.appsflyer.com/hc/en-us/articles/4410395957521-Set-up-an-integrated-partner)
-  * [AppsFlyer: Attribution link structure and parameters](https://support.appsflyer.com/hc/en-us/articles/207447163-Attribution-link-structure-and-parameters)
-    * [AppsFlyer: Aggregated Advanced Privacy framework](https://support.appsflyer.com/hc/en-us/articles/360018515798-Aggregated-Advanced-Privacy-framework)
-      * [CJ Support Center](https://support.cj.com/)
+* [AppsFlyer: Attribution link structure and parameters](https://support.appsflyer.com/hc/en-us/articles/207447163-Attribution-link-structure-and-parameters)
+* [AppsFlyer: Aggregated Advanced Privacy framework](https://support.appsflyer.com/hc/en-us/articles/360018515798-Aggregated-Advanced-Privacy-framework)
+* [CJ Support Center](https://support.cj.com/)
 
 ## Metadata Description
 
