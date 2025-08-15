@@ -48,8 +48,6 @@ CJ will provide:
 
 ### Access Partner Marketplace
 
-<br />
-
 1. Navigate to **Collaboration > Partner Marketplace** in AppsFlyer
 2. Search using CJ's PID: `cj_int`
 3. Select the CJ integration
@@ -73,8 +71,6 @@ To add permissions to a specific user, use the [integrations@cj.com](mailto:inte
 
 ## Step 3: Configure Postback Settings
 
-&#x20;&#x20;
-
 ### Important: Disable Advanced Privacy
 
 CJ's integration currently doesn't support Advanced Privacy for iOS 14.5+ users. Follow these instructions for disabling Advanced Privacy:
@@ -91,11 +87,7 @@ CJ's integration currently doesn't support Advanced Privacy for iOS 14.5+ users.
 
    <br />
 
-   <br />
-
 ### General Settings Configuration
-
-<br />
 
 | Field                | Value                            | Description                                   |
 | -------------------- | -------------------------------- | --------------------------------------------- |
@@ -113,16 +105,11 @@ CJ's integration currently doesn't support Advanced Privacy for iOS 14.5+ users.
 
 ### In-App Event Configuration
 
-&#x20;&#x20;
-
 1. **Add CJ IDs**: Enter the same CID and Signature (if applicable)
 2. **Enable Postbacks**:
    * Toggle **In-app event postback** to ON
    * Set postback window ≥ your CJ Program Terms' Action Referral Period\
      **Best Practice**: Use a longer window in AppsFlyer and control the actual referral period in CJ Program Terms
-
-<br />
-
 3. **Add Events**: Click **Add Event** for each in-app event:
 
 | Field                       | Configuration                             |
@@ -140,11 +127,7 @@ CJ's integration currently doesn't support Advanced Privacy for iOS 14.5+ users.
 
 ## Step 4: Generate Attribution Link
 
-&#x20;&#x20;
-
 ### Create OneLink
-
-&#x20;&#x20;
 
 1. Navigate to the **Attribution link** tab
 2. Select **Use OneLink** under attribution link type
@@ -160,8 +143,6 @@ The CJ team will:
 **📱 Note**: OneLink ensures proper routing to desktop web, in-app, or app stores based on user context. For detailed information, see [Attribution link structure and parameters](https://support.appsflyer.com/hc/en-us/articles/207447163-Attribution-link-structure-and-parameters)
 
 ## Step 5: Test Your Integration
-
-&#x20;&#x20;
 
 ### Testing Checklist
 
@@ -197,14 +178,17 @@ Perform these tests for both iOS and Android:
 
 ### Common Issues and Solutions
 
-\| Issue                       | Solution                                                                                                           ||-----------------------------|-------------------------------------------------------------------------------------------------------------------|| **No postbacks received**   | Verify Advanced Privacy is OFF.\<br>Check CID and Action IDs are correct.\<br>Confirm integration is activated.     |
-\| **Missing revenue data**    | Ensure "Values & revenue" is selected.\<br>Verify SDK is passing revenue parameters.                               |
-\| **Attribution window errors** | Check CJ Program Terms referral period.\<br>Ensure AppsFlyer window ≥ CJ window.                                 |
-\| **iOS tracking issues**     | Confirm Advanced Privacy is disabled.\<br>Check iOS SDK implementation.                                           |
-
-## Best Practices
-
-&#x20;&#x20;
+| Issue                                      | Solution                                 |
+| ------------------------------------------ | ---------------------------------------- |
+| **No postbacks received**                  | • Verify Advanced Privacy is OFF         |
+| • Check CID and Action IDs are correct     |                                          |
+| • Confirm integration is activated         |                                          |
+| **Missing revenue data**                   | • Ensure "Values & revenue" is selected  |
+| • Verify SDK is passing revenue parameters |                                          |
+| **Attribution window errors**              | • Check CJ Program Terms referral period |
+| • Ensure AppsFlyer window ≥ CJ window      |                                          |
+| **iOS tracking issues**                    | • Confirm Advanced Privacy is disabled   |
+| • Check iOS SDK implementation             |                                          |
 
 ### Optimization Tips
 
