@@ -63,11 +63,11 @@ For each app (iOS and Android):
 3. Navigate to **Active Integrations** and find CJ
 4. Under **Permissions** tab, toggle **Ad network permissions** to ON
 
-![](https://files.readme.io/683570475483913fb1516ee423d1f158573cd17b628eaf6b8dc5d54643d88303-AppsFlyer_8.jpg)
+![](https://files.readme.io/2710dc233f78be2cb3918970d0b40552198e2f20803f18dbeedf9e0c7bcf8a3c-AppsFlyer_8.jpg)
 
-<br />
+To add permissions to a specific user, use the [integrations@cj.com](mailto:integrations@cj.com)  email.
 
-!INSERT IMAGE HERE!To add permissions to a specific user, use the [integrations@cj.com](mailto:integrations@cj.com)  email.> **💡 Tip**: Enabling view permissions allows CJ to assist with troubleshooting and optimization. For more details on partner permissions, see AppsFlyer's Help Center article [Set up an integrated partner](https://support.appsflyer.com/hc/en-us/articles/4410395957521-Set-up-an-integrated-partner#permissions-tab)
+**💡 Tip**: Enabling view permissions allows CJ to assist with troubleshooting and optimization. For more details on partner permissions, see AppsFlyer's Help Center article [Set up an integrated partner](https://support.appsflyer.com/hc/en-us/articles/4410395957521-Set-up-an-integrated-partner#permissions-tab)
 
 <br />
 
@@ -80,8 +80,17 @@ For each app (iOS and Android):
 CJ's integration currently doesn't support Advanced Privacy for iOS 14.5+ users. Follow these instructions for disabling Advanced Privacy:
 
 1. Locate **Advanced Privacy** settings
-   2. Toggle to **OFF**
-      3. To toggle Advanced Privacy off, the App Settings must have Aggregated Advanced Privacy off. Contact your AppsFlyer account administrator if you lack permissions!INSERT IMAGE HERE!> **⚠️ Warning**: With Advanced Privacy ON, user-level data and fraud reports won't be available for non-consenting iOS users. Learn more about [Aggregated Advanced Privacy framework](https://support.appsflyer.com/hc/en-us/articles/360018515798-Aggregated-Advanced-Privacy-framework#controlling-aap)
+2. Toggle to **OFF**
+3. To toggle Advanced Privacy off, the App Settings must have Aggregated Advanced Privacy off. Contact your AppsFlyer account administrator if you lack permissions.
+
+   ![](https://files.readme.io/957f9e0d381d017950ff137f2bf17c05824572cd0c6de49c332ba09c6447e4e3-AppsFlyer_2.jpg)
+
+   <br />
+
+   **⚠️ Warning**: With Advanced Privacy ON, user-level data and fraud reports won't be available for non-consenting iOS users. Learn more about [Aggregated Advanced Privacy framework](https://support.appsflyer.com/hc/en-us/articles/360018515798-Aggregated-Advanced-Privacy-framework#controlling-aap)
+
+   <br />
+
    <br />
 
 ### General Settings Configuration
@@ -94,24 +103,37 @@ CJ's integration currently doesn't support Advanced Privacy for iOS 14.5+ users.
 | **Event Name**             | Install                          | Keep as default                               |                     |
 | **Sending Option**         | This partner only                | Keep as default                               | !INSERT IMAGE HERE! |
 
-!INSERT IMAGE HERE!
+<Image align="center" src="https://files.readme.io/ef2147b7f3c0adbe0cf174aaf82f5b7cfd0ce1383d0ccf5e953bc0d30541c945-AppsFlyer4.jpg" />
+
+![](https://files.readme.io/6419a0f3dd178e8df80a224646044712c58a7d682505e8b3a3ecdce90898dba1-AppsFlyer5.jpg)
+
+<br />
 
 ### In-App Event Configuration
 
 &#x20;&#x20;
 
 1. **Add CJ IDs**: Enter the same CID and Signature (if applicable)
-   2. **Enable Postbacks**:
+2. **Enable Postbacks**:
    * Toggle **In-app event postback** to ON
-     * Set postback window ≥ your CJ Program Terms' Action Referral Period> **Best Practice**: Use a longer window in AppsFlyer and control the actual referral period in CJ Program Terms
-       3. | **Add Events**: Click **Add Event** for each in-app event: | Field                                     | Configuration |
-          | :--------------------------------------------------------- | :---------------------------------------- | :------------ |
-          | **AppsFlyer event**                                        | Select from dropdown (e.g., af\_purchase) |               |
-          | **Mapped to partner event**                                | Enter CJ-provided Action ID               |               |
-          | **For users from**                                         | This partner only                         |               |
-          | **Including**                                              | Values & revenue                          |               |
+   * Set postback window ≥ your CJ Program Terms' Action Referral Period
+   **Best Practice**: Use a longer window in AppsFlyer and control the actual referral period in CJ Program Terms
 
-          4. Click **Save Integration**!INSERT IMAGE HERE!
+<br />
+
+3. **Add Events**: Click **Add Event** for each in-app event:
+
+\| Field | Configuration |
+
+\|-------|---------------|
+
+\| **AppsFlyer event** | Select from dropdown (e.g., af\_purchase) |
+
+\| **Mapped to partner event** | Enter CJ-provided Action ID |
+
+\| **For users from** | This partner only |
+
+\| **Including** | Values & revenue |
 
 ## Step 4: Generate Attribution Link
 
@@ -158,6 +180,7 @@ Perform these tests for both iOS and Android:
          3. Notify CJ Integration team
             4. CJ confirms postback receipt from AppsFlyer> **📖 Note**: For comprehensive testing guidance, see AppsFlyer's article on [testing integrated partners](https://support.appsflyer.com/hc/en-us/articles/4410395957521-Set-up-an-integrated-partner#test-the-integration)
          <br />
+         <br />
 
 ## Troubleshooting
 
@@ -167,8 +190,7 @@ Perform these tests for both iOS and Android:
 
 &#x20;&#x20;
 
-\| Issue | Solution ||-------|----------|
-\| **No postbacks received** | • Verify Advanced Privacy is OFF\<br>• Check CID and Action IDs are correct\<br>• Confirm integration is activated |
+\| Issue | Solution ||-------|----------|| **No postbacks received** | • Verify Advanced Privacy is OFF\<br>• Check CID and Action IDs are correct\<br>• Confirm integration is activated |
 \| **Missing revenue data** | • Ensure "Values & revenue" is selected\<br>• Verify SDK is passing revenue parameters |
 \| **Attribution window errors** | • Check CJ Program Terms referral period\<br>• Ensure AppsFlyer window ≥ CJ window |
 \| **iOS tracking issues** | • Confirm Advanced Privacy is disabled\<br>• Check iOS SDK implementation |
