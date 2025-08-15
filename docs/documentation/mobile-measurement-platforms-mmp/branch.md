@@ -193,9 +193,10 @@ Perform comprehensive testing for both iOS and Android platforms:
 
 ### Testing Documentation
 
-Document your test results:```
+Document your test results:\`\`\`\
 Test Results Template:
-```
+
+````
 
 * Device: \[iOS/Android version]
   * Test Link: \[CJ test URL used]
@@ -203,11 +204,9 @@ Test Results Template:
       * Results: \[success/failure for each]
         * Timestamps: \[when tests occurred]
           * Issues: \[any problems encountered]```
-            ```
+````
 
 ### Validation with CJ
-
-
 
 1. **Share Test Results**: Send documentation to your CIE
    2. **Confirm Postback Receipt**: CIE verifies successful data transmission
@@ -215,8 +214,6 @@ Test Results Template:
          4. **Production Approval**: Receive CIE confirmation before going live
 
 ## Step 7: Go Live and Monitor
-
-
 
 ### Launch Checklist
 
@@ -230,165 +227,132 @@ Before launching your integration:
 
 ### Ongoing Monitoring
 
-Monitor these key metrics post-launch:&#x20;&#x20;
+Monitor these key metrics post-launch:
 
-\| Metric | Monitoring Frequency | Alert Threshold |
-\|--------|---------------------|-----------------|
-\| \*\*Postback Delivery Rate\*\* | Daily | \<95% delivery |
-\| \*\*Attribution Accuracy\*\* | Weekly | Variance >5% |
-\| \*\*Revenue Tracking\*\* | Daily | Missing revenue data |
-\| \*\*Link Performance\*\* | Daily | Broken or slow links |
-
+\| Metric | Monitoring Frequency | Alert Threshold ||--------|---------------------|-----------------|
+\| **Postback Delivery Rate** | Daily | \<95% delivery |
+\| **Attribution Accuracy** | Weekly | Variance >5% |
+\| **Revenue Tracking** | Daily | Missing revenue data |
+\| **Link Performance** | Daily | Broken or slow links |
 
 ## Troubleshooting
 
-
-
 ### Common Issues and Solutions
 
-\| Issue | Symptoms | Solution |&#x20;&#x20;
-\|-------|----------|----------|
-\| \*\*No Postbacks Received\*\* | CJ reports no data | • Verify Enterprise ID accuracy\<br>• Check Action IDs match CIE specs\<br>• Confirm Branch SDK implementation |
-\| \*\*Incorrect Attribution\*\* | Events attributed to wrong source | • Verify link configuration\<br>• Check attribution window settings\<br>• Review SDK integration |
-\| \*\*Missing Revenue Data\*\* | Events fire without revenue | • Confirm revenue parameter passing\<br>• Verify Branch event structure\<br>• Check data mapping configuration |
-\| \*\*Link Errors\*\* | Links don't redirect properly | • Test link functionality\<br>• Verify app store configurations\<br>• Check deep link handling |
-\| \*\*Template Reset Issues\*\* | Lost custom configurations | • Contact CIE immediately\<br>• Provide pre-reset configuration backup\<br>• May require custom integration rebuild |
-
+\| Issue | Symptoms | Solution ||-------|----------|----------|| **No Postbacks Received** | CJ reports no data | • Verify Enterprise ID accuracy\<br>• Check Action IDs match CIE specs\<br>• Confirm Branch SDK implementation |
+\| **Incorrect Attribution** | Events attributed to wrong source | • Verify link configuration\<br>• Check attribution window settings\<br>• Review SDK integration |
+\| **Missing Revenue Data** | Events fire without revenue | • Confirm revenue parameter passing\<br>• Verify Branch event structure\<br>• Check data mapping configuration |
+\| **Link Errors** | Links don't redirect properly | • Test link functionality\<br>• Verify app store configurations\<br>• Check deep link handling |
+\| **Template Reset Issues** | Lost custom configurations | • Contact CIE immediately\<br>• Provide pre-reset configuration backup\<br>• May require custom integration rebuild |
 
 ### Debug Mode Testing
 
-Enable Branch debug mode for detailed troubleshooting:```javascript
+Enable Branch debug mode for detailed troubleshooting:\`\`\`javascript\
 // iOS Debug Mode
-[Branch setDebug];
+\[Branch setDebug];
 
-// Android Debug Mode
-Branch.enableDebugMode();
-```
+// Android Debug ModeBranch.enableDebugMode();
 
 ### CIE Escalation Process
 
 When to contact your CJ Integration Engineer:
 
 1. **Immediate Contact**: No postbacks received after 24 hours
-   2. **Priority Contact**: Revenue tracking discrepancies >10%
-      3. **Standard Contact**: General configuration questions
-         4. **Scheduled Contact**: Monthly performance reviews
+2. **Priority Contact**: Revenue tracking discrepancies >10%
+3. **Standard Contact**: General configuration questions
+4. **Scheduled Contact**: Monthly performance reviews
 
 ## Best Practices
 
-
-
 ### Integration Optimization
 
-
-
 1. **Event Prioritization**: Focus on high-value conversion events first
-   2. **Attribution Windows**: Align Branch and CJ attribution periods
-      3. **Link Management**: Use descriptive naming conventions for easy tracking
-         4. **Documentation**: Maintain detailed records of all configurations
+2. **Attribution Windows**: Align Branch and CJ attribution periods
+3. **Link Management**: Use descriptive naming conventions for easy tracking
+4. **Documentation**: Maintain detailed records of all configurations
 
 ### Performance Optimization
 
-
-
 1. **Regular Testing**: Monthly validation tests ensure continued accuracy
-   2. **Data Quality**: Monitor for unusual attribution patterns
-      3. **SDK Updates**: Keep Branch SDK updated to latest stable version
-         4. **Link Performance**: Regular link testing prevents broken user experiences
+2. **Data Quality**: Monitor for unusual attribution patterns
+3. **SDK Updates**: Keep Branch SDK updated to latest stable version
+4. **Link Performance**: Regular link testing prevents broken user experiences
 
 ### Security Considerations
 
-
-
 1. **Enterprise ID Protection**: Treat Enterprise ID as confidential
-   2. **Link Security**: Monitor for unauthorized link usage
-      3. **Data Privacy**: Ensure compliance with GDPR, CCPA requirements
-         4. **Access Control**: Limit Branch dashboard access to necessary team members
+2. **Link Security**: Monitor for unauthorized link usage
+3. **Data Privacy**: Ensure compliance with GDPR, CCPA requirements
+4. **Access Control**: Limit Branch dashboard access to necessary team members
 
 ## Advanced Configuration
-
-
 
 ### Custom Event Mapping
 
 For complex event structures, work with your CIE to configure:
 
 * Custom parameter mapping
-  * Event data transformation
-    * Advanced attribution logic
-      * Multi-touch attribution models
+* Event data transformation
+* Advanced attribution logic
+* Multi-touch attribution models
 
 ### Integration with Other Platforms
 
 Branch-CJ integration works alongside:
 
 * **Google Analytics**: Enhanced attribution reporting
-  * **Facebook Ads**: Cross-platform attribution
-    * **Internal Analytics**: Custom event forwarding
-      * **CRM Systems**: Lead attribution and revenue tracking
+* **Facebook Ads**: Cross-platform attribution
+* **Internal Analytics**: Custom event forwarding
+* **CRM Systems**: Lead attribution and revenue tracking
 
 ## Additional Resources
 
-
-
 ### Branch Documentation
 
-
-
 * [Branch Universal Links Guide](https://help.branch.io/developers-hub/docs/ios-universal-links)
-  * [Branch Attribution Methods](https://help.branch.io/developers-hub/docs/attribution-methods)
-    * [Branch Postback Configuration](https://help.branch.io/developers-hub/docs/postback-configuration)
+* [Branch Attribution Methods](https://help.branch.io/developers-hub/docs/attribution-methods)
+* [Branch Postback Configuration](https://help.branch.io/developers-hub/docs/postback-configuration)
 
 ### CJ Resources
 
-
-
 * [CJ Integration Support](https://support.cj.com/)
-  * [CJ Technical Documentation](https://developers.cj.com/)
-    * [CJ Network Publisher Guidelines](https://www.cj.com/publisher-guidelines)
+* [CJ Technical Documentation](https://developers.cj.com/)
+* [CJ Network Publisher Guidelines](https://www.cj.com/publisher-guidelines)
 
 ### Testing Tools
 
-
-
 * [Branch Dashboard Testing Suite](https://dashboard.branch.io/)
-  * [Branch Link Validator](https://branch.io/resources/tools/link-validator)
-    * [CJ Test Environment Access](https://support.cj.com/testing)
+* [Branch Link Validator](https://branch.io/resources/tools/link-validator)
+* [CJ Test Environment Access](https://support.cj.com/testing)
 
 ## FAQ
 
-
-
 ### General Questions
 
-**Q: How long does the integration take?**
-A: Typical integration takes 2-3 business days including testing and validation.**Q: Can I track both new and existing users?**
-A: Yes, but attribution rules depend on your CJ program terms and Branch configuration.**Q: What happens if I need to change Action IDs?**
-A: Contact your CIE to update Action IDs. Changes may require re-testing.
+**Q: How long does the integration take?**A: Typical integration takes 2-3 business days including testing and validation.
+
+**Q: Can I track both new and existing users?**A: Yes, but attribution rules depend on your CJ program terms and Branch configuration.
+
+**Q: What happens if I need to change Action IDs?**A: Contact your CIE to update Action IDs. Changes may require re-testing.
 
 ### Technical Questions
 
-**Q: Does Branch-CJ integration support deep linking?**
-A: Yes, Branch's deep linking works seamlessly with CJ attribution.**Q: Can I use custom domains with CJ links?**
-A: Yes, configure custom domains in Branch settings before generating CJ links.**Q: How accurate is the attribution?**
-A: Branch provides industry-leading attribution accuracy with proper SDK implementation.
+**Q: Does Branch-CJ integration support deep linking?**A: Yes, Branch's deep linking works seamlessly with CJ attribution.
+
+**Q: Can I use custom domains with CJ links?**A: Yes, configure custom domains in Branch settings before generating CJ links.
+
+**Q: How accurate is the attribution?**A: Branch provides industry-leading attribution accuracy with proper SDK implementation.
 
 ## Support and Contact
 
-
-
 ### Branch Support
 
-
-
 * **Branch Help Center**: [help.branch.io](https://help.branch.io)
-  * **Developer Documentation**: [developers.branch.io](https://developers.branch.io)
-    * **Community Forum**: [community.branch.io](https://community.branch.io)
+* **Developer Documentation**: [developers.branch.io](https://developers.branch.io)
+* **Community Forum**: [community.branch.io](https://community.branch.io)
 
 ### CJ Support
 
-
-
 * **CJ Support Center**: [support.cj.com](https://support.cj.com)
-  * **Integration Team**: Contact your assigned CIE
-    * **Technical Documentation**: [developers.cj.com](https://developers.cj.com)
+* **Integration Team**: Contact your assigned CIE
+* **Technical Documentation**: [developers.cj.com](https://developers.cj.com)
