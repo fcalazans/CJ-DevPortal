@@ -11,9 +11,7 @@ metadata:
 
 Managing affiliate program transactions includes handling order cancellations for various reasons such as returns or refunds. CJ Affiliate provides three distinct methods for processing order cancellations, each designed to meet different operational needs and technical capabilities.
 
-This guide covers cancellation method via bulk file upload available to advertisers:
-
-1. **Bulk File Upload** - Upload bulk cancellation files manually or via SFTP
+This guide covers cancellation method via bulk file upload available to advertisers: Upload bulk cancellation files manually or via SFTP
 
 ## Bulk File Upload
 
@@ -24,7 +22,7 @@ File uploads are ideal for:
 * High-volume cancellation processing
 * Regular batch cancellation workflows
 * Automated systems that generate cancellation files
-* Organizations with scheduled reconciliation processes
+* Organisations with scheduled reconciliation processes
 
 ### File Format Requirements
 
@@ -32,7 +30,7 @@ CJ accepts cancellation files in CSV format with specific column requirements:
 
 **Required Columns:**
 
-<Table>
+<Table align={["left","left","left","left"]}>
   <thead>
     <tr>
       <th>
@@ -200,7 +198,7 @@ CJ accepts cancellation files in CSV format with specific column requirements:
   </tbody>
 </Table>
 
-**Sample CSV File**
+**Example CSV File Content**
 
 | companyId | subscriptionId | orderId   | actionTrackerId | updateTime           |
 | --------- | -------------- | --------- | --------------- | -------------------- |
