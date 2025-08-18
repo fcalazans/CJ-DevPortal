@@ -239,22 +239,6 @@ CJ accepts cancellation files in CSV format with specific column requirements:
 * Monitor processing status
 * Maintain backup copies of uploaded files
 
-## Troubleshooting Common Issues
-
-### File Upload Issues
-
-**Problem:** File upload rejected
-
-* **Solution:** Verify CSV format matches required column structure
-* **Solution:** Check for special characters or formatting issues
-* **Solution:** Ensure file size is within limits (typically 10MB maximum)
-
-**Problem:** Partial file processing
-
-* **Solution:** Review error report for specific line-item issues
-* **Solution:** Validate data completeness and format consistency
-* **Solution:** Resubmit failed transactions in a separate file
-
 ## Security and Compliance Considerations
 
 ### Data Protection
