@@ -14,3 +14,5 @@ It's best to offer both always-on (evergreen) creatives and limited-time or seas
 ## Adding Creative Links
 
 <Anchor label="Video walkthrough for creating links" target="_blank" href="https://www.youtube.com/watch?v=2cAFm5p6AAk&feature=youtu.be">Video walkthrough for creating links</Anchor>
+
+<Embed typeOfEmbed="youtube" url="https://www.youtube.com/watch?v=2cAFm5p6AAk&feature=youtu.be" />
