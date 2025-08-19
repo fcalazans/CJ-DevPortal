@@ -3,6 +3,34 @@ title: Data Imports - Submitting Restatements
 deprecated: false
 hidden: false
 metadata:
+  title: Order Restatements CSV File Guide | Commission Junction
+  description: >-
+    Complete order restatements guide with CSV file format, field requirements,
+    and processing rules. Update affiliate commission-eligible transactions
+    accurately.
+  keywords:
+    - Order restatements CSV
+    - Commission Junction restatements
+    - Affiliate order corrections
+    - CSV order restatements
+    - Order restatement file format
+    - Commission adjustments CSV
+    - Affiliate transaction updates
+    - Order modification tracking
+    - How to create an order restatements CSV file
+    - Commission Junction order restatements format guide
+    - Affiliate order correction CSV template
+    - Order restatement file requirements explained
+    - CSV format for affiliate order corrections
+    - Affiliate commission restatement process step-by-step
+    - Order data correction CSV file structure
+    - CSV File Format
+    - Data Processing
+    - Commission Tracking
+    - Affiliate Marketing
+    - Order Management
+    - File Import
+    - ''
   robots: index
 ---
 # Order Restatements Guide
