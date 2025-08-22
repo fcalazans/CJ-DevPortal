@@ -70,7 +70,7 @@ Before implementing On-Click tracking, ensure you have:
 
 4. Record your `PUBLISHER_CID` and `TAG_ID` for the next steps
 
-> **📋 Note**: For detailed tag creation instructions, reference the [Publisher Tag Overview](https://developers.cj.com/docs/publisher-site-tracking/publisher-tag-overview).
+> **📋 Note**: For detailed tag creation instructions, reference the [Publisher Tag Overview](https://developer-portal-example.readme.io/docs/publisher-parameters#/).
 
 ### Step 2: Add the Publisher Tag Script
 
