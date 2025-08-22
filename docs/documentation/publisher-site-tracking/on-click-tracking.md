@@ -244,8 +244,6 @@ If validation tests fail or you encounter integration issues:
 
 4. Contact CJ Support through your Account Support Center with specific error details
 
-> **🔧 Interactive Element Opportunity**: API explorer showing different tracking link formats and their expected responses.
-
 ## Next Steps
 
 After successful implementation:
