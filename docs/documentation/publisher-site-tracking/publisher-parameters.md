@@ -3,6 +3,22 @@ title: Publisher Tag Overview
 deprecated: false
 hidden: false
 metadata:
+  description: >+
+    Implement CJ's Publisher Tag for enhanced affiliate tracking accuracy.
+    Features privacy-compliant tracking, reduced latency, and automatic
+    fallback. Complete setup guide with On-Load and On-Click options.
+
+  keywords:
+    - CJ Publisher Tag
+    - affiliate tracking solution
+    - cookie-less tracking
+    - JavaScript tracking integration
+    - publisher monetization
+    - tracking accuracy
+    - privacy-compliant affiliate marketing
+    - On-Click implementation
+    - On-Load implementation
+    - affiliate link optimization
   robots: index
 ---
 ## Introduction
