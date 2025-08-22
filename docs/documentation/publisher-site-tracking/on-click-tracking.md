@@ -3,6 +3,29 @@ title: On-Click Tracking
 deprecated: false
 hidden: false
 metadata:
+  description: >+
+    Complete step-by-step guide for implementing CJ's On-Click Publisher Tag for
+    JavaScript-based affiliate tracking. Includes installation, code examples,
+    testing procedures, and troubleshooting tips for seamless click tracking
+    without redirects on interstitial pages and dynamic link generation.
+
+  keywords:
+    - On-Click Publisher Tag
+    - CJ tracking implementation
+    - JavaScript affiliate tracking
+    - Commission Junction setup
+    - publisher tag integration
+    - affiliate link tracking
+    - CJ Publisher Tag
+    - interstitial page tracking
+    - bounceless tracking technology
+    - JavaScript navigation tracking
+    - cj.navigate() function
+    - Publisher CID
+    - TAG\_ID
+    - affiliate tracking code
+    - performance marketing tracking
+    - click attribution technology
   robots: index
 ---
 ## Overview
