@@ -203,15 +203,11 @@ window.location.assign(trackingLink);
 
 ### Troubleshooting Common Issues
 
-\| Issue | Symptom | Solution |
-
-\|-------|---------|----------|
-
-\| CJ object undefined | Fallback navigation triggers | Verify Publisher Tag placement and CID/TAG\_ID values |
-
-\| No V1 network request | Missing tracking data | Check `cj.navigate()` function call syntax |
-
-\| Redirect fails | User stays on current page | Verify tracking link format and accessibility |
+| Issue                 | Symptom                      | Solution                                              |
+| --------------------- | ---------------------------- | ----------------------------------------------------- |
+| CJ object undefined   | Fallback navigation triggers | Verify Publisher Tag placement and CID/TAG\_ID values |
+| No V1 network request | Missing tracking data        | Check `cj.navigate()` function call syntax            |
+| Redirect fails        | User stays on current page   | Verify tracking link format and accessibility         |
 
 ## Technical Support
 
@@ -238,11 +234,3 @@ After successful implementation:
 * Review performance metrics in your CJ dashboard
 
 * Explore advanced tracking options for enhanced attribution
-
-***
-
-## Metadata Description
-
-**Suggested Meta Description**: Complete step-by-step guide for implementing CJ's On-Click Publisher Tag for JavaScript-based affiliate tracking. Includes installation, code examples, testing procedures, and troubleshooting tips for seamless click tracking without redirects on interstitial pages and dynamic link generation.
-
-**Keywords**: On-Click Publisher Tag, CJ tracking implementation, JavaScript affiliate tracking, Commission Junction setup, publisher tag integration, affiliate link tracking, CJ Publisher Tag, interstitial page tracking, bounceless tracking technology, JavaScript navigation tracking, cj.navigate() function, Publisher CID, TAG\_ID, affiliate tracking code, performance marketing tracking, click attribution technology
