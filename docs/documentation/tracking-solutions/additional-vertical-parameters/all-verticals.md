@@ -66,5 +66,6 @@ All vertical parameters listed in this documentation can be utilized regardless 
 
 ## All Verticals Parameters
 
-
 
+
+<br />
