@@ -66,10 +66,6 @@ All vertical parameters listed in this documentation can be utilized regardless 
 
 ## All Verticals Parameters
 
-
-
-## All Verticals Parameters
-
 The following parameters are available for all verticals and cover general transaction, customer, and business attributes.
 
 | Parameter                       | Description & Examples                                                                                                                                                                                                                                                                                         | Expected Value                                                                                                                                                                                    | Available for Situational Commissioning | Commonly Integrated for Reporting/Situational Commissioning |
@@ -130,5 +126,3 @@ The following parameters are available for all verticals and cover general trans
 | **taxAmount**                   | Total tax amount for the order.<br />_Example: "8.50", "125.75"_                                                                                                                                                                                                                                               | Numeric                                                                                                                                                                                           | Yes                                     | Standard                                                    |
 | **taxType**                     | Type of tax assessed.<br />_Example: "STATE" (state tax), "LOCAL" (local tax)_                                                                                                                                                                                                                                 | ADMINISTRATIVE, CARRIER, DELIVERY, FEDERAL_UNIVERSAL_SERVICE, LOCAL, REGULATORY_COST_RECOVERY, ROOM, SEGMENT, STATE, TOURIST, V911_SERVICE                                                        | Yes                                     | Standard                                                    |
 | **upsell**                      | Whether customer upgraded from trial to paid.<br />_Example: "Yes" (converted from trial), "No" (direct purchase)_                                                                                                                                                                                             | Yes, No                                                                                                                                                                                           | Yes                                     | Standard                                                    |
-
-
