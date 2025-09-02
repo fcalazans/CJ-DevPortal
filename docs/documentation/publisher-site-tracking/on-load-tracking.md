@@ -13,10 +13,6 @@ The On-Load Publisher Tag automatically detects and enhances existing CJ trackin
   ### **Key Benefit:** Automatically upgrades all CJ tracking links on your site to use advanced bounceless tracking technology, eliminating redirect delays while maintaining full click attribution.
 </Callout>
 
-<Callout icon="💡" theme="default">
-  ### **Key Benefit:** Automatically upgrades all CJ tracking links on your site to use advanced bounceless tracking technology, eliminating redirect delays while maintaining full click attribution.
-</Callout>
-
 ## When to Use On-Load Tracking
 
 Choose On-Load tracking when your website:
