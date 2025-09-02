@@ -3,6 +3,17 @@ title: On-Load Tracking
 deprecated: false
 hidden: false
 metadata:
+  description: >
+    Complete guide to implementing CJ's On-Load Publisher Tag for automatic
+    affiliate link tracking. Includes WordPress, Blogger, GTM setup +
+    troubleshooting.
+  keywords:
+    - On-Load Publisher Tag
+    - CJ Publisher Tag implementation
+    - Commission Junction On-Load tag
+    - CJ affiliate tracking setup
+    - Publisher tag installation guide
+    - On-Load tag implementation
   robots: index
 ---
 ## Overview
