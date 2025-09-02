@@ -3,6 +3,21 @@ title: Overview and All Verticals Parameters
 deprecated: false
 hidden: false
 metadata:
+  title: >-
+    vertical parameters situational commissioning CJ affiliate marketing
+    transaction-level attributes commission structures affiliate tracking
+    parameters performance marketing analytics CJ commission junction
+  description: |-
+    - "how to implement vertical parameters CJ"
+    - "situational commissioning setup guide"
+    - "affiliate marketing transaction attributes"
+    - "CJ vertical parameters best practices"
+    - "commission junction flexible rates"
+    - "travel affiliate tracking parameters"
+    - "finance vertical commission setup"
+    - "customer status affiliate tracking"
+    - "promotional campaign affiliate tracking"
+    - "loyalty program affiliate integration"
   robots: index
 ---
 Vertical parameters are additional data points that can be passed with transactions to provide deeper insights into customer behavior, purchase patterns, and business performance. These parameters enhance your data analysis, budget management, and optimization capabilities while enabling flexible commission structures through Situational Commissioning. They are supplemental to the mandatory data points needed by CJ to provide core tracking, attribution, and commissioning services on the network.
