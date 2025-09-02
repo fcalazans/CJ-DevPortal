@@ -5,10 +5,6 @@ hidden: false
 metadata:
   robots: index
 ---
-<br />
-
-# Submitting a Support Request
-
 When you encounter issues not covered by the documentation, follow these steps to submit a support request and get help from our support teams. If you have a dedicated CJ contact or agency, you can reach out to them directly.
 
 ## Prerequisites
