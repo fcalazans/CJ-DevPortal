@@ -1,5 +1,5 @@
 ---
-title: Overview
+title: Overview and All Verticals Parameters
 deprecated: false
 hidden: false
 metadata:
@@ -63,3 +63,8 @@ All vertical parameters listed in this documentation can be utilized regardless 
 * **Completeness**: Include all relevant parameters for each transaction
 * **Format Compliance**: Follow the specified data formats (ISO standards, numeric values, etc.)
 * **Encoding**: Use proper character encoding for international characters
+
+## All Verticals Parameters
+
+
+
