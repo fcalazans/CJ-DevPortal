@@ -1,16 +1,17 @@
 ---
 title: On-Load Tracking
-excerpt: >-
-  The On-Load Publisher Tag automatically detects and enhances existing CJ
-  tracking links on your web pages. This solution transforms static affiliate
-  links into dynamic, trackable interactions using CJ's bounceless technology
-  without requiring individual link modifications.
 deprecated: false
 hidden: false
 metadata:
   robots: index
 ---
-<br />
+## Overview
+
+The On-Load Publisher Tag automatically detects and enhances existing CJ tracking links on your web pages. This solution transforms static affiliate links into dynamic, trackable interactions using CJ's bounceless technology without requiring individual link modifications.
+
+<Callout icon="💡" theme="default">
+  ### **Key Benefit:** Automatically upgrades all CJ tracking links on your site to use advanced bounceless tracking technology, eliminating redirect delays while maintaining full click attribution.
+</Callout>
 
 <Callout icon="💡" theme="default">
   ### **Key Benefit:** Automatically upgrades all CJ tracking links on your site to use advanced bounceless tracking technology, eliminating redirect delays while maintaining full click attribution.
