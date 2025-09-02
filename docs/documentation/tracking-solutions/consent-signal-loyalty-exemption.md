@@ -3,6 +3,18 @@ title: Consent Signal & Loyalty Exemption
 deprecated: false
 hidden: false
 metadata:
+  description: >-
+    Implement CJ's Consent Signal and Loyalty Exemption features to align
+    tracking with user privacy preferences. Step-by-step guide for developers
+    with code examples, verification steps, and troubleshooting tips.
+  keywords:
+    - CJ Consent Signal
+    - Loyalty Exemption
+    - CJ Universal Tag
+    - Commission Junction tracking
+    - Consent management implementation
+    - Cookie consent tracking
+    - Advertiser consent status
   robots: index
 ---
 ## Overview
