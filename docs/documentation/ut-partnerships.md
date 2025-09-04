@@ -1,5 +1,5 @@
 ---
-title: UT Partnerships
+title: Universal Tag Partnerships
 deprecated: false
 hidden: false
 metadata:
