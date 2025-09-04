@@ -1,5 +1,5 @@
 ---
-title: Open Ended Life Cycle (Pending Action)
+title: Open Ended Lifecycle (Pending Action)
 deprecated: false
 hidden: false
 metadata:
