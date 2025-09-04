@@ -8,6 +8,8 @@ metadata:
 ---
 These parameters are designed for financial services including credit cards, loans, banking, and investment products.
 
+All vertical parameters listed in this documentation can be utilized regardless of your account's vertical classification. Parameters are organized by vertical to showcase the most used parameters for each industry, but there are no restrictions on cross-vertical usage.
+
 | Parameter               | Description & Examples                                                                                          | Expected Value                                                                                                                                                                                                  | Available for Situational Commissioning | Commonly Integrated for Reporting/Situational Commissioning |
 | ----------------------- | --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------- | ----------------------------------------------------------- |
 | **annualFee**           | Annual fee amount for financial product.<br />_Example: "95.00", "450.00", "0.00"_                              | Numeric                                                                                                                                                                                                         | Yes                                     | Standard                                                    |
