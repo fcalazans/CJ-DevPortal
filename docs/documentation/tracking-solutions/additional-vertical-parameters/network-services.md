@@ -6,7 +6,9 @@ hidden: false
 metadata:
   robots: index
 ---
-These parameters are for telecommunications and utility services.
+These parameters are for telecommunications and utility services. 
+
+All vertical parameters listed in this documentation can be utilized regardless of your account's vertical classification. Parameters are organized by vertical to showcase the most used parameters for each industry, but there are no restrictions on cross-vertical usage.
 
 | Parameter             | Description & Examples                                                                   | Expected Value                                                                   | Available for Situational Commissioning | Commonly Integrated for Reporting/Situational Commissioning |
 | --------------------- | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | --------------------------------------- | ----------------------------------------------------------- |
