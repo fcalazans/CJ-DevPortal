@@ -25,6 +25,11 @@ metadata:
     - Commission Junction order corrections
     - Affiliate tracking data updates
   robots: index
+next:
+  pages:
+    - slug: transfer-methods
+      title: Transfer Methods
+      type: basic
 ---
 # Understanding Order Restatements
 
