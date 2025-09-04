@@ -1,5 +1,5 @@
 ---
-title: Overview and All Verticals Parameters
+title: All Verticals Parameters
 deprecated: false
 hidden: false
 metadata:
