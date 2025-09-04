@@ -176,4 +176,4 @@ Ready to implement order restatements? Choose your path:
 
 ***
 
-*Need help choosing the right approach? Contact your Client Integration Engineer for personalized guidance based on your specific use case and technical requirements.*
+_Need help choosing the right approach? Contact your Client Integration Engineer for personalized guidance based on your specific use case and technical requirements._
