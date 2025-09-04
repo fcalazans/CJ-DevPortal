@@ -1,5 +1,5 @@
 ---
-title: CJ's Click ID (cjevent)
+title: 'CJEVENT: CJ''s Click ID '
 deprecated: false
 hidden: false
 metadata:
