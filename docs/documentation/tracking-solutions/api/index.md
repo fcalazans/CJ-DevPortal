@@ -69,15 +69,16 @@ To attribute an order to a publisher partner, every new order **must** include d
 
 ### Data Quality
 
-   * **Consistent formatting** - Use the same date/time format throughout
-   * **Accurate attribution** - Always include valid cjEvent when possible
-   * **Complete item data** - Include all required fields for items
-         
+* **Consistent formatting** - Use the same date/time format throughout
+* **Accurate attribution** - Always include valid cjEvent when possible
+* **Complete item data** - Include all required fields for items
+
 ### Performance
 
-   * **Batch efficiently** - Send up to 10,000 orders per request
-   * **Handle errors gracefully** - Implement retry logic for failed requests
-   * **Monitor processing times** - Allow up to 2 hours for order processing
+* **Batch efficiently** - Send up to 10,000 orders per request
+* **Handle errors gracefully** - Implement retry logic for failed requests
+* **Monitor processing times** - Allow up to 2 hours for order processing
+
 <br />
 
 ***
