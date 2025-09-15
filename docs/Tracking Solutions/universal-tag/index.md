@@ -63,3 +63,7 @@ If your site uses Content Security Policy, add these domains to your allowlist:
 * **Avoid special characters** in itemId (use only alphanumeric, dashes, underscores)
 * **Don't include tax or shipping** in amount calculations
 * **Never hardcode test values** in production
+
+### Testing
+
+<br />
