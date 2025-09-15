@@ -1,5 +1,5 @@
 ---
-title: 'Welcome to CJ! '
+title: Welcome to CJ!
 deprecated: false
 hidden: false
 metadata:
