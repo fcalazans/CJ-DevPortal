@@ -1,5 +1,5 @@
 ---
-title: How to test & validate Universal Tag
+title: How to test & validate
 excerpt: >-
   1. How to confirm Site Page tag 2. How to confirm Conversion Tag 3. How to
   place test order 4. Checking cookies. 
