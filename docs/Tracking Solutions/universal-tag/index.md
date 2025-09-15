@@ -14,6 +14,9 @@ next:
     - slug: site-page-tag
       title: Site Page Tag
       type: basic
+    - title: UT-Test
+      type: link
+      url: https://developer-portal-example.readme.io/docs/ut-1#/
 ---
 ## What You'll Accomplish
 
@@ -66,4 +69,4 @@ If your site uses Content Security Policy, add these domains to your allowlist:
 
 ### Testing
 
-<br />
+<Anchor label="UT Testing" target="_blank" href="https://developer-portal-example.readme.io/docs/ut-1#/">UT Testing</Anchor>
