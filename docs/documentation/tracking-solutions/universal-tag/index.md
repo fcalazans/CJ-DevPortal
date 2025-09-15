@@ -32,6 +32,7 @@ Before starting, ensure you have:
 
 * **Enterprise ID**: Your CJ Account ID - provided by your CJ Client Integration Engineer
 * **Action Tracker ID(s)**: Specific to your conversion events - provided by your CJ Client Integration Engineer.
+* **Tag ID**: Specific to your conversion events - provided by your CJ Client Integration Engineer
 * **GDPR Compliance**: Ability to accept `cjdata` URL parameter
 * **Content Security Policy**: Updated to allow CJ domains
 
