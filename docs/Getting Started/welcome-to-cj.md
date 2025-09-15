@@ -2,7 +2,7 @@
 title: Welcome to CJ!
 deprecated: false
 hidden: false
-icon: far fa-face-holding-back-tears
+icon: fad fa-hand-wave
 metadata:
   robots: index
 ---
