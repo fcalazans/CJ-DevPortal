@@ -49,21 +49,25 @@ cj.sitePage = {
 <!-- END CJ TRACKING CODE -->
 ```
 
-> 📋 The `TAG_ID` value required in the script URL will be provided by your Client Integration Engineer during the setup process.
+<Callout icon="📋" theme="default">
+  ### The `TAG_ID` value required in the script URL will be provided by your Client Integration Engineer during the setup process.
+</Callout>
 
 ### 1.2 Configure Page Visit Parameters
 
 Replace the placeholder values with your actual data:
 
-| Parameter          | Description                                                                                                                                                             | Required    |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| `enterpriseId`     | Your CJ Enterprise ID                                                                                                                                                   | ✅ Yes       |
-| `pageType`         | Type of page (see Page Types table below)                                                                                                                               | ⚪Optional\* |
-| `referringChannel` | Marketing channel source                                                                                                                                                | ⚪Optional\* |
-| `cartSubtotal`     | Cart subtotal (cart pages only)                                                                                                                                         | ⚪ Optional  |
-| `items`            | Include all items in the shopping cart. Should only be populated when the user is on a shopping cart page. Should not include taxes or shipping costs (cart pages only) | ⚪ Optional  |
+| Parameter          | Description                                                                                                                                                             | Required   |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| `enterpriseId`     | Your CJ Enterprise ID                                                                                                                                                   | ✅ Yes      |
+| `pageType`         | Type of page (see Page Types table below)                                                                                                                               | ⚪Optional* |
+| `referringChannel` | Marketing channel source                                                                                                                                                | ⚪Optional* |
+| `cartSubtotal`     | Cart subtotal (cart pages only)                                                                                                                                         | ⚪ Optional |
+| `items`            | Include all items in the shopping cart. Should only be populated when the user is on a shopping cart page. Should not include taxes or shipping costs (cart pages only) | ⚪ Optional |
 
-\***Required for Cross Channel Journey insights**
+***Required for Cross Channel Journey insights**
+
+*ADD Cross Channel Journey Information*
 
 ### 1.3 Page Types Reference
 
