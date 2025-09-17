@@ -1,5 +1,5 @@
 ---
-title: How to valdiate New Orders Batch Data File
+title: How to validate New Orders Batch Data File
 deprecated: false
 hidden: false
 metadata:
