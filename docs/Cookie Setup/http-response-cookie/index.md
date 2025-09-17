@@ -1,5 +1,5 @@
 ---
-title: HTTP cookie setup for tracking
+title: HTTP Cookie
 deprecated: false
 hidden: false
 metadata:
