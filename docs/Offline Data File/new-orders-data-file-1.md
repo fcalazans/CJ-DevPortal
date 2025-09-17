@@ -1,5 +1,5 @@
 ---
-title: New Orders Data File
+title: New Orders Batch
 deprecated: false
 hidden: false
 metadata:
