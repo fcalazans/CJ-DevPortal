@@ -1,5 +1,5 @@
 ---
-title: How to validate New Orders API
+title: Testing & Validation
 deprecated: false
 hidden: false
 metadata:
