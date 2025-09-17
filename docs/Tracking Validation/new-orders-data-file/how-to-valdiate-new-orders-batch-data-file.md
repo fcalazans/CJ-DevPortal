@@ -1,5 +1,5 @@
 ---
-title: 'How to test & validate '
+title: Testing & Validation
 deprecated: false
 hidden: false
 metadata:
