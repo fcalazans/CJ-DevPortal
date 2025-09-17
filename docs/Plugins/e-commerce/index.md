@@ -1,5 +1,5 @@
 ---
-title: e-commerce
+title: E-Commerce Apps
 deprecated: false
 hidden: false
 metadata:
