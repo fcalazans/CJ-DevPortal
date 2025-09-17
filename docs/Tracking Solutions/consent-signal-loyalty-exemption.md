@@ -1,7 +1,7 @@
 ---
 title: Consent Signal & Loyalty Exemption
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   description: >-
     Implement CJ's Consent Signal and Loyalty Exemption features to align
