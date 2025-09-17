@@ -1,5 +1,5 @@
 ---
-title: MMP
+title: Mobile Measurement Platforms (MMP)
 deprecated: false
 hidden: false
 metadata:
