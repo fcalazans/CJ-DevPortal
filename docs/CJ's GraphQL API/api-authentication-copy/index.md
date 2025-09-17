@@ -1,5 +1,5 @@
 ---
-title: Commission Detail API
+title: Commission Detail API Sandbox
 deprecated: false
 hidden: false
 link:
