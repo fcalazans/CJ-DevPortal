@@ -1,7 +1,7 @@
 ---
 title: Open Ended Lifecycle (Pending Action)
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---
