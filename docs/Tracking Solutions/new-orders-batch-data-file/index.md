@@ -1,5 +1,5 @@
 ---
-title: New Orders Batch Data File
+title: New Orders Data File
 excerpt: >-
   A **new order** is any unique order that you haven't sent to CJ Affiliate yet,
   identified by your Order ID, CJ Action ID, and Enterprise ID. New Orders files
