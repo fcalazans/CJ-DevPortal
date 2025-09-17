@@ -1,5 +1,5 @@
 ---
-title: Google Tag Manager - Server
+title: Google Server-Side Tag Manager
 deprecated: false
 hidden: false
 metadata:
