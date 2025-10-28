@@ -96,6 +96,7 @@ Switch to the **Console tab** in Developer Tools:
 | No `emjcd` call appears             | Conversion tag not firing    | Ensure the conversion-specific code is present on the confirmation page            |
 | `emjcd` returns non-200 status      | Server or connectivity issue | Check network connectivity and try again; contact CJ Support if issue persists     |
 | `window.cj.order` returns undefined | Order object not populated   | Verify conversion tag implementation and that order data is being passed correctly |
+| Incorrect order data                | Incorrect variable mapping   | Recheck variable mapping and ensure no PII is included.                            |
 
 ## What Success Looks Like
 
