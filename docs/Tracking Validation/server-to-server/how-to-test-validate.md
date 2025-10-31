@@ -12,8 +12,8 @@ metadata:
 Server-to-Server (S2S) tracking allows your server to send transaction or lead data directly to CJ's servers. It can be used as:
 
 * **Primary tracking method** – when you prefer backend tracking instead of a client-side pixel.
-* **In-App tracking** – for mobile apps or environments where frontend pixels cannot fire.
 * **Concurrent tracking** – as a backup method to ensure complete attribution coverage when browser restrictions (e.g., ITP) prevent pixel tracking.
+* **In-App tracking** – for mobile apps or environments where frontend pixels cannot fire.
 
 ## How Concurrent S2S Tracking Works
 
