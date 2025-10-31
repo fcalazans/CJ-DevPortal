@@ -6,6 +6,23 @@ excerpt: >-
 deprecated: false
 hidden: false
 metadata:
+  title: >-
+    How to Validate CJ Universal Tag: Verify tag.js, pageInfo, and seteventid
+    Calls for Affiliate Tracking
+  description: >-
+    Learn how to validate your CJ Universal Tag implementation using browser
+    developer tools. This guide walks marketers and developers through verifying
+    tag.js, pageInfo, and seteventid calls to ensure accurate affiliate
+    tracking.
+  keywords:
+    - CJ Universal Tag
+    - affiliate tracking validation
+    - tag.js verification
+    - pageInfo payload
+    - seteventid cookie
+    - cjevent parameter
+    - CJ integration troubleshooting
+    - CJ developer tools
   robots: index
 ---
 # Validating the CJ Site Page Tag
