@@ -64,7 +64,7 @@ You can create a test link in your CJ Account Manager under:
 3. Include sale items and coupon codes to verify discount logic.
 4. Proceed to checkout and complete the purchase.
 5. Once redirected to the confirmation page, search for `emjcd` in the Network tab.
-6. Verify that the request to `emjcd.com` returns a 200 or 302 response.
+6. Verify that the request to `emjcd.com` returns a 200 response.
 7. Share the confirmation page URL or a screenshot with your CIE for validation.
 
 Your CIE will look up the order in CJ's system and confirm that it was received and processed successfully.
@@ -89,7 +89,7 @@ This comparison ensures data parity and confirms that both tracking methods attr
 
 ## Tracking Additional Parameters
 
-CJ supports many transaction-based (vertical) parameters that can be used for custom reporting or commissioning.
+CJ supports many vertical parameters that can be used for custom reporting or commissioning.
 
 **Your CIE will:**
 
