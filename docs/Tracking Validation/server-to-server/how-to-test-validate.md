@@ -32,7 +32,7 @@ Concurrent tracking runs alongside your default frontend integration. If a trans
 
 An S2S call is a server-to-server HTTP request containing parameters that CJ uses to attribute and process transactions.
 
-### Example — Basic Action (no item-level data)
+### Example — Simple Action (no item-level data)
 
 ```
 method=S2S&DISCOUNT=5.00&AMOUNT=10&CID=1234567&signature=9ee39f394d21a7f4848ab78a78da00c3&cjevent=06c9d7f9b4c611f082dd00ff0a1ajepwm&TYPE=12345&eventTime=2025-10-29T12%3A59%3A11%2B00%3A00&CURRENCY=USD&OID=654321&COUPON=FIVEOFF
