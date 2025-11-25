@@ -37,13 +37,7 @@ Switch to Live Mode when:
 * You're ready to process real orders
 * You want data to appear in Commission Detail reporting
 
-***
-
-<Accordion title="My Accordion Title" icon="fa-info-circle">
-  Lorem ipsum dolor sit amet, **consectetur adipiscing elit.** Ut enim
-  ad minim veniam, quis nostrud exercitation ullamco. Excepteur sint
-  occaecat cupidatat non proident!
-</Accordion>
+<br />
 
 ## Step 2: Implement the createOrders Mutation
 
