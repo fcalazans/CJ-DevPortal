@@ -67,6 +67,7 @@ For more information on implementing Situational Commissioning in the platform, 
 * Compatibility with your existing tracking methods
 * Alignment with your business goals
 * Proper configuration for Situational Commissioning (if applicable)
+* Vertical parameters are only available at the **Order Level**. We currently do not support additional item level vertical parameters at the moment. 
 
 ### Parameter Availability
 
