@@ -52,9 +52,11 @@ To attribute an order to a publisher partner, every new order **must** include d
 
 ### Technical Limitations
 
-* ❌ Event times cannot be in the future
-* ❌ Maximum 100 items per order
-* ❌ Maximum 10,000 orders per submission
+❌ Event times cannot be in the future
+
+❌ Maximum 100 items per order
+
+❌ Maximum 10,000 orders per submission
 
 ***
 
