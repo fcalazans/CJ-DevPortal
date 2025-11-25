@@ -23,10 +23,13 @@ next:
 
 After completing this integration, you'll have:
 
-* ✅ CJ tracking script loaded on all website pages
-* ✅ Page visit tracking on non-conversion pages
-* ✅ Conversion tracking on confirmation/thank you pages
-* ✅ Cross-channel journey insights (optional)
+✅ CJ tracking script loaded on all website pages
+
+✅ Page visit tracking on non-conversion pages
+
+✅ Conversion tracking on confirmation/thank you pages
+
+✅ Cross-channel journey insights (optional)
 
 ***
 
