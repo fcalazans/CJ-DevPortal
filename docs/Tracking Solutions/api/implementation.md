@@ -37,8 +37,6 @@ Switch to Live Mode when:
 * You're ready to process real orders
 * You want data to appear in Commission Detail reporting
 
-<br />
-
 ## Step 2: Implement the createOrders Mutation
 
 ### Basic Request Structure
