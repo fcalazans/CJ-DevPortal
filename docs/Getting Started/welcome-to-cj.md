@@ -6,9 +6,7 @@ icon: fad fa-hand-wave
 metadata:
   robots: index
 ---
-Modern affiliate marketing requires a robust strategy to navigate the evolution of browser privacy settings, the deprecation of third-party cookies, and the prevalence of ad blockers. To ensure the highest level of measurement integrity, CJ recommends a **Concurrent Tracking** approach.
-
-Concurrent tracking runs a browser-side solution (Universal Tag) and a server-side solution in parallel. This hybrid model ensures full scalability for commissioning while maintaining deep consumer insights—all without risking duplicate reporting or commissioning impact.
+Modern affiliate marketing requires a robust strategy to navigate the evolution of browser privacy settings, the deprecation of third-party cookies, and the prevalence of ad blockers. To ensure the highest level of measurement integrity, CJ recommends a **Concurrent Tracking** approach. Concurrent tracking runs a browser-side solution (Universal Tag) and a server-side solution in parallel. This hybrid model ensures full scalability for commissioning while maintaining deep consumer insights—all without risking duplicate reporting or commissioning impact.
 
 ## I want to set up new tracking
 
@@ -37,31 +35,32 @@ If your organization already leverages a Customer Data Platform (CDP) or a Serve
 
 ***
 
-## 📊 I want to enable Advanced Solutions
-
-Our tracking infrastructure is purpose-built to support complex commissioning logic. All integration methods listed above support:
-
-* **Clickless Tracking:** Track conversions that occur without a traditional click.
-* **Situational Commissioning:** Create dynamic commissioning rules based on specific order attributes.
-* **Item-Based Commissioning:** Reward partners based on the specific products or categories within a single order.
-
-***
-
 ## ✅ Integration Checklist
 
-Follow these steps to ensure a successful, high-fidelity integration with CJ.
+Selecting the optimal method requires an evaluation of how your organization currently shares first-party data and the required level of technical effort for implementation.
 
-* [ ] **Audit Data Sharing:** Determine how your organization currently shares first-party data with third parties to identify the easiest integration path.
-* [ ] **Select Your Method:** Choose between GraphQL, S2S Post Back, or File Import based on your backend capabilities.
-* [ ] **Deploy Universal Tag:** Ensure the CJ Universal Tag is firing correctly across all relevant browser-side events.
-* [ ] **Map Action Events:** Align your internal event triggers (e.g., `order_complete`) with CJ's required data fields.
-* [ ] **Verify Concurrency:** Ensure both browser and server signals are sending the same unique transaction ID to allow for automated de-duplication.
-* [ ] **Test Commissioning:** Use CJ's testing environment to verify that Clickless or Item-Based rules are triggering as expected.
-* [ ] **Go Live:** Coordinate with your CJ Account Team to move your integration into production.
+### Phase 1: Assessment & Strategy
+
+* [ ] **Data Audit:** Identify current first-party data sharing protocols with third-party partners.
+* [ ] **Method Selection:** Evaluate the level of effort between GraphQL, S2S, and File Import based on internal engineering resources.
+
+### Phase 2: Implementation
+
+* [ ] **Universal Tag Deployment:** Implement the browser-based tag to capture granular consumer insights.
+* [ ] **Server-Side Configuration:** Configure your selected backend method to run in parallel with the Universal Tag.
+* [ ] **Event Mapping:** Align internal event triggers with CJ-required data fields.
+
+### Phase 3: Validation & Launch
+
+* [ ] **Solution Testing:** Verify that both client-side and server-side implementations are working and sending data accurately. 
+* [ ] **Final Review:** Consult with your CJ account team to review the integration path and address any technical nuances.
 
 ***
 
-### Need Help?
+## Support and Resources
 
-* **Documentation:** Explore our deep-dive guides for [GraphQL API](#) or [S2S Post Back](#).
-* **Direct Support:** Reach out to your dedicated CJ team or submit a case via the [CJ Support Center](https://support.cj.com).
+For comprehensive technical specifications or to resolve implementation queries:
+
+* **Documentation:** Review CJ’s technical documentation and example guides.
+* **Inquiries:** Contact your dedicated CJ account representative.
+* **Support Center:** Submit a technical inquiry via the CJ Support Center.
