@@ -6,11 +6,11 @@ icon: fad fa-hand-wave
 metadata:
   robots: index
 ---
-Modern affiliate marketing requires a robust strategy to navigate the evolution of browser privacy settings, the deprecation of third-party cookies, and the prevalence of ad blockers. To ensure the highest level of measurement integrity, CJ recommends a **Concurrent Tracking** approach. 
+Modern affiliate marketing requires a robust strategy to navigate the evolution of browser privacy settings, the deprecation of third-party cookies, and the prevalence of ad blockers. To ensure the highest level of measurement integrity, CJ recommends a **Concurrent Tracking** approach.
 
 Concurrent tracking runs a browser-side solution (Universal Tag) and a server-side solution in parallel. This hybrid model ensures full scalability for commissioning while maintaining deep consumer insights—all without risking duplicate reporting or commissioning impact.
 
-## 🚀 I want to set up new tracking
+## I want to set up new tracking
 
 To achieve "the best of both worlds"—measurement integrity and deep insights—most developers will implement the Universal Tag alongside one of our three server-side methods.
 
