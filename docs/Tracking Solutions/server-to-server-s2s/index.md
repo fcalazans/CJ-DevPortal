@@ -8,6 +8,7 @@ excerpt: >-
   existing browser-based tracking. 
 deprecated: false
 hidden: false
+icon: far fa-server
 metadata:
   robots: index
 ---
