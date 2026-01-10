@@ -7,7 +7,7 @@ excerpt: >-
   like detailed insights and custom commission structures.
 deprecated: false
 hidden: false
-icon: 📁
+icon: far fa-file-csv
 metadata:
   robots: index
 ---
