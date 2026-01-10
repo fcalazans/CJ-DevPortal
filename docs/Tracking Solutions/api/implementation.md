@@ -41,7 +41,7 @@ Switch to Live Mode when:
 
 ### Basic Request Structure
 
-```graphql Standard
+```graphql General
 mutation { 
   createOrders(newOrders:[{ 
     enterpriseId: YOUR_ENTERPRISE_ID, 
