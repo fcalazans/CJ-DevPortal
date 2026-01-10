@@ -1,5 +1,10 @@
 ---
 title: Overview
+excerpt: >-
+  The CJ Universal Tag is a JavaScript-based tracking solution that captures
+  customer interactions across your website to enable accurate affiliate
+  marketing attribution. This guide provides step-by-step instructions for
+  implementing the Universal Tag on your website.
 deprecated: false
 hidden: false
 icon: fad fa-rocket-launch
