@@ -6,6 +6,7 @@ excerpt: >-
   testing, and troubleshooting to ensure successful integration.
 deprecated: false
 hidden: false
+icon: ⚡
 metadata:
   robots: index
 next:
