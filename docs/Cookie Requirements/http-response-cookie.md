@@ -5,11 +5,11 @@ hidden: false
 metadata:
   robots: index
 ---
-This guide explains how to implement a HTTP cookie to capture CJ's Click ID during redirects ensuring accurate tracking and reporting of conversions.
+This guide explains how to implement a HTTP cookie to capture CJ's Event ID during redirects ensuring accurate tracking and reporting of conversions.
 
 ## Overview
 
-HTTP cookies provide a reliable mechanism for capturing and storing CJ's Click ID when users are redirected from affiliate links to your website. This method is especially valuable for:
+HTTP cookies provide a reliable mechanism for capturing and storing CJ's Event ID when users are redirected from affiliate links to your website. This method is especially valuable for:
 
 * Maintaining tracking across redirects
 * Handling scenarios where client-side JavaScript might not execute reliably
@@ -17,9 +17,9 @@ HTTP cookies provide a reliable mechanism for capturing and storing CJ's Click I
 
 ## Implementation Steps
 
-1. **Capture the Click ID parameter**
+1. **Capture the CJEVENT parameter**
 
-When users arrive at your domain from a CJ affiliate link, they'll have a URL parameter containing the click ID named **cjevent**. First, extract this parameter in your server-side code:
+When users arrive at your domain from a CJ affiliate link, they'll have a URL parameter containing the CJ's Event ID named **cjevent**. First, extract this parameter in your server-side code:
 
 ```php PHP
 // Example using PHP
