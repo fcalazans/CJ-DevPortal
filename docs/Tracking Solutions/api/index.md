@@ -11,8 +11,3 @@ next:
       title: Implementation
       type: basic
 ---
-<br />
-
-<br />
-
-***
