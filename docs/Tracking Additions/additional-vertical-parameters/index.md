@@ -1,34 +1,26 @@
 ---
 title: Additional Vertical Parameters
+excerpt: >-
+  To improve your data analysis, budget management and optimization, we
+  recommend enhancing your integration by adding more vertical parameters.
+  Before you proceed, please consult with the CJ team. This will help ensure
+  that the new parameters are compatible with your existing tracking method and
+  are in line with your business goals.  Please note that all vertical
+  parameters listed below can be utilized regardless of the account's vertical.
+  These are separated to showcase the most common parameters returned for each
+  vertical but are not restricted.
 deprecated: false
 hidden: false
 metadata:
   robots: index
 ---
-### Parameter Selection
+# Vertical-Specific Parameters
 
-* **Focus on Business Value**: Choose parameters that align with your business objectives and commission strategy
-* **Data Availability**: Ensure you can consistently provide accurate values for selected parameters
-* **Future Scalability**: Consider parameters that will remain relevant as your business grows
+Vertical conversion parameters allow you to pass industry-specific metadata to CJ. This data enriches your reporting and allows for more granular commissioning strategies.
 
-### Data Formatting
+### Jump to Your Industry
 
-* **Date/Time**: Always use ISO 8601 format in UTC (yyyy-mm-ddThh24:mm:ss.sssZ)
-* **UTC Offset Format**: yyyy-mm-ddThh:mm:ss.sss+00:00
-* **Country Codes**: Use ISO 3166-1 alpha-2 for customerCountry, alpha-3 for travel destinations
-* **Numeric Values**: Use decimal format for monetary values (e.g., "123.45")
-* **Boolean Values**: Use "Yes" or "No" for boolean parameters
-
-### Implementation Tips
-
-* **Start Simple**: Begin with a few key parameters and expand gradually
-* **Test Thoroughly**: Validate parameter values before full implementation
-* **Monitor Performance**: Track the impact of new parameters on reporting and commissioning
-* **Document Internally**: Maintain clear documentation of your parameter usage
-
-### Common Pitfalls to Avoid
-
-* **Inconsistent Values**: Ensure standardized values across all transactions
-* **Missing Required Pairs**: Some parameters require companion values (e.g., originCity requires originState)
-* **Incorrect Formats**: Follow specified formats exactly, especially for dates and country codes
-* **Overcomplication**: Don't implement more parameters than you can effectively use
+* [Retail & E-commerce](#retail--e-commerce)
+* [Travel & Hospitality](#travel--hospitality)
+* [Financial Services](#financial-services)
+* [Network & Subscription Services](#network--subscription-services)
