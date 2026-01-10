@@ -2,7 +2,7 @@
 title: Universal Tag
 deprecated: false
 hidden: false
-icon: 🚀
+icon: far fa-rocket-launch
 metadata:
   robots: index
 next:
