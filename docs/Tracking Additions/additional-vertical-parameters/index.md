@@ -3,11 +3,7 @@ title: Additional Vertical Parameters
 excerpt: >-
   CJ’s Situational Commissioning solution leverages our extensive vertical
   attributes which can be passed at the time of each transaction for flexible
-  commissioning.  With Situational Commissioning you can commission at a higher
-  rate for attributes deemed most important to your business. Publishers have
-  full transparency into the commission rates in Program Terms. In addition,
-  all Situational Commissioning details are available to you and your Publishers
-  in Commission Detail reporting and in Insights. 
+  commissioning. 
 deprecated: false
 hidden: false
 metadata:
