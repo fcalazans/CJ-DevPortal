@@ -7,6 +7,7 @@ excerpt: >-
   like detailed insights and custom commission structures.
 deprecated: false
 hidden: false
+icon: 📁
 metadata:
   robots: index
 ---
