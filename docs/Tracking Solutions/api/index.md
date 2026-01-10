@@ -2,7 +2,7 @@
 title: New Orders API
 deprecated: false
 hidden: false
-icon: ⚡
+icon: far fa-bolt-lightning
 metadata:
   robots: index
 next:
