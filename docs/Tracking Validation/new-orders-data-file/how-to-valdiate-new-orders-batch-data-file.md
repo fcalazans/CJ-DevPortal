@@ -5,10 +5,6 @@ hidden: false
 metadata:
   robots: index
 ---
-<br />
-
-# New Orders Data File Validation Guide
-
 ## Before You Upload: Pre-Validation Checklist
 
 ### 1. Validate Order Data Structure
