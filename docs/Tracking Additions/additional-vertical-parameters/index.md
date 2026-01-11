@@ -18,8 +18,8 @@ Vertical conversion parameters allow you to pass industry-specific metadata to C
 ### Jump to Your Industry
 
 * [Travel Verticals](#travel-verticals)
-* [Financial Services](#financial-services)
-* [Network & Subscription Services](#network--subscription-services)
+* [Finance Verticals](#finance-verticals)
+* [Network Service Verticals](#network-service-verticals)
 
 ### Situational Commissioning
 
