@@ -35,9 +35,9 @@ CJ offers three primary methods for submitting referred action events concurrent
 
 | Method                                                                                              | Implementation Type |
 | :-------------------------------------------------------------------------------------------------- | :------------------ |
-| [**Advertiser Tracking API*](https://developer-portal-example.readme.io/docs/overview-6)*           | GraphQL             |
-| [**New Orders Data File Import*](https://developer-portal-example.readme.io/docs/overview-7)*       | File Import         |
-| [**Server to Server Post Back*](https://developer-portal-example.readme.io/update/docs/overview-8)* | Post Back           |
+| [_Advertiser Tracking API_](https://developer-portal-example.readme.io/docs/overview-6)             | GraphQL             |
+| [*_New Orders Data File Import_](https://developer-portal-example.readme.io/docs/overview-7)*       | File Import         |
+| [*_Server to Server Post Back_](https://developer-portal-example.readme.io/update/docs/overview-8)* | Post Back           |
 
 ***
 
