@@ -17,7 +17,7 @@ Vertical conversion parameters allow you to pass industry-specific metadata to C
 
 ### Jump to Your Industry
 
-* [Travel & Hospitality](#travel--hospitality)
+* [Travel & Hospitality](#travel-vertical)
 * [Financial Services](#financial-services)
 * [Network & Subscription Services](#network--subscription-services)
 
