@@ -196,6 +196,8 @@ curl 'https://ads.api.cj.com/query' \
 
 ### Finance Products
 
+> **Important**: Finance Product API updates are NOT visible in the CJ Account Manager. The information is only accessible through the API.
+
 #### Create / Update / Delete Credit Card Products
 
 ```graphql Create
@@ -513,9 +515,7 @@ subscription {
   * CJ Product Search API
   * Publisher Product Export feeds
 
-### Finance Feed Visibility
-
-> **Important**: Finance Product API updates are NOT visible in the CJ Account Manager. The information is only accessible through the API.
+<br />
 
 ### Publisher Considerations
 
