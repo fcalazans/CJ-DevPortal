@@ -49,6 +49,10 @@ Situational Commissioning leverages vertical parameters to enable flexible, attr
 
 All parameters listed below can be utilized regardless of your account's vertical classification. There are no restrictions on cross-vertical usage.
 
+<div id="parameter-search-container">
+  <input type="text" id="paramSearch" placeholder="Filter parameters (e.g. 'loyalty' or 'brand')..."></input>
+</div>
+
 | Parameter                       | Description                                                                                                                                                                                                                                                                                      | Value Type         | Situational Commissioning | Commonly Integrated |
 | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------ | ------------------------- | ------------------- |
 | **ancillarySpend**              | Ancillary spend at time of transaction, but not commissionable<br />_Example: Insurance fees, extended warranties, shipping costs_                                                                                                                                                               | Numeric            | ❌                         | Standard            |
