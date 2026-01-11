@@ -3,13 +3,15 @@ title: Additional Vertical Parameters
 excerpt: >-
   CJ’s Situational Commissioning solution leverages our extensive vertical
   attributes which can be passed at the time of each transaction for flexible
-  commissioning. 
+  commissioning.
 deprecated: false
 hidden: false
+link:
+  new_tab: false
 metadata:
   robots: index
 ---
-To improve your data analysis, budget management and optimization, we recommend enhancing your integration by adding more vertical parameters. Before you proceed, please consult with the CJ team. This will help ensure that the new parameters are compatible with your existing tracking method and are in line with your business goals.  
+To improve your data analysis, budget management and optimization, we recommend enhancing your integration by adding more vertical parameters. Before you proceed, please consult with the CJ team. This will help ensure that the new parameters are compatible with your existing tracking method and are in line with your business goals.
 
 # Vertical-Specific Parameters
 
