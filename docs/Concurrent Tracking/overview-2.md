@@ -33,11 +33,11 @@ By implementing a concurrent tracking method alongside the Universal Tag, you ga
 
 CJ offers three primary methods for submitting referred action events concurrently with the Universal Tag. Each method offers the same suite of solutions, including **Clickless Tracking**, **Situational Commissioning**, and **Item-Based Commissioning**.
 
-| Method                                                                                             | Implementation Type |
-| :------------------------------------------------------------------------------------------------- | :------------------ |
-| [*Advertiser Tracking API*](https://developer-portal-example.readme.io/docs/overview-6)            | GraphQL             |
-| [*New Orders Data File Import*](https://developer-portal-example.readme.io/docs/overview-7)        | File Import         |
-| [*Server to Server Post Back*](https://developer-portal-example.readme.io/update/docs/overview-8)* | Post Back           |
+| Method                                                                                            | Implementation Type |
+| :------------------------------------------------------------------------------------------------ | :------------------ |
+| *[Advertiser Tracking API](https://developer-portal-example.readme.io/docs/overview-6)*           | GraphQL             |
+| *[New Orders Data File Import](https://developer-portal-example.readme.io/docs/overview-7)*       | File Import         |
+| *[Server to Server Post Back](https://developer-portal-example.readme.io/update/docs/overview-8)* | Post Back           |
 
 ***
 
