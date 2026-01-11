@@ -18,8 +18,6 @@ metadata:
     - tag.js validation
   robots: index
 ---
-<br />
-
 # Validating the CJ Conversion Tag
 
 ## Overview
