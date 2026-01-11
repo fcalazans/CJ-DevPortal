@@ -76,11 +76,11 @@ Authorization: Bearer <your-personal-access-token>
 
 ### Shopping Products
 
-#### Create Shopping Products
+#### Create/Update/Delete Shopping Products
 
-Add new products to your shopping feed:
+Create / Update / Delete products to your shopping feed:
 
-```graphql
+```graphql Create Products
 mutation {
     createShoppingProducts(
         adId: "12345678",
@@ -123,21 +123,7 @@ mutation {
     }
 }
 ```
-
-**cURL Example**:
-
-```bash
-curl 'https://ads.api.cj.com/query' \
-  -X POST \
-  -H 'Authorization: Bearer <your-personal-access-token>' \
-  -d '{"query":"mutation { createShoppingProducts(adId: \"12345678\", shoppingProducts: [{id: \"P11\", title: \"Wireless Earbuds\", description: \"Noise cancellation enabled earbuds\", price: {amount: \"111.5\", currency: \"USD\"}, availability: \"in stock\", condition: \"new\", link: \"http://test.cj.com\"}]) { response { id title price{ amount } } errors { id field messages warnings originalValue } } } " }'
-```
-
-#### Update Shopping Products
-
-Modify existing products in your feed:
-
-```graphql
+```graphql Update Products
 mutation {
     updateShoppingProducts(
         adId: "12345678",
@@ -178,12 +164,7 @@ mutation {
     }
 }
 ```
-
-#### Delete Products
-
-Remove products from your feed:
-
-```graphql
+```graphql Delete Products
 mutation {
     deleteProducts(
         adId: "12345678",
@@ -204,11 +185,20 @@ mutation {
 }
 ```
 
+**cURL Example**:
+
+```bash
+curl 'https://ads.api.cj.com/query' \
+  -X POST \
+  -H 'Authorization: Bearer <your-personal-access-token>' \
+  -d '{"query":"mutation { createShoppingProducts(adId: \"12345678\", shoppingProducts: [{id: \"P11\", title: \"Wireless Earbuds\", description: \"Noise cancellation enabled earbuds\", price: {amount: \"111.5\", currency: \"USD\"}, availability: \"in stock\", condition: \"new\", link: \"http://test.cj.com\"}]) { response { id title price{ amount } } errors { id field messages warnings originalValue } } } " }'
+```
+
 ### Finance Products
 
-#### Create Credit Card Products
+#### Create / Update / Delete Credit Card Products
 
-```graphql
+```graphql Create
 mutation {
     createCreditCardProducts(
         adId: "12345678"
@@ -252,6 +242,46 @@ mutation {
         }
     }
 }
+```
+```graphql Update
+mutation {
+    updateCreditCardProducts(
+        adId: "12345678"
+        creditCardProducts: [
+            {
+                id: "A1"
+                nonIntroPurchAPR: {
+                    aprValue: ["13.40"]
+                    aprType: FIXED
+                    aprDescription: "13.40% Fixed"
+                }
+                nonIntroTransAPR: {
+                    aprValue: ["10", "20"]
+                    aprType: VARIABLE
+                    aprDescription: "10% - 20% Variable"
+                }
+            }
+        ]
+    ) {
+        response {
+            id
+            nonIntroTransAPR {
+                aprValue
+            }
+            nonIntroPurchAPR {
+                aprValue
+            }
+        }
+        errors {
+            id
+            field
+            warnings
+            messages
+        }
+    }
+}
+```
+```graphql Delete
 ```
 
 #### Update Credit Card Products
