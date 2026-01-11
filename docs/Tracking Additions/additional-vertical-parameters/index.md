@@ -17,7 +17,6 @@ Vertical conversion parameters allow you to pass industry-specific metadata to C
 
 ### Jump to Your Industry
 
-* [Retail & E-commerce](#retail--e-commerce)
 * [Travel & Hospitality](#travel--hospitality)
 * [Financial Services](#financial-services)
 * [Network & Subscription Services](#network--subscription-services)
@@ -108,6 +107,14 @@ All parameters listed below can be utilized regardless of your account's vertica
 | **upsell**                      | Whether customer upgraded from trial to paid<br />**Accepted values:** `Yes`, `No`                                                                                                                                                                                                               | Enum               | ✅                         | Standard            |
 
 ***
+
+## Travel Verticals
+
+<br />
+
+## Finance Verticals
+
+## Network Service Verticals
 
 ## Legend
 
