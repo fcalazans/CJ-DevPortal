@@ -7,6 +7,7 @@ excerpt: >-
   minutes of installation. 
 deprecated: false
 hidden: false
+icon: fab fa-shopify
 metadata:
   robots: index
 ---
