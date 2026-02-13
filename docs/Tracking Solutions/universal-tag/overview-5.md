@@ -43,6 +43,18 @@ metadata:
 
 ***
 
+<SectionWhite title="Concurrent Tracking Options" anchor="concurrent">
+  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "12px" }}>
+    <TrackingMethod icon="⚡" title="GraphQL API" description="Submit conversion events programmatically via CJ's Advertiser Tracking API." />
+
+    <TrackingMethod icon="📁" title="Data File Import" description="Upload batch files of conversion data to CJ on a scheduled basis." />
+
+    <TrackingMethod icon="🔗" title="S2S Postback" description="Send real-time postback requests from your server upon conversion." />
+  </div>
+
+  All three methods support Clickless Tracking, Situational Commissioning, and Item-Based Commissioning.
+</SectionWhite>
+
 ## Concurrent Tracking Options
 
 CJ offers three methods for server-side tracking that run alongside the Universal Tag:
