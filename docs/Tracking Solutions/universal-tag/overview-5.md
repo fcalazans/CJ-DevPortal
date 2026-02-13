@@ -4,6 +4,15 @@ deprecated: false
 hidden: false
 metadata:
   robots: index
+next:
+  description: Move forward with integrating both the Site Page & Conversion Tags
+  pages:
+    - slug: site-page-tag
+      title: Site Page Tag
+      type: basic
+    - slug: conversion-page-tag
+      title: Conversion Page Tag
+      type: basic
 ---
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
