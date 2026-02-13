@@ -2,6 +2,7 @@
 title: On-Load Tracking
 deprecated: false
 hidden: false
+icon: far fa-laptop-arrow-down
 metadata:
   description: >
     Complete guide to implementing CJ's On-Load Publisher Tag for automatic
