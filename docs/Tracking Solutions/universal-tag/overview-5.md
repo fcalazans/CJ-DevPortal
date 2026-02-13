@@ -41,16 +41,6 @@ metadata:
   <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate." />
 </IntegrationSteps>
 
-<br />
-
-<br />
-
-### Tag Types
-
-**Site Page Tag** — Fires on every page except the confirmation page. Captures page type, user identifiers, cart contents, and referring channel data.
-
-**Conversion Tag** — Fires once on the order confirmation page. Captures order ID, transaction amount, currency, item details, coupon codes, customer status, and the `cje` cookie value for attribution.
-
 ***
 
 ## Concurrent Tracking Options
