@@ -19,6 +19,13 @@ metadata:
 
 ***
 
+<SectionWhite title="Why Use the Universal Tag?" anchor="why">
+  <FeatureGrid>
+  </FeatureGrid>
+</SectionWhite>
+
+
+
 ## Why Use the Universal Tag?
 
 ### Accurate Affiliate Attribution
