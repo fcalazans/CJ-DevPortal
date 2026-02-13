@@ -2,6 +2,7 @@
 title: Submitting a Support Request
 deprecated: false
 hidden: false
+icon: far fa-circle-question
 metadata:
   robots: index
 ---
