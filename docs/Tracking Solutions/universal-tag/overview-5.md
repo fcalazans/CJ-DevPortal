@@ -9,9 +9,7 @@ metadata:
 
 <HeroWhite subtitle="Tracking Integration" title="CJ Universal Tag" description="CJ Affiliate's browser-based tracking solution for accurate measurement of affiliate-driven activity across your website. From page visits to completed transactions, the Universal Tag captures the data you need to attribute conversions, commission partners, and unlock customer journey insights." />
 
-# What is the Universal Tag
-
-<SectionWhite anchor="what">
+<SectionWhite title="What is the Universal Tag?" anchor="what">
   The Universal Tag is a lightweight JavaScript tag placed on your website pages. It serves two functions:
 
   **Page Visit Tracking** — Placed on all pages from the homepage through the shopping cart, the page visit tag captures browsing activity and enables CJ to understand how affiliate-referred customers navigate your site.
