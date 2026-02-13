@@ -29,26 +29,6 @@ metadata:
   </FeatureGrid>
 </SectionWhite>
 
-## Why Use the Universal Tag?
-
-### Accurate Affiliate Attribution
-
-The Universal Tag works alongside a server-side cookie (`cje`) to capture CJ's unique click ID (`cjevent`) from affiliate links. This ensures that conversions are properly attributed back to the affiliate partners who drove them — even in browsers that block third-party cookies by default (Safari, iOS devices, etc.).
-
-### Cross Channel Journey Insights
-
-With the Universal Tag, you gain visibility into the full customer journey across marketing channels. By passing a `referringChannel` parameter (e.g., Affiliate, Search, Social, Email, Display, Direct Navigation), CJ can measure all touchpoints a shopper has before making a purchase — not just the affiliate touchpoints. This helps you understand how affiliate fits into your broader marketing mix.
-
-### Regulatory Compliance Built In
-
-The tag automatically handles GDPR and other privacy regulation compliance. CJ passes a `cjdata` URL parameter on landing pages that communicates consent information, so the tag behaves in accordance with applicable regulations without additional effort from your team.
-
-### Item-Level Reporting
-
-The Universal Tag supports passing item-level details (SKU, unit price, quantity, discount) on both page visit and conversion tags. This enables granular reporting and item-based commissioning strategies.
-
-<br />
-
 <IntegrationSteps title="Integration at a Glance">
   <Step title="Server-Side Cookie" description="Capture CJ's click ID (cjevent) from affiliate link URLs and store it in a server-side cje cookie with a 13-month duration." />
 
