@@ -13,14 +13,6 @@ hidden: false
 metadata:
   robots: index
 ---
-
-
-The CJ Universal Tag is CJ Affiliate's browser-based tracking solution that enables accurate measurement of affiliate-driven activity across your website. From page visits to completed transactions, the Universal Tag captures the data needed to attribute conversions, commission affiliate partners, and unlock insights into the customer journey.
-
-This guide provides a high-level overview of what the Universal Tag does, why it matters, and what's involved in getting it integrated into your site.
-
----
-
 ## What Is the Universal Tag?
 
 The Universal Tag is a lightweight JavaScript tag that you place on your website pages. It serves two primary functions:
@@ -31,38 +23,43 @@ The Universal Tag is a lightweight JavaScript tag that you place on your website
 
 The tag is designed to have no impact on page load performance or user experience.
 
----
+***
 
 ## Why Use the Universal Tag?
 
 ### Accurate Affiliate Attribution
+
 The Universal Tag works alongside a server-side cookie (`cje`) to capture CJ's unique click ID (`cjevent`) from affiliate links. This ensures that conversions are properly attributed back to the affiliate partners who drove them — even in browsers that block third-party cookies by default (Safari, iOS devices, etc.).
 
 ### Cross Channel Journey Insights
+
 With the Universal Tag, you gain visibility into the full customer journey across marketing channels. By passing a `referringChannel` parameter (e.g., Affiliate, Search, Social, Email, Display, Direct Navigation), CJ can measure all touchpoints a shopper has before making a purchase — not just the affiliate touchpoints. This helps you understand how affiliate fits into your broader marketing mix.
 
 ### Regulatory Compliance Built In
+
 The tag automatically handles GDPR and other privacy regulation compliance. CJ passes a `cjdata` URL parameter on landing pages that communicates consent information, so the tag behaves in accordance with applicable regulations without additional effort from your team.
 
 ### Concurrent Tracking for Maximum Reliability
+
 Browser privacy changes, third-party cookie deprecation, and ad blockers all threaten tracking accuracy. The Universal Tag supports concurrent tracking — running browser-based and server-side tracking in parallel for the same conversion event. This ensures you maintain full measurement integrity without risk of duplicating commissions or reporting.
 
 ### Item-Level Reporting
+
 The Universal Tag supports passing item-level details (SKU, unit price, quantity, discount) on both page visit and conversion tags. This enables granular reporting and item-based commissioning strategies.
 
----
+***
 
 ## How It Works
 
 ### The Integration at a Glance
 
-| Step | What You Do |
-|------|-------------|
-| **1. Server-Side Cookie** | Capture CJ's click ID (`cjevent`) from affiliate link URLs and store it in a server-side `cje` cookie with a 13-month duration. |
-| **2. Page Visit Tags** | Add the CJ page visit tag to all site pages (homepage, category, product, cart, etc.) to track browsing activity. |
-| **3. Conversion Tag** | Add the CJ conversion tag to your order confirmation page to report completed transactions. |
-| **4. Concurrent Tracking** | Set up a server-side tracking method (GraphQL API, Data File Import, or S2S Postback) to run alongside the Universal Tag. |
-| **5. Testing & QA** | Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate. |
+| Step                       | What You Do                                                                                                                     |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| **1. Server-Side Cookie**  | Capture CJ's click ID (`cjevent`) from affiliate link URLs and store it in a server-side `cje` cookie with a 13-month duration. |
+| **2. Page Visit Tags**     | Add the CJ page visit tag to all site pages (homepage, category, product, cart, etc.) to track browsing activity.               |
+| **3. Conversion Tag**      | Add the CJ conversion tag to your order confirmation page to report completed transactions.                                     |
+| **4. Concurrent Tracking** | Set up a server-side tracking method (GraphQL API, Data File Import, or S2S Postback) to run alongside the Universal Tag.       |
+| **5. Testing & QA**        | Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate.       |
 
 ### Tag Types
 
@@ -70,34 +67,34 @@ The Universal Tag supports passing item-level details (SKU, unit price, quantity
 
 **Conversion Tag** — Fires once on the order confirmation page. Captures order ID, transaction amount, currency, item details, coupon codes, customer status, and the `cje` cookie value for attribution.
 
----
+***
 
 ## Concurrent Tracking Options
 
 CJ offers three methods for server-side tracking that run alongside the Universal Tag:
 
-| Method | Description |
-|--------|-------------|
-| **Advertiser Tracking API (GraphQL)** | Submit conversion events programmatically via CJ's GraphQL API. |
-| **New Orders Data File Import** | Upload batch files of conversion data to CJ. |
-| **Server to Server (S2S) Postback** | Send real-time postback requests from your server to CJ upon conversion. |
+| Method                                | Description                                                              |
+| ------------------------------------- | ------------------------------------------------------------------------ |
+| **Advertiser Tracking API (GraphQL)** | Submit conversion events programmatically via CJ's GraphQL API.          |
+| **New Orders Data File Import**       | Upload batch files of conversion data to CJ.                             |
+| **Server to Server (S2S) Postback**   | Send real-time postback requests from your server to CJ upon conversion. |
 
 Each method supports Clickless Tracking, Situational Commissioning, and Item-Based Commissioning. Your CJ team can help determine which option best fits your technical environment.
 
----
+***
 
 ## Content Security Policy Requirements
 
 If your website uses a Content Security Policy (CSP), you'll need to add the following domains to your allowlist:
 
-- `mczbf.com`
-- `sjwoe.com`
-- `cj.dotomi.com`
-- `emjcd.com`
-- `idsync.rlcdn.com`
-- `.cj.com`
+* `mczbf.com`
+* `sjwoe.com`
+* `cj.dotomi.com`
+* `emjcd.com`
+* `idsync.rlcdn.com`
+* `.cj.com`
 
----
+***
 
 ## Next Steps
 
