@@ -25,12 +25,8 @@ Modern browsers increasingly restrict third-party cookies and client-side script
 
 * [ ] Determine concurrent vs standalone implementation
 
-### Key Benefits
-
-* **Enhanced Accuracy**: Captures conversions missed by browser restrictions
-
-* **Improved Reliability**: Functions independently of client-side limitations
-
-* **Future-Proof**: Resilient against evolving privacy policies and browser changes
-
-* **Better Data Integrity**: Server-to-server communication reduces data loss
+<IntegrationSteps title="S2S Postback Setup">
+  <Step title="Generate Postback URL" description="Create your unique S2S postback endpoint in the CJ platform." />
+  <Step title="Configure Parameters" description="Map your conversion parameters to CJ's expected format." />
+  <Step title="Test & Validate" description="Fire test postbacks and verify they appear in CJ's system." badge="Final Step" badgeColor="#60a5fa" />
+</IntegrationSteps>
