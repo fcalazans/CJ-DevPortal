@@ -91,4 +91,4 @@ console.log(data);
 <!-- curl@ -->
 <!-- javascript@ -->
 
-Standard Order Details 
+Standard Order Details
