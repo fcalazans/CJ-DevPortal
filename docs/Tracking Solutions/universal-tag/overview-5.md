@@ -41,8 +41,6 @@ metadata:
   <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate." />
 </IntegrationSteps>
 
-***
-
 <SectionWhite title="Concurrent Tracking Options" anchor="concurrent">
   <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "12px" }}>
     <TrackingMethod icon="⚡" title="GraphQL API" description="Submit conversion events programmatically via CJ's Advertiser Tracking API." />
@@ -58,15 +56,3 @@ metadata:
 
   <CSPDomains domains={["mczbf.com", "sjwoe.com", "cj.dotomi.com", "emjcd.com", "idsync.rlcdn.com", ".cj.com"]} />
 </SectionWhite>
-
-***
-
-## Next Steps
-
-Ready to get started? Here's where to go from here:
-
-1. **Review the full integration guide** — Detailed code examples and parameter references for both page visit and conversion tags.
-2. **Coordinate with your CJ Client Integration Engineer** — They'll provide your `enterpriseId`, `actionTrackerId` values, and walk you through testing.
-3. **Set up concurrent tracking** — Explore the GraphQL API, data file import, or S2S postback options to maximize tracking reliability.
-
-For questions or technical support during integration, reach out to your CJ team or submit a case via the [CJ Support Center](https://junction.cj.com).
