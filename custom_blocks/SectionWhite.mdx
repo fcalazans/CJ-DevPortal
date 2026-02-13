@@ -1,0 +1,42 @@
+---
+name: SectionWhite
+---
+export const SectionWhite = ({ title, anchor, children }) => (
+  <div 
+    id={anchor} 
+    style={{ 
+      marginBottom: "40px", 
+      backgroundColor: "#f8fafc", // Very light slate (Off-white)
+      padding: "24px",            
+      borderRadius: "12px",       // Slightly rounder for a modern "card" feel
+      border: "1px solid #e2e8f0", // Subtle border to define the section
+    }}
+  >
+    <div style={{
+      display: "flex",
+      alignItems: "center",
+      gap: "12px",
+      marginBottom: "20px",
+    }}>
+      <h2 style={{
+        fontSize: "18px",
+        fontWeight: 600,
+        color: "#1e293b",        // Deep slate for high legibility
+        margin: 0,
+        fontFamily: "'IBM Plex Sans', sans-serif",
+      }}>{title}</h2>
+      <div style={{
+        flex: 1,
+        height: "1px",
+        // Gradient now fades from a light gray to transparent
+        background: "linear-gradient(to right, #cbd5e1, transparent)", 
+      }} />
+    </div>
+    <div style={{ 
+      color: "#475569",          // Muted dark gray for body text
+      lineHeight: "1.6" 
+    }}>
+      {children}
+    </div>
+  </div>
+);
