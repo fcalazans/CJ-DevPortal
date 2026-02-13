@@ -1,0 +1,21 @@
+---
+name: CSPDomains
+---
+export const CSPDomains = ({ domains }) => (
+  <div style={{
+    background: "#0f172a", borderRadius: "8px", padding: "16px 20px",
+    border: "1px solid rgba(51, 65, 85, 0.5)", fontFamily: "'IBM Plex Mono', monospace",
+  }}>
+    <div style={{ fontSize: "11px", color: "#64748b", textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: "12px" }}>
+      Allowlist Domains
+    </div>
+    <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
+      {domains.map((d) => (
+        <code key={d} style={{
+          fontSize: "12px", color: "#38bdf8", background: "rgba(56, 189, 248, 0.08)",
+          padding: "4px 10px", borderRadius: "4px", border: "1px solid rgba(56, 189, 248, 0.12)",
+        }}>{d}</code>
+      ))}
+    </div>
+  </div>
+);
