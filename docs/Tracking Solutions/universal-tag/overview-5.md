@@ -19,6 +19,18 @@ metadata:
 
 ***
 
+<SectionWhite title="Why Use the Universal Tag?" anchor="why">
+  <FeatureGrid>
+    <FeatureWhite icon="🎯" title="Accurate Attribution" description="Works alongside a server-side cookie to capture CJ's unique click ID — even in browsers that block third-party cookies (Safari, iOS, etc.)." />
+
+    <FeatureWhite icon="🗺️" title="Cross Channel Journey" description="Measure all touchpoints before purchase — Affiliate, Search, Social, Email, Display, and Direct — to understand how affiliate fits your marketing mix." />
+
+    <FeatureWhite icon="🛡️" title="Privacy Compliance" description="Automatically handles GDPR and other regulations via the cjdata URL parameter. No additional effort from your team required." />
+
+    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Run browser-based and server-side tracking in parallel to maintain full measurement integrity despite ad blockers and cookie deprecation." />
+  </FeatureGrid>
+</SectionWhite>
+
 ## Why Use the Universal Tag?
 
 ### Accurate Affiliate Attribution
