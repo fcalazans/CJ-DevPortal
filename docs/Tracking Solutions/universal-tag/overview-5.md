@@ -9,6 +9,10 @@ metadata:
 
 <HeroWhite subtitle="Tracking Integration" title="CJ Universal Tag" description="CJ Affiliate's browser-based tracking solution for accurate measurement of affiliate-driven activity across your website. From page visits to completed transactions, the Universal Tag captures the data you need to attribute conversions, commission partners, and unlock customer journey insights." />
 
+<div style={{ display: 'none' }}>
+  #What is the Universal Tag?
+</div>
+
 <SectionWhite title="What Is the Universal Tag?" anchor="what">
   The Universal Tag is a lightweight JavaScript tag placed on your website pages. It serves two functions:
 
@@ -40,6 +44,10 @@ metadata:
 
   <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate." />
 </IntegrationSteps>
+
+<br />
+
+<br />
 
 ### Tag Types
 
