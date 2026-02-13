@@ -1,0 +1,53 @@
+---
+name: HeroWhite
+---
+export const HeroWhite = ({ title, subtitle, description }) => (
+  <div style={{
+    backgroundColor: "#f8fafc", // Matching the light Section tone
+    borderRadius: "12px",
+    padding: "48px 40px",
+    marginBottom: "32px",
+    border: "1px solid #e2e8f0", // Defined light border
+    position: "relative",
+    overflow: "hidden",
+  }}>
+    {/* Subtle soft blue glow in the corner for depth */}
+    <div style={{
+      position: "absolute",
+      top: 0, right: 0,
+      width: "400px", height: "400px",
+      background: "radial-gradient(circle, rgba(56,189,248,0.08) 0%, transparent 70%)",
+      pointerEvents: "none",
+    }} />
+    
+    <div style={{ position: "relative" }}>
+      <div style={{
+        fontSize: "11px",
+        fontWeight: 700, // Increased weight for light background
+        letterSpacing: "0.1em",
+        textTransform: "uppercase",
+        color: "#0369a1", // Darkened blue for legibility (AA Contrast)
+        marginBottom: "12px",
+        fontFamily: "'IBM Plex Mono', monospace",
+      }}>{subtitle}</div>
+      
+      <h1 style={{
+        fontSize: "32px",
+        fontWeight: 700,
+        color: "#0f172a", // Deep slate for the heading
+        margin: "0 0 16px 0",
+        lineHeight: 1.2,
+        fontFamily: "'IBM Plex Sans', sans-serif",
+      }}>{title}</h1>
+      
+      <p style={{
+        fontSize: "15px",
+        color: "#475569", // Muted gray for description
+        lineHeight: 1.7,
+        margin: 0,
+        maxWidth: "640px",
+        fontFamily: "'IBM Plex Sans', sans-serif",
+      }}>{description}</p>
+    </div>
+  </div>
+);
