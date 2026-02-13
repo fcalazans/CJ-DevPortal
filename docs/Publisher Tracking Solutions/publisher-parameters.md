@@ -2,6 +2,7 @@
 title: Publisher Tag Overview
 deprecated: false
 hidden: false
+icon: far fa-user-tag
 metadata:
   description: >+
     Implement CJ's Publisher Tag for enhanced affiliate tracking accuracy.
