@@ -7,6 +7,7 @@ excerpt: >-
   transparency for your affiliate marketing program. 
 deprecated: false
 hidden: false
+icon: fab fa-wordpress-simple
 metadata:
   robots: index
 ---
