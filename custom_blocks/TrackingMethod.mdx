@@ -1,0 +1,19 @@
+---
+name: TrackingMethod
+---
+export const TrackingMethod = ({ title, description, icon }) => {
+  const [hovered, setHovered] = useState(false);
+  return (
+    <div onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)}
+      style={{
+        background: hovered ? "rgba(30, 41, 59, 0.8)" : "#0f172a",
+        borderRadius: "8px", padding: "20px",
+        border: "1px solid", borderColor: hovered ? "rgba(56, 189, 248, 0.15)" : "rgba(51, 65, 85, 0.5)",
+        transition: "all 0.2s ease", textAlign: "center",
+      }}>
+      <div style={{ fontSize: "28px", marginBottom: "10px" }}>{icon}</div>
+      <div style={{ fontSize: "13px", fontWeight: 600, color: "#e2e8f0", marginBottom: "6px", fontFamily: "'IBM Plex Sans', sans-serif" }}>{title}</div>
+      <div style={{ fontSize: "12px", color: "#94a3b8", lineHeight: 1.5, fontFamily: "'IBM Plex Sans', sans-serif" }}>{description}</div>
+    </div>
+  );
+};
