@@ -5,8 +5,6 @@ hidden: false
 metadata:
   robots: index
 ---
-<br />
-
 ## What Is the Universal Tag?
 
 The Universal Tag is a lightweight JavaScript tag that you place on your website pages. It serves two primary functions:
