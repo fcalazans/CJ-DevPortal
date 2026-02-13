@@ -1,48 +1,28 @@
 ---
-name: UTSteps
+name: IntegrationSteps
 ---
 import { useState } from "react";
 
-export const IntegrationSteps = () => {
+export const Step = ({ number, title, description, badge = "Required", badgeColor = "#34d399" }) => {
+  return null;
+};
+
+export const IntegrationSteps = ({ title = "Integration at a Glance", children }) => {
   const [hoveredStep, setHoveredStep] = useState(null);
 
-  const steps = [
-    {
-      number: "01",
-      title: "Server-Side Cookie",
-      description: "Capture CJ's click ID (cjevent) from affiliate link URLs and store it in a server-side cje cookie with a 13-month duration.",
-      badge: "Required",
-      badgeColor: "#34d399",
-    },
-    {
-      number: "02",
-      title: "Page Visit Tags",
-      description: "Add the CJ page visit tag to all site pages (homepage, category, product, cart, etc.) to track browsing activity.",
-      badge: "Required",
-      badgeColor: "#34d399",
-    },
-    {
-      number: "03",
-      title: "Conversion Tag",
-      description: "Add the CJ conversion tag to your order confirmation page to report completed transactions.",
-      badge: "Required",
-      badgeColor: "#34d399",
-    },
-    {
-      number: "04",
-      title: "Concurrent Tracking",
-      description: "Set up a server-side tracking method (GraphQL API, Data File Import, or S2S Postback) to run alongside the Universal Tag.",
-      badge: "Recommended",
-      badgeColor: "#fbbf24",
-    },
-    {
-      number: "05",
-      title: "Testing & QA",
-      description: "Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate.",
-      badge: "Required",
-      badgeColor: "#34d399",
-    },
-  ];
+  const steps = [];
+  const childArray = Array.isArray(children) ? children : [children];
+  childArray.forEach((child, index) => {
+    if (child && child.props) {
+      steps.push({
+        number: child.props.number || String(index + 1).padStart(2, "0"),
+        title: child.props.title || "",
+        description: child.props.description || "",
+        badge: child.props.badge || "Required",
+        badgeColor: child.props.badgeColor || "#34d399",
+      });
+    }
+  });
 
   return (
     <div style={{
@@ -62,18 +42,17 @@ export const IntegrationSteps = () => {
         fontFamily: "'IBM Plex Sans', sans-serif",
       }}>
         <span style={{ fontSize: "14px", fontWeight: 600, color: "#e2e8f0", letterSpacing: "-0.01em" }}>
-          Integration at a Glance
+          {title}
         </span>
         <div style={{ flex: 1, height: "1px", background: "linear-gradient(to right, #334155, transparent)" }} />
         <span style={{ fontSize: "11px", color: "#64748b", fontFamily: "'IBM Plex Mono', monospace" }}>
-          {steps.length} steps
+          {steps.length} {steps.length === 1 ? "step" : "steps"}
         </span>
       </div>
 
       <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
         {steps.map((step, index) => {
           const isHovered = hoveredStep === index;
-
           return (
             <div
               key={step.number}
@@ -102,18 +81,15 @@ export const IntegrationSteps = () => {
               }}>
                 {step.number}
               </span>
-
               <div style={{ display: "flex", flexDirection: "column", gap: "2px", minWidth: 0 }}>
-                <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-                  <span style={{
-                    fontSize: "13px",
-                    fontWeight: 500,
-                    color: "#e2e8f0",
-                    fontFamily: "'IBM Plex Sans', sans-serif",
-                  }}>
-                    {step.title}
-                  </span>
-                </div>
+                <span style={{
+                  fontSize: "13px",
+                  fontWeight: 500,
+                  color: "#e2e8f0",
+                  fontFamily: "'IBM Plex Sans', sans-serif",
+                }}>
+                  {step.title}
+                </span>
                 <span style={{
                   fontSize: "12px",
                   color: "#94a3b8",
@@ -124,7 +100,6 @@ export const IntegrationSteps = () => {
                   {step.description}
                 </span>
               </div>
-
               <span style={{
                 fontSize: "10px",
                 fontWeight: 500,
@@ -146,5 +121,3 @@ export const IntegrationSteps = () => {
     </div>
   );
 };
-
-<IntegrationSteps />
