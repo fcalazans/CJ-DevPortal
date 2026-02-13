@@ -39,10 +39,6 @@ With the Universal Tag, you gain visibility into the full customer journey acros
 
 The tag automatically handles GDPR and other privacy regulation compliance. CJ passes a `cjdata` URL parameter on landing pages that communicates consent information, so the tag behaves in accordance with applicable regulations without additional effort from your team.
 
-### Concurrent Tracking for Maximum Reliability
-
-Browser privacy changes, third-party cookie deprecation, and ad blockers all threaten tracking accuracy. The Universal Tag supports concurrent tracking — running browser-based and server-side tracking in parallel for the same conversion event. This ensures you maintain full measurement integrity without risk of duplicating commissions or reporting.
-
 ### Item-Level Reporting
 
 The Universal Tag supports passing item-level details (SKU, unit price, quantity, discount) on both page visit and conversion tags. This enables granular reporting and item-based commissioning strategies.
