@@ -5,7 +5,15 @@ hidden: false
 metadata:
   robots: index
 ---
-<sectionWhite title="test">test</sectionWhite>
+<br />
+
+<SectionWhite title="What Is the Universal Tag?" anchor="what">
+  The Universal Tag is a lightweight JavaScript tag placed on your website pages. It serves two functions:
+
+  **Page Visit Tracking** — Placed on all pages from the homepage through the shopping cart, the page visit tag captures browsing activity and enables CJ to understand how affiliate-referred customers navigate your site.
+
+  **Conversion Tracking** — Placed on your order confirmation page, the conversion tag reports completed transactions back to CJ so that affiliate partners are accurately commissioned.
+</SectionWhite>
 
 ## What Is the Universal Tag?
 
