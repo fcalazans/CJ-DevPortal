@@ -2,6 +2,7 @@
 title: Reverse Proxy
 deprecated: false
 hidden: false
+icon: far fa-network-wired
 metadata:
   robots: index
 ---
