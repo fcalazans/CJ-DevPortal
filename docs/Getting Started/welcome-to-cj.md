@@ -6,11 +6,6 @@ icon: fad fa-hand-wave
 metadata:
   robots: index
 ---
-<CodePlayground
-  language="javascript"
-  defaultCode={`// 🚀 Try the API response!\nconst response = {\n  status: 200,\n  data: {\n    id: "usr_12345",\n    name: "Jane Developer",\n    plan: "enterprise"\n  }\n};\n\nconsole.log("Status:", response.status);\nconsole.log("User:", response.data.name);\nconsole.log("Plan:", response.data.plan);`}
-/>
-
 Modern affiliate marketing requires a robust strategy to navigate the evolution of browser privacy settings, the deprecation of third-party cookies, and the prevalence of ad blockers. To ensure the highest level of measurement integrity, CJ recommends a **Concurrent Tracking** approach.
 
 Concurrent tracking runs a browser-side solution (Universal Tag) and a server-side solution in parallel. This hybrid model ensures full scalability for commissioning while maintaining deep consumer insights—all without risking duplicate reporting or commissioning impact.
