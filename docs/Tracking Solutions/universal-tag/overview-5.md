@@ -17,8 +17,6 @@ metadata:
   **Conversion Tracking** — Placed on your order confirmation page, the conversion tag reports completed transactions back to CJ so that affiliate partners are accurately commissioned.
 </SectionWhite>
 
-***
-
 <SectionWhite title="Why Use the Universal Tag?" anchor="why">
   <FeatureGrid>
     <FeatureWhite icon="🎯" title="Accurate Attribution" description="Works alongside a server-side cookie to capture CJ's unique click ID — even in browsers that block third-party cookies (Safari, iOS, etc.)." />
