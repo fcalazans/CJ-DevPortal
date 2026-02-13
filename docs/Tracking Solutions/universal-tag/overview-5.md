@@ -51,34 +51,14 @@ metadata:
 
     <TrackingMethod icon="🔗" title="S2S Postback" description="Send real-time postback requests from your server upon conversion." />
   </div>
-
-  All three methods support Clickless Tracking, Situational Commissioning, and Item-Based Commissioning.
 </SectionWhite>
 
-## Concurrent Tracking Options
+<br />
 
-CJ offers three methods for server-side tracking that run alongside the Universal Tag:
+<SectionWhite title="Content Security Policy" anchor="csp">
+  If your website uses a CSP, add the following domains to your allowlist:
 
-| Method                                | Description                                                              |
-| ------------------------------------- | ------------------------------------------------------------------------ |
-| **Advertiser Tracking API (GraphQL)** | Submit conversion events programmatically via CJ's GraphQL API.          |
-| **New Orders Data File Import**       | Upload batch files of conversion data to CJ.                             |
-| **Server to Server (S2S) Postback**   | Send real-time postback requests from your server to CJ upon conversion. |
-
-Each method supports Clickless Tracking, Situational Commissioning, and Item-Based Commissioning. Your CJ team can help determine which option best fits your technical environment.
-
-***
-
-## Content Security Policy Requirements
-
-If your website uses a Content Security Policy (CSP), you'll need to add the following domains to your allowlist:
-
-* `mczbf.com`
-* `sjwoe.com`
-* `cj.dotomi.com`
-* `emjcd.com`
-* `idsync.rlcdn.com`
-* `.cj.com`
+</SectionWhite>
 
 ***
 
