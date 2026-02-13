@@ -19,10 +19,6 @@ metadata:
 
 ***
 
-
-
-
-
 ## Why Use the Universal Tag?
 
 ### Accurate Affiliate Attribution
