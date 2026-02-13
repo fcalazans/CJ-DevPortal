@@ -2,6 +2,7 @@
 title: HTTP Cookie
 deprecated: false
 hidden: false
+icon: far fa-cookie
 metadata:
   robots: index
 ---
