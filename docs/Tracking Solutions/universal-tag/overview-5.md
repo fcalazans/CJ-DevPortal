@@ -5,7 +5,7 @@ hidden: false
 metadata:
   robots: index
 ---
-<sectionWhite>test</sectionWhite>
+<sectionWhite title="test">test</sectionWhite>
 
 ## What Is the Universal Tag?
 
