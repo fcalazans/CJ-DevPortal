@@ -43,15 +43,7 @@ The tag automatically handles GDPR and other privacy regulation compliance. CJ p
 
 The Universal Tag supports passing item-level details (SKU, unit price, quantity, discount) on both page visit and conversion tags. This enables granular reporting and item-based commissioning strategies.
 
-***
-
-## How It Works
-
 <br />
-
-<br />
-
-### The Integration at a Glance
 
 <IntegrationSteps />
 
