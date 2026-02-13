@@ -2,7 +2,7 @@
 title: Testing & Validation
 deprecated: false
 hidden: false
-icon: far fa-check-double
+icon: far fa-cart-circle-check
 metadata:
   robots: index
 ---
