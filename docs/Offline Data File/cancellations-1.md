@@ -2,6 +2,7 @@
 title: Cancellations
 deprecated: false
 hidden: false
+icon: far fa-eraser
 metadata:
   robots: index
 ---
