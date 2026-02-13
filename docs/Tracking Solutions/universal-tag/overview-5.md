@@ -5,6 +5,14 @@ hidden: false
 metadata:
   robots: index
 ---
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<Hero
+  subtitle="Tracking Integration"
+  title="CJ Universal Tag"
+  description="CJ Affiliate's browser-based tracking solution for accurate measurement of affiliate-driven activity across your website. From page visits to completed transactions, the Universal Tag captures the data you need to attribute conversions, commission partners, and unlock customer journey insights."
+/>
+
 ## What Is the Universal Tag?
 
 The Universal Tag is a lightweight JavaScript tag that you place on your website pages. It serves two primary functions:
@@ -39,9 +47,13 @@ The Universal Tag supports passing item-level details (SKU, unit price, quantity
 
 <IntegrationSteps title="Integration at a Glance">
   <Step title="Server-Side Cookie" description="Capture CJ's click ID (cjevent) from affiliate link URLs and store it in a server-side cje cookie with a 13-month duration." />
+
   <Step title="Page Visit Tags" description="Add the CJ page visit tag to all site pages (homepage, category, product, cart, etc.) to track browsing activity." />
+
   <Step title="Conversion Tag" description="Add the CJ conversion tag to your order confirmation page to report completed transactions." />
+
   <Step title="Concurrent Tracking" description="Set up a server-side tracking method (GraphQL API, Data File Import, or S2S Postback) to run alongside the Universal Tag." badge="Recommended" badgeColor="#fbbf24" />
+
   <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate." />
 </IntegrationSteps>
 
