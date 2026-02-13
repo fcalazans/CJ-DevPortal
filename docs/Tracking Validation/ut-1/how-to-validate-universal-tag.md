@@ -5,7 +5,7 @@ excerpt: >-
   place test order 4. Checking cookies. 
 deprecated: false
 hidden: false
-icon: far fa-check-double
+icon: far fa-money-check-dollar-pen
 metadata:
   title: >-
     How to Validate CJ Universal Tag: Verify tag.js, pageInfo, and seteventid
