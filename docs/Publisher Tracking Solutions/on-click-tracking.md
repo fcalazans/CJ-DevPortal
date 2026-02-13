@@ -2,6 +2,7 @@
 title: On-Click Tracking
 deprecated: false
 hidden: false
+icon: far fa-computer-mouse
 metadata:
   description: >+
     Complete step-by-step guide for implementing CJ's On-Click Publisher Tag for
