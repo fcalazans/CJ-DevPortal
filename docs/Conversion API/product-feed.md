@@ -2,6 +2,7 @@
 title: Product Feed
 deprecated: false
 hidden: false
+icon: far fa-box
 metadata:
   robots: index
 ---
