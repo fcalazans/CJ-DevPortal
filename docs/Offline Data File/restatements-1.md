@@ -2,6 +2,7 @@
 title: Restatements
 deprecated: false
 hidden: false
+icon: far fa-up-right-and-down-left-from-center
 metadata:
   robots: index
 ---
