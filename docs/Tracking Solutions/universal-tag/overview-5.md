@@ -7,11 +7,7 @@ metadata:
 ---
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-<HeroWhite
-  subtitle="Tracking Integration"
-  title="CJ Universal Tag"
-  description="CJ Affiliate's browser-based tracking solution for accurate measurement of affiliate-driven activity across your website. From page visits to completed transactions, the Universal Tag captures the data you need to attribute conversions, commission partners, and unlock customer journey insights."
-/>
+<HeroWhite subtitle="Tracking Integration" title="CJ Universal Tag" description="CJ Affiliate's browser-based tracking solution for accurate measurement of affiliate-driven activity across your website. From page visits to completed transactions, the Universal Tag captures the data you need to attribute conversions, commission partners, and unlock customer journey insights." />
 
 <SectionWhite title="What Is the Universal Tag?" anchor="what">
   The Universal Tag is a lightweight JavaScript tag placed on your website pages. It serves two functions:
@@ -20,16 +16,6 @@ metadata:
 
   **Conversion Tracking** — Placed on your order confirmation page, the conversion tag reports completed transactions back to CJ so that affiliate partners are accurately commissioned.
 </SectionWhite>
-
-## What Is the Universal Tag?
-
-The Universal Tag is a lightweight JavaScript tag that you place on your website pages. It serves two primary functions:
-
-**Page Visit Tracking** — Placed on all pages from the homepage through the shopping cart, the page visit tag captures browsing activity and enables CJ to understand how affiliate-referred customers navigate your site.
-
-**Conversion Tracking** — Placed on your order confirmation or "thank you" page, the conversion tag reports completed transactions back to CJ so that affiliate partners can be accurately commissioned.
-
-The tag is designed to have no impact on page load performance or user experience.
 
 ***
 
