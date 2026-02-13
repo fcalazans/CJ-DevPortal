@@ -1,13 +1,5 @@
 ---
 title: Overview
-excerpt: >-
-  The CJ Universal Tag is CJ Affiliate's browser-based tracking solution that
-  enables accurate measurement of affiliate-driven activity across your website.
-  From page visits to completed transactions, the Universal Tag captures the
-  data needed to attribute conversions, commission affiliate partners, and
-  unlock insights into the customer journey. This guide provides a high-level
-  overview of what the Universal Tag does, why it matters, and what's involved
-  in getting it integrated into your site.
 deprecated: false
 hidden: false
 metadata:
