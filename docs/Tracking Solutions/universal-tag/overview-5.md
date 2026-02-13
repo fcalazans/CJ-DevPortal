@@ -11,8 +11,6 @@ metadata:
 
 ***
 
-<br />
-
 <Section1 title="What Is the Universal Tag?" anchor="what">
   The Universal Tag is a lightweight JavaScript tag placed on your website pages. It serves two functions:
 
