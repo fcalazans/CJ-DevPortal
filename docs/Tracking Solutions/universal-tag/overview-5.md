@@ -16,11 +16,7 @@ next:
 ---
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-<HeroWhite 
-  subtitle="Tracking Integration"
-  title="Universal Tag"
-  description="CJ Affiliate's browser-based tracking solution for accurate measurement of affiliate-driven activity across your website. From page visits to completed transactions, the Universal Tag captures the data you need to attribute conversions, commission partners, and unlock customer journey insights." 
-/>
+<HeroWhite subtitle="Tracking Integration" title="Universal Tag" description="CJ Affiliate's browser-based tracking solution for accurate measurement of affiliate-driven activity across your website. From page visits to completed transactions, the Universal Tag captures the data you need to attribute conversions, commission partners, and unlock customer journey insights." />
 
 # What is the Universal Tag
 
@@ -43,5 +39,3 @@ next:
     <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Run browser-based and server-side tracking in parallel to maintain full measurement integrity despite ad blockers and cookie deprecation." />
   </FeatureGrid>
 </SectionWhite>
-
-<br />
