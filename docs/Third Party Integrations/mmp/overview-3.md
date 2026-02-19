@@ -51,18 +51,25 @@ metadata:
 
 <br />
 
-<br />
-
-<br />
-
-
-
 <IntegrationSteps title="Integration Prerequisites">
   <Step title="A mobile app (iOS and/or Android) published or in development" />
 
-  <Step title="An account with your chosen MMP"  />
+  <Step title="An account with your chosen MMP" />
 
-  <Step title="Access to your app's development environment"/>
+  <Step title="Access to your app's development environment" />
 
-  <Step title="Defined business objectives for mobile tracking"/>
+  <Step title="Defined business objectives for mobile tracking" />
 </IntegrationSteps>
+
+## Common Client Questions
+
+<SectionWhite anchor="MMP FAQ">
+### Why do I need an MMP instead of direct tracking?
+
+MMPs provide:
+- Universal attribution across all marketing channels
+- Advanced fraud protection
+- Simplified integration through one SDK
+- Detailed analytics and reporting
+- Cross-device user journey tracking
+</SectionWhite>
