@@ -115,8 +115,6 @@ metadata:
 </SectionWhite>
 
 
-
-
 <SectionWhite>
 1. **Select your MMP** from the supported partners listed above
 2. **Complete the App Tracking Questionnaire** (see below)
