@@ -7,8 +7,6 @@ metadata:
 ---
 ### Logo
 
-<br />
-
 <SectionWhite>
   * The logo must be a 150x40 .JPG or .GIF file and will only be used as part of your *Network Profile*. The system requires a logo to save any changes to *Program Settings*, so you must have a logo to upload before you attempt to edit other fields. If you use a temporary image, remember to upload your company logo before you request *Activation*. You may change the logo at any time.
 </SectionWhite>
