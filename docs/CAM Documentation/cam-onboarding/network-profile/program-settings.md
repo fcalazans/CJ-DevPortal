@@ -7,15 +7,18 @@ metadata:
 ---
 ### Logo
 
-* The logo must be a 150x40 .JPG or .GIF file and will only be used as part of your *Network Profile*. The system requires a logo to save any changes to *Program Settings*, so you must have a logo to upload before you attempt to edit other fields. If you use a temporary image, remember to upload your company logo before you request *Activation*. You may change the logo at any time.
+* The logo must be a 150x40 .JPG or .GIF file and will only be used as part of your _Network Profile_. The system requires a logo to save any changes to _Program Settings_, so you must have a logo to upload before you attempt to edit other fields. If you use a temporary image, remember to upload your company logo before you request _Activation_. You may change the logo at any time.
 
-<br />
+<SectionWhite>
+    Test
+</SectionWhite>
+
 
 ### Website
 
 <br />
 
-* Provide the web address of your company's homepage. Please note you can only enter a single URL in the *Website* field. If your program includes multiple websites, please list additional sites in your *Program Description*.
+* Provide the web address of your company's homepage. Please note you can only enter a single URL in the _Website_ field. If your program includes multiple websites, please list additional sites in your _Program Description_.
 
 <br />
 
