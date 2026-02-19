@@ -102,7 +102,7 @@ metadata:
 </SectionWhite>
 
 <SectionWhite>
-  ### What data is shared with CJ?
+ ### What data is shared with CJ?
 
   Your MMP sends only the specific conversion data you configure, such as:
 
@@ -114,11 +114,74 @@ metadata:
   Personal identifying information (PII) should not be passed to CJ.
 </SectionWhite>
 
-
 <SectionWhite>
-1. **Select your MMP** from the supported partners listed above
-2. **Complete the App Tracking Questionnaire** (see below)
-3. **Implement the integration** following your MMP's specific guide
-4. **Test thoroughly** before launching to production
+## Next Steps
+  1. **Select your MMP** from the supported partners listed above
+  2. **Complete the App Tracking Questionnaire** (see below)
+  3. **Implement the integration** following your MMP's specific guide
+  4. **Test thoroughly** before launching to production
 </SectionWhite>
+<SectionWhite>
+## Getting Started: App Tracking Questionnaire
 
+Before your Client Integration Engineer (CIE) can help, you need to provide key information about your mobile app tracking requirements. This questionnaire helps ensure your CJ account is optimized for your specific business needs.
+</SectionWhite>
+<SectionWhite>
+### Questionnaire Sections Explained
+
+#### Section 1: Business Objectives
+
+**Question**: "Please state the business objective of the new action integration."
+
+**What to provide**: Clearly articulate what you want to achieve with mobile tracking. This helps your CIE configure the integration to match your goals.
+
+**Examples**:
+- "Track app installs to measure affiliate-driven app user acquisition"
+- "Monitor in-app purchases to pay affiliates commission on mobile transactions"
+- "Measure both installs and in-app registrations to optimize for engaged users"
+
+#### Section 2: MMP Selection
+
+**Question**: "Which vendor is your mobile app integrated with that you plan to use for the CJ integration?"
+
+**What to provide**: Identify your chosen MMP from the supported partners (Kochava, Branch, Adjust, AppsFlyer, or Button).
+
+**Important**: Your app must already have the MMP SDK implemented, or you must plan to implement it as part of this integration.
+
+#### Section 3: Event Tracking Requirements
+
+**Question**: "Which events would you like to track in your app?"
+
+**What to provide**: List all conversion events you want to pass to CJ. Be specific about event names and purposes.
+
+**Common events**:
+- **App Install**: First-time app installation
+- **Purchase/Transaction**: In-app purchase completed
+- **Registration**: User account creation
+- **Add to Cart**: Product added to shopping cart
+- **Subscription**: Recurring subscription started
+
+**Best practice**: Start with 2-3 core events. You can add more events later as your program matures. Due to MMP restrictions and contraints some events may not be possible to send to CJ
+
+#### Section 4: Platform Coverage
+
+**Question**: "Do you have Android and iOS apps? If so, do you intend to track the above events in each?"
+
+**What to provide**: Specify which platforms you'll track and whether all events apply to both.
+
+**Examples**:
+- "Both iOS and Android - all events tracked on both platforms"
+- "iOS only initially, Android to follow in Q2"
+- "Both platforms, but subscription events only available on iOS"
+
+#### Section 5: Action Configuration
+
+**Question**: "Please complete the table for each new commissionable action you would like to add."
+
+**What to provide**: For each event that should trigger affiliate commission, specify:
+
+- **Action Name**: Descriptive name (e.g., "Mobile App Install", "In-App Purchase")
+- **Action Criteria**: What event will occur in order for a publisher to gain commission?
+- **Action Type**: Simple or Advanced Action type? Advanced actions require item-level information to be passed from the MMP in order to process correctly. 
+- **Sale or Lead**: Is this a Sale or Lead action?
+</SectionWhite>
