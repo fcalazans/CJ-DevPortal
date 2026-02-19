@@ -21,6 +21,13 @@ metadata:
 
 ## What is a Mobile Measurement Partner?
 
+An MMP serves as a neutral intermediary that:
+
+* **Attributes app installs** to the correct traffic source (such as CJ affiliates)
+* **Tracks in-app events** like registrations, purchases, and other conversions
+* **Provides unified reporting** across multiple marketing channels
+* **Manages deep linking** to improve user experience
+
 <SectionWhite vanchor="why">
   <FeatureGrid>
     <FeatureWhite icon="🎯" title="Accurate Attribution" description="Works alongside a server-side cookie to capture CJ's unique click ID — even in browsers that block third-party cookies (Safari, iOS, etc.)." />
