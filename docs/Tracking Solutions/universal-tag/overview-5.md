@@ -30,7 +30,8 @@ next:
 
 <br />
 
-#Why Use the Universal Tag?
+# Why Use the Universal Tag?
+
 <SectionWhite vanchor="why">
   <FeatureGrid>
     <FeatureWhite icon="🎯" title="Accurate Attribution" description="Works alongside a server-side cookie to capture CJ's unique click ID — even in browsers that block third-party cookies (Safari, iOS, etc.)." />
@@ -54,3 +55,22 @@ next:
 
   <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate." />
 </IntegrationSteps>
+
+<br />
+
+<SectionWhite anchor="concurrent">
+  
+    <TrackingMethod icon="⚡" title="GraphQL API" description="Submit conversion events programmatically via CJ's Advertiser Tracking API." />
+
+    <TrackingMethod icon="📁" title="Data File Import" description="Upload batch files of conversion data to CJ on a scheduled basis." />
+
+    <TrackingMethod icon="🔗" title="S2S Postback" description="Send real-time postback requests from your server upon conversion." />
+
+  All three methods support Clickless Tracking, Situational Commissioning, and Item-Based Commissioning.
+</SectionWhite>
+
+<SectionWhite anchor="csp">
+  If your website uses a CSP, add the following domains to your allowlist:
+
+  <CSPDomains domains={["mczbf.com", "sjwoe.com", "cj.dotomi.com", "emjcd.com", "idsync.rlcdn.com", ".cj.com"]} />
+</SectionWhite>
