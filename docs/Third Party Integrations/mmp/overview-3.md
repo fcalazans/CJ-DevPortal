@@ -15,18 +15,24 @@ metadata:
 
 ## Overview
 
-<SectionWhite anchor="MMP">
+<SectionWhite anchor="MMP Overview">
   Mobile Measurement Partners (MMPs) are third-party attribution platforms that help track and measure mobile app user acquisition, engagement, and conversion events. Integrating an MMP with CJ enables accurate tracking of app installs, in-app purchases, and other mobile conversion events across your affiliate program.
 </SectionWhite>
 
 ## What is a Mobile Measurement Partner?
 
-An MMP serves as a neutral intermediary that:
+<SectionWhite anchor="what MMP">
+- **Attributes app installs** to the correct traffic source (such as CJ affiliates)
+- **Tracks in-app events** like registrations, purchases, and other conversions
+- **Provides unified reporting** across multiple marketing channels
+- **Manages deep linking** to improve user experience
+</SectionWhite>
 
-* **Attributes app installs** to the correct traffic source (such as CJ affiliates)
-* **Tracks in-app events** like registrations, purchases, and other conversions
-* **Provides unified reporting** across multiple marketing channels
-* **Manages deep linking** to improve user experience
+<br />
+
+
+
+<br />
 
 <br />
 
@@ -75,5 +81,4 @@ Mobile commerce platform focused on optimizing the purchase journey and driving 
   <Step title="Access to your app's development environment" description="Add the CJ conversion tag to your order confirmation page to report completed transactions." />
 
   <Step title="Defined business objectives for mobile tracking" description="Set up a server-side tracking method (GraphQL API, Data File Import, or S2S Postback) to run alongside the Universal Tag." badge="Recommended" badgeColor="#fbbf24" />
-
 </IntegrationSteps>
