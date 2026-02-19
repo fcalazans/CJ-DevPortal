@@ -64,12 +64,42 @@ metadata:
 ## Common Client Questions
 
 <SectionWhite anchor="MMP FAQ">
-### Why do I need an MMP instead of direct tracking?
+  ### Why do I need an MMP instead of direct tracking?
 
-MMPs provide:
-- Universal attribution across all marketing channels
-- Advanced fraud protection
-- Simplified integration through one SDK
-- Detailed analytics and reporting
-- Cross-device user journey tracking
+  MMPs provide:
+
+  * Universal attribution across all marketing channels
+  * Advanced fraud protection
+  * Simplified integration through one SDK
+  * Detailed analytics and reporting
+  * Cross-device user journey tracking
+### Which events can I track?
+
+You can track any in-app event your MMP supports, including:
+- App installs
+- User registrations
+- Purchases and transactions
+- Add to cart actions
+- Content views
+- Subscription activations
+- Custom events specific to your app
+
+### Do I need separate integrations for iOS and Android?
+
+While you'll implement the MMP SDK in both your iOS and Android apps, you typically configure one integration in CJ that handles both platforms. Each platform may require specific setup steps within your MMP account.
+
+
+### Will this affect my existing web tracking?
+
+No. Mobile app tracking through an MMP is separate from web-based tracking. Your existing web affiliate tracking will continue to function independently. All Mobile app tracking will be through a seperate TYPE/Action ID
+
+### What data is shared with CJ?
+
+Your MMP sends only the specific conversion data you configure, such as:
+- Anonymous device identifiers
+- Event names and timestamps
+- Order values and item details
+- Custom parameters you define
+
+Personal identifying information (PII) should not be passed to CJ.
 </SectionWhite>
