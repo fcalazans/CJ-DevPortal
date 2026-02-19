@@ -73,3 +73,9 @@ next:
 
   <CSPDomains domains={["mczbf.com", "sjwoe.com", "cj.dotomi.com", "emjcd.com", "idsync.rlcdn.com", ".cj.com"]} />
 </SectionWhite>
+
+<SectionWhite>
+The Universal Tag is a lightweight JavaScript tag placed on your website pages. It serves two functions:
+
+  TEST TEST
+</SectionWhite>
