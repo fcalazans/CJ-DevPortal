@@ -74,6 +74,7 @@ metadata:
   * Detailed analytics and reporting
   * Cross-device user journey tracking
 </SectionWhite>
+
 <SectionWhite>
   ### Which events can I track?
 
@@ -87,17 +88,19 @@ metadata:
   * Subscription activations
   * Custom events specific to your app
 </SectionWhite>
+
 <SectionWhite>
   ### Do I need separate integrations for iOS and Android?
 
   While you'll implement the MMP SDK in both your iOS and Android apps, you typically configure one integration in CJ that handles both platforms. Each platform may require specific setup steps within your MMP account.
 </SectionWhite>
-<SectionWhite>
 
+<SectionWhite>
   ### Will this affect my existing web tracking?
 
   No. Mobile app tracking through an MMP is separate from web-based tracking. Your existing web affiliate tracking will continue to function independently. All Mobile app tracking will be through a seperate TYPE/Action ID
 </SectionWhite>
+
 <SectionWhite>
   ### What data is shared with CJ?
 
@@ -111,4 +114,13 @@ metadata:
   Personal identifying information (PII) should not be passed to CJ.
 </SectionWhite>
 
-<br />
+
+
+
+<SectionWhite>
+1. **Select your MMP** from the supported partners listed above
+2. **Complete the App Tracking Questionnaire** (see below)
+3. **Implement the integration** following your MMP's specific guide
+4. **Test thoroughly** before launching to production
+</SectionWhite>
+
