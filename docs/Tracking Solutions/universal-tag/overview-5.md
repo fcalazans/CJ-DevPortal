@@ -28,8 +28,6 @@ next:
   **Conversion Tracking** — Placed on your order confirmation page, the conversion tag reports completed transactions back to CJ so that affiliate partners are accurately commissioned.
 </SectionWhite>
 
-<br />
-
 # Why Use the Universal Tag?
 
 <SectionWhite vanchor="why">
@@ -56,8 +54,6 @@ next:
   <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate." />
 </IntegrationSteps>
 
-<br />
-
 <SectionWhite anchor="concurrent">
   <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "12px" }}>
     <TrackingMethod icon="⚡" title="GraphQL API" description="Submit conversion events programmatically via CJ's Advertiser Tracking API." />
@@ -75,7 +71,7 @@ next:
 </SectionWhite>
 
 <SectionWhite>
-The Universal Tag is a lightweight JavaScript tag placed on your website pages. It serves two functions:
+  The Universal Tag is a lightweight JavaScript tag placed on your website pages. It serves two functions:
 
   TEST TEST
 </SectionWhite>
