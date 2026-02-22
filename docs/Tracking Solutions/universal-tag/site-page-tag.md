@@ -12,7 +12,7 @@ next:
 ---
 <br />
 
-## Step 1: Implement Page Visit Tracking
+# Step 1: Implement Page Visit Tracking
 
 ### 1.1 Add the CJ Script to All Pages
 
