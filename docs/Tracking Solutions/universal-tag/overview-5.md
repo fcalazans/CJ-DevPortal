@@ -14,7 +14,11 @@ next:
       title: Conversion Page Tag
       type: basic
 ---
-<HeroWhite subtitle="Universal Tag" description="CJ Affiliate's browser-based tracking solution for accurate measurement of affiliate-driven activity across your website. From page visits to completed transactions, the Universal Tag captures the data you need to attribute conversions, commission partners, and unlock customer journey insights." />
+<HeroWhite
+  subtitle="Tracking Integration"
+  title="Universal Tag"
+  description="Deploy CJ's browser-side tag to capture granular consumer insights and channel attribution."
+/>
 
 # What is the Universal Tag?
 
