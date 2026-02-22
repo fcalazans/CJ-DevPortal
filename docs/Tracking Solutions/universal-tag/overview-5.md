@@ -16,7 +16,7 @@ next:
 ---
 <HeroWhite subtitle="Tracking Integration" title="Universal Tag" description="CJ Affiliate's browser-based tracking solution for accurate measurement of affiliate-driven activity across your website. From page visits to completed transactions, the Universal Tag captures the data you need to attribute conversions, commission partners, and unlock customer journey insights." />
 
-# What is the Universal Tag
+# What is the Universal Tag?
 
 <SectionWhite anchor="what">
   The Universal Tag is a lightweight JavaScript tag placed on your website pages. It serves two functions:
@@ -40,7 +40,9 @@ next:
   </FeatureGrid>
 </SectionWhite>
 
-<IntegrationSteps title="Integration at a Glance">
+# Integration Steps
+
+<IntegrationSteps>
   <Step title="Server-Side Cookie" description="Capture CJ's click ID (cjevent) from affiliate link URLs and store it in a server-side cje cookie with a 13-month duration." />
 
   <Step title="Page Visit Tags" description="Add the CJ page visit tag to all site pages (homepage, category, product, cart, etc.) to track browsing activity." />
