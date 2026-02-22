@@ -10,11 +10,7 @@ next:
       title: Conversion Page Tag
       type: basic
 ---
-<HeroWhite
-  subtitle="Tracking Solution"
-  title="Universal Tag - Site Page Tag"
-  description="The Site Page Tag is intended to be placed on all pages of a website (excluding transaction confirmation pages) to facilitate accurate affiliate tracking and cross-channel insights. On this page, developers will integrate the tag script, configure necessary parameters, and ensure proper tracking implementation across their site"
-/>
+<br />
 
 ## Step 1: Implement Page Visit Tracking
 
