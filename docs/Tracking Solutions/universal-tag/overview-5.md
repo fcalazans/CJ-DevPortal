@@ -1,5 +1,5 @@
 ---
-title: ' '
+title: Overview
 deprecated: false
 hidden: false
 metadata:
@@ -14,8 +14,6 @@ next:
       title: Conversion Page Tag
       type: basic
 ---
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
 <HeroWhite subtitle="Tracking Integration" title="Universal Tag" description="CJ Affiliate's browser-based tracking solution for accurate measurement of affiliate-driven activity across your website. From page visits to completed transactions, the Universal Tag captures the data you need to attribute conversions, commission partners, and unlock customer journey insights." />
 
 # What is the Universal Tag
