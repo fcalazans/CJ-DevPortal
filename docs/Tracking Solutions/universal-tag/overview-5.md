@@ -1,5 +1,5 @@
 ---
-title: Overview
+title: ' '
 deprecated: false
 hidden: false
 metadata:
