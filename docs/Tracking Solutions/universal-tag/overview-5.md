@@ -14,7 +14,7 @@ next:
       title: Conversion Page Tag
       type: basic
 ---
-<HeroWhite subtitle="Tracking Integration" title="Universal Tag" description="CJ Affiliate's browser-based tracking solution for accurate measurement of affiliate-driven activity across your website. From page visits to completed transactions, the Universal Tag captures the data you need to attribute conversions, commission partners, and unlock customer journey insights." />
+<HeroWhite subtitle="Universal Tag" description="CJ Affiliate's browser-based tracking solution for accurate measurement of affiliate-driven activity across your website. From page visits to completed transactions, the Universal Tag captures the data you need to attribute conversions, commission partners, and unlock customer journey insights." />
 
 # What is the Universal Tag?
 
@@ -70,5 +70,6 @@ next:
 
 <SectionWhite anchor="csp">
   If your website uses a CSP, add the following domains to your allowlist:
+
   <CSPDomains domains={["mczbf.com", "sjwoe.com", "cj.dotomi.com", "emjcd.com", "idsync.rlcdn.com", ".cj.com"]} />
 </SectionWhite>
