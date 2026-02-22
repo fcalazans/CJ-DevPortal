@@ -1,11 +1,5 @@
 ---
 title: Site Page Tag
-excerpt: >-
-  The Site Page Tag is intended to be placed on all pages of a website
-  (excluding transaction confirmation pages) to facilitate accurate affiliate
-  tracking and cross-channel insights. On this page, developers will integrate
-  the tag script, configure necessary parameters, and ensure proper tracking
-  implementation across their site
 deprecated: false
 hidden: false
 metadata:
@@ -16,6 +10,12 @@ next:
       title: Conversion Page Tag
       type: basic
 ---
+<HeroWhite
+  subtitle="Tracking Solution"
+  title="Universal Tag - Site Page Tag"
+  description="The Site Page Tag is intended to be placed on all pages of a website (excluding transaction confirmation pages) to facilitate accurate affiliate tracking and cross-channel insights. On this page, developers will integrate the tag script, configure necessary parameters, and ensure proper tracking implementation across their site"
+/>
+
 ## Step 1: Implement Page Visit Tracking
 
 ### 1.1 Add the CJ Script to All Pages
@@ -67,7 +67,7 @@ Replace the placeholder values with your actual data:
 
 ***Required for Cross Channel Journey insights**
 
-*ADD Cross Channel Journey Information*
+_ADD Cross Channel Journey Information_
 
 ### 1.3 Page Types Reference
 
