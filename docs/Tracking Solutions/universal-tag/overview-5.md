@@ -14,11 +14,7 @@ next:
       title: Conversion Page Tag
       type: basic
 ---
-<HeroWhite
-  subtitle="Tracking Integration"
-  title="Universal Tag"
-  description="Deploy CJ's browser-side tag to capture granular consumer insights and channel attribution."
-/>
+<HeroWhite subtitle="Tracking Solution" title="Universal Tag" description="Deploy CJ's browser-side tag to capture granular consumer insights and channel attribution." />
 
 # What is the Universal Tag?
 
