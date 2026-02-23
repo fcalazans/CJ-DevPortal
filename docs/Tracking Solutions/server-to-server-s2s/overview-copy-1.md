@@ -12,12 +12,9 @@ metadata:
     <FeatureWhite
       icon="🎯"
       title="Standalone S2S Tracking"
-      description="<dl>
-<dd>Replaces browser-based tracking entirely</dd>
-<dd>Use when client-side tracking is unreliable</dd>
-<dd>Use when maximum data accuracy is required</dd>
-</dl>"
-    />
+      description="Replaces browser-based tracking entirely -
+                   Use only when client-side tracking is unreliable or when maximum data accuracy is required"
+/>
 
     <FeatureWhite
       icon="🗺️"
