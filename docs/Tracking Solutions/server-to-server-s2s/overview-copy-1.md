@@ -13,15 +13,14 @@ metadata:
       icon="🔒"
       title="Standalone S2S Tracking"
       description="Replaces browser-based tracking entirely.
-Use only when client-side tracking is unreliable or when maximum data accuracy is required."
+Use only when client-side tracking is unreliable or infeasible"
     />
 
     <FeatureWhite
       icon="♾️"
       title="Concurrent S2S Tracking (Recommended)"
       description="
-Maintains existing frontend tracking and adds server-side backup for missed conversions
-"
+Maintains existing frontend tracking and adds server-side backup for missed conversions"
     />
   </FeatureGrid>
 </SectionWhite>
