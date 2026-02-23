@@ -49,15 +49,15 @@ If you don't have the CJ Event ID, you can use:
 ### Required Information for Every Order
 
 Your spreadsheet needs these columns (headers):
- 
-| Column Name| What It Is| Example |
-| :--------- | :---------| :-------|
-| enterpriseId | Your CJ account number | 112233  |
-| actionTrackerId | Action ID for commissionable sale or lead  | 6653   |
-| orderId | Order ID for the commissionable event, duplicate order IDs in the same file will result in only one being processed. | ORDER123  | 
-| eventTime | When the order was placed                                                                                            | 2021-05-12T03:04:05.6-07:00 |
-| amount   | Total order value      | 49.33    | 
-| currency    Currency code      | USD       | 
+
+| Column Name     | What It Is                                                                                                           | Example                     |
+| :-------------- | :------------------------------------------------------------------------------------------------------------------- | :-------------------------- |
+| enterpriseId    | Your CJ account number                                                                                               | 112233                      |
+| actionTrackerId | Action ID for commissionable sale or lead                                                                            | 6653                        |
+| orderId         | Order ID for the commissionable event, duplicate order IDs in the same file will result in only one being processed. | ORDER123                    |
+| eventTime       | When the order was placed                                                                                            | 2021-05-12T03:04:05.6-07:00 |
+| amount          | Total order value                                                                                                    | 49.33                       |
+| currency        | Currency code                                                                                                        | USD                         |
 
 ### Parameter Details
 
@@ -87,9 +87,9 @@ If you need to track individual products within orders (for advanced commission 
 
 **Items (Combined)**
 
-| Column Name      | Description                                                                                                                                             | Format                                                                               | Example                                                                | Required                                              |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ---------------------------------------------------------------------- | ----------------------------------------------------- |
-| Items (combined) | Encodes all item data in one field. Includes SKU, unit price, quantity, and optional discount. Use in place of separate fields. Separate items with ;;. | sku;unitPrice;quantity\[;discount] **Multiple items**: join each item string with ;; | sku123;19.99;1 sku123;19.99;1;1.99 sku123;19.99;1;;sku456;10.47;3;2.99 | Yes (if using this format instead of separate fields) |
+| Column Name      | Description                                                                                                                                             | Format                                                                              | Example                                                                | Required                                              |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------------- | ----------------------------------------------------- |
+| Items (combined) | Encodes all item data in one field. Includes SKU, unit price, quantity, and optional discount. Use in place of separate fields. Separate items with ;;. | sku;unitPrice;quantity[;discount] **Multiple items**: join each item string with ;; | sku123;19.99;1 sku123;19.99;1;1.99 sku123;19.99;1;;sku456;10.47;3;2.99 | Yes (if using this format instead of separate fields) |
 
 ### Optional
 
@@ -102,9 +102,9 @@ If you need to track individual products within orders (for advanced commission 
 
 You can track additional details by adding cp. before the column name:
 
-* cp.customer\_type for customer segment
-* cp.marketing\_channel for traffic source
-* cp.campaign\_name for specific campaigns
+* cp.customer_type for customer segment
+* cp.marketing_channel for traffic source
+* cp.campaign_name for specific campaigns
 
 ### Important Formatting Tips
 
