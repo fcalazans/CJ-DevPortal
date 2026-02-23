@@ -178,19 +178,76 @@ For a more detailed walkthrough, please watch the following video:
   <Image align="center" border={true} src="https://files.readme.io/128574299c2eb88c546754e179042bd6e2d2f9dec3ae82c492d0100ef4e97c6b-GTM-Tag3-step7.png" />
 
   **Conversion Tag parameters**
-
-  | Tag Property         | Description & Examples                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Expected Format   | Requisite                    |
-  | -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- | ---------------------------- |
-  | Action Tracker ID    | This is a static value provided by CJ. Each action will have a unique actionTrackerId value. Example: `actionTrackerId: '123456'`                                                                                                                                                                                                                                                                                                                                                                        | Numeric           | Mandatory                    |
-  | Company ID           | This value is set to your CJ Enterprise ID, which is a static value provided by CJ.                                                                                                                                                                                                                                                                                                                                                                                                                      | Numeric           | Mandatory                    |
-  | Order ID             | The orderId is a unique identifier, such as an order identifier or invoice number, which must be populated for each action. It is used to reconcile orders in your system with CJ to validate each sale or lead.  This value will be truncated after the 96th character.  Only alphanumeric characters, dashes, and underscores can be included in the orderId field.  CJ prohibits the submission of personally identifiable information in the orderId field, such as a full or partial email address. | Alphanumeric      | Mandatory                    |
-  | Order Subtotal       | The amount value should not include shipping or tax. CJ assumes the amount value is in the currency specified in the currency parameter. If you specify a currency other than your functional currency, the system converts the amount value to an amount in your functional currency using a current conversion rate.                                                                                                                                                                                   | Decimal           | Mandatory                    |
-  | Whole Order Discount | Discount associated with the order in the currency parameter.                                                                                                                                                                                                                                                                                                                                                                                                                                            | Decimal           | Optional                     |
-  | Currency             | Identifies the currency used to determine the amount value for the order. This three-letter code is static and can be hard-coded into the `cj.order` object. If a code is not specified, product prices display in your functional currency. If a blank value is submitted (`cj.order.currency`, with no specified value), a transaction error will occur. For a list of supported currencies and codes, please visit the Support Center.                                                                | ISO Currency Code | Mandatory                    |
-  | Coupon               | The coupon/voucher code used in the transaction.                                                                                                                                                                                                                                                                                                                                                                                                                                                         | String            | Recommended where applicable |
-  | Page Type            | Should always be 'conversionConfirmation' on transaction/conversion confirmation pages.                                                                                                                                                                                                                                                                                                                                                                                                                  | Alphanumeric      | Mandatory                    |
-  | User Id              | Unique user ID you have assigned to the customer (i.e., membership ID, customer ID). This should not contain any Personally Identifiable Information.                                                                                                                                                                                                                                                                                                                                                    | String            | Optional                     |
-  | Email Hash           | SHA-256 hash of customer’s email address. Remove leading/trailing spaces and convert the email address to lowercase before hashing.                                                                                                                                                                                                                                                                                                                                                                      | String            | Optional                     |
+<AdvancedTable
+  columns={[
+    { key: "tagProperty", label: "Tag Property" },
+    { key: "description", label: "Description & Examples" },
+    { key: "expectedFormat", label: "Expected Format" },
+    { key: "requisite", label: "Requisite" }
+  ]}
+  data={[
+    {
+      tagProperty: "Action Tracker ID",
+      description: "A static value provided by CJ. Each action has a unique actionTrackerId value. Example: `actionTrackerId: '123456'`",
+      expectedFormat: "Numeric",
+      requisite: "Mandatory"
+    },
+    {
+      tagProperty: "Company ID",
+      description: "This value is set to your CJ Enterprise ID, which is a static value provided by CJ.",
+      expectedFormat: "Numeric",
+      requisite: "Mandatory"
+    },
+    {
+      tagProperty: "Order ID",
+      description: "A unique identifier, such as an order identifier or invoice number, required for each action. Used to reconcile orders in your system with CJ to validate each sale or lead. Truncated after the 96th character. Only alphanumeric characters, dashes, and underscores are permitted. CJ prohibits personally identifiable information in this field, such as a full or partial email address.",
+      expectedFormat: "Alphanumeric",
+      requisite: "Mandatory"
+    },
+    {
+      tagProperty: "Order Subtotal",
+      description: "Do not include shipping or tax. CJ assumes the amount is in the currency specified in the currency parameter. If you specify a different currency, the system converts the amount to your functional currency using a current conversion rate.",
+      expectedFormat: "Decimal",
+      requisite: "Mandatory"
+    },
+    {
+      tagProperty: "Whole Order Discount",
+      description: "Discount associated with the order in the currency parameter.",
+      expectedFormat: "Decimal",
+      requisite: "Optional"
+    },
+    {
+      tagProperty: "Currency",
+      description: "Identifies the currency used to determine the order amount. This three-letter code is static and can be hard-coded into the cj.order object. If omitted, product prices display in your functional currency. A blank value will cause a transaction error. For supported currencies and codes, visit the Support Center.",
+      expectedFormat: "ISO Currency Code",
+      requisite: "Mandatory"
+    },
+    {
+      tagProperty: "Coupon",
+      description: "The coupon or voucher code used in the transaction.",
+      expectedFormat: "String",
+      requisite: "Recommended where applicable"
+    },
+    {
+      tagProperty: "Page Type",
+      description: "Must always be 'conversionConfirmation' on transaction and conversion confirmation pages.",
+      expectedFormat: "Alphanumeric",
+      requisite: "Mandatory"
+    },
+    {
+      tagProperty: "User ID",
+      description: "Unique user ID you have assigned to the customer (e.g., membership ID, customer ID). Must not contain any Personally Identifiable Information.",
+      expectedFormat: "String",
+      requisite: "Optional"
+    },
+    {
+      tagProperty: "Email Hash",
+      description: "SHA-256 hash of the customer's email address. Remove leading/trailing spaces and convert to lowercase before hashing.",
+      expectedFormat: "String",
+      requisite: "Optional"
+    }
+  ]}
+/>
 
   8. Map the remaining attributes listed in the template to your own variables.
      1. If your action requires item-level parameters, create a custom GTM variable that calls the product array level in your data layer.
