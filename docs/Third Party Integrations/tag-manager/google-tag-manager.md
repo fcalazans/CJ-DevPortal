@@ -21,35 +21,33 @@ For a more detailed walkthrough, please watch the following video:
 # Tag #1 - Custom HTML
 
 <SectionWhite>
-This section contains the hardcoded script tag for the network call to CJ’s tracking server.
+  This section contains the hardcoded script tag for the network call to CJ’s tracking server.
 
-1. Within the Tags tab, click “New”
+  1. Within the Tags tab, click “New”
 
-2. Under Tag Configuration Select Custom HTML Tag by clicking on the “pencil” icon and follow the next steps
+  2. Under Tag Configuration Select Custom HTML Tag by clicking on the “pencil” icon and follow the next steps
 
-<Image align="center" border={true} src="https://files.readme.io/091b0dadd1b3a0303b8c4819da0c59b4c4113ea25955e89f87cfe925817cc90d-GTM-Tag1-step2.png" className="border" />
+  <Image align="center" border={true} src="https://files.readme.io/091b0dadd1b3a0303b8c4819da0c59b4c4113ea25955e89f87cfe925817cc90d-GTM-Tag1-step2.png" />
 
-1. Insert the "script" tag below if you plan to use server-side cookie integration, and include the Tag ID specific to your account.
+  1. Insert the "script" tag below if you plan to use server-side cookie integration, and include the Tag ID specific to your account.
 
-```javascript
-<script type='text/javascript'> 
-(function(a,b,c,d){ 
-	a='https://www.mczbf.com/tags/<tagId>/tag.js'; 
-	b=document;c='script';d=b.createElement(c);d.src=a; 
-	d.type='text/java'+c;d.async=true; 
-	d.id='cjapitag'; 
-	a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a) 
-})(); 
-</script> 
-```
+  ```javascript
+  <script type='text/javascript'> 
+  (function(a,b,c,d){ 
+  	a='https://www.mczbf.com/tags/<tagId>/tag.js'; 
+  	b=document;c='script';d=b.createElement(c);d.src=a; 
+  	d.type='text/java'+c;d.async=true; 
+  	d.id='cjapitag'; 
+  	a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a) 
+  })(); 
+  </script> 
+  ```
 
-> ⚠️ Wait - before you copy and paste
->
-> The `tagId` will be provided to you by a member of CJ's Client Integration team.
+  > ⚠️ Wait - before you copy and paste
+  >
+  > The `tagId` will be provided to you by a member of CJ's Client Integration team.
 
-<Image align="center" border={true} src="https://files.readme.io/38c503897a0e9b72d17dc34df2577b78a07a435fd925248f2d9dad9b29dd6aaa-GTM-Tag1-step5.png" className="border" />
-
-
+  <Image align="center" border={true} src="https://files.readme.io/38c503897a0e9b72d17dc34df2577b78a07a435fd925248f2d9dad9b29dd6aaa-GTM-Tag1-step5.png" />
 </SectionWhite>
 
 This section contains the hardcoded script tag for the network call to CJ’s tracking server.
