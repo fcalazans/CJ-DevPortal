@@ -71,7 +71,7 @@ For a more detailed walkthrough, please watch the following video:
 
   3. Map the Page Type field to a variable for identifying the page the customer is on. In other words, for the Page Type settings, you need to create different categories based on their functional role. For example, for the home page, you can use 'homepage', for the shopping cart 'cart', etc. Please see below for the full list of accepted Page Type values and apply as many as possible that are applicable to your site.
 
-  <advancedTable>
+  
     **`pageType`accepted values**
 
     | Page Type              | Advertiser Vertical                        | Additional Notes                                                                                 |
@@ -92,7 +92,7 @@ For a more detailed walkthrough, please watch the following video:
     | searchResults          | All Verticals                              |                                                                                                  |
     | storeLocator           | Retail and Network Services Only           |                                                                                                  |
     | subCategory            | Retail, Network Services, and Finance Only |                                                                                                  |
-  </advancedTable>
+ 
 
   8. Map the remaining attributes listed in the template to your own variables.
      1. To receive Cross Channel Journey reporting from CJ, be sure to map all attributes listed in the Site Page Tag Parameters table below. Detailed descriptions of attributes for Cross Channel Tracking are listed in the Referring Channel section of this page.
@@ -123,8 +123,6 @@ For a more detailed walkthrough, please watch the following video:
 </SectionWhite>
 
 <br />
-
-<Image align="center" border={true} src="https://files.readme.io/6456926095f12c76ee0c78e34bd8765428b8c4b7f51b9c48b52e2fe0d5109edc-GTM-Tag2-step14.png" className="border" />
 
 # Tag #3 – Conversion Tag
 
