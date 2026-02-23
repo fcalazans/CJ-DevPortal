@@ -92,7 +92,7 @@ For a more detailed walkthrough, please watch the following video:
     | searchResults          | All Verticals                              |                                                                                                  |
     | storeLocator           | Retail and Network Services Only           |                                                                                                  |
     | subCategory            | Retail, Network Services, and Finance Only |                                                                                                  |
- 
+
 
   8. Map the remaining attributes listed in the template to your own variables.
      1. To receive Cross Channel Journey reporting from CJ, be sure to map all attributes listed in the Site Page Tag Parameters table below. Detailed descriptions of attributes for Cross Channel Tracking are listed in the Referring Channel section of this page.
