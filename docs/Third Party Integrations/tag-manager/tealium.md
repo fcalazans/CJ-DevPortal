@@ -31,16 +31,19 @@ metadata:
 
 ## Overview
 
+<SectionWhite>
 This guide walks you through integrating CJ Affiliate tracking into your website using Tealium. The CJ Universal Tag tracks customer shopping and purchasing events across devices in a privacy-compliant way, providing the foundation for affiliate commissioning and real-time program transparency.
 
 > 🚧 Do Not Modify Existing Tracking
 >
 > Do not remove or modify any existing CJ tracking solution while you integrate this new tracking solution unless a CJ team member explicitly instructs you to do so. Changes to a production tracking solution can negatively impact your affiliate marketing program and require additional work to restore tracking.
+</SectionWhite>
 
-  ## Five Steps to CJ Integration
+<br />
+
+## Five Steps to CJ Integration
 
 <SectionWhite>
-
   1. **[Implement a reverse proxy](#step-1-implement-a-reverse-proxy)** from your domain to CJ's servers
   2. **[Add page visit tags](#step-2-add-page-visit-tags)** on all pages from the homepage through the shopping cart
   3. **[Add a conversion page tag](#step-3-add-a-conversion-page-tag)** on your order confirmation page
