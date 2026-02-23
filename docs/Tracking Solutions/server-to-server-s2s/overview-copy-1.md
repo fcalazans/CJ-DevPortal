@@ -20,8 +20,8 @@ Use only when client-side tracking is unreliable or when maximum data accuracy i
       icon="♾️"
       title="Concurrent S2S Tracking (Recommended)"
       description="
-Maintains existing frontend tracking,adds server-side backup for missed conversions,
-and provides redundancy without duplication through Order ID deduplication"
+Maintains existing frontend tracking and adds server-side backup for missed conversions
+"
     />
   </FeatureGrid>
 </SectionWhite>
