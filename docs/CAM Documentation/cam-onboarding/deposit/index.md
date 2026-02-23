@@ -8,7 +8,7 @@ metadata:
 ## Deposit Funds -- US/EU
 
 <SectionWhite>
-To avoid launch delays, **please plan to make the initial Deposit within 7 days of the onboarding kickoff**. Deposits can be made via Wire Transfer. Please note, Deposits may take up to 1-2 weeks to process.
+  To avoid launch delays, **please plan to make the initial Deposit within 7 days of the onboarding kickoff**. Deposits can be made via Wire Transfer. Please note, Deposits may take up to 1-2 weeks to process.
 </SectionWhite>
 
 <Image align="center" border={true} width="700px" src="https://files.readme.io/00ac55cc741f916cfc8956b9f051e6a3b8c70553acfa3ff3207ab57faed14caa-2025-06-13_12-58-14.png" className="border" />
@@ -17,7 +17,21 @@ To avoid launch delays, **please plan to make the initial Deposit within 7 days 
 
 ### Currency-Specific Remittance Information
 
-**US Advertisers Accepted Payment Methods:**
+<SectionWhite>
+	**US Advertisers Accepted Payment Methods:**
+
+
+<FeatureGrid>
+  <FeatureWhite title="ccurate Attribution" description="Works alongside a server-side cookie to capture CJ's unique click ID — even in browsers that block third-party cookies (Safari, iOS, etc.)." />
+
+  <FeatureWhite icon="🗺️" title="Cross Channel Journey" description="Measure all touchpoints before purchase — Affiliate, Search, Social, Email, Display, and Direct — to understand how affiliate fits your marketing mix." />
+
+  <FeatureWhite icon="🛡️" title="Privacy Compliance" description="Automatically handles GDPR and other regulations via the cjdata URL parameter. No additional effort from your team required." />
+
+  <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Run browser-based and server-side tracking in parallel to maintain full measurement integrity despite ad blockers and cookie deprecation." />
+</FeatureGrid>
+
+<br />
 
 * U.S. Bank ACH (fastest processing)
 * Check (1-2 weeks processing time)
@@ -29,7 +43,7 @@ To avoid launch delays, **please plan to make the initial Deposit within 7 days 
 
 **CAD:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_CAD.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_CAD.pdf">https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_CAD.pdf</Anchor>
 
-<br />
+</SectionWhite>
 
 ## To Deposit Funds Online
 
