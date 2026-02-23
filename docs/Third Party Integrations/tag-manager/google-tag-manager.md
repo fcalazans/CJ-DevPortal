@@ -8,12 +8,9 @@ metadata:
 ---
 # Overview
 
-<br />
-
 <SectionWhite>
   CJ Affiliate’s integration through Google Tag Manager requires three tags to be hosted within your GTM container. The first tag is a hardcoded Custom HTML container that calls our tracking server. The second two tags leverage CJ’s tag template to map your data objects and variables to our tracking parameters for both site pages and the confirmation page. The instructions below outline the steps required to set up all three tags.
 </SectionWhite>
-
 
 For a more detailed walkthrough, please watch the following video:
 
