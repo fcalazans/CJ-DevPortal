@@ -9,9 +9,13 @@ metadata:
 
 To avoid launch delays, **please plan to make the initial Deposit within 7 days of the onboarding kickoff**. Deposits can be made via Wire Transfer. Please note, Deposits may take up to 1-2 weeks to process.
 
-<br />
+<HeroWhite
+  subtitle="Tracking Solution"
+  title="Universal Tag"
+  description="Deploy CJ's browser-side tag to capture granular consumer insights and channel attribution."
+/>
 
-<Image align="center" className="border" border={true} width="700px" src="https://files.readme.io/00ac55cc741f916cfc8956b9f051e6a3b8c70553acfa3ff3207ab57faed14caa-2025-06-13_12-58-14.png" />
+<Image align="center" border={true} width="700px" src="https://files.readme.io/00ac55cc741f916cfc8956b9f051e6a3b8c70553acfa3ff3207ab57faed14caa-2025-06-13_12-58-14.png" className="border" />
 
 <br />
 
@@ -23,11 +27,11 @@ To avoid launch delays, **please plan to make the initial Deposit within 7 days 
 * Check (1-2 weeks processing time)
 * Wire Transfer (1-2 weeks processing time)
 
-**USD:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_USD_Current.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_USD_Current.pdf">[https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ\_Remittance\_Information\_USD\_Current.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_USD_Current.pdf)</Anchor>
+**USD:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_USD_Current.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_USD_Current.pdf">https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_USD_Current.pdf</Anchor>
 
 <br />
 
-**CAD:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_CAD.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_CAD.pdf">[https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ\_Remittance\_Information\_CAD.pdf](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_CAD.pdf)</Anchor>
+**CAD:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_CAD.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_CAD.pdf">https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_CAD.pdf</Anchor>
 
 <br />
 
