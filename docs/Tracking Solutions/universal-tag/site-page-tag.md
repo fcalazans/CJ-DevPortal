@@ -14,6 +14,8 @@ next:
 
 ## 1. Add the CJ Script to All Pages
 
+<br />
+
 Place this script on **every page** of your website, including homepage, product pages, category pages, and cart pages (but **not** on conversion confirmation pages).
 
 ```html
