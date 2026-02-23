@@ -7,10 +7,11 @@ metadata:
 ---
 ## Implementation Methods
 
-<SectionWhite>
-### Standalone S2S Tracking
-<p>Replace browser-based tracking entirely with server-side implementation. Use this method when client-side tracking is unreliable or when maximum data accuracy is required. </p>
-</SectionWhite>
+
+  ### Standalone S2S Tracking
+
+Replace browser-based tracking entirely with server-side implementation. Use this method when client-side tracking is unreliable or when maximum data accuracy is required.
+
 
 ### Concurrent S2S Tracking (Recommended)
 
