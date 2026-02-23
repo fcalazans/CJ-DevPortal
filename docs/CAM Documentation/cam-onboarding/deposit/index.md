@@ -7,9 +7,9 @@ metadata:
 ---
 ## Deposit Funds -- US/EU
 
+<SectionWhite>
 To avoid launch delays, **please plan to make the initial Deposit within 7 days of the onboarding kickoff**. Deposits can be made via Wire Transfer. Please note, Deposits may take up to 1-2 weeks to process.
-
-
+</SectionWhite>
 
 <Image align="center" border={true} width="700px" src="https://files.readme.io/00ac55cc741f916cfc8956b9f051e6a3b8c70553acfa3ff3207ab57faed14caa-2025-06-13_12-58-14.png" className="border" />
 
