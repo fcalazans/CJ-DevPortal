@@ -10,11 +10,9 @@ next:
       title: Conversion Page Tag
       type: basic
 ---
-<br />
+# Implement Page Visit Tracking
 
-# Step 1: Implement Page Visit Tracking
-
-### 1.1 Add the CJ Script to All Pages
+## 1. Add the CJ Script to All Pages
 
 Place this script on **every page** of your website, including homepage, product pages, category pages, and cart pages (but **not** on conversion confirmation pages).
 
