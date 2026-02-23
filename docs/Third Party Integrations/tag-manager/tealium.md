@@ -217,103 +217,463 @@ metadata:
   ***
 </SectionWhite>
 
-
 ## Step 1: Implement a Reverse Proxy
 
 <SectionWhite>
+  ### Why a Reverse Proxy Is Required
 
-### Why a Reverse Proxy Is Required
+  Modern browsers and devices (Safari, iPhones, iPads) block third-party cookies by default. A reverse proxy routes requests through your domain to CJ's servers, allowing CJ's tag to use first-party storage (cookies, session storage, and local storage) on your domain. This enables accurate conversion tracking and affiliate attribution.
 
-Modern browsers and devices (Safari, iPhones, iPads) block third-party cookies by default. A reverse proxy routes requests through your domain to CJ's servers, allowing CJ's tag to use first-party storage (cookies, session storage, and local storage) on your domain. This enables accurate conversion tracking and affiliate attribution.
+  After the reverse proxy is configured and CJ tags are placed on your site, CJ tracking appears to the browser as originating from your domain.
 
-After the reverse proxy is configured and CJ tags are placed on your site, CJ tracking appears to the browser as originating from your domain.
+  > 📘 Additional Details
+  >
+  > See the [Appendix](#appendix-reverse-proxy-request-flow) for a detailed breakdown of how the reverse proxy request flow works once live.
 
-> 📘 Additional Details
->
-> See the [Appendix](#appendix-reverse-proxy-request-flow) for a detailed breakdown of how the reverse proxy request flow works once live.
+  ### Proxy Route Configuration
 
-### Proxy Route Configuration
+  Set up a secure reverse proxy from your domain to CJ's servers:
 
-Set up a secure reverse proxy from your domain to CJ's servers:
+  |            | URL                                          |
+  | ---------- | -------------------------------------------- |
+  | **Source** | `https://www.yourdomain.com/proxydirectory/` |
+  | **Target** | `https://www.mczbf.com/`                     |
 
-| | URL |
-|---|---|
-| **Source** | `https://www.yourdomain.com/proxydirectory/` |
-| **Target** | `https://www.mczbf.com/` |
+  > 📘 Custom Proxy Directory
+  >
+  > This guide uses `/proxydirectory/` as the default path. If this path conflicts with your site, contact your CIE with your preferred directory to receive updated documentation.
 
-> 📘 Custom Proxy Directory
->
-> This guide uses `/proxydirectory/` as the default path. If this path conflicts with your site, contact your CIE with your preferred directory to receive updated documentation.
 
-{/* [block:image]
-{
-  "images": [{
-    "image": [],
-    "caption": "**VISUAL AID:** Network diagram showing the request flow: Browser → your domain (/proxydirectory/) → CJ servers (mczbf.com) → response back through your domain to the browser."
-  }]
-}
-[/block] */}
+  ### Required HTTP Headers
 
-### Required HTTP Headers
+  Configure your proxy to forward these headers with every request:
 
-Configure your proxy to forward these headers with every request:
+  | Header                     | Description                  | Notes                                                                                 |
+  | -------------------------- | ---------------------------- | ------------------------------------------------------------------------------------- |
+  | `X-Forwarded-For`          | Customer's IP address        | Must be an IPv4 value                                                                 |
+  | `X-Forwarded-Host`         | Your website's domain        | Protocol not required. Example: `www.yourdomain.com`                                  |
+  | `X-Forwarded-Server`       | Name of the proxy server     | Helps troubleshoot multi-server setups                                                |
+  | `X-Forwarded-Request-Host` | Your website's domain        | Backup for `X-Forwarded-Host` if the request bounces through multiple hosts           |
+  | `X-Forwarded-Request-Path` | Full path of the tag request | Lets CJ identify the proxy directory. Example: `/proxydirectory/tags/<TAG_ID>/tag.js` |
 
-| Header | Description | Notes |
+  ### Reverse Proxy Code Examples
+
+  > 📘 Code Samples
+  >
+  > Choose the tab for your web server. Contact your CIE when you are ready to test or if you have questions.
+
+  **Apache (mod\_proxy)**
+
+  ```apacheconf
+  # Modules
+  LoadModule ssl_module modules/mod_ssl.so
+  LoadModule proxy_module modules/mod_proxy.so
+  LoadModule proxy_http_module modules/mod_proxy_http.so
+
+  # Proxy Configuration
+  SSLProxyEngine on;
+
+  RequestHeader add "X-Forwarded-Request-Path" "%{REQUEST_URI}s"
+  RequestHeader add "X-Forwarded-Request-Host" "%{HTTP_HOST}s"
+
+  ProxyPass "/proxydirectory/" "https://www.mczbf.com/"
+  ProxyPassReverse "/proxydirectory/" "https://www.mczbf.com/"
+  ```
+
+  **Reference:** [Apache mod\_proxy documentation](http://httpd.apache.org/docs/2.4/mod/mod_proxy.html#forwardreverse) | [Apache reverse proxy how-to](https://httpd.apache.org/docs/2.4/howto/reverse_proxy.html)
+
+  **NGINX**
+
+  ```nginx
+  server {
+      server_name SERVER_HOST_NAME;
+      location /proxydirectory/ {
+          proxy_ssl_server_name on;
+          proxy_pass https://www.mczbf.com/;
+          proxy_set_header X-Forwarded-For $remote_addr;
+          proxy_set_header X-Forwarded-Host $host;
+          proxy_set_header X-Forwarded-Server $server_name;
+          proxy_set_header X-Forwarded-Request-Host $host;
+          proxy_set_header X-Forwarded-Request-Path $request_uri;
+      }
+  }
+  ```
+
+  **Reference:** [NGINX reverse proxy guide](https://docs.nginx.com/nginx/admin-guide/security-controls/securing-http-traffic-upstream/) | [ngx\_http\_proxy\_module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html)
+
+  ***
+  </SectionWhite>
+  
+## Step 2: Add Page Visit Tags
+
+<SectionWhite>
+This step installs the CJ Universal Tag template in Tealium and configures it to fire on all pages from the homepage through the shopping cart.
+
+### Add the CJ Universal Tag Template
+
+1. Log in to your Tealium account.
+2. Navigate to the **Tags** tab.
+3. Click **+ Add Tag**.
+4. Search for **CJ Universal Tag** and click **+ Add** to install the template.
+
+
+### Configure Tag Settings
+
+Enter the following account-specific fields:
+
+| Field | Value | Description |
 |---|---|---|
-| `X-Forwarded-For` | Customer's IP address | Must be an IPv4 value |
-| `X-Forwarded-Host` | Your website's domain | Protocol not required. Example: `www.yourdomain.com` |
-| `X-Forwarded-Server` | Name of the proxy server | Helps troubleshoot multi-server setups |
-| `X-Forwarded-Request-Host` | Your website's domain | Backup for `X-Forwarded-Host` if the request bounces through multiple hosts |
-| `X-Forwarded-Request-Path` | Full path of the tag request | Lets CJ identify the proxy directory. Example: `/proxydirectory/tags/<TAG_ID>/tag.js` |
+| **Title** | `CJ Affiliate Universal Tag` | Suggested name |
+| **Proxy Path** | `https://www.yourdomain.com/proxydirectory/tags/<TAG_ID>/tag.js` | Your reverse proxy endpoint |
+| **CJ Hosted Tag ID** | `<TAG_ID>` | Provided by CJ |
+| **Action Tracker ID** | `<ACTION_TRACKER_ID>` | Provided by CJ (see [Action Tracker Reference](#action-tracker-reference-table)) |
+| **CJ Enterprise ID** | `<ENTERPRISE_ID>` | Provided by CJ |
+| **Enable Page Visits** | `True` | Enables site-wide page visit tracking |
 
-### Reverse Proxy Code Examples
+### Advanced Settings
 
-> 📘 Code Samples
+Set these settings before saving:
+
+| Setting | Value | Why |
+|---|---|---|
+| **Bundle Flag** | `No` | Including the tag in the `utag.js` bundle can disrupt tracking functionality |
+| **Tag Timing** | `DOM Ready` | Ensures the DOM is available when the tag fires |
+| **Synchronous Load Type** | `No` | Recommended to prevent blocking page render |
+| **Send Flag** | Leave as-is | Use the default value |
+
+> ⚠️ Important: Bundle Flag
 >
-> Choose the tab for your web server. Contact your CIE when you are ready to test or if you have questions.
+> Always set Bundle Flag to **No**. Inclusion in the `utag.js` bundle is a common cause of tags failing to fire.
 
+Set **Publish Locations** to **Dev** and **QA** only. Do not publish to production until testing is complete.
 
-**Apache (mod_proxy)**
+Click **Finish** to save.
+  </SectionWhite>
+  
 
-```apacheconf
-# Modules
-LoadModule ssl_module modules/mod_ssl.so
-LoadModule proxy_module modules/mod_proxy.so
-LoadModule proxy_http_module modules/mod_proxy_http.so
+  ## Step 3: Add a Conversion Page Tag
+<SectionWhite>
+This step maps your site's order data to the CJ tag so conversion events fire on your order confirmation page. You configure this by mapping variables within the same CJ Universal Tag template you added in Step 2.
 
-# Proxy Configuration
-SSLProxyEngine on;
+### Map Variables to the CJ Template
 
-RequestHeader add "X-Forwarded-Request-Path" "%{REQUEST_URI}s"
-RequestHeader add "X-Forwarded-Request-Host" "%{HTTP_HOST}s"
+Each data point sent to CJ must be mapped from a value on your site (a JavaScript variable or UTAG data object) to a CJ tag property.
 
-ProxyPass "/proxydirectory/" "https://www.mczbf.com/"
-ProxyPassReverse "/proxydirectory/" "https://www.mczbf.com/"
+**For each required variable:**
+
+1. Click the **Edit** icon next to the **MAPPED VARIABLES** section header.
+2. From the Variables dropdown, select **+ Add Variable**.
+3. If a JavaScript or UTAG data object does not already exist for the CJ tag property, create a new variable and click **Apply**.
+4. Map the variable to the CJ tag property:
+   - Choose the variable from the dropdown.
+   - Click **+ Select Destination**.
+   - Browse through each category.
+   - Select the CJ property under the **DESTINATION** list.
+   - Click **+ Add Custom Destination** if the property is not listed.
+   - Click **Done**.
+5. After mapping all variables, click **Apply**.
+
+### Conversion Tag Properties — Mandatory Fields
+
+These properties are required on your order confirmation / conversion page:
+
+| Property | Description | Format | Requisite |
+|---|---|---|---|
+| `actionTrackerId` | Static value provided by CJ. Each action has a unique ID. | Numeric | Mandatory |
+| `subTotal` | Order amount excluding shipping and tax. CJ assumes this value is in the currency specified by the `currency` parameter. | Decimal | Mandatory |
+| `cjeventOrder` | Click ID value stored in the `cje` cookie (see [Server-Side Click ID Cookie](#implement-the-server-side-click-id-cookie)). Required for CJ to attribute conversions to affiliate partners. | String | Mandatory |
+| `currency` | ISO currency code (e.g., `USD`). If omitted or blank, a transaction error occurs. See the [CJ Support Center](https://support.cj.com) for supported currencies. | ISO Currency Code | Mandatory |
+| `discount` | Order-level discount in the specified currency. | Decimal | Mandatory |
+| `enterpriseId` | Your CJ Enterprise ID (static value provided by CJ). | Numeric | Mandatory |
+| `orderId` | Unique order identifier (e.g., order number or invoice number). Used to reconcile orders between your system and CJ. Truncated after 96 characters. Only alphanumeric characters, dashes, and underscores are allowed. **Do not include PII** (such as email addresses). | Alphanumeric | Mandatory |
+| `pageType` | Must be set to `conversionConfirmation` on confirmation pages. | String | Mandatory |
+| `promoCode` | Coupon or voucher code used in the transaction. | String | Recommended |
+| `userId` | Unique customer identifier (e.g., membership ID). Must not contain PII. | String | Optional |
+| `emailHash` | SHA-256 hash of the customer's email address. Remove leading/trailing spaces and convert to lowercase before hashing. | String | Optional |
+
+### Item-Level Details
+
+For each product in the order, provide these item-level arrays:
+
+| Property | Description | Format | Requisite |
+|---|---|---|---|
+| **List of Product IDs** | Item SKU or identifier. Alphanumeric with dashes/underscores only (no spaces). Max 100 items per order, each value max 100 characters. | Alphanumeric | Mandatory |
+| **List of Prices** | Unit price per item. Use numbers and decimal points only (no `$` or `,`). Do not multiply by quantity. | Decimal | Mandatory |
+| **List of Quantities** | Quantity per item. The system multiplies `unitPrice × quantity` to calculate the item total. **Do not use decimals** (e.g., `1.0` is read as `10`). | Integer | Mandatory |
+| **List of Discounts** | Discount per item. The discount is spread across the item's quantity. | Decimal | Mandatory where applicable |
+
+**Discount Calculation Formula:**
+
+```
+(unitPrice - (discount / quantity)) × quantity = item subtotal
 ```
 
-**Reference:** [Apache mod_proxy documentation](http://httpd.apache.org/docs/2.4/mod/mod_proxy.html#forwardreverse) | [Apache reverse proxy how-to](https://httpd.apache.org/docs/2.4/howto/reverse_proxy.html)
-
-**NGINX**
-
-```nginx
-server {
-    server_name SERVER_HOST_NAME;
-    location /proxydirectory/ {
-        proxy_ssl_server_name on;
-        proxy_pass https://www.mczbf.com/;
-        proxy_set_header X-Forwarded-For $remote_addr;
-        proxy_set_header X-Forwarded-Host $host;
-        proxy_set_header X-Forwarded-Server $server_name;
-        proxy_set_header X-Forwarded-Request-Host $host;
-        proxy_set_header X-Forwarded-Request-Path $request_uri;
-    }
-}
+```javascript
+// Example: unitPrice=10, quantity=2, discount=5
+// New per-item price: 10 - (5 / 2) = 7.50
+// Item subtotal: 7.50 × 2 = 15.00
 ```
 
-**Reference:** [NGINX reverse proxy guide](https://docs.nginx.com/nginx/admin-guide/security-controls/securing-http-traffic-upstream/) | [ngx_http_proxy_module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html)
+### Bypass Channel Details
+
+Bypass channel data allows CJ to apply proper attribution based on the customer's last-click marketing channel.
+
+| Property | Description | Format | Requisite |
+|---|---|---|---|
+| **Bypass Channel Name** | The marketing channel of the customer's last click before conversion. | String | Mandatory |
+| **Bypass Channel Timestamp** | Date/time of the last click. Must be UTC in ISO format: `yyyy-mm-ddThh24:mm:ss.sssZ`. Use JavaScript's `.toISOString()` method to produce this format. | ISO 8601 | Mandatory |
+
+**Accepted values for Bypass Channel Name:**
+
+| Value | Meaning |
+|---|---|
+| `CJ` | Last click was from a CJ affiliate link |
+| `Direct` | Customer navigated directly to your site |
+| `Affiliate_other` | Last click was from a non-CJ affiliate channel |
+| `Display` | Last click was from a display campaign |
+| `Social` | Last click was from a social media campaign |
+| `Search` | Last click was from a search campaign |
+| `Email` | Last click was from an email campaign |
+| `Other` | Last click was from a campaign not defined above |
+
+> 📘 Commission Eligibility
+>
+> CJ considers a transaction eligible for commission when the bypass channel name is `CJ`, `Direct`, an unrecognized value, blank, or not present. The name and values are **not** case sensitive. If `Direct` is not included as a possible value, the program is not eligible for cross-device tracking.
+
+> ⚠️ Important: Do Not Overwrite with "Direct"
+>
+> If a click exists for another marketing channel before a user navigates directly to the site, the `name` parameter must reflect that previous click, not `Direct`.
+
+### Additional Template Parameters
+
+These optional properties provide enhanced insights and enable situational commissioning on CJ's platform:
+
+| Property | Description | Format |
+|---|---|---|
+| Brand of Items Purchased | Brand name. If multiple brands, designate one for the order. | Alphanumeric |
+| Brand Identifier | Brand ID. If multiple brands, designate one for the order. | Alphanumeric |
+| Category of Items Purchased | Product category. If multiple categories, designate one for the order. | Alphanumeric |
+| `customerStatus` | Customer status based on purchase history (`new`, `lapsed`, `return`, etc.). | Alphanumeric |
+| Delivery | Delivery method (`in_store_pick_up`, `digital`, `express`, etc.). | Alphanumeric |
+| Loyalty Points Earned | Points earned on the transaction. | Alphanumeric |
+| Loyalty First Time Signup | Whether this order coincided with the customer joining the loyalty program. | Alphanumeric |
+| Loyalty Level | Customer's loyalty tier. | Alphanumeric |
+| Loyalty Redeemed | Points used during the transaction. | Alphanumeric |
+| Loyalty Status | Whether the customer is a loyalty member. | Alphanumeric |
+| Referring Channel | Additional advertiser-defined marketing channels assigned to this transaction. | Alphanumeric |
+</SectionWhite>
+  
+## Step 4: Set Up Concurrent Tracking
+  <SectionWhite>
+### Why Concurrent Tracking Matters
+
+Browser privacy changes, third-party cookie deprecation, and ad blockers put browser-only tracking at risk. Concurrent tracking runs both browser-based (Universal Tag) and server-side tracking in parallel for the same conversion event. This:
+
+- Offsets browser-based tracking loss
+- Does not duplicate conversions in CJ reporting or commissioning
+- Combines the Universal Tag's rich customer and channel insights with server-side reliability
+
+### Concurrent Tracking Options
+
+CJ offers three methods for submitting conversion events alongside the Universal Tag:
+
+| Method | Description |
+|---|---|
+| **Advertiser Tracking API (GraphQL)** | Submit conversions via CJ's GraphQL API |
+| **New Orders Data File Import** | Upload batch files via S/FTP |
+| **Server-to-Server Postback** | Real-time HTTP postback from your server to CJ |
+
+Each method supports Clickless Tracking, Situational Commissioning, and Item-Based Commissioning.
+
+> 📘 Choosing a Method
+>
+> Consider how your organization shares first-party data with third parties today. Some platforms (such as Tealium EventStream and server-side Google Tag Manager connectors via Stape.io or Addingwell) offer server-side tracking solutions that integrate with CJ. Your CIE can help you evaluate the best fit.
+
+### Data File Imports
+
+If you use the data file import method, your CIE will set up the following import subscriptions and provide the relevant CID and SUBID values.
+
+#### Corrections File
+
+Use the Corrections File to revise sale amounts (upward or downward) or confirm original order values. To cancel an order, set the sale amount to zero.
+
+| Detail | Value |
+|---|---|
+| **Tech Guide** | [Corrections File Guide](https://support.cj.com) *(link provided by CIE)* |
+| **CID** | *(Provided by CJ)* |
+| **SUBID** | *(Provided by CJ)* |
+
+#### Pending Actions File
+
+Submit pending actions (e.g., leads or bookings awaiting confirmation) via batch file.
+
+**Example file format:**
+
+```
+&CID={CID}
+&SUBID={SUBID}
+&DATEFMT=DD-MON-YYYY HH24:MI
+&PROCESSTYPE=CUSTOMIZED
+Order-abc,ID,ID,13-DEC-2019 14:00,900,100.00
+```
+
+> 📘 Pending Actions Notes
+>
+> - The `actionTrackerId` values in each row must match.
+> - The amount must be the final subtotal before taxes and fees, but after discounts.
+> - Amounts must be in your program's functional currency.
+> - You need the CID and SUBID values for the file header.
+
+#### Concluded Actions File
+
+Submit concluded (finalized) actions to close out pending leads or bookings.
+
+**Example file format:**
+
+```
+&CID={CID}
+&SUBID={SUBID}
+&DATEFMT=DD-MON-YYYY HH24:MI
+&PROCESSTYPE=CUSTOMIZED
+Order-abc,454536,{concludedID},13-DEC-2019 14:00,900,100.00
+```
+
+**Record fields:** `OID, ORIG_ACTION_ID, NEW_ACTION_ID, EVENT_DATE, AUDIT_PERIOD, AMOUNT`
+
+> 📘 Concluded Actions Notes
+>
+> - A corresponding lead action (tracked under `ORIG_ACTION_ID` with the same `OID`) must exist in CJ's system for the concluded action to process.
+> - AID, PID, and SID parameters are optional and normally should not be included.
+> - CJ recommends tracking AID, PID, and SID values on click-through as a backup, so you can include them in the batch file if your browser-based tag tracking goes down temporarily.
+
+#### Product Catalog
+
+Upload your product catalog to CJ for enhanced reporting. Your CIE provides the tech guide, CID, AID, and SUBID values.
+
+### S/FTP File Transfer
+
+Transfer data files to CJ via S/FTP:
+
+| Detail | Value |
+|---|---|
+| **S/FTP Address** | `datatransfer.cj.com` |
+| **Login / Password** | Sent to you via email. Contact your CIE if you need a password reset. |
+
+</SectionWhite>
+  
+  
+## Step 5: Test and Publish
+  <SectionWhite>
+### Publish to Dev and QA
+
+1. In the CJ tag template view, verify all mapped variables.
+2. Click the **Save/Publish** icon.
+3. Select **Dev** and **QA** as your publish targets.
+4. Click **Publish**.
+
+> 🚧 Do Not Publish to Production Yet
+>
+> Complete all testing in Dev and QA before publishing to production. Coordinate with your CIE for production deployment.
+
+### Testing Checklist
+
+**Technical Validation**
+
+- [ ] `cjevent` parameter is captured and stored in the `cje` cookie
+- [ ] Reverse proxy routes requests correctly to CJ's servers
+- [ ] All mandatory conversion properties map correctly
+- [ ] Item-level data transmits accurately
+- [ ] Page integrity is maintained (no layout or functionality issues)
+- [ ] Tag fires on the correct page types
+
+**Data Validation**
+
+- [ ] Order IDs are unique and properly formatted
+- [ ] Currency values are accurate
+- [ ] Discount calculations are correct
+- [ ] No PII appears in tracking data
+- [ ] `cjeventOrder` contains the click ID from the `cje` cookie
+
+**Performance Validation**
+
+- [ ] The CJ tag does not affect page load times or user experience
+- [ ] The tag does not interfere with other dynamic elements on the page
+
+### Verification Tools
+
+Use browser developer tools to verify CJ tag calls:
+
+- Look for tag calls on all pages and `emjcd.com` calls on the confirmation page
+- Expand each call to view the properties sent to CJ and confirm they match your mapped variables
+
+**Recommended tools:**
+
+| Tool | Description | Link |
+|---|---|---|
+| Browser DevTools | Built-in network inspector (Chrome, Firefox, Edge) | Built into your browser |
+| Fiddler | Multi-browser web debugging proxy | [telerik.com/fiddler](https://www.telerik.com/fiddler) |
+
+### Publish to Production
+
+Only publish to production after:
+
+- [ ] Successful Dev/QA testing
+- [ ] CIE validation of received data
+- [ ] Coordination with your CIE on go-live timing
+
+</SectionWhite>
+
+## Troubleshooting
+  <SectionWhite>
+### Tag Not Firing
+
+- Confirm **Bundle Flag** is set to `No`
+- Verify **Tag Timing** is set to `DOM Ready`
+- Check that the proxy path URL is accessible from the browser
+- Inspect the browser console for JavaScript errors
+
+### Missing Conversion Data
+
+- Confirm `cjeventOrder` contains the click ID from the `cje` cookie
+- Verify all mandatory fields are mapped in Tealium
+- Check that your data layer object structure matches the expected variable names
+
+### Cookie Issues
+
+- Confirm the `cje` cookie is set server-side (not via JavaScript)
+- Verify all cookie attributes match the [specification](#cookie-specifications)
+- Test cross-domain functionality if your site spans multiple domains
 
 ---
+
+## Appendix: Reverse Proxy Request Flow
+
+Once the reverse proxy, page visit tags, and conversion page tags are live, each tag call follows this flow:
+
+1. The CJ tag in the customer's browser makes a request to **your web server** (e.g., `yourdomain.com/proxydirectory/...`).
+2. Your reverse proxy automatically forwards the request to **CJ's tracking server** (`mczbf.com`).
+3. CJ's server processes the request and sends a response back to **your web server**.
+4. Your reverse proxy passes the response back to the **customer's browser**.
+
+---
+
+## Getting Help
+
+Contact your Client Integration Engineer (CIE) for:
+
+- Reverse proxy configuration assistance
+- Variable mapping and data validation support
+- Testing coordination and go-live scheduling
+- Production deployment guidance
+- Concurrent tracking method selection
+
+Technical support is available throughout your integration. Once you have implemented CJ tags and are ready for end-to-end testing, the CJ Client Integration team works with you through testing and QA.
 </SectionWhite>
+
+
+
+
+
 
 
 ***
