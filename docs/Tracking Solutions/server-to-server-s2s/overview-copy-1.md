@@ -12,8 +12,7 @@ metadata:
     <FeatureWhite
       icon="🔒"
       title="Standalone S2S Tracking"
-      description="Replaces browser-based tracking entirely.
-Use only when client-side tracking is unreliable or infeasible"
+      description="Replaces browser-based tracking entirely when client-side tracking is unreliable or infeasible"
     />
 
     <FeatureWhite
