@@ -82,7 +82,75 @@ This section contains the hardcoded script tag for the network call to CJ’s tr
 
 <br />
 
-## Tag #2 – Site Page Tag
+# Tag #2 – Site Page Tag
+
+<SectionWhite>
+	This section contains example code for your Site Page Tag that will go on all pages of your site that are not transaction confirmation or purchase confirmation pages. This section also contains the list of required and optional parameters you can send in your Site Page Tag.
+
+1. Within the Tags tab, click “New”
+
+2. Click Tag Configuration
+
+3. Select Discover more tag types in the Community Template Gallery
+
+4. Click on the search icon and search for CJ Affiliate - Universal Tag
+
+<Image align="center" border={true} src="https://files.readme.io/aefa3296c8720b974e52dd44e5989d7b41c7f0cf6ee65cd0ffb6a00ce9670620-GTM-Tag2-step4.png" className="border" />
+
+1. Click on the tag template and then select Add to workspace
+
+2. Under Data Type enable the toggle for Page Data
+
+3. Map the Page Type field to a variable for identifying the page the customer is on. In other words, for the Page Type settings, you need to create different categories based on their functional role. For example, for the home page, you can use 'homepage', for the shopping cart 'cart', etc. Please see below for the full list of accepted Page Type values and apply as many as possible that are applicable to your site.
+
+**`pageType`accepted values**
+
+| Page Type              | Advertiser Vertical                        | Additional Notes                                                                                 |
+| ---------------------- | ------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| accountCenter          | All Verticals                              | Any pages within the account center after the user has logged in                                 |
+| accountSignup          | All Verticals                              |                                                                                                  |
+| applicationStart       | Finance Only                               |                                                                                                  |
+| branchLocator          | Finance Only                               |                                                                                                  |
+| cart                   | Retail, Network Services, and Travel Only  | Pass all items in the cart, if possible. Follow the format outlined in the Site Tag code example |
+| category               | Retail, Network Services, and Finance Only |                                                                                                  |
+| conversionConfirmation | All Verticals                              |                                                                                                  |
+| department             | Retail, Network Services, and Finance Only |                                                                                                  |
+| homepage               | All Verticals                              |                                                                                                  |
+| information            | Travel Only                                |                                                                                                  |
+| productDetail          | Retail, Network Services, and Finance Only |                                                                                                  |
+| propertyDetail         | Travel Only                                |                                                                                                  |
+| propertyResults        | Travel Only                                |                                                                                                  |
+| searchResults          | All Verticals                              |                                                                                                  |
+| storeLocator           | Retail and Network Services Only           |                                                                                                  |
+| subCategory            | Retail, Network Services, and Finance Only |                                                                                                  |
+
+8. Map the remaining attributes listed in the template to your own variables.
+   1. To receive Cross Channel Journey reporting from CJ, be sure to map all attributes listed in the Site Page Tag Parameters table below. Detailed descriptions of attributes for Cross Channel Tracking are listed in the Referring Channel section of this page.
+   2. Detailed descriptions of attributes for Advanced Tracking are listed in the Item Level Details section of this page.
+   3. Detailed descriptions of the optional attributes in the Additional Parameters section of the template are available on [this page](https://developers.cj.com/docs/advertiser-site-tracking/vertical-parameters).
+
+**Site Page Tag parameters**
+
+| Parameter         | Type                        | Description                                                                                                                                                                                                                                                                                                                            |
+| ----------------- | --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Company ID        | Id                          | This value is set to your CJ Enterprise ID, which is a static value provided by CJ.                                                                                                                                                                                                                                                    |
+| Page Type         | See 'Page Type' table       | See 'Page Type' table for a list of accepted values.                                                                                                                                                                                                                                                                                   |
+| User Id           | string                      | Unique user ID you have assigned to the customer (i.e. membership ID, customer ID). This should not contain any Personally Identifiable Information.                                                                                                                                                                                   |
+| Email Hash        | string                      | SHA-256 hash of customer’s email address. Remove leading/trailing spaces and convert the email address to lowercase before hashing.                                                                                                                                                                                                    |
+| Referring Channel | See list of expected values | Marketing channel the user was referred by before arriving at your site. This value only needs to be populated on the landing page where the user first arrives. This parameter must be passed in order to utilize CJ’s Cross Channel Journey insights. Expected values: Affiliate, Display, Social, Search, Email, Direct_Navigation. |
+| Order Subtotal    | Decimal                     | Subtotal of the shopping cart. This should only be populated when the user is on a shopping cart page. It should not include taxes or shipping costs.                                                                                                                                                                                  |
+
+9. Click on the drop down for Advanced Settings to view additional options.
+10. Select Tag Sequencing > Fire a tag after [your current tag name] fires > CJ Universal Tag Container tag
+11. Under Triggering, select a trigger that fires the tag on all pages **except** the confirmation page
+12. Choose the Add Exception option under Triggering
+13. Choose or create an exception that doesn't fire the page tag on the confirmation page
+14. Select Save
+
+<Image align="center" border={true} src="https://files.readme.io/6456926095f12c76ee0c78e34bd8765428b8c4b7f51b9c48b52e2fe0d5109edc-GTM-Tag2-step14.png" className="border" />
+
+##
+</SectionWhite>
 
 This section contains example code for your Site Page Tag that will go on all pages of your site that are not transaction confirmation or purchase confirmation pages. This section also contains the list of required and optional parameters you can send in your Site Page Tag.
 
