@@ -7,7 +7,11 @@ metadata:
 ---
 ### Your CJ Onboarding Team
 
+<SectionWhite>
 When you begin setting up your new Advertiser Account on CJ, you'll be assigned a dedicated Onboarding Team to guide you through the integration and setup process. Your team includes two key specialists:
+</SectionWhite>
+
+<br />
 
 **Client Activation Manager (CAM)**
 
