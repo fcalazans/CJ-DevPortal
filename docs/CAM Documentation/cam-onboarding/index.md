@@ -5,23 +5,22 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
+### Your CJ Onboarding Team
 
 <SectionWhite>
-### Your CJ Onboarding Team
 When you begin setting up your new Advertiser Account on CJ, you'll be assigned a dedicated Onboarding Team to guide you through the integration and setup process. Your team includes two key specialists:
 </SectionWhite>
 
-<br />
-
 **Client Activation Manager (CAM)**
 
-Your CAM serves as your project manager and primary point of contact from onboarding through program launch. They can help with:
+<SectionWhite>
+	Your CAM serves as your project manager and primary point of contact from onboarding through program launch. They can help with:
 
 * Network profile setup
 * Link configuration
 * Branding requirements
-* Marketing guidelines and support
+* Marketing guidelines and support 
+</SectionWhite>
 
 **Client Integration Engineer (CIE)**
 
