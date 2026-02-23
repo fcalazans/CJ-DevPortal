@@ -16,11 +16,12 @@ metadata:
 <dd>Replaces browser-based tracking entirely</dd>
 <dd>Use when client-side tracking is unreliable</dd>
 <dd>Use when maximum data accuracy is required</dd>
-                   </dl>"
+</dl>"
     />
+
     <FeatureWhite
       icon="🗺️"
-      title="Cross Channel Journey"
+      title="Concurrent S2S Tracking (Recommended)"
       description="<ul>
 <li>Maintains existing frontend tracking</li>
 <li>Adds server-side backup for missed conversions</li>
