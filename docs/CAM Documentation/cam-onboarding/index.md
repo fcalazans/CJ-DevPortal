@@ -5,9 +5,10 @@ hidden: true
 metadata:
   robots: index
 ---
-### Your CJ Onboarding Team
+<br />
 
 <SectionWhite>
+### Your CJ Onboarding Team
 When you begin setting up your new Advertiser Account on CJ, you'll be assigned a dedicated Onboarding Team to guide you through the integration and setup process. Your team includes two key specialists:
 </SectionWhite>
 
