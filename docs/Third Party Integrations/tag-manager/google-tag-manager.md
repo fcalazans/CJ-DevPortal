@@ -43,7 +43,7 @@ For a more detailed walkthrough, please watch the following video:
   </script> 
   ```
 
-  > ⚠️ Wait - before you copy and paste
+  > <sectionYellow anchor='⚠️'> Wait - before you copy and paste </sectionYellow>
   >
   > The `tagId` will be provided to you by a member of CJ's Client Integration team.
 
