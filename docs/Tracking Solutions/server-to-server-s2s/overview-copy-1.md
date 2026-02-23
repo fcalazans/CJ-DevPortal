@@ -5,7 +5,7 @@ hidden: false
 metadata:
   robots: index
 ---
-## Implementation Methods
+## Methods
 
 <SectionWhite vanchor="methods">
   <FeatureGrid>
