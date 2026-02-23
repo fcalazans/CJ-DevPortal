@@ -42,7 +42,7 @@ Deploy S2S tracking alongside existing browser-based methods for comprehensive c
 
 3. **Send Conversion Data**: Upon conversion, your server sends a postback call directly to CJ's tracking servers
 
-4. **Deduplication**: CJ uses Order ID (OID) to prevent duplicate transactions in concurrent setups
+4.  **Deduplication**: CJ uses Order ID (OID) to prevent duplicate transactions in concurrent setups
 
 ## Required Parameters
 
