@@ -18,31 +18,25 @@ metadata:
 ### Currency-Specific Remittance Information
 
 <SectionWhite>
-	**US Advertisers Accepted Payment Methods:**
+  **US Advertisers Accepted Payment Methods:**
 
+  <FeatureGrid>
+    <FeatureWhite title="U.S. Bank ACH (fastest processing)" description="Deposit via ACH directly through your CJ Account." />
 
-<FeatureGrid>
-  <FeatureWhite title="ccurate Attribution" description="Works alongside a server-side cookie to capture CJ's unique click ID — even in browsers that block third-party cookies (Safari, iOS, etc.)." />
+    <FeatureWhite title="Check (1-2 weeks processing time)" description="Mail a Check to CJ." />
 
-  <FeatureWhite icon="🗺️" title="Cross Channel Journey" description="Measure all touchpoints before purchase — Affiliate, Search, Social, Email, Display, and Direct — to understand how affiliate fits your marketing mix." />
+    <FeatureWhite title="Wire Transfer (1-2 weeks processing time)" description="Initiate a Wire Transfer from your Bank to CJ" />
 
-  <FeatureWhite icon="🛡️" title="Privacy Compliance" description="Automatically handles GDPR and other regulations via the cjdata URL parameter. No additional effort from your team required." />
+    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Run browser-based and server-side tracking in parallel to maintain full measurement integrity despite ad blockers and cookie deprecation." />
+  </FeatureGrid>
 
-  <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Run browser-based and server-side tracking in parallel to maintain full measurement integrity despite ad blockers and cookie deprecation." />
-</FeatureGrid>
+  <br />
 
-<br />
+  **USD:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_USD_Current.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_USD_Current.pdf">https\://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ\_Remittance\_Information\_USD\_Current.pdf</Anchor>
 
-* U.S. Bank ACH (fastest processing)
-* Check (1-2 weeks processing time)
-* Wire Transfer (1-2 weeks processing time)
+  <br />
 
-**USD:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_USD_Current.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_USD_Current.pdf">https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_USD_Current.pdf</Anchor>
-
-<br />
-
-**CAD:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_CAD.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_CAD.pdf">https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_CAD.pdf</Anchor>
-
+  **CAD:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_CAD.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ_Remittance_Information_CAD.pdf">https\://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ\_Remittance\_Information\_CAD.pdf</Anchor>
 </SectionWhite>
 
 ## To Deposit Funds Online
