@@ -9,11 +9,7 @@ metadata:
 
 To avoid launch delays, **please plan to make the initial Deposit within 7 days of the onboarding kickoff**. Deposits can be made via Wire Transfer. Please note, Deposits may take up to 1-2 weeks to process.
 
-<HeroWhite
-  subtitle="Tracking Solution"
-  title="Universal Tag"
-  description="Deploy CJ's browser-side tag to capture granular consumer insights and channel attribution."
-/>
+
 
 <Image align="center" border={true} width="700px" src="https://files.readme.io/00ac55cc741f916cfc8956b9f051e6a3b8c70553acfa3ff3207ab57faed14caa-2025-06-13_12-58-14.png" className="border" />
 
