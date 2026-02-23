@@ -42,10 +42,11 @@ For a more detailed walkthrough, please watch the following video:
   })(); 
   </script> 
   ```
-
+<sectionWhite>
   > ⚠️ Wait - before you copy and paste
   >
   > The `tagId` will be provided to you by a member of CJ's Client Integration team.
+</sectionWhite>
 
   <Image align="center" border={true} src="https://files.readme.io/38c503897a0e9b72d17dc34df2577b78a07a435fd925248f2d9dad9b29dd6aaa-GTM-Tag1-step5.png" />
 </SectionWhite>
