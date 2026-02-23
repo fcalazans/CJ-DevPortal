@@ -27,8 +27,7 @@ metadata:
 
     <FeatureWhite title="Wire Transfer (1-2 weeks processing time)" description="Initiate a Wire Transfer from your Bank to CJ" />
 
-    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Run browser-based and server-side tracking in parallel to maintain full measurement integrity despite ad blockers and cookie deprecation." />
-  </FeatureGrid>
+    </FeatureGrid>
 
   <br />
 
