@@ -43,11 +43,9 @@ For a more detailed walkthrough, please watch the following video:
   </script> 
   ```
 
-
-    > ⚠️ Wait - before you copy and paste
-    >
-    > The `tagId` will be provided to you by a member of CJ's Client Integration team.
-
+  > ⚠️ Wait - before you copy and paste
+  >
+  > The `tagId` will be provided to you by a member of CJ's Client Integration team.
 
   <Image align="center" border={true} src="https://files.readme.io/38c503897a0e9b72d17dc34df2577b78a07a435fd925248f2d9dad9b29dd6aaa-GTM-Tag1-step5.png" />
 </SectionWhite>
@@ -81,7 +79,8 @@ For a more detailed walkthrough, please watch the following video:
 
   3. Map the Page Type field to a variable for identifying the page the customer is on. In other words, for the Page Type settings, you need to create different categories based on their functional role. For example, for the home page, you can use 'homepage', for the shopping cart 'cart', etc. Please see below for the full list of accepted Page Type values and apply as many as possible that are applicable to your site.
 
-  **`pageType`accepted values**
+ <advancedTable>
+ **`pageType`accepted values**
 
   | Page Type              | Advertiser Vertical                        | Additional Notes                                                                                 |
   | ---------------------- | ------------------------------------------ | ------------------------------------------------------------------------------------------------ |
@@ -101,7 +100,7 @@ For a more detailed walkthrough, please watch the following video:
   | searchResults          | All Verticals                              |                                                                                                  |
   | storeLocator           | Retail and Network Services Only           |                                                                                                  |
   | subCategory            | Retail, Network Services, and Finance Only |                                                                                                  |
-
+</advancedTable>
   8. Map the remaining attributes listed in the template to your own variables.
      1. To receive Cross Channel Journey reporting from CJ, be sure to map all attributes listed in the Site Page Tag Parameters table below. Detailed descriptions of attributes for Cross Channel Tracking are listed in the Referring Channel section of this page.
      2. Detailed descriptions of attributes for Advanced Tracking are listed in the Item Level Details section of this page.
