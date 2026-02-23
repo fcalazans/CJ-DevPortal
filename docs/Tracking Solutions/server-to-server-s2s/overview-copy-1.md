@@ -7,6 +7,23 @@ metadata:
 ---
 ## Implementation Methods
 
+<SectionWhite vanchor="methods">
+  <FeatureGrid>
+    <FeatureWhite icon="🎯" title="Standalone S2S Tracking" description="<ul>
+      <li>Replaces browser-based tracking entirely</li>
+      <li>Use when client-side tracking is unreliable</li>
+      <li>Use when maximum data accuracy is required</li>
+    </ul>" 
+	/>
+
+    <FeatureWhite icon="🗺️" title="Cross Channel Journey" description="<ul>
+                                                                        <li>Maintains existing frontend tracking</li>
+                                                                        <li>Adds server-side backup for missed conversions</li>
+<li>Provides redundancy without duplication through Order ID deduplication</li>
+"/>
+  </FeatureGrid>
+</SectionWhite>
+
 ### Standalone S2S Tracking
 
 Replace browser-based tracking entirely with server-side implementation. Use this method when client-side tracking is unreliable or when maximum data accuracy is required.
