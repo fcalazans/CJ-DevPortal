@@ -5,15 +5,11 @@ hidden: false
 metadata:
   robots: index
 ---
-## Methods
+## Implementation Methods
 
 <SectionWhite vanchor="methods">
   <FeatureGrid>
-    <FeatureWhite
-      icon="🔒"
-      title="Standalone S2S Tracking"
-      description="Replaces browser-based tracking entirely when client-side tracking is unreliable or infeasible"
-    />
+    <FeatureWhite icon="🔒" title="Standalone S2S Tracking" description="Replaces browser-based tracking entirely when client-side tracking is unreliable or infeasible" />
 
     <FeatureWhite
       icon="♾️"
