@@ -106,13 +106,13 @@ For a more detailed walkthrough, please watch the following video:
 
   **Site Page Tag parameters**
 
- <AdvancedTable
-  columns={[
+  <AdvancedTable
+    columns={[
     { key: "parameter", label: "Parameter" },
     { key: "type", label: "Type" },
     { key: "description", label: "Description" }
   ]}
-  data={[
+    data={[
     {
       parameter: "Company ID",
       type: "ID",
@@ -144,7 +144,7 @@ For a more detailed walkthrough, please watch the following video:
       description: "Subtotal of the shopping cart. Only populate when the user is on a shopping cart page. Do not include taxes or shipping costs."
     }
   ]}
-/>
+  />
 
   9. Click on the drop down for Advanced Settings to view additional options.
   10. Select Tag Sequencing > Fire a tag after \[your current tag name] fires > CJ Universal Tag Container tag
@@ -178,14 +178,15 @@ For a more detailed walkthrough, please watch the following video:
   <Image align="center" border={true} src="https://files.readme.io/128574299c2eb88c546754e179042bd6e2d2f9dec3ae82c492d0100ef4e97c6b-GTM-Tag3-step7.png" />
 
   **Conversion Tag parameters**
-<AdvancedTable
-  columns={[
+
+  <AdvancedTable
+    columns={[
     { key: "tagProperty", label: "Tag Property" },
     { key: "description", label: "Description & Examples" },
     { key: "expectedFormat", label: "Expected Format" },
     { key: "requisite", label: "Requisite" }
   ]}
-  data={[
+    data={[
     {
       tagProperty: "Action Tracker ID",
       description: "A static value provided by CJ. Each action has a unique actionTrackerId value. Example: `actionTrackerId: '123456'`",
@@ -247,7 +248,7 @@ For a more detailed walkthrough, please watch the following video:
       requisite: "Optional"
     }
   ]}
-/>
+  />
 
   8. Map the remaining attributes listed in the template to your own variables.
      1. If your action requires item-level parameters, create a custom GTM variable that calls the product array level in your data layer.
@@ -261,123 +262,40 @@ For a more detailed walkthrough, please watch the following video:
 
   **Item-level details**
 
-  <Table align={["left","left","left","left"]}>
-    <thead>
-      <tr>
-        <th>
-          Tag Property
-        </th>
-
-        <th>
-          Description & Examples
-        </th>
-
-        <th>
-          Expected Format
-        </th>
-
-        <th>
-          Requisite
-        </th>
-      </tr>
-    </thead>
-
-    <tbody>
-      <tr>
-        <td>
-          SKU/Product ID
-        </td>
-
-        <td>
-          Identifier for the item purchased.
-
-          <br />
-
-          A maximum of 100 sets of item-based values is supported for each order. The system supports an alphanumeric string with dashes or underscores only. Spaces and other characters are not permitted.  Item SKU values must be less than or equal to 100 characters.
-        </td>
-
-        <td>
-          Alphanumeric
-        </td>
-
-        <td>
-          Mandatory
-        </td>
-      </tr>
-
-      <tr>
-        <td>
-          Product Price
-        </td>
-
-        <td>
-          Amount parameter that corresponds to each individual item in the transaction.
-
-          <br />
-
-          The corresponding value (e.g., 13.49) must be in the format of numbers, and may have a decimal point. No other characters, such as dollar signs ("$") or commas (","), are supported by the CJ system.\
-          A maximum of 100 sets of item-based values is supported for each order.  If the currency parameter is omitted from the tag or if the value is empty, products default to the program's functional currency.
-          The system assumes the unitPrice value is in the currency specified in the currency parameter.
-          If the tag specifies a currency other than the functional currency, the system converts the unitPrice value to an amount in the functional currency using a current conversion rate.
-          Do not adjust the amount when the quantity is greater than one (e.g., do not provide `unitPrice=6.00` for two items at 3.00 each—see quantity below).
-        </td>
-
-        <td>
-          Decimal
-        </td>
-
-        <td>
-          Mandatory
-        </td>
-      </tr>
-
-      <tr>
-        <td>
-          Product Quantity
-        </td>
-
-        <td>
-          Quantity parameter that corresponds to each item in the transaction.
-
-          <br />
-
-          The quantity value is multiplied by the unitPrice value to determine the total for a given item (e.g., quantity 2 of unitPrice 3.00 would result in 6.00 being recorded in our system).  A maximum of 100 sets of item-based values is supported for each order.  The quantity field does not recognize decimal amounts. For example, `quantity=1.0` is read by the system as `quantity=10`.
-        </td>
-
-        <td>
-          Integer
-        </td>
-
-        <td>
-          Mandatory
-        </td>
-      </tr>
-
-      <tr>
-        <td>
-          Product Discount
-        </td>
-
-        <td>
-          Discount parameter that corresponds to each itemId in the transaction.
-
-          <br />
-
-          The discount value represents the discount applied for the associated item.\
-          The item-level discount amount is spread across all items in the series, which gives you the new individual item amount.
-          That new amount is then multiplied by the quantity to get the subtotal for that item: `(unitPrice - (discount/quantity)) * quantity`  For example, if `unitPrice=10`, `quantity=2`, and `discount=5`, the new amount for each item is 7.50 and the subtotal for the item would be 15.00.
-        </td>
-
-        <td>
-          Decimal
-        </td>
-
-        <td>
-          Mandatory where applicable
-        </td>
-      </tr>
-    </tbody>
-  </Table>
+ <AdvancedTable
+  columns={[
+    { key: "tagProperty", label: "Tag Property" },
+    { key: "description", label: "Description & Examples" },
+    { key: "expectedFormat", label: "Expected Format" },
+    { key: "requisite", label: "Requisite" }
+  ]}
+  data={[
+    {
+      tagProperty: "SKU/Product ID",
+      description: "Identifier for the item purchased. A maximum of 100 sets of item-based values is supported per order. The system supports an alphanumeric string with dashes or underscores only — spaces and other characters are not permitted. Item SKU values must be 100 characters or fewer.",
+      expectedFormat: "Alphanumeric",
+      requisite: "Mandatory"
+    },
+    {
+      tagProperty: "Product Price",
+      description: "Amount corresponding to each individual item in the transaction. Values must be numeric and may include a decimal point — no dollar signs or commas. A maximum of 100 sets of item-based values is supported per order. If the currency parameter is omitted or empty, products default to the program's functional currency. The system assumes unitPrice is in the currency specified in the currency parameter and converts if needed. Do not adjust the amount when quantity is greater than one (e.g., do not provide `unitPrice=6.00` for two items at 3.00 each).",
+      expectedFormat: "Decimal",
+      requisite: "Mandatory"
+    },
+    {
+      tagProperty: "Product Quantity",
+      description: "Quantity corresponding to each item in the transaction. Multiplied by unitPrice to determine the item total (e.g., quantity 2 at unitPrice 3.00 = 6.00 recorded). A maximum of 100 sets of item-based values is supported per order. Decimal amounts are not recognized — for example, `quantity=1.0` is read as `quantity=10`.",
+      expectedFormat: "Integer",
+      requisite: "Mandatory"
+    },
+    {
+      tagProperty: "Product Discount",
+      description: "Discount corresponding to each itemId in the transaction. The item-level discount is spread across all units to produce a new individual item amount, which is then multiplied by quantity to get the subtotal: `(unitPrice - (discount/quantity)) * quantity`. For example, if `unitPrice=10`, `quantity=2`, and `discount=5`, the new per-item amount is 7.50 and the subtotal is 15.00.",
+      expectedFormat: "Decimal",
+      requisite: "Mandatory where applicable"
+    }
+  ]}
+/>
 
   9. Click on the drop down for Advanced Settings to view additional options.
 
