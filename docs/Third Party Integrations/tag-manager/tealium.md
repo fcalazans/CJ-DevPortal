@@ -37,8 +37,7 @@ This guide walks you through integrating CJ Affiliate tracking into your website
 >
 > Do not remove or modify any existing CJ tracking solution while you integrate this new tracking solution unless a CJ team member explicitly instructs you to do so. Changes to a production tracking solution can negatively impact your affiliate marketing program and require additional work to restore tracking.
 
-/
-
+<SectionWhite>
 ## Five Steps to CJ Integration
 
 1. **[Implement a reverse proxy](#step-1-implement-a-reverse-proxy)** from your domain to CJ's servers
@@ -48,6 +47,7 @@ This guide walks you through integrating CJ Affiliate tracking into your website
 5. **[Test](#step-5-test-and-publish)** that your pages remain intact and dynamic values fire correctly in the tag
 
 Your CJ Client Integration team validates that data is received successfully. Coordinate testing with your Client Integration Engineer (CIE).
+</SectionWhite>
 
 ***
 
