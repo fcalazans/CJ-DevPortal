@@ -243,7 +243,6 @@ metadata:
   >
   > This guide uses `/proxydirectory/` as the default path. If this path conflicts with your site, contact your CIE with your preferred directory to receive updated documentation.
 
-
   ### Required HTTP Headers
 
   Configure your proxy to forward these headers with every request:
@@ -302,379 +301,372 @@ metadata:
   **Reference:** [NGINX reverse proxy guide](https://docs.nginx.com/nginx/admin-guide/security-controls/securing-http-traffic-upstream/) | [ngx\_http\_proxy\_module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html)
 
   ***
-  </SectionWhite>
-  
+</SectionWhite>
+
 ## Step 2: Add Page Visit Tags
 
 <SectionWhite>
-This step installs the CJ Universal Tag template in Tealium and configures it to fire on all pages from the homepage through the shopping cart.
+  This step installs the CJ Universal Tag template in Tealium and configures it to fire on all pages from the homepage through the shopping cart.
 
-### Add the CJ Universal Tag Template
+  ### Add the CJ Universal Tag Template
 
-1. Log in to your Tealium account.
-2. Navigate to the **Tags** tab.
-3. Click **+ Add Tag**.
-4. Search for **CJ Universal Tag** and click **+ Add** to install the template.
+  1. Log in to your Tealium account.
+  2. Navigate to the **Tags** tab.
+  3. Click **+ Add Tag**.
+  4. Search for **CJ Universal Tag** and click **+ Add** to install the template.
 
+  ### Configure Tag Settings
 
-### Configure Tag Settings
+  Enter the following account-specific fields:
 
-Enter the following account-specific fields:
+  | Field                  | Value                                                            | Description                                                                      |
+  | ---------------------- | ---------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+  | **Title**              | `CJ Affiliate Universal Tag`                                     | Suggested name                                                                   |
+  | **Proxy Path**         | `https://www.yourdomain.com/proxydirectory/tags/<TAG_ID>/tag.js` | Your reverse proxy endpoint                                                      |
+  | **CJ Hosted Tag ID**   | `<TAG_ID>`                                                       | Provided by CJ                                                                   |
+  | **Action Tracker ID**  | `<ACTION_TRACKER_ID>`                                            | Provided by CJ (see [Action Tracker Reference](#action-tracker-reference-table)) |
+  | **CJ Enterprise ID**   | `<ENTERPRISE_ID>`                                                | Provided by CJ                                                                   |
+  | **Enable Page Visits** | `True`                                                           | Enables site-wide page visit tracking                                            |
 
-| Field | Value | Description |
-|---|---|---|
-| **Title** | `CJ Affiliate Universal Tag` | Suggested name |
-| **Proxy Path** | `https://www.yourdomain.com/proxydirectory/tags/<TAG_ID>/tag.js` | Your reverse proxy endpoint |
-| **CJ Hosted Tag ID** | `<TAG_ID>` | Provided by CJ |
-| **Action Tracker ID** | `<ACTION_TRACKER_ID>` | Provided by CJ (see [Action Tracker Reference](#action-tracker-reference-table)) |
-| **CJ Enterprise ID** | `<ENTERPRISE_ID>` | Provided by CJ |
-| **Enable Page Visits** | `True` | Enables site-wide page visit tracking |
+  ### Advanced Settings
 
-### Advanced Settings
+  Set these settings before saving:
 
-Set these settings before saving:
+  | Setting                   | Value       | Why                                                                          |
+  | ------------------------- | ----------- | ---------------------------------------------------------------------------- |
+  | **Bundle Flag**           | `No`        | Including the tag in the `utag.js` bundle can disrupt tracking functionality |
+  | **Tag Timing**            | `DOM Ready` | Ensures the DOM is available when the tag fires                              |
+  | **Synchronous Load Type** | `No`        | Recommended to prevent blocking page render                                  |
+  | **Send Flag**             | Leave as-is | Use the default value                                                        |
 
-| Setting | Value | Why |
-|---|---|---|
-| **Bundle Flag** | `No` | Including the tag in the `utag.js` bundle can disrupt tracking functionality |
-| **Tag Timing** | `DOM Ready` | Ensures the DOM is available when the tag fires |
-| **Synchronous Load Type** | `No` | Recommended to prevent blocking page render |
-| **Send Flag** | Leave as-is | Use the default value |
+  > ⚠️ Important: Bundle Flag
+  >
+  > Always set Bundle Flag to **No**. Inclusion in the `utag.js` bundle is a common cause of tags failing to fire.
 
-> ⚠️ Important: Bundle Flag
->
-> Always set Bundle Flag to **No**. Inclusion in the `utag.js` bundle is a common cause of tags failing to fire.
+  Set **Publish Locations** to **Dev** and **QA** only. Do not publish to production until testing is complete.
 
-Set **Publish Locations** to **Dev** and **QA** only. Do not publish to production until testing is complete.
+  Click **Finish** to save.
+</SectionWhite>
 
-Click **Finish** to save.
-  </SectionWhite>
-  
+## Step 3: Add a Conversion Page Tag
 
-  ## Step 3: Add a Conversion Page Tag
 <SectionWhite>
-This step maps your site's order data to the CJ tag so conversion events fire on your order confirmation page. You configure this by mapping variables within the same CJ Universal Tag template you added in Step 2.
+  This step maps your site's order data to the CJ tag so conversion events fire on your order confirmation page. You configure this by mapping variables within the same CJ Universal Tag template you added in Step 2.
 
-### Map Variables to the CJ Template
+  ### Map Variables to the CJ Template
 
-Each data point sent to CJ must be mapped from a value on your site (a JavaScript variable or UTAG data object) to a CJ tag property.
+  Each data point sent to CJ must be mapped from a value on your site (a JavaScript variable or UTAG data object) to a CJ tag property.
 
-**For each required variable:**
+  **For each required variable:**
 
-1. Click the **Edit** icon next to the **MAPPED VARIABLES** section header.
-2. From the Variables dropdown, select **+ Add Variable**.
-3. If a JavaScript or UTAG data object does not already exist for the CJ tag property, create a new variable and click **Apply**.
-4. Map the variable to the CJ tag property:
-   - Choose the variable from the dropdown.
-   - Click **+ Select Destination**.
-   - Browse through each category.
-   - Select the CJ property under the **DESTINATION** list.
-   - Click **+ Add Custom Destination** if the property is not listed.
-   - Click **Done**.
-5. After mapping all variables, click **Apply**.
+  1. Click the **Edit** icon next to the **MAPPED VARIABLES** section header.
+  2. From the Variables dropdown, select **+ Add Variable**.
+  3. If a JavaScript or UTAG data object does not already exist for the CJ tag property, create a new variable and click **Apply**.
+  4. Map the variable to the CJ tag property:
+     * Choose the variable from the dropdown.
+     * Click **+ Select Destination**.
+     * Browse through each category.
+     * Select the CJ property under the **DESTINATION** list.
+     * Click **+ Add Custom Destination** if the property is not listed.
+     * Click **Done**.
+  5. After mapping all variables, click **Apply**.
 
-### Conversion Tag Properties — Mandatory Fields
+  ### Conversion Tag Properties — Mandatory Fields
 
-These properties are required on your order confirmation / conversion page:
+  These properties are required on your order confirmation / conversion page:
 
-| Property | Description | Format | Requisite |
-|---|---|---|---|
-| `actionTrackerId` | Static value provided by CJ. Each action has a unique ID. | Numeric | Mandatory |
-| `subTotal` | Order amount excluding shipping and tax. CJ assumes this value is in the currency specified by the `currency` parameter. | Decimal | Mandatory |
-| `cjeventOrder` | Click ID value stored in the `cje` cookie (see [Server-Side Click ID Cookie](#implement-the-server-side-click-id-cookie)). Required for CJ to attribute conversions to affiliate partners. | String | Mandatory |
-| `currency` | ISO currency code (e.g., `USD`). If omitted or blank, a transaction error occurs. See the [CJ Support Center](https://support.cj.com) for supported currencies. | ISO Currency Code | Mandatory |
-| `discount` | Order-level discount in the specified currency. | Decimal | Mandatory |
-| `enterpriseId` | Your CJ Enterprise ID (static value provided by CJ). | Numeric | Mandatory |
-| `orderId` | Unique order identifier (e.g., order number or invoice number). Used to reconcile orders between your system and CJ. Truncated after 96 characters. Only alphanumeric characters, dashes, and underscores are allowed. **Do not include PII** (such as email addresses). | Alphanumeric | Mandatory |
-| `pageType` | Must be set to `conversionConfirmation` on confirmation pages. | String | Mandatory |
-| `promoCode` | Coupon or voucher code used in the transaction. | String | Recommended |
-| `userId` | Unique customer identifier (e.g., membership ID). Must not contain PII. | String | Optional |
-| `emailHash` | SHA-256 hash of the customer's email address. Remove leading/trailing spaces and convert to lowercase before hashing. | String | Optional |
+  | Property          | Description                                                                                                                                                                                                                                                              | Format            | Requisite   |
+  | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------- | ----------- |
+  | `actionTrackerId` | Static value provided by CJ. Each action has a unique ID.                                                                                                                                                                                                                | Numeric           | Mandatory   |
+  | `subTotal`        | Order amount excluding shipping and tax. CJ assumes this value is in the currency specified by the `currency` parameter.                                                                                                                                                 | Decimal           | Mandatory   |
+  | `cjeventOrder`    | Click ID value stored in the `cje` cookie (see [Server-Side Click ID Cookie](#implement-the-server-side-click-id-cookie)). Required for CJ to attribute conversions to affiliate partners.                                                                               | String            | Mandatory   |
+  | `currency`        | ISO currency code (e.g., `USD`). If omitted or blank, a transaction error occurs. See the [CJ Support Center](https://support.cj.com) for supported currencies.                                                                                                          | ISO Currency Code | Mandatory   |
+  | `discount`        | Order-level discount in the specified currency.                                                                                                                                                                                                                          | Decimal           | Mandatory   |
+  | `enterpriseId`    | Your CJ Enterprise ID (static value provided by CJ).                                                                                                                                                                                                                     | Numeric           | Mandatory   |
+  | `orderId`         | Unique order identifier (e.g., order number or invoice number). Used to reconcile orders between your system and CJ. Truncated after 96 characters. Only alphanumeric characters, dashes, and underscores are allowed. **Do not include PII** (such as email addresses). | Alphanumeric      | Mandatory   |
+  | `pageType`        | Must be set to `conversionConfirmation` on confirmation pages.                                                                                                                                                                                                           | String            | Mandatory   |
+  | `promoCode`       | Coupon or voucher code used in the transaction.                                                                                                                                                                                                                          | String            | Recommended |
+  | `userId`          | Unique customer identifier (e.g., membership ID). Must not contain PII.                                                                                                                                                                                                  | String            | Optional    |
+  | `emailHash`       | SHA-256 hash of the customer's email address. Remove leading/trailing spaces and convert to lowercase before hashing.                                                                                                                                                    | String            | Optional    |
 
-### Item-Level Details
+  ### Item-Level Details
 
-For each product in the order, provide these item-level arrays:
+  For each product in the order, provide these item-level arrays:
 
-| Property | Description | Format | Requisite |
-|---|---|---|---|
-| **List of Product IDs** | Item SKU or identifier. Alphanumeric with dashes/underscores only (no spaces). Max 100 items per order, each value max 100 characters. | Alphanumeric | Mandatory |
-| **List of Prices** | Unit price per item. Use numbers and decimal points only (no `$` or `,`). Do not multiply by quantity. | Decimal | Mandatory |
-| **List of Quantities** | Quantity per item. The system multiplies `unitPrice × quantity` to calculate the item total. **Do not use decimals** (e.g., `1.0` is read as `10`). | Integer | Mandatory |
-| **List of Discounts** | Discount per item. The discount is spread across the item's quantity. | Decimal | Mandatory where applicable |
+  | Property                | Description                                                                                                                                         | Format       | Requisite                  |
+  | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | -------------------------- |
+  | **List of Product IDs** | Item SKU or identifier. Alphanumeric with dashes/underscores only (no spaces). Max 100 items per order, each value max 100 characters.              | Alphanumeric | Mandatory                  |
+  | **List of Prices**      | Unit price per item. Use numbers and decimal points only (no `$` or `,`). Do not multiply by quantity.                                              | Decimal      | Mandatory                  |
+  | **List of Quantities**  | Quantity per item. The system multiplies `unitPrice × quantity` to calculate the item total. **Do not use decimals** (e.g., `1.0` is read as `10`). | Integer      | Mandatory                  |
+  | **List of Discounts**   | Discount per item. The discount is spread across the item's quantity.                                                                               | Decimal      | Mandatory where applicable |
 
-**Discount Calculation Formula:**
+  **Discount Calculation Formula:**
 
-```
-(unitPrice - (discount / quantity)) × quantity = item subtotal
-```
+  ```
+  (unitPrice - (discount / quantity)) × quantity = item subtotal
+  ```
 
-```javascript
-// Example: unitPrice=10, quantity=2, discount=5
-// New per-item price: 10 - (5 / 2) = 7.50
-// Item subtotal: 7.50 × 2 = 15.00
-```
+  ```javascript
+  // Example: unitPrice=10, quantity=2, discount=5
+  // New per-item price: 10 - (5 / 2) = 7.50
+  // Item subtotal: 7.50 × 2 = 15.00
+  ```
 
-### Bypass Channel Details
+  ### Bypass Channel Details
 
-Bypass channel data allows CJ to apply proper attribution based on the customer's last-click marketing channel.
+  Bypass channel data allows CJ to apply proper attribution based on the customer's last-click marketing channel.
 
-| Property | Description | Format | Requisite |
-|---|---|---|---|
-| **Bypass Channel Name** | The marketing channel of the customer's last click before conversion. | String | Mandatory |
-| **Bypass Channel Timestamp** | Date/time of the last click. Must be UTC in ISO format: `yyyy-mm-ddThh24:mm:ss.sssZ`. Use JavaScript's `.toISOString()` method to produce this format. | ISO 8601 | Mandatory |
+  | Property                     | Description                                                                                                                                            | Format   | Requisite |
+  | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | --------- |
+  | **Bypass Channel Name**      | The marketing channel of the customer's last click before conversion.                                                                                  | String   | Mandatory |
+  | **Bypass Channel Timestamp** | Date/time of the last click. Must be UTC in ISO format: `yyyy-mm-ddThh24:mm:ss.sssZ`. Use JavaScript's `.toISOString()` method to produce this format. | ISO 8601 | Mandatory |
 
-**Accepted values for Bypass Channel Name:**
+  **Accepted values for Bypass Channel Name:**
 
-| Value | Meaning |
-|---|---|
-| `CJ` | Last click was from a CJ affiliate link |
-| `Direct` | Customer navigated directly to your site |
-| `Affiliate_other` | Last click was from a non-CJ affiliate channel |
-| `Display` | Last click was from a display campaign |
-| `Social` | Last click was from a social media campaign |
-| `Search` | Last click was from a search campaign |
-| `Email` | Last click was from an email campaign |
-| `Other` | Last click was from a campaign not defined above |
+  | Value             | Meaning                                          |
+  | ----------------- | ------------------------------------------------ |
+  | `CJ`              | Last click was from a CJ affiliate link          |
+  | `Direct`          | Customer navigated directly to your site         |
+  | `Affiliate_other` | Last click was from a non-CJ affiliate channel   |
+  | `Display`         | Last click was from a display campaign           |
+  | `Social`          | Last click was from a social media campaign      |
+  | `Search`          | Last click was from a search campaign            |
+  | `Email`           | Last click was from an email campaign            |
+  | `Other`           | Last click was from a campaign not defined above |
 
-> 📘 Commission Eligibility
->
-> CJ considers a transaction eligible for commission when the bypass channel name is `CJ`, `Direct`, an unrecognized value, blank, or not present. The name and values are **not** case sensitive. If `Direct` is not included as a possible value, the program is not eligible for cross-device tracking.
+  > 📘 Commission Eligibility
+  >
+  > CJ considers a transaction eligible for commission when the bypass channel name is `CJ`, `Direct`, an unrecognized value, blank, or not present. The name and values are **not** case sensitive. If `Direct` is not included as a possible value, the program is not eligible for cross-device tracking.
 
-> ⚠️ Important: Do Not Overwrite with "Direct"
->
-> If a click exists for another marketing channel before a user navigates directly to the site, the `name` parameter must reflect that previous click, not `Direct`.
+  > ⚠️ Important: Do Not Overwrite with "Direct"
+  >
+  > If a click exists for another marketing channel before a user navigates directly to the site, the `name` parameter must reflect that previous click, not `Direct`.
 
-### Additional Template Parameters
+  ### Additional Template Parameters
 
-These optional properties provide enhanced insights and enable situational commissioning on CJ's platform:
+  These optional properties provide enhanced insights and enable situational commissioning on CJ's platform:
 
-| Property | Description | Format |
-|---|---|---|
-| Brand of Items Purchased | Brand name. If multiple brands, designate one for the order. | Alphanumeric |
-| Brand Identifier | Brand ID. If multiple brands, designate one for the order. | Alphanumeric |
-| Category of Items Purchased | Product category. If multiple categories, designate one for the order. | Alphanumeric |
-| `customerStatus` | Customer status based on purchase history (`new`, `lapsed`, `return`, etc.). | Alphanumeric |
-| Delivery | Delivery method (`in_store_pick_up`, `digital`, `express`, etc.). | Alphanumeric |
-| Loyalty Points Earned | Points earned on the transaction. | Alphanumeric |
-| Loyalty First Time Signup | Whether this order coincided with the customer joining the loyalty program. | Alphanumeric |
-| Loyalty Level | Customer's loyalty tier. | Alphanumeric |
-| Loyalty Redeemed | Points used during the transaction. | Alphanumeric |
-| Loyalty Status | Whether the customer is a loyalty member. | Alphanumeric |
-| Referring Channel | Additional advertiser-defined marketing channels assigned to this transaction. | Alphanumeric |
+  | Property                    | Description                                                                    | Format       |
+  | --------------------------- | ------------------------------------------------------------------------------ | ------------ |
+  | Brand of Items Purchased    | Brand name. If multiple brands, designate one for the order.                   | Alphanumeric |
+  | Brand Identifier            | Brand ID. If multiple brands, designate one for the order.                     | Alphanumeric |
+  | Category of Items Purchased | Product category. If multiple categories, designate one for the order.         | Alphanumeric |
+  | `customerStatus`            | Customer status based on purchase history (`new`, `lapsed`, `return`, etc.).   | Alphanumeric |
+  | Delivery                    | Delivery method (`in_store_pick_up`, `digital`, `express`, etc.).              | Alphanumeric |
+  | Loyalty Points Earned       | Points earned on the transaction.                                              | Alphanumeric |
+  | Loyalty First Time Signup   | Whether this order coincided with the customer joining the loyalty program.    | Alphanumeric |
+  | Loyalty Level               | Customer's loyalty tier.                                                       | Alphanumeric |
+  | Loyalty Redeemed            | Points used during the transaction.                                            | Alphanumeric |
+  | Loyalty Status              | Whether the customer is a loyalty member.                                      | Alphanumeric |
+  | Referring Channel           | Additional advertiser-defined marketing channels assigned to this transaction. | Alphanumeric |
 </SectionWhite>
-  
+
 ## Step 4: Set Up Concurrent Tracking
-  <SectionWhite>
-### Why Concurrent Tracking Matters
 
-Browser privacy changes, third-party cookie deprecation, and ad blockers put browser-only tracking at risk. Concurrent tracking runs both browser-based (Universal Tag) and server-side tracking in parallel for the same conversion event. This:
+<SectionWhite>
+  ### Why Concurrent Tracking Matters
 
-- Offsets browser-based tracking loss
-- Does not duplicate conversions in CJ reporting or commissioning
-- Combines the Universal Tag's rich customer and channel insights with server-side reliability
+  Browser privacy changes, third-party cookie deprecation, and ad blockers put browser-only tracking at risk. Concurrent tracking runs both browser-based (Universal Tag) and server-side tracking in parallel for the same conversion event. This:
 
-### Concurrent Tracking Options
+  * Offsets browser-based tracking loss
+  * Does not duplicate conversions in CJ reporting or commissioning
+  * Combines the Universal Tag's rich customer and channel insights with server-side reliability
 
-CJ offers three methods for submitting conversion events alongside the Universal Tag:
+  ### Concurrent Tracking Options
 
-| Method | Description |
-|---|---|
-| **Advertiser Tracking API (GraphQL)** | Submit conversions via CJ's GraphQL API |
-| **New Orders Data File Import** | Upload batch files via S/FTP |
-| **Server-to-Server Postback** | Real-time HTTP postback from your server to CJ |
+  CJ offers three methods for submitting conversion events alongside the Universal Tag:
 
-Each method supports Clickless Tracking, Situational Commissioning, and Item-Based Commissioning.
+  | Method                                | Description                                    |
+  | ------------------------------------- | ---------------------------------------------- |
+  | **Advertiser Tracking API (GraphQL)** | Submit conversions via CJ's GraphQL API        |
+  | **New Orders Data File Import**       | Upload batch files via S/FTP                   |
+  | **Server-to-Server Postback**         | Real-time HTTP postback from your server to CJ |
 
-> 📘 Choosing a Method
->
-> Consider how your organization shares first-party data with third parties today. Some platforms (such as Tealium EventStream and server-side Google Tag Manager connectors via Stape.io or Addingwell) offer server-side tracking solutions that integrate with CJ. Your CIE can help you evaluate the best fit.
+  Each method supports Clickless Tracking, Situational Commissioning, and Item-Based Commissioning.
 
-### Data File Imports
+  > 📘 Choosing a Method
+  >
+  > Consider how your organization shares first-party data with third parties today. Some platforms (such as Tealium EventStream and server-side Google Tag Manager connectors via Stape.io or Addingwell) offer server-side tracking solutions that integrate with CJ. Your CIE can help you evaluate the best fit.
 
-If you use the data file import method, your CIE will set up the following import subscriptions and provide the relevant CID and SUBID values.
+  ### Data File Imports
 
-#### Corrections File
+  If you use the data file import method, your CIE will set up the following import subscriptions and provide the relevant CID and SUBID values.
 
-Use the Corrections File to revise sale amounts (upward or downward) or confirm original order values. To cancel an order, set the sale amount to zero.
+  #### Corrections File
 
-| Detail | Value |
-|---|---|
-| **Tech Guide** | [Corrections File Guide](https://support.cj.com) *(link provided by CIE)* |
-| **CID** | *(Provided by CJ)* |
-| **SUBID** | *(Provided by CJ)* |
+  Use the Corrections File to revise sale amounts (upward or downward) or confirm original order values. To cancel an order, set the sale amount to zero.
 
-#### Pending Actions File
+  | Detail         | Value                                                                     |
+  | -------------- | ------------------------------------------------------------------------- |
+  | **Tech Guide** | [Corrections File Guide](https://support.cj.com) *(link provided by CIE)* |
+  | **CID**        | *(Provided by CJ)*                                                        |
+  | **SUBID**      | *(Provided by CJ)*                                                        |
 
-Submit pending actions (e.g., leads or bookings awaiting confirmation) via batch file.
+  #### Pending Actions File
 
-**Example file format:**
+  Submit pending actions (e.g., leads or bookings awaiting confirmation) via batch file.
 
-```
-&CID={CID}
-&SUBID={SUBID}
-&DATEFMT=DD-MON-YYYY HH24:MI
-&PROCESSTYPE=CUSTOMIZED
-Order-abc,ID,ID,13-DEC-2019 14:00,900,100.00
-```
+  **Example file format:**
 
-> 📘 Pending Actions Notes
->
-> - The `actionTrackerId` values in each row must match.
-> - The amount must be the final subtotal before taxes and fees, but after discounts.
-> - Amounts must be in your program's functional currency.
-> - You need the CID and SUBID values for the file header.
+  ```
+  &CID={CID}
+  &SUBID={SUBID}
+  &DATEFMT=DD-MON-YYYY HH24:MI
+  &PROCESSTYPE=CUSTOMIZED
+  Order-abc,ID,ID,13-DEC-2019 14:00,900,100.00
+  ```
 
-#### Concluded Actions File
+  > 📘 Pending Actions Notes
+  >
+  > * The `actionTrackerId` values in each row must match.
+  > * The amount must be the final subtotal before taxes and fees, but after discounts.
+  > * Amounts must be in your program's functional currency.
+  > * You need the CID and SUBID values for the file header.
 
-Submit concluded (finalized) actions to close out pending leads or bookings.
+  #### Concluded Actions File
 
-**Example file format:**
+  Submit concluded (finalized) actions to close out pending leads or bookings.
 
-```
-&CID={CID}
-&SUBID={SUBID}
-&DATEFMT=DD-MON-YYYY HH24:MI
-&PROCESSTYPE=CUSTOMIZED
-Order-abc,454536,{concludedID},13-DEC-2019 14:00,900,100.00
-```
+  **Example file format:**
 
-**Record fields:** `OID, ORIG_ACTION_ID, NEW_ACTION_ID, EVENT_DATE, AUDIT_PERIOD, AMOUNT`
+  ```
+  &CID={CID}
+  &SUBID={SUBID}
+  &DATEFMT=DD-MON-YYYY HH24:MI
+  &PROCESSTYPE=CUSTOMIZED
+  Order-abc,454536,{concludedID},13-DEC-2019 14:00,900,100.00
+  ```
 
-> 📘 Concluded Actions Notes
->
-> - A corresponding lead action (tracked under `ORIG_ACTION_ID` with the same `OID`) must exist in CJ's system for the concluded action to process.
-> - AID, PID, and SID parameters are optional and normally should not be included.
-> - CJ recommends tracking AID, PID, and SID values on click-through as a backup, so you can include them in the batch file if your browser-based tag tracking goes down temporarily.
+  **Record fields:** `OID, ORIG_ACTION_ID, NEW_ACTION_ID, EVENT_DATE, AUDIT_PERIOD, AMOUNT`
 
-#### Product Catalog
+  > 📘 Concluded Actions Notes
+  >
+  > * A corresponding lead action (tracked under `ORIG_ACTION_ID` with the same `OID`) must exist in CJ's system for the concluded action to process.
+  > * AID, PID, and SID parameters are optional and normally should not be included.
+  > * CJ recommends tracking AID, PID, and SID values on click-through as a backup, so you can include them in the batch file if your browser-based tag tracking goes down temporarily.
 
-Upload your product catalog to CJ for enhanced reporting. Your CIE provides the tech guide, CID, AID, and SUBID values.
+  #### Product Catalog
 
-### S/FTP File Transfer
+  Upload your product catalog to CJ for enhanced reporting. Your CIE provides the tech guide, CID, AID, and SUBID values.
 
-Transfer data files to CJ via S/FTP:
+  ### S/FTP File Transfer
 
-| Detail | Value |
-|---|---|
-| **S/FTP Address** | `datatransfer.cj.com` |
-| **Login / Password** | Sent to you via email. Contact your CIE if you need a password reset. |
+  Transfer data files to CJ via S/FTP:
 
+  | Detail               | Value                                                                 |
+  | -------------------- | --------------------------------------------------------------------- |
+  | **S/FTP Address**    | `datatransfer.cj.com`                                                 |
+  | **Login / Password** | Sent to you via email. Contact your CIE if you need a password reset. |
 </SectionWhite>
-  
-  
+
 ## Step 5: Test and Publish
-  <SectionWhite>
-### Publish to Dev and QA
 
-1. In the CJ tag template view, verify all mapped variables.
-2. Click the **Save/Publish** icon.
-3. Select **Dev** and **QA** as your publish targets.
-4. Click **Publish**.
+<SectionWhite>
+  ### Publish to Dev and QA
 
-> 🚧 Do Not Publish to Production Yet
->
-> Complete all testing in Dev and QA before publishing to production. Coordinate with your CIE for production deployment.
+  1. In the CJ tag template view, verify all mapped variables.
+  2. Click the **Save/Publish** icon.
+  3. Select **Dev** and **QA** as your publish targets.
+  4. Click **Publish**.
 
-### Testing Checklist
+  > 🚧 Do Not Publish to Production Yet
+  >
+  > Complete all testing in Dev and QA before publishing to production. Coordinate with your CIE for production deployment.
 
-**Technical Validation**
+  ### Testing Checklist
 
-- [ ] `cjevent` parameter is captured and stored in the `cje` cookie
-- [ ] Reverse proxy routes requests correctly to CJ's servers
-- [ ] All mandatory conversion properties map correctly
-- [ ] Item-level data transmits accurately
-- [ ] Page integrity is maintained (no layout or functionality issues)
-- [ ] Tag fires on the correct page types
+  **Technical Validation**
 
-**Data Validation**
+  * [ ] `cjevent` parameter is captured and stored in the `cje` cookie
+  * [ ] Reverse proxy routes requests correctly to CJ's servers
+  * [ ] All mandatory conversion properties map correctly
+  * [ ] Item-level data transmits accurately
+  * [ ] Page integrity is maintained (no layout or functionality issues)
+  * [ ] Tag fires on the correct page types
 
-- [ ] Order IDs are unique and properly formatted
-- [ ] Currency values are accurate
-- [ ] Discount calculations are correct
-- [ ] No PII appears in tracking data
-- [ ] `cjeventOrder` contains the click ID from the `cje` cookie
+  **Data Validation**
 
-**Performance Validation**
+  * [ ] Order IDs are unique and properly formatted
+  * [ ] Currency values are accurate
+  * [ ] Discount calculations are correct
+  * [ ] No PII appears in tracking data
+  * [ ] `cjeventOrder` contains the click ID from the `cje` cookie
 
-- [ ] The CJ tag does not affect page load times or user experience
-- [ ] The tag does not interfere with other dynamic elements on the page
+  **Performance Validation**
 
-### Verification Tools
+  * [ ] The CJ tag does not affect page load times or user experience
+  * [ ] The tag does not interfere with other dynamic elements on the page
 
-Use browser developer tools to verify CJ tag calls:
+  ### Verification Tools
 
-- Look for tag calls on all pages and `emjcd.com` calls on the confirmation page
-- Expand each call to view the properties sent to CJ and confirm they match your mapped variables
+  Use browser developer tools to verify CJ tag calls:
 
-**Recommended tools:**
+  * Look for tag calls on all pages and `emjcd.com` calls on the confirmation page
+  * Expand each call to view the properties sent to CJ and confirm they match your mapped variables
 
-| Tool | Description | Link |
-|---|---|---|
-| Browser DevTools | Built-in network inspector (Chrome, Firefox, Edge) | Built into your browser |
-| Fiddler | Multi-browser web debugging proxy | [telerik.com/fiddler](https://www.telerik.com/fiddler) |
+  **Recommended tools:**
 
-### Publish to Production
+  | Tool             | Description                                        | Link                                                   |
+  | ---------------- | -------------------------------------------------- | ------------------------------------------------------ |
+  | Browser DevTools | Built-in network inspector (Chrome, Firefox, Edge) | Built into your browser                                |
+  | Fiddler          | Multi-browser web debugging proxy                  | [telerik.com/fiddler](https://www.telerik.com/fiddler) |
 
-Only publish to production after:
+  ### Publish to Production
 
-- [ ] Successful Dev/QA testing
-- [ ] CIE validation of received data
-- [ ] Coordination with your CIE on go-live timing
+  Only publish to production after:
 
+  * [ ] Successful Dev/QA testing
+  * [ ] CIE validation of received data
+  * [ ] Coordination with your CIE on go-live timing
 </SectionWhite>
 
 ## Troubleshooting
-  <SectionWhite>
-### Tag Not Firing
 
-- Confirm **Bundle Flag** is set to `No`
-- Verify **Tag Timing** is set to `DOM Ready`
-- Check that the proxy path URL is accessible from the browser
-- Inspect the browser console for JavaScript errors
+<SectionWhite>
+  ### Tag Not Firing
 
-### Missing Conversion Data
+  * Confirm **Bundle Flag** is set to `No`
+  * Verify **Tag Timing** is set to `DOM Ready`
+  * Check that the proxy path URL is accessible from the browser
+  * Inspect the browser console for JavaScript errors
 
-- Confirm `cjeventOrder` contains the click ID from the `cje` cookie
-- Verify all mandatory fields are mapped in Tealium
-- Check that your data layer object structure matches the expected variable names
+  ### Missing Conversion Data
 
-### Cookie Issues
+  * Confirm `cjeventOrder` contains the click ID from the `cje` cookie
+  * Verify all mandatory fields are mapped in Tealium
+  * Check that your data layer object structure matches the expected variable names
 
-- Confirm the `cje` cookie is set server-side (not via JavaScript)
-- Verify all cookie attributes match the [specification](#cookie-specifications)
-- Test cross-domain functionality if your site spans multiple domains
+  ### Cookie Issues
 
----
+  * Confirm the `cje` cookie is set server-side (not via JavaScript)
+  * Verify all cookie attributes match the [specification](#cookie-specifications)
+  * Test cross-domain functionality if your site spans multiple domains
 
-## Appendix: Reverse Proxy Request Flow
+  ***
 
-Once the reverse proxy, page visit tags, and conversion page tags are live, each tag call follows this flow:
+  ## Appendix: Reverse Proxy Request Flow
 
-1. The CJ tag in the customer's browser makes a request to **your web server** (e.g., `yourdomain.com/proxydirectory/...`).
-2. Your reverse proxy automatically forwards the request to **CJ's tracking server** (`mczbf.com`).
-3. CJ's server processes the request and sends a response back to **your web server**.
-4. Your reverse proxy passes the response back to the **customer's browser**.
+  Once the reverse proxy, page visit tags, and conversion page tags are live, each tag call follows this flow:
 
----
+  1. The CJ tag in the customer's browser makes a request to **your web server** (e.g., `yourdomain.com/proxydirectory/...`).
+  2. Your reverse proxy automatically forwards the request to **CJ's tracking server** (`mczbf.com`).
+  3. CJ's server processes the request and sends a response back to **your web server**.
+  4. Your reverse proxy passes the response back to the **customer's browser**.
 
-## Getting Help
+  ***
 
-Contact your Client Integration Engineer (CIE) for:
+  ## Getting Help
 
-- Reverse proxy configuration assistance
-- Variable mapping and data validation support
-- Testing coordination and go-live scheduling
-- Production deployment guidance
-- Concurrent tracking method selection
+  Contact your Client Integration Engineer (CIE) for:
 
-Technical support is available throughout your integration. Once you have implemented CJ tags and are ready for end-to-end testing, the CJ Client Integration team works with you through testing and QA.
+  * Reverse proxy configuration assistance
+  * Variable mapping and data validation support
+  * Testing coordination and go-live scheduling
+  * Production deployment guidance
+  * Concurrent tracking method selection
+
+  Technical support is available throughout your integration. Once you have implemented CJ tags and are ready for end-to-end testing, the CJ Client Integration team works with you through testing and QA.
 </SectionWhite>
-
-
-
-
-
-
 
 ***
 
