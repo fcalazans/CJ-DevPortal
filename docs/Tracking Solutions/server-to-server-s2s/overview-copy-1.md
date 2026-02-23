@@ -13,9 +13,9 @@ metadata:
       icon="🎯"
       title="Standalone S2S Tracking"
       description="
-<li>Replaces browser-based tracking entirely</li>
-<li>Use when client-side tracking is unreliable</li>
-<li>Use when maximum data accuracy is required</li>
+Replaces browser-based tracking entirely
+Use when client-side tracking is unreliable
+Use when maximum data accuracy is required
 "
     />
 
