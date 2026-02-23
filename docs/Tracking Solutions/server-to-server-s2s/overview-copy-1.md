@@ -7,16 +7,6 @@ metadata:
 ---
 ## Implementation Methods
 
-<SectionWhite vanchor="methods">
-  <FeatureGrid>
-    <FeatureWhite icon="" title="Standalone S2S Tracking" description="Replace browser-based tracking entirely with server-side implementation. Use this method when client-side tracking is unreliable or when maximum data accuracy is required." />
-    <FeatureWhite icon="" title="Concurrent S2S Tracking" description="Deploy S2S tracking alongside existing browser-based methods for comprehensive coverage. This approach:
-* Maintains existing frontend tracking
-* Adds server-side backup for missed conversions
-* Provides redundancy without duplication through Order ID deduplication" />
-  </FeatureGrid>
-</SectionWhite>
-
 ### Standalone S2S Tracking
 
 Replace browser-based tracking entirely with server-side implementation. Use this method when client-side tracking is unreliable or when maximum data accuracy is required.
