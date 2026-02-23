@@ -37,16 +37,17 @@ This guide walks you through integrating CJ Affiliate tracking into your website
 >
 > Do not remove or modify any existing CJ tracking solution while you integrate this new tracking solution unless a CJ team member explicitly instructs you to do so. Changes to a production tracking solution can negatively impact your affiliate marketing program and require additional work to restore tracking.
 
+  ## Five Steps to CJ Integration
+
 <SectionWhite>
-## Five Steps to CJ Integration
 
-1. **[Implement a reverse proxy](#step-1-implement-a-reverse-proxy)** from your domain to CJ's servers
-2. **[Add page visit tags](#step-2-add-page-visit-tags)** on all pages from the homepage through the shopping cart
-3. **[Add a conversion page tag](#step-3-add-a-conversion-page-tag)** on your order confirmation page
-4. **[Set up concurrent tracking](#step-4-set-up-concurrent-tracking)** with an inbound server-to-server (S2S) method
-5. **[Test](#step-5-test-and-publish)** that your pages remain intact and dynamic values fire correctly in the tag
+  1. **[Implement a reverse proxy](#step-1-implement-a-reverse-proxy)** from your domain to CJ's servers
+  2. **[Add page visit tags](#step-2-add-page-visit-tags)** on all pages from the homepage through the shopping cart
+  3. **[Add a conversion page tag](#step-3-add-a-conversion-page-tag)** on your order confirmation page
+  4. **[Set up concurrent tracking](#step-4-set-up-concurrent-tracking)** with an inbound server-to-server (S2S) method
+  5. **[Test](#step-5-test-and-publish)** that your pages remain intact and dynamic values fire correctly in the tag
 
-Your CJ Client Integration team validates that data is received successfully. Coordinate testing with your Client Integration Engineer (CIE).
+  Your CJ Client Integration team validates that data is received successfully. Coordinate testing with your Client Integration Engineer (CIE).
 </SectionWhite>
 
 ***
