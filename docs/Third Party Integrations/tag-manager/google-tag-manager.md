@@ -73,13 +73,13 @@ For a more detailed walkthrough, please watch the following video:
 
   **`pageType`accepted values**
 
-<AdvancedTable
-  columns={[
+  <AdvancedTable
+    columns={[
     { key: "pageType", label: "Page Type" },
     { key: "vertical", label: "Advertiser Vertical" },
     { key: "notes", label: "Additional Notes" }
   ]}
-  data={[
+    data={[
     { pageType: "accountCenter", vertical: "All Verticals", notes: "Any pages within the account center after the user has logged in" },
     { pageType: "accountSignup", vertical: "All Verticals", notes: "" },
     { pageType: "applicationStart", vertical: "Finance Only", notes: "" },
@@ -97,7 +97,7 @@ For a more detailed walkthrough, please watch the following video:
     { pageType: "storeLocator", vertical: "Retail and Network Services Only", notes: "" },
     { pageType: "subCategory", vertical: "Retail, Network Services, and Finance Only", notes: "" }
   ]}
-/>
+  />
 
   8. Map the remaining attributes listed in the template to your own variables.
      1. To receive Cross Channel Journey reporting from CJ, be sure to map all attributes listed in the Site Page Tag Parameters table below. Detailed descriptions of attributes for Cross Channel Tracking are listed in the Referring Channel section of this page.
@@ -106,14 +106,45 @@ For a more detailed walkthrough, please watch the following video:
 
   **Site Page Tag parameters**
 
-  | Parameter         | Type                        | Description                                                                                                                                                                                                                                                                                                                             |
-  | ----------------- | --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-  | Company ID        | Id                          | This value is set to your CJ Enterprise ID, which is a static value provided by CJ.                                                                                                                                                                                                                                                     |
-  | Page Type         | See 'Page Type' table       | See 'Page Type' table for a list of accepted values.                                                                                                                                                                                                                                                                                    |
-  | User Id           | string                      | Unique user ID you have assigned to the customer (i.e. membership ID, customer ID). This should not contain any Personally Identifiable Information.                                                                                                                                                                                    |
-  | Email Hash        | string                      | SHA-256 hash of customer’s email address. Remove leading/trailing spaces and convert the email address to lowercase before hashing.                                                                                                                                                                                                     |
-  | Referring Channel | See list of expected values | Marketing channel the user was referred by before arriving at your site. This value only needs to be populated on the landing page where the user first arrives. This parameter must be passed in order to utilize CJ’s Cross Channel Journey insights. Expected values: Affiliate, Display, Social, Search, Email, Direct\_Navigation. |
-  | Order Subtotal    | Decimal                     | Subtotal of the shopping cart. This should only be populated when the user is on a shopping cart page. It should not include taxes or shipping costs.                                                                                                                                                                                   |
+ <AdvancedTable
+  columns={[
+    { key: "parameter", label: "Parameter" },
+    { key: "type", label: "Type" },
+    { key: "description", label: "Description" }
+  ]}
+  data={[
+    {
+      parameter: "Company ID",
+      type: "ID",
+      description: "This value is set to your CJ Enterprise ID, which is a static value provided by CJ."
+    },
+    {
+      parameter: "Page Type",
+      type: "See 'Page Type' table",
+      description: "See 'Page Type' table for a list of accepted values."
+    },
+    {
+      parameter: "User ID",
+      type: "String",
+      description: "Unique user ID you have assigned to the customer (i.e. membership ID, customer ID). This should not contain any Personally Identifiable Information."
+    },
+    {
+      parameter: "Email Hash",
+      type: "String",
+      description: "SHA-256 hash of customer's email address. Remove leading/trailing spaces and convert the email address to lowercase before hashing."
+    },
+    {
+      parameter: "Referring Channel",
+      type: "String",
+      description: "Marketing channel the user was referred by before arriving at your site. Only populate on the landing page where the user first arrives. Required for CJ's Cross Channel Journey insights. Expected values: Affiliate, Display, Social, Search, Email, Direct_Navigation."
+    },
+    {
+      parameter: "Order Subtotal",
+      type: "Decimal",
+      description: "Subtotal of the shopping cart. Only populate when the user is on a shopping cart page. Do not include taxes or shipping costs."
+    }
+  ]}
+/>
 
   9. Click on the drop down for Advanced Settings to view additional options.
   10. Select Tag Sequencing > Fire a tag after \[your current tag name] fires > CJ Universal Tag Container tag
