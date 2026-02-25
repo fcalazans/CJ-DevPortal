@@ -1,7 +1,7 @@
 ---
 title: Tealium
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   title: CJ Universal Tag Integration with Tealium | Developer Guide
   description: >-
