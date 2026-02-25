@@ -1,7 +1,7 @@
 ---
 title: Troubleshooting & FAQ
 deprecated: false
-hidden: false
+hidden: true
 icon: far fa-seal-exclamation
 metadata:
   title: Validating the CJ Conversion Tag | CJ Universal Tag
