@@ -1,7 +1,7 @@
 ---
 title: Troubleshooting & FAQ
 deprecated: false
-hidden: false
+hidden: true
 icon: far fa-seal-exclamation
 metadata:
   robots: index
