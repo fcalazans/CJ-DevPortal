@@ -7,7 +7,7 @@ excerpt: >-
   developers implement S2S tracking either as a standalone solution or alongside
   existing browser-based tracking. 
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---
