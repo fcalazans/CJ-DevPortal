@@ -1,7 +1,7 @@
 ---
 title: New Orders API
 deprecated: false
-hidden: false
+hidden: true
 icon: far fa-cart-circle-check
 link:
   new_tab: false
