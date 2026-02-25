@@ -6,7 +6,7 @@ excerpt: >-
   allows you to join the CJ Network and start tracking conversions within
   minutes of installation. 
 deprecated: false
-hidden: false
+hidden: true
 icon: fab fa-shopify
 metadata:
   robots: index
