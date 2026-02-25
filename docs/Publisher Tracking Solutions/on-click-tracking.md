@@ -1,7 +1,7 @@
 ---
 title: On-Click Tracking
 deprecated: false
-hidden: false
+hidden: true
 icon: far fa-computer-mouse
 metadata:
   description: >+
