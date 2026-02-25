@@ -1,7 +1,7 @@
 ---
 title: Addingwell
 deprecated: false
-hidden: false
+hidden: true
 link:
   url: >-
     https://docs.addingwell.com/en/cj-affiliate/import-cj-affiliate-tag-google-tag-manager
