@@ -1,7 +1,7 @@
 ---
 title: Product Feed
 deprecated: false
-hidden: false
+hidden: true
 icon: far fa-box
 metadata:
   robots: index
