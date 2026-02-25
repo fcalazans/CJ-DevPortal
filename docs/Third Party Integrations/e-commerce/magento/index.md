@@ -1,7 +1,7 @@
 ---
 title: Magento
 deprecated: false
-hidden: false
+hidden: true
 icon: fab fa-magento
 metadata:
   robots: index
