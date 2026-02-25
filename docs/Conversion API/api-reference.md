@@ -1,7 +1,7 @@
 ---
 title: Commission Detail API
 deprecated: false
-hidden: false
+hidden: true
 icon: far fa-square-poll-vertical
 link:
   new_tab: true
