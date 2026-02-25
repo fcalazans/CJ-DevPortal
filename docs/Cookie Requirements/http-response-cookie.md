@@ -1,7 +1,7 @@
 ---
 title: HTTP Cookie
 deprecated: false
-hidden: false
+hidden: true
 icon: far fa-cookie
 metadata:
   robots: index
