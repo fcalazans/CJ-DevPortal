@@ -1,7 +1,7 @@
 ---
 title: Promotional Properties API
 deprecated: false
-hidden: false
+hidden: true
 link:
   new_tab: true
   url: https://developers.cj.com/graphql/reference/Promotional%20Properties
