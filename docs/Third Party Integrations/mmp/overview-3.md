@@ -1,7 +1,7 @@
 ---
 title: Mobile Measurement Partner (MMP) Overview
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---
