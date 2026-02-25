@@ -1,7 +1,7 @@
 ---
 title: API Reference
 deprecated: false
-hidden: false
+hidden: true
 link:
   new_tab: true
   url: https://developers.cj.com/graphql/reference/Product%20Feed
