@@ -1,7 +1,7 @@
 ---
 title: Stape.io
 deprecated: false
-hidden: false
+hidden: true
 link:
   new_tab: true
   url: >-
