@@ -1,7 +1,7 @@
 ---
 title: Reverse Proxy
 deprecated: false
-hidden: false
+hidden: true
 icon: far fa-network-wired
 metadata:
   robots: index
