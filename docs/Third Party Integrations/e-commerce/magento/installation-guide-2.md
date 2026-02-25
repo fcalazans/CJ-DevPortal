@@ -1,7 +1,7 @@
 ---
 title: Installation Guide
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---
