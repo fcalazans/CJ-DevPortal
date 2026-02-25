@@ -6,7 +6,7 @@ excerpt: >-
   can include all order details that CJ supports, unlocking advanced features
   like detailed insights and custom commission structures.
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---
