@@ -1,7 +1,7 @@
 ---
 title: Submitting a Support Request
 deprecated: false
-hidden: false
+hidden: true
 icon: far fa-circle-question
 metadata:
   robots: index
