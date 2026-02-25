@@ -7,7 +7,7 @@ excerpt: >-
   ensure high-fidelity measurement and robust insights, CJ recommends adopting
   Concurrent Tracking
 deprecated: false
-hidden: false
+hidden: true
 icon: far fa-diagram-sankey
 metadata:
   robots: index
