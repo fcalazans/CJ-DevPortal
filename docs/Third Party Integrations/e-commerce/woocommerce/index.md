@@ -6,7 +6,7 @@ excerpt: >-
   tracking capabilities, enabling accurate commission tracking and real-time
   transparency for your affiliate marketing program. 
 deprecated: false
-hidden: false
+hidden: true
 icon: fab fa-wordpress-simple
 metadata:
   robots: index
