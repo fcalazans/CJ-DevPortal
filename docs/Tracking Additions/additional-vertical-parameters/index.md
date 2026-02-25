@@ -5,7 +5,7 @@ excerpt: >-
   attributes which can be passed at the time of each transaction for flexible
   commissioning.
 deprecated: false
-hidden: false
+hidden: true
 link:
   new_tab: false
 metadata:
