@@ -1,7 +1,7 @@
 ---
 title: On-Load Tracking
 deprecated: false
-hidden: false
+hidden: true
 icon: far fa-laptop-arrow-down
 metadata:
   description: >
