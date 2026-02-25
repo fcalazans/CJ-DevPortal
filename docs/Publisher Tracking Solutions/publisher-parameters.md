@@ -1,7 +1,7 @@
 ---
 title: Publisher Tag Overview
 deprecated: false
-hidden: false
+hidden: true
 icon: far fa-user-tag
 metadata:
   description: >+
