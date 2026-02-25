@@ -1,7 +1,7 @@
 ---
 title: How to validate WooCommerce plugin installation
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---
