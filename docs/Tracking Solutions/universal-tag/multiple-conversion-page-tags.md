@@ -1,7 +1,7 @@
 ---
 title: Multiple Conversion Page Tags
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---
