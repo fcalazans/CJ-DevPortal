@@ -1,7 +1,7 @@
 ---
 title: AppsFlyer
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   title: 'AppsFlyer CJ inegration '
   description: >-
