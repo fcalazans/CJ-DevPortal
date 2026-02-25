@@ -6,4 +6,4 @@ icon: fad fa-hand-wave
 metadata:
   robots: index
 ---
-**Currently under development - check back soon! **
+**Currently under development - check back soon!**
