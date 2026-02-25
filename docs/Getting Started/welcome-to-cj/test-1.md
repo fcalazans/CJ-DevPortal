@@ -1,7 +1,7 @@
 ---
 title: Test
 deprecated: false
-hidden: false
+hidden: true
 icon: fad fa-hand-wave
 metadata:
   robots: index
