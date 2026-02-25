@@ -1,7 +1,7 @@
 ---
 title: Restatements
 deprecated: false
-hidden: false
+hidden: true
 icon: far fa-arrows-repeat
 metadata:
   robots: index
