@@ -2,7 +2,7 @@
 title: Mobile Measurement Platforms (MMP)
 excerpt: Overview Page
 deprecated: false
-hidden: false
+hidden: true
 icon: far fa-mobile
 metadata:
   robots: index
