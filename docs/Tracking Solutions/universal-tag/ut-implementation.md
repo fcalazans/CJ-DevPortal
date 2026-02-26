@@ -139,7 +139,7 @@ cj.sitePage = {
 <script type='text/javascript'>
 if (!window.cj) window.cj = {};
 cj.sitePage = {
-    enterpriseId: '1564227',
+    enterpriseId: '00000000',
     pageType: 'cart',
     referringChannel: 'Affiliate',
     cartSubtotal: 89.97,
