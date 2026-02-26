@@ -1,45 +1,33 @@
 ---
-title: Copy of Uninstalling the Extension
+title: Best Practices & FAQs
 deprecated: false
 hidden: true
 metadata:
   robots: index
 ---
-# Step 1: Remove Files
+# Performance Optimization
 
 <SectionWhite anchor="plugin">
-  Delete the extension directory:
-
-```bash
-rm -rf <Magento_Installation_Folder>/app/code/CjPublicis
-```
+  - Keep your Magento installation updated to the latest version
+- Regularly clear cache after configuration changes
+- Monitor server resources during peak traffic periods
 </SectionWhite>
 
-# Step 2: Clean Database
+# Security Considerations
 
 <SectionWhite>
-  Execute these SQL statements in your database:
-
-```sql
-DELETE FROM core_config_data WHERE path='universaltag/general/enterprise_id';
-DELETE FROM core_config_data WHERE path='universaltag/general/action_id';
-DELETE FROM core_config_data WHERE path='universaltag/general/tag_id';
-DELETE FROM core_config_data WHERE path='universaltag/general/customer_status';
-```
-
-> ❗️ **Warning**
-> 
-> Back up your database before executing SQL statements. These changes cannot be undone.
+  - Maintain secure file permissions on the extension directory
+- Regularly update the plugin when new versions are available
+- Follow Magento security best practices
+- Never commit configuration credentials to version control
 </SectionWhite>
 
-# Step 3: Finalize Removal
+# Maintenance
 
 <SectionWhite>
-  ```bash
-bin/magento setup:upgrade
-
-# Restart your server
-```
+- Test tracking functionality after Magento updates
+- Verify configuration settings remain intact after system changes
+- Keep communication with your CJ Client Integration Engineer for optimization opportunities
 </SectionWhite>
 
 <br />
