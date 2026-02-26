@@ -3,10 +3,7 @@ name: PreflightNote
 ---
 export const PreflightNote = ({ items }) => (
   <div className="preflight">
-    <div className="preflight__header">
-      <span className="preflight__icon">📋</span>
-      <span className="preflight__title">Before You Implement</span>
-    </div>
+    <span className="preflight__title">Before You Implement</span>
     <ul className="preflight__list">
       {items.map((item, index) => (
         <li className="preflight__item" key={index}>{item}</li>
