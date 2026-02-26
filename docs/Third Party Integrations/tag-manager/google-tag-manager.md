@@ -20,35 +20,71 @@ For a more detailed walkthrough, please watch the following video:
 
 # Tag #1 - Custom HTML
 
-<SectionWhite>
-  This section contains the hardcoded script tag for the network call to CJ’s tracking server.
+<div style={{ background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'20px 24px', marginBottom:'24px' }}>
+  <p style={{ fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7', margin:'0' }}>
+    This section contains the hardcoded script tag for the network call to CJ's tracking server.
+  </p>
+</div>
 
-  1. Within the Tags tab, click “New”
+<div style={{ display:'flex', flexDirection:'column', gap:'16px' }}>
 
-  2. Under Tag Configuration Select Custom HTML Tag by clicking on the “pencil” icon and follow the next steps
+  {/* Step 1 */}
+  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
+    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>1</div>
+    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
+      <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
+        Within the <strong>Tags</strong> tab, click <code style={{ fontFamily:'monospace', fontSize:'12px', background:'#F1F5F9', color:'#0F5499', padding:'1px 6px', borderRadius:'4px', border:'1px solid #DDE4EE' }}>New</code>
+      </p>
+    </div>
+  </div>
 
-  <Image align="center" border={true} src="https://files.readme.io/091b0dadd1b3a0303b8c4819da0c59b4c4113ea25955e89f87cfe925817cc90d-GTM-Tag1-step2.png" />
+  {/* Step 2 */}
+  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
+    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>2</div>
+    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
+      <p style={{ margin:'0 0 16px 0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
+        Under <strong>Tag Configuration</strong>, click the pencil icon and select <strong>Custom HTML Tag</strong>.
+      </p>
+      <Image align="center" border={true} src="https://files.readme.io/091b0dadd1b3a0303b8c4819da0c59b4c4113ea25955e89f87cfe925817cc90d-GTM-Tag1-step2.png" />
+    </div>
+  </div>
 
-  1. Insert the "script" tag below if you plan to use server-side cookie integration, and include the Tag ID specific to your account.
+  {/* Step 3 */}
+  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
+    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>3</div>
+    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
+      <p style={{ margin:'0 0 12px 0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
+        Paste the script tag below. Include the <strong>Tag ID</strong> specific to your account.
+      </p>
+```javascript
+      <script type='text/javascript'>
+      (function(a,b,c,d){
+        a='https://www.mczbf.com/tags/<tagId>/tag.js';
+        b=document;c='script';d=b.createElement(c);d.src=a;
+        d.type='text/java'+c;d.async=true;
+        d.id='cjapitag';
+        a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
+      })();
+      </script>
+```
 
-  ```javascript
-  <script type='text/javascript'> 
-  (function(a,b,c,d){ 
-  	a='https://www.mczbf.com/tags/<tagId>/tag.js'; 
-  	b=document;c='script';d=b.createElement(c);d.src=a; 
-  	d.type='text/java'+c;d.async=true; 
-  	d.id='cjapitag'; 
-  	a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a) 
-  })(); 
-  </script> 
-  ```
+      <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#FFFBEB', border:'1px solid #FCD9A8', borderRadius:'8px', padding:'12px 16px', marginTop:'12px' }}>
+        <span style={{ fontSize:'16px', flexShrink:'0' }}>⚠️</span>
+        <div>
+          <p style={{ margin:'0 0 4px 0', fontSize:'13px', fontWeight:'700', color:'#B45309' }}>Wait — before you copy and paste</p>
+          <p style={{ margin:'0', fontSize:'13px', color:'#92400E', lineHeight:'1.6' }}>
+            The <code style={{ fontFamily:'monospace', fontSize:'12px', background:'#FEF3C7', color:'#92400E', padding:'1px 5px', borderRadius:'4px', border:'1px solid #FCD9A8' }}>tagId</code> in the script URL is unique to your account and will be provided by your CJ Client Integration Engineer.
+          </p>
+        </div>
+      </div>
 
-  > ⚠️ Wait - before you copy and paste
-  >
-  > The `tagId` will be provided to you by a member of CJ's Client Integration team.
+      <div style={{ marginTop:'16px' }}>
+        <Image align="center" border={true} src="https://files.readme.io/38c503897a0e9b72d17dc34df2577b78a07a435fd925248f2d9dad9b29dd6aaa-GTM-Tag1-step5.png" />
+      </div>
+    </div>
+  </div>
 
-  <Image align="center" border={true} src="https://files.readme.io/38c503897a0e9b72d17dc34df2577b78a07a435fd925248f2d9dad9b29dd6aaa-GTM-Tag1-step5.png" />
-</SectionWhite>
+</div>
 
 # Tag #2 – Site Page Tag
 
@@ -118,10 +154,10 @@ For a more detailed walkthrough, please watch the following video:
 
   8. Map the remaining attributes listed in the template to your own variables.
      1. To receive Cross Channel Journey reporting from CJ, be sure to map all attributes listed in the Site Page Tag Parameters table below. Detailed descriptions of attributes for Cross Channel Tracking are listed in the Referring Channel section of this page.
-     2. Detailed descriptions of attributes for Advanced Tracking are listed in the Item Level Details section of this page.
-     3. Detailed descriptions of the optional attributes in the Additional Parameters section of the template are available on [this page](https://developers.cj.com/docs/advertiser-site-tracking/vertical-parameters).
 
- 
+     2. Detailed descriptions of attributes for Advanced Tracking are listed in the Item Level Details section of this page.
+
+     3. Detailed descriptions of the optional attributes in the Additional Parameters section of the template are available on [this page](https://developers.cj.com/docs/advertiser-site-tracking/vertical-parameters).
 
   <div style={{ border:'1px solid #E2E8F0', borderRadius:'10px', overflow:'hidden', boxShadow:'0 1px 4px rgba(0,0,0,0.07)', marginBottom:'40px' }}>
     {/* Toolbar */}
@@ -212,8 +248,6 @@ For a more detailed walkthrough, please watch the following video:
      2. Action Tracker Id: Please contact your CJ team member to receive the Action Tracker ID value.
 
   <Image align="center" border={true} src="https://files.readme.io/128574299c2eb88c546754e179042bd6e2d2f9dec3ae82c492d0100ef4e97c6b-GTM-Tag3-step7.png" />
-
-
 
   <div style={{ border:'1px solid #E2E8F0', borderRadius:'10px', overflow:'hidden', boxShadow:'0 1px 4px rgba(0,0,0,0.07)', marginBottom:'40px' }}>
     {/* Toolbar */}
@@ -315,8 +349,6 @@ For a more detailed walkthrough, please watch the following video:
      6. Save changes
 
   <Image align="center" border={true} src="https://files.readme.io/66207df756638dad14ca42de8287c17c001eb4bdb289c27622e76e69b335e83f-GTM-Tag3-step8.png" />
-
-
 
   <div style={{ border:'1px solid #E2E8F0', borderRadius:'10px', overflow:'hidden', boxShadow:'0 1px 4px rgba(0,0,0,0.07)', marginBottom:'40px' }}>
     {/* Toolbar */}
