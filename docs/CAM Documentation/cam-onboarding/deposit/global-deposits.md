@@ -6,10 +6,9 @@ metadata:
   robots: index
 ---
 <SectionWhite>
-  Please check your legal agreement with CJ to determine your payment terms: If you are on Credit Terms, you do not need to pay in a deposit before launch, CJ will invoice you 30 days post launch.
+  Please check your legal agreement with CJ to determine your payment terms: If you are on <b>Credit Terms</b>, you do not need to pay in a deposit before launch, CJ will invoice you 30 days post launch.
 
-  
-If you are on Prepay terms, please reach out to your Client Activation Manager who can support with a set-up Invoice for the initial payment. Post launch, you will need to maintain your account balance to be over the minimum threshold to avoid any issues. \*Please see your contract/agreement for specifics
+  If you are on Prepay terms, please reach out to your Client Activation Manager who can support with a set-up Invoice for the initial payment. Post launch, you will need to maintain your account balance to be over the minimum threshold to avoid any issues. \*Please see your contract/agreement for specifics
 </SectionWhite>
 
 **Global Advertiser Accepted Payment Methods:**
