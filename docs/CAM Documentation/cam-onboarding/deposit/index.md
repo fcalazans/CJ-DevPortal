@@ -26,8 +26,7 @@ metadata:
     <FeatureWhite title="Check (1-2 weeks processing time)" description="Mail a Check to CJ." />
 
     <FeatureWhite title="Wire Transfer (1-2 weeks processing time)" description="Initiate a Wire Transfer from your Bank to CJ" />
-
-    </FeatureGrid>
+  </FeatureGrid>
 
   <br />
 
@@ -40,11 +39,12 @@ metadata:
 
 ## To Deposit Funds Online
 
+<SectionWhite>
 * Click your name and account ID at the top right of the page and click "Deposit" from the dropdown menu.
   * Enter the minimum amount shown of the deposit and select from the available payment options and click the Continue button.
     * You will be redirected via a secure connection to Cybersource to complete your transaction.
       * After completing the deposit, a receipt will be sent to the email address provided in the Billing Information in Cybersource.
-        <br />
+</SectionWhite>
 
 ## If Your Account is Pre Pay
 
