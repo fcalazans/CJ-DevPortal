@@ -57,7 +57,7 @@ cj.sitePage = {
     },
     {
       name: "pageType",
-      description: "Type of page. See Page Types table below.",
+      description: <span>Type of page. See <a href="#accepted-values-for-pagetype">pageType table</a> below.</span>,
       required: "Cross-Channel"
     },
     {
