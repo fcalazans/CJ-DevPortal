@@ -94,7 +94,7 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 </div>
 
-# Tag #2 – Site Page Tag
+<br />
 
 # Tag #2 — Site Page Tag
 
@@ -105,10 +105,11 @@ For a more detailed walkthrough, please watch the following video:
 </div>
 
 <div style={{ display:'flex', flexDirection:'column', gap:'16px' }}>
-
   {/* Step 1 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>1</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Within the <strong>Tags</strong> tab, click <code style={{ fontFamily:'monospace', fontSize:'12px', background:'#F1F5F9', color:'#0F5499', padding:'1px 6px', borderRadius:'4px', border:'1px solid #DDE4EE' }}>New</code>
@@ -117,8 +118,10 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 2 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>2</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Click <strong>Tag Configuration</strong>.
@@ -127,8 +130,10 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 3 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>3</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Select <strong>Discover more tag types in the Community Template Gallery</strong>.
@@ -137,19 +142,24 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 4 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>4</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0 0 16px 0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Click the search icon and search for <strong>CJ Affiliate - Universal Tag</strong>.
       </p>
+
       <Image align="center" border={true} src="https://files.readme.io/aefa3296c8720b974e52dd44e5989d7b41c7f0cf6ee65cd0ffb6a00ce9670620-GTM-Tag2-step4.png" />
     </div>
   </div>
 
   {/* Step 5 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>5</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Click on the tag template and select <strong>Add to workspace</strong>.
@@ -158,8 +168,10 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 6 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>6</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Under <strong>Data Type</strong>, enable the toggle for <strong>Page Data</strong>.
@@ -168,8 +180,10 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 7 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>7</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0 0 16px 0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Map the <strong>Page Type</strong> field to a variable that identifies the current page. For example, use <code style={{ fontFamily:'monospace', fontSize:'12px', background:'#F1F5F9', color:'#0F5499', padding:'1px 6px', borderRadius:'4px', border:'1px solid #DDE4EE' }}>homepage</code> for the home page or <code style={{ fontFamily:'monospace', fontSize:'12px', background:'#F1F5F9', color:'#0F5499', padding:'1px 6px', borderRadius:'4px', border:'1px solid #DDE4EE' }}>cart</code> for the shopping cart. Apply as many accepted values below as are applicable to your site.
@@ -180,11 +194,13 @@ For a more detailed walkthrough, please watch the following video:
           <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>pageType Accepted Values</span>
           <span style={{ fontSize:'12px', color:'#6B7280' }}>16 page types</span>
         </div>
+
         <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 1fr 1fr', padding:'12px 18px', gap:'16px' }}>
           <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Page Type</span>
           <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Advertiser Vertical</span>
           <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Additional Notes</span>
         </div>
+
         <AdvancedTable
           columns={[
             { key: "pageType", label: "Page Type" },
@@ -215,8 +231,10 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 8 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>8</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0 0 12px 0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Map the remaining attributes in the template to your own variables.
@@ -225,18 +243,23 @@ For a more detailed walkthrough, please watch the following video:
       <div style={{ display:'flex', flexDirection:'column', gap:'10px', marginBottom:'16px' }}>
         <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F0F9FF', border:'1px solid #BAE6FD', borderRadius:'8px', padding:'12px 16px' }}>
           <span style={{ fontSize:'16px', flexShrink:'0' }}>🗺️</span>
+
           <p style={{ margin:'0', fontSize:'13px', color:'#0C4A6E', lineHeight:'1.6' }}>
             To receive <strong>Cross Channel Journey</strong> reporting from CJ, map all attributes in the Site Page Tag Parameters table below. Detailed descriptions for Cross Channel Tracking are in the Referring Channel section of this page.
           </p>
         </div>
+
         <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'8px', padding:'12px 16px' }}>
           <span style={{ fontSize:'16px', flexShrink:'0' }}>📋</span>
+
           <p style={{ margin:'0', fontSize:'13px', color:'#3D3D3D', lineHeight:'1.6' }}>
             Detailed descriptions for <strong>Advanced Tracking</strong> attributes are in the Item Level Details section of this page.
           </p>
         </div>
+
         <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'8px', padding:'12px 16px' }}>
           <span style={{ fontSize:'16px', flexShrink:'0' }}>🔗</span>
+
           <p style={{ margin:'0', fontSize:'13px', color:'#3D3D3D', lineHeight:'1.6' }}>
             Descriptions for optional attributes in the Additional Parameters section are available on <a href="https://developers.cj.com/docs/advertiser-site-tracking/vertical-parameters" style={{ color:'#025450', fontWeight:'600' }}>this page</a>.
           </p>
@@ -248,11 +271,13 @@ For a more detailed walkthrough, please watch the following video:
           <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>Site Page Tag Parameters</span>
           <span style={{ fontSize:'12px', color:'#6B7280' }}>6 parameters</span>
         </div>
+
         <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 1fr 2fr', padding:'12px 18px', gap:'16px' }}>
           <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Parameter</span>
           <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Type</span>
           <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Description</span>
         </div>
+
         <AdvancedTable
           columns={[
             { key: "parameter",   label: "Parameter" },
@@ -273,8 +298,10 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 9 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>9</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Click the <strong>Advanced Settings</strong> dropdown to view additional options.
@@ -283,18 +310,22 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 10 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>10</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Select <strong>Tag Sequencing</strong> and set <strong>Fire a tag after [your current tag name] fires</strong> to <strong>CJ Universal Tag Container</strong>.
+        Select <strong>Tag Sequencing</strong> and set <strong>Fire a tag after \[your current tag name] fires</strong> to <strong>CJ Universal Tag Container</strong>.
       </p>
     </div>
   </div>
 
   {/* Step 11 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>11</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Under <strong>Triggering</strong>, select a trigger that fires the tag on all pages <strong>except</strong> the confirmation page.
@@ -303,8 +334,10 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 12 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>12</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Choose the <strong>Add Exception</strong> option under Triggering.
@@ -313,8 +346,10 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 13 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>13</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Choose or create an exception that does not fire the page tag on the confirmation page.
@@ -323,16 +358,18 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 14 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>14</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0 0 16px 0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Select <strong>Save</strong>.
       </p>
+
       <Image align="center" border={true} src="https://files.readme.io/6456926095f12c76ee0c78e34bd8765428b8c4b7f51b9c48b52e2fe0d5109edc-GTM-Tag2-step14.png" />
     </div>
   </div>
-
 </div>
 
 <br />
