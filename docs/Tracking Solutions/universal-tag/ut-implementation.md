@@ -113,44 +113,26 @@ For Cross Channel Journey tracking, use these exact values:
 * `Email`
 * `Direct_Navigation`
 
-## Implementation Examples
+#### Site Page Examples
 
 ```html Home Page
 <script type='text/javascript'>
 if (!window.cj) window.cj = {};
 cj.sitePage = {
-    enterpriseId: '1564227',
+    enterpriseId: '00000000',
     pageType: 'homepage',
     referringChannel: 'Affiliate'
 };
-</script>
-<script type='text/javascript'>
-(function(a,b,c,d){
-    a='https://www.mczbf.com/tags/[TAG_ID]/tag.js';
-    b=document;c='script';d=b.createElement(c);d.src=a;
-    d.type='text/java'+c;d.async=true;
-    d.id='cjapitag';
-    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
-})();
 </script>
 ```
 ```html Product Page
 <script type='text/javascript'>
 if (!window.cj) window.cj = {};
 cj.sitePage = {
-    enterpriseId: '1564227',
+    enterpriseId: '00000000',
     pageType: 'productDetail',
     referringChannel: 'Search'
 };
-</script>
-<script type='text/javascript'>
-(function(a,b,c,d){
-    a='https://www.mczbf.com/tags/[TAG_ID]/tag.js';
-    b=document;c='script';d=b.createElement(c);d.src=a;
-    d.type='text/java'+c;d.async=true;
-    d.id='cjapitag';
-    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
-})();
 </script>
 ```
 ```html Cart Page
@@ -174,15 +156,6 @@ cj.sitePage = {
         }
     ]
 };
-</script>
-<script type='text/javascript'>
-(function(a,b,c,d){
-    a='https://www.mczbf.com/tags/[TAG_ID]/tag.js';
-    b=document;c='script';d=b.createElement(c);d.src=a;
-    d.type='text/java'+c;d.async=true;
-    d.id='cjapitag';
-    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
-})();
 </script>
 ```
 
