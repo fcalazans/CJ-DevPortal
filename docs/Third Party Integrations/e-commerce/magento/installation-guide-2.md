@@ -8,18 +8,18 @@ metadata:
 # CJ's Magento Plugin
 
 <SectionWhite anchor="plugin">
-	The CJ Affiliate Magento Plugin enables seamless conversion tracking for your e-commerce store, allowing you to accurately measure and attribute affiliate-driven sales. This integration provides real-time transparency and forms the foundation for commission tracking across customer devices in a privacy-compliant manner. 
+  The CJ Affiliate Magento Plugin enables seamless conversion tracking for your e-commerce store, allowing you to accurately measure and attribute affiliate-driven sales. This integration provides real-time transparency and forms the foundation for commission tracking across customer devices in a privacy-compliant manner.
 </SectionWhite>
 
 # What You'll Accomplish
 
 <SectionWhite anchor="what">
-	After completing this guide, you will:
+  After completing this guide, you will:
 
-- Install and configure the CJ Affiliate plugin on your Magento 2.x store
-- Enable accurate conversion tracking for affiliate transactions
-- Implement GDPR-compliant tracking mechanisms
-- Test your integration to ensure proper functionality 
+  * Install and configure the CJ Affiliate plugin on your Magento 2.x store
+  * Enable accurate conversion tracking for affiliate transactions
+  * Implement GDPR-compliant tracking mechanisms
+  * Test your integration to ensure proper functionality
 </SectionWhite>
 
 # Prerequisities
@@ -34,11 +34,10 @@ metadata:
 
     <FeatureWhite title="CJ Login" description="CJ Affiliate account credentials" />
 
-		<FeatureWhite title="Integration Details" description="Integration details provided by your CJ Client Integration Engineer" />
-
+    <FeatureWhite title="Integration Details" description="Integration details provided by your CJ Client Integration Engineer" />
   </FeatureGrid>
 
-  **Note** This plugin is designed for Magento 2.x only. We recommend using the latest version of Magento for optimal performance and security.
+  **Note**: This plugin is designed for Magento 2.x only. We recommend using the latest version of Magento for optimal performance and security.
 </SectionWhite>
 
 <br />
