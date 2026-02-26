@@ -3,10 +3,7 @@ name: Callout
 ---
 export const Callout = ({ items }) => (
   <div className="callout">
-    <div className="callout__header">
-      <span className="callout__icon">📋</span>
-      <span className="callout__title">Before You Implement</span>
-    </div>
+    <span className="callout__title">Before You Implement</span>
     <ul className="callout__list">
       {items.map((item, index) => (
         <li className="callout__item" key={index}>{item}</li>
