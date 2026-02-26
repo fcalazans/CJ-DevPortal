@@ -17,14 +17,14 @@ metadata:
   <featuregrid>**USD:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf">https\://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU\_\_\_USD\_Remittance.pdf</Anchor></featuregrid>
 </SectionWhite>
 
-<br />
-
 <SectionWhite>
-  <featuregrid>**EUR:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___EUR_Remittance.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___EUR_Remittance.pdf">https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___EUR_Remittance.pdf</Anchor></featuregrid>
+  <featuregrid>**EUR:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___EUR_Remittance.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___EUR_Remittance.pdf">https\://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU\_\_\_EUR\_Remittance.pdf</Anchor></featuregrid>
 </SectionWhite>
 
-**EUR:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___EUR_Remittance.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___EUR_Remittance.pdf">https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___EUR_Remittance.pdf</Anchor>
+<SectionWhite>
+	<featuregrid>**GBP** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___GBP_Remittance.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___GBP_Remittance.pdf">https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___GBP_Remittance.pdf</Anchor></featuregrid>
+</SectionWhite>
 
-**GBP:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___GBP_Remittance.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___GBP_Remittance.pdf">https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___GBP_Remittance.pdf</Anchor>
+<br />
 
 **SEK:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf">https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf</Anchor>
