@@ -1,0 +1,31 @@
+---
+name: CodeExample_script
+---
+export const FilledCodeBlock = () => {
+  const params = new URLSearchParams(
+    typeof window !== "undefined" ? window.location.search : ""
+  );
+
+  const enterpriseId = params.get("enterpriseId") || "YOUR_ENTERPRISE_ID";
+  const tagId = params.get("tagId") || "YOUR_TAG_ID";
+  const actionTrackerId = params.get("actionTrackerId") || "YOUR_ACTION_TRACKER_ID";
+
+  const snippet = `query {
+  advertiser(enterpriseId: "${enterpriseId}") {
+    tags(tagId: "${tagId}") {
+      actionTracker(actionTrackerId: "${actionTrackerId}") {
+        name
+        status
+      }
+    }
+  }
+}`;
+
+  return (
+    <pre>
+      <code>{snippet}</code>
+    </pre>
+  );
+};
+
+<FilledCodeBlock />
