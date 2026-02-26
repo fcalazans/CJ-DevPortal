@@ -3,15 +3,18 @@ name: ParamTable
 ---
 export const ParamTable = ({ params }) => (
   <div className="param-table">
+    <div className="param-table__header">
+      <span>Parameter</span>
+      <span>Description</span>
+      <span>Required</span>
+    </div>
     {params.map(({ name, description, required }) => (
       <div className="param-row" key={name}>
-        <div className="param-left">
-          <code className="param-name">{name}</code>
-          <span className={required === "Required" ? "param-badge param-badge--required" : "param-badge param-badge--optional"}>
-            {required}
-          </span>
-        </div>
-        <div className="param-description">{description}</div>
+        <code className="param-name">{name}</code>
+        <span className="param-description">{description}</span>
+        <span className={required === "Required" ? "param-badge param-badge--required" : "param-badge param-badge--optional"}>
+          {required}
+        </span>
       </div>
     ))}
   </div>
