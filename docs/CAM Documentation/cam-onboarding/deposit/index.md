@@ -40,19 +40,22 @@ metadata:
 ## To Deposit Funds Online
 
 <SectionWhite>
-* Click your name and account ID at the top right of the page and click "Deposit" from the dropdown menu.
+  * Click your name and account ID at the top right of the page and click "Deposit" from the dropdown menu.
   * Enter the minimum amount shown of the deposit and select from the available payment options and click the Continue button.
-    * You will be redirected via a secure connection to Cybersource to complete your transaction.
-      * After completing the deposit, a receipt will be sent to the email address provided in the Billing Information in Cybersource.
+  * You will be redirected via a secure connection to Cybersource to complete your transaction.
+  * After completing the deposit, a receipt will be sent to the email address provided in the Billing Information in Cybersource.
 </SectionWhite>
 
 ## If Your Account is Pre Pay
 
-* Once your Program is live, the Advertiser Order Form (AOF) is an automated statement you can generate on demand or have sent to you automatically on a monthly basis. The statement will prompt you to make a deposit to ensure proper funding for a specified period of time. We generally recommend 30-45 days. The prompted amount is based on your historical daily activity for your selected number of days as well as your current balance and any Value-Added Services you may be responsible for. Please note, the automated AOF will only be sent to the SuperUser of the account.
+<SectionWhite>
+
+
+Once your Program is live, the Advertiser Order Form (AOF) is an automated statement you can generate on demand or have sent to you automatically on a monthly basis. The statement will prompt you to make a deposit to ensure proper funding for a specified period of time. We generally recommend 30-45 days. The prompted amount is based on your historical daily activity for your selected number of days as well as your current balance and any Value-Added Services you may be responsible for. Please note, the automated AOF will only be sent to the SuperUser of the account.
 
 * <Anchor label="Click here" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/Auto+Deposit+GTM+One+Sheeter.pdf">Click here</Anchor>  to learn more about our Auto Deposit feature.
 
-<br />
+</SectionWhite>
 
 **W-9 Form**
 
