@@ -16,9 +16,7 @@ export const DynamicCodeBlock = ({ snippet, params: paramKeys, label = "Code" })
 
   return (
     <div className="dcb-wrapper">
-      <div className="dcb-header">
-  <span>{label}</span>
-</div>
+      <div className="dcb-header">{label}</div>
       <pre className="dcb-pre">
         <code className="dcb-code">{getResolved()}</code>
       </pre>
