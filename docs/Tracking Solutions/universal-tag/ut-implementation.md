@@ -12,7 +12,7 @@ next:
 ---
 # Site Page Tag
 
-Place this script on **every page** of your website, including homepage, product pages, category pages, and cart pages (but **not** on conversion confirmation pages)
+This Site Page Tag should be present on all pages of your website - the only exception is conversion confirmation pages, where it should not be placed. Before copy and pasting, please ensure you replace the example values. 
 
 <DynamicCodeBlock
   label="Site Page Tag"
@@ -42,35 +42,8 @@ cj.sitePage = {
   params={[{ key: "tagId", fallback: "{tagId}" },{key:"enterpriseId", fallback: "{enterpriseId}"}]}
 />
 
-```html
-<!-- BEGIN CJ TRACKING CODE -->
-<script type='text/javascript'>
-if (!window.cj) window.cj = {};
-cj.sitePage = {
-    enterpriseId: 'YOUR_ENTERPRISE_ID',
-    pageType: 'PAGE_TYPE_VALUE',
-    referringChannel: 'REFERRING_CHANNEL', // required for Cross Channel Journey
-    cartSubtotal: CART_SUBTOTAL_VALUE,
-    items: [
-      { itemId: 'sku1', unitPrice: 9.99, quantity: 2, discount: 0 },
-      { itemId: 'sku2', unitPrice: 5.99, quantity: 1, discount: 0 }
-      ]
-};
-</script>
-<script type='text/javascript'>
-(function(a,b,c,d){
-    a='https://www.mczbf.com/tags/[TAG_ID]/tag.js';
-    b=document;c='script';d=b.createElement(c);d.src=a;
-    d.type='text/java'+c;d.async=true;
-    d.id='cjapitag';
-    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
-})();
-</script>
-<!-- END CJ TRACKING CODE -->
-```
-
 <Callout icon="📋" theme="default">
-  ### The `TAG_ID` value required in the script URL will be provided by your Client Integration Engineer during the setup process.
+  If there are any questions regarding required parameters, please contact a Client Integration Engineer
 </Callout>
 
 ### 1.2 Configure Page Visit Parameters
