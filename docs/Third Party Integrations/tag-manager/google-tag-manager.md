@@ -216,76 +216,95 @@ For a more detailed walkthrough, please watch the following video:
 
   **Conversion Tag parameters**
 
+ <div style={{ border:'1px solid #E2E8F0', borderRadius:'10px', overflow:'hidden', boxShadow:'0 1px 4px rgba(0,0,0,0.07)', marginBottom:'40px' }}>
+
+  {/* Toolbar */}
+  <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', padding:'12px 18px', background:'#F8FAFB', borderBottom:'1px solid #E2E8F0' }}>
+    <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>Conversion Tag Parameters</span>
+    <span style={{ fontSize:'12px', color:'#6B7280' }}>10 parameters</span>
+  </div>
+
+  {/* Header bar */}
+  <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 3fr 1fr 1fr', padding:'12px 18px', gap:'16px' }}>
+    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Tag Property</span>
+    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Description and Examples</span>
+    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Expected Format</span>
+    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Requisite</span>
+  </div>
+
+  {/* AdvancedTable unchanged */}
   <AdvancedTable
     columns={[
-    { key: "tagProperty", label: "Tag Property" },
-    { key: "description", label: "Description & Examples" },
-    { key: "expectedFormat", label: "Expected Format" },
-    { key: "requisite", label: "Requisite" }
-  ]}
+      { key: "tagProperty",     label: "Tag Property" },
+      { key: "description",     label: "Description & Examples" },
+      { key: "expectedFormat",  label: "Expected Format" },
+      { key: "requisite",       label: "Requisite" }
+    ]}
     data={[
-    {
-      tagProperty: "Action Tracker ID",
-      description: "A static value provided by CJ. Each action has a unique actionTrackerId value. Example: `actionTrackerId: '123456'`",
-      expectedFormat: "Numeric",
-      requisite: "Mandatory"
-    },
-    {
-      tagProperty: "Company ID",
-      description: "This value is set to your CJ Enterprise ID, which is a static value provided by CJ.",
-      expectedFormat: "Numeric",
-      requisite: "Mandatory"
-    },
-    {
-      tagProperty: "Order ID",
-      description: "A unique identifier, such as an order identifier or invoice number, required for each action. Used to reconcile orders in your system with CJ to validate each sale or lead. Truncated after the 96th character. Only alphanumeric characters, dashes, and underscores are permitted. CJ prohibits personally identifiable information in this field, such as a full or partial email address.",
-      expectedFormat: "Alphanumeric",
-      requisite: "Mandatory"
-    },
-    {
-      tagProperty: "Order Subtotal",
-      description: "Do not include shipping or tax. CJ assumes the amount is in the currency specified in the currency parameter. If you specify a different currency, the system converts the amount to your functional currency using a current conversion rate.",
-      expectedFormat: "Decimal",
-      requisite: "Mandatory"
-    },
-    {
-      tagProperty: "Whole Order Discount",
-      description: "Discount associated with the order in the currency parameter.",
-      expectedFormat: "Decimal",
-      requisite: "Optional"
-    },
-    {
-      tagProperty: "Currency",
-      description: "Identifies the currency used to determine the order amount. This three-letter code is static and can be hard-coded into the cj.order object. If omitted, product prices display in your functional currency. A blank value will cause a transaction error. For supported currencies and codes, visit the Support Center.",
-      expectedFormat: "ISO Currency Code",
-      requisite: "Mandatory"
-    },
-    {
-      tagProperty: "Coupon",
-      description: "The coupon or voucher code used in the transaction.",
-      expectedFormat: "String",
-      requisite: "Recommended where applicable"
-    },
-    {
-      tagProperty: "Page Type",
-      description: "Must always be 'conversionConfirmation' on transaction and conversion confirmation pages.",
-      expectedFormat: "Alphanumeric",
-      requisite: "Mandatory"
-    },
-    {
-      tagProperty: "User ID",
-      description: "Unique user ID you have assigned to the customer (e.g., membership ID, customer ID). Must not contain any Personally Identifiable Information.",
-      expectedFormat: "String",
-      requisite: "Optional"
-    },
-    {
-      tagProperty: "Email Hash",
-      description: "SHA-256 hash of the customer's email address. Remove leading/trailing spaces and convert to lowercase before hashing.",
-      expectedFormat: "String",
-      requisite: "Optional"
-    }
-  ]}
+      {
+        tagProperty: "Action Tracker ID",
+        description: "A static value provided by CJ. Each action has a unique actionTrackerId value. Example: `actionTrackerId: '123456'`",
+        expectedFormat: "Numeric",
+        requisite: "Mandatory"
+      },
+      {
+        tagProperty: "Company ID",
+        description: "This value is set to your CJ Enterprise ID, which is a static value provided by CJ.",
+        expectedFormat: "Numeric",
+        requisite: "Mandatory"
+      },
+      {
+        tagProperty: "Order ID",
+        description: "A unique identifier, such as an order identifier or invoice number, required for each action. Used to reconcile orders in your system with CJ to validate each sale or lead. Truncated after the 96th character. Only alphanumeric characters, dashes, and underscores are permitted. CJ prohibits personally identifiable information in this field, such as a full or partial email address.",
+        expectedFormat: "Alphanumeric",
+        requisite: "Mandatory"
+      },
+      {
+        tagProperty: "Order Subtotal",
+        description: "Do not include shipping or tax. CJ assumes the amount is in the currency specified in the currency parameter. If you specify a different currency, the system converts the amount to your functional currency using a current conversion rate.",
+        expectedFormat: "Decimal",
+        requisite: "Mandatory"
+      },
+      {
+        tagProperty: "Whole Order Discount",
+        description: "Discount associated with the order in the currency parameter.",
+        expectedFormat: "Decimal",
+        requisite: "Optional"
+      },
+      {
+        tagProperty: "Currency",
+        description: "Identifies the currency used to determine the order amount. This three-letter code is static and can be hard-coded into the cj.order object. If omitted, product prices display in your functional currency. A blank value will cause a transaction error. For supported currencies and codes, visit the Support Center.",
+        expectedFormat: "ISO Currency Code",
+        requisite: "Mandatory"
+      },
+      {
+        tagProperty: "Coupon",
+        description: "The coupon or voucher code used in the transaction.",
+        expectedFormat: "String",
+        requisite: "Recommended where applicable"
+      },
+      {
+        tagProperty: "Page Type",
+        description: "Must always be 'conversionConfirmation' on transaction and conversion confirmation pages.",
+        expectedFormat: "Alphanumeric",
+        requisite: "Mandatory"
+      },
+      {
+        tagProperty: "User ID",
+        description: "Unique user ID you have assigned to the customer (e.g., membership ID, customer ID). Must not contain any Personally Identifiable Information.",
+        expectedFormat: "String",
+        requisite: "Optional"
+      },
+      {
+        tagProperty: "Email Hash",
+        description: "SHA-256 hash of the customer's email address. Remove leading/trailing spaces and convert to lowercase before hashing.",
+        expectedFormat: "String",
+        requisite: "Optional"
+      }
+    ]}
   />
+
+</div>
 
   8. Map the remaining attributes listed in the template to your own variables.
      1. If your action requires item-level parameters, create a custom GTM variable that calls the product array level in your data layer.
@@ -299,40 +318,59 @@ For a more detailed walkthrough, please watch the following video:
 
   **Item-level details**
 
+  <div style={{ border:'1px solid #E2E8F0', borderRadius:'10px', overflow:'hidden', boxShadow:'0 1px 4px rgba(0,0,0,0.07)', marginBottom:'40px' }}>
+
+  {/* Toolbar */}
+  <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', padding:'12px 18px', background:'#F8FAFB', borderBottom:'1px solid #E2E8F0' }}>
+    <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>Item-Level Details</span>
+    <span style={{ fontSize:'12px', color:'#6B7280' }}>4 parameters</span>
+  </div>
+
+  {/* Header bar */}
+  <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 3fr 1fr 1fr', padding:'12px 18px', gap:'16px' }}>
+    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Tag Property</span>
+    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Description and Examples</span>
+    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Expected Format</span>
+    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Requisite</span>
+  </div>
+
+  {/* AdvancedTable unchanged */}
   <AdvancedTable
     columns={[
-    { key: "tagProperty", label: "Tag Property" },
-    { key: "description", label: "Description & Examples" },
-    { key: "expectedFormat", label: "Expected Format" },
-    { key: "requisite", label: "Requisite" }
-  ]}
+      { key: "tagProperty",    label: "Tag Property" },
+      { key: "description",    label: "Description & Examples" },
+      { key: "expectedFormat", label: "Expected Format" },
+      { key: "requisite",      label: "Requisite" }
+    ]}
     data={[
-    {
-      tagProperty: "SKU/Product ID",
-      description: "Identifier for the item purchased. A maximum of 100 sets of item-based values is supported per order. The system supports an alphanumeric string with dashes or underscores only — spaces and other characters are not permitted. Item SKU values must be 100 characters or fewer.",
-      expectedFormat: "Alphanumeric",
-      requisite: "Mandatory"
-    },
-    {
-      tagProperty: "Product Price",
-      description: "Amount corresponding to each individual item in the transaction. Values must be numeric and may include a decimal point — no dollar signs or commas. A maximum of 100 sets of item-based values is supported per order. If the currency parameter is omitted or empty, products default to the program's functional currency. The system assumes unitPrice is in the currency specified in the currency parameter and converts if needed. Do not adjust the amount when quantity is greater than one (e.g., do not provide `unitPrice=6.00` for two items at 3.00 each).",
-      expectedFormat: "Decimal",
-      requisite: "Mandatory"
-    },
-    {
-      tagProperty: "Product Quantity",
-      description: "Quantity corresponding to each item in the transaction. Multiplied by unitPrice to determine the item total (e.g., quantity 2 at unitPrice 3.00 = 6.00 recorded). A maximum of 100 sets of item-based values is supported per order. Decimal amounts are not recognized — for example, `quantity=1.0` is read as `quantity=10`.",
-      expectedFormat: "Integer",
-      requisite: "Mandatory"
-    },
-    {
-      tagProperty: "Product Discount",
-      description: "Discount corresponding to each itemId in the transaction. The item-level discount is spread across all units to produce a new individual item amount, which is then multiplied by quantity to get the subtotal: `(unitPrice - (discount/quantity)) * quantity`. For example, if `unitPrice=10`, `quantity=2`, and `discount=5`, the new per-item amount is 7.50 and the subtotal is 15.00.",
-      expectedFormat: "Decimal",
-      requisite: "Mandatory where applicable"
-    }
-  ]}
+      {
+        tagProperty: "SKU/Product ID",
+        description: "Identifier for the item purchased. A maximum of 100 sets of item-based values is supported per order. The system supports an alphanumeric string with dashes or underscores only — spaces and other characters are not permitted. Item SKU values must be 100 characters or fewer.",
+        expectedFormat: "Alphanumeric",
+        requisite: "Mandatory"
+      },
+      {
+        tagProperty: "Product Price",
+        description: "Amount corresponding to each individual item in the transaction. Values must be numeric and may include a decimal point — no dollar signs or commas. A maximum of 100 sets of item-based values is supported per order. If the currency parameter is omitted or empty, products default to the program's functional currency. The system assumes unitPrice is in the currency specified in the currency parameter and converts if needed. Do not adjust the amount when quantity is greater than one (e.g., do not provide `unitPrice=6.00` for two items at 3.00 each).",
+        expectedFormat: "Decimal",
+        requisite: "Mandatory"
+      },
+      {
+        tagProperty: "Product Quantity",
+        description: "Quantity corresponding to each item in the transaction. Multiplied by unitPrice to determine the item total (e.g., quantity 2 at unitPrice 3.00 = 6.00 recorded). A maximum of 100 sets of item-based values is supported per order. Decimal amounts are not recognized — for example, `quantity=1.0` is read as `quantity=10`.",
+        expectedFormat: "Integer",
+        requisite: "Mandatory"
+      },
+      {
+        tagProperty: "Product Discount",
+        description: "Discount corresponding to each itemId in the transaction. The item-level discount is spread across all units to produce a new individual item amount, which is then multiplied by quantity to get the subtotal: `(unitPrice - (discount/quantity)) * quantity`. For example, if `unitPrice=10`, `quantity=2`, and `discount=5`, the new per-item amount is 7.50 and the subtotal is 15.00.",
+        expectedFormat: "Decimal",
+        requisite: "Mandatory where applicable"
+      }
+    ]}
   />
+
+</div>
 
   9. Click on the drop down for Advanced Settings to view additional options.
 
