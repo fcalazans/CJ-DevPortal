@@ -12,7 +12,7 @@ next:
 ---
 # Site Page Tag
 
-This Site Page Tag should be present on all pages of your website - the only exception is conversion confirmation pages, where it should not be placed. Before copy and pasting, please ensure you replace the example values.
+This section covers the Site Page Tag implementation for all pages on your site, excluding transaction and purchase confirmation pages. It includes code examples and a reference for the available parameters.
 
 <DynamicCodeBlock
   label="Site Page Tag"
@@ -99,10 +99,6 @@ cj.sitePage = {
 | `propertyResults`  | Property search results   | Travel                            |
 
 ### Accepted values for `referringChannel`
-
-***Required for Cross Channel Journey insights**
-
-_ADD Cross Channel Journey In### 1.4 Referring Channel Values
 
 For Cross Channel Journey tracking, use these exact values:
 
