@@ -1,7 +1,7 @@
 ---
 name: DynamicCodeBlock
 ---
-export const DynamicCodeBlock = ({ snippet, params: paramKeys }) => {
+export const DynamicCodeBlock = ({ snippet, params: paramKeys, label = "Code" }) => {
   const getResolved = () => {
     if (typeof window === "undefined") return snippet;
     const urlParams = new URLSearchParams(window.location.search);
@@ -16,6 +16,7 @@ export const DynamicCodeBlock = ({ snippet, params: paramKeys }) => {
 
   return (
     <div className="dcb-wrapper">
+      <div className="dcb-header">{label}</div>
       <pre className="dcb-pre">
         <code className="dcb-code">{getResolved()}</code>
       </pre>
