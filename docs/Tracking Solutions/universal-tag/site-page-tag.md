@@ -1,5 +1,5 @@
 ---
-title: Site Page Tag
+title: Implementation
 deprecated: false
 hidden: true
 metadata:
@@ -10,7 +10,7 @@ next:
       title: Conversion Page Tag
       type: basic
 ---
-# Implement Page Visit Tracking
+<br />
 
 ## Add the CJ Script to All Pages
 
