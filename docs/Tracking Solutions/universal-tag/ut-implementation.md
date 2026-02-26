@@ -46,7 +46,7 @@ cj.sitePage = {
   If there are any questions regarding required parameters, please contact a Client Integration Engineer
 </Callout>
 
-## pageType expected value
+## Site Page Parameters
 
 <ParamTable
   params={[
@@ -77,6 +77,11 @@ cj.sitePage = {
     }
   ]}
 />
+
+
+### Accepted Values for `pageType`
+
+### Accepted Values for `referringChannel`
 
 ***Required for Cross Channel Journey insights**
 
