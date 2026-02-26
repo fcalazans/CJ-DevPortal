@@ -13,7 +13,7 @@ next:
 # Site Page Tag
 
 <SectionWhite>
-Place this script on **every page** of your website, including homepage, product pages, category pages, and cart pages (but **not** on conversion confirmation pages).
+  Place this script on **every page** of your website, including homepage, product pages, category pages, and cart pages (but **not** on conversion confirmation pages).
 </SectionWhite>
 
 <DynamicCodeBlock
@@ -31,6 +31,7 @@ cj.sitePage = {
       ]
 };
 </script>
+
 <script type='text/javascript'>
 (function(a,b,c,d){
     a='https://www.mczbf.com/tags/{{tagId}}/tag.js';
