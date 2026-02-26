@@ -1,38 +1,54 @@
 ---
-title: Integration Requirements
+title: Configuration
 deprecated: false
 hidden: true
 metadata:
   robots: index
 ---
-# GDPR Compliance Setup
+# Access Configuration Settings
 
 <SectionWhite>
-  Your website must accept the `cjdata` URL parameter on all landing pages where affiliates drive traffic. This parameter passes GDPR consent information to ensure compliant tracking.
-
-**Example landing page format:**
-
-```
-https://www.yourstore.com?cjdata=mx87hgm
-```
-
+  1. Log in to your Magento 2.x admin panel
+2. Navigate to **Stores** → **Configuration**
+3. Locate and click **CJ UNIVERSAL TAG** in the settings list
 </SectionWhite>
 
-# Content Security Policy Configuration
+# Configure Tracking Parameters
 
 <SectionWhite>
-  If your website uses Content Security Policy (CSP), add these domains to your allowed list:
+	Your CJ Client Integration Engineer will provide these specific values:
 
-  * `mczbf.com`
-  * `sjwoe.com`
-  * `cj.dotomi.com`
-  * `emjcd.com`
-  * `idsync.rlcdn.com`
-  * `.cj.com`
+| Field | Description | Example Value |
+|-------|-------------|---------------|
+| **Enterprise ID** | Your unique CJ enterprise identifier | 1575319 |
+| **Action ID** | Conversion action identifier | 461934 |
+| **Tag ID** | Tracking tag identifier | 791968609509 |
 
-  These endpoints are required for the CJ Universal Tag to retrieve customer location data for regulatory compliance.
-
-  > ❗️ **Important**
-  >
-  > Failure to add these domains to your CSP allowlist will prevent tracking from functioning correctly.
+> ❗️ **Important**
+> 
+> Never share your Enterprise ID, Action ID, or Tag ID publicly. These values are unique to your account and should be kept confidential. 
 </SectionWhite>
+
+# Customer Tracking Settings
+
+<SectionWhite>
+	Choose whether to track:
+
+- **New Customers**: First-time purchasers
+- **Existing Customers**: Returning customers
+
+**Note**: Customer status is determined by the email address entered at checkout. 
+</SectionWhite>
+
+# Save Configuration
+
+<SectionWhite>
+	1. Enter the provided tracking parameters
+2. Select your customer tracking preferences
+3. Click **Save Config** at the top of the page
+4. Optionally configure specific website or store views by changing the **Scope** 
+</SectionWhite>
+
+<br />
+
+<br />
