@@ -36,12 +36,12 @@ export const ParamTable = ({ params }) => (
     {
       name: "pageType",
       description: "Type of page. See Page Types table below.",
-      required: "Optional"
+      required: "Required for Cross-Channel Journey"
     },
     {
       name: "referringChannel",
       description: "Marketing channel source.",
-      required: "Optional"
+      required: "Required for Cross-Channel Journey"
     },
     {
       name: "cartSubtotal",
@@ -51,7 +51,7 @@ export const ParamTable = ({ params }) => (
     {
       name: "items",
       description: "All items in the shopping cart. Only populate when the user is on a cart page. Do not include taxes or shipping costs.",
-      required: "Required for Cross-Channel Journey"
+      required: "Optional"
     }
   ]}
 />
