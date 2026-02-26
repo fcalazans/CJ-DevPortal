@@ -12,15 +12,17 @@ export const ParamTable = ({ params }) => (
       <div className="param-row" key={name}>
         <code className="param-name">{name}</code>
         <span className="param-description">{description}</span>
-        <span className={
-          required === "Required"
-            ? "param-badge param-badge--required"
-            : required === "Required for Cross-Channel Journey"
-            ? "param-badge param-badge--cross-channel"
-            : "param-badge param-badge--optional"
-        }>
-          {required}
-        </span>
+				<span className={
+  				required === "Required"
+    			? "param-badge param-badge--required"
+    			: required === "Cross-Channel"
+    			? "param-badge param-badge--cross-channel param-badge--tooltip"
+    			: "param-badge param-badge--optional"
+  				}
+  				data-tooltip="Required for Cross-Channel Journey"
+>
+  {required}
+</span>
       </div>
     ))}
   </div>
