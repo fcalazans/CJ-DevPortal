@@ -124,10 +124,9 @@ For granular product tracking and enhanced reporting, include item-level paramet
 
 <PreflightNote
   items={[
-    "Place the Site Tag Data script before the CJ Tag Script, as high on the page as possible and ideally within the <head> tags.",
-    "Replace all placeholder values with your actual data. Brackets are for illustration only and should not appear in your final code.",
-    "Your enterpriseId will be provided by your CJ Client Integration team, who will also verify your final tag configuration.",
-    "Code examples are provided for reference only and may not be compatible with all shopping carts or platforms. CJ does not guarantee their accuracy for your specific setup."
+    <Callout icon="🚧" theme="warn">
+  Replace `x` with sequential numbers starting with index 1 when looping through your items array (ITEM1, ITEM2, etc.). For example, if you have 3 items in your order, you would use ITEM1/AMT1/QTY1 for the first item, ITEM2/AMT2/QTY2 for the second item, and ITEM3/AMT3/QTY3 for the third item.
+</Callout>
   ]}
 />
 
