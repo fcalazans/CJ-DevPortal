@@ -78,30 +78,51 @@ export const ParamTable = ({ params }) => (
 <ParamTable
   params={[
     {
-      name: "enterpriseId",
+      name: "CID",
       description: "Your CJ Enterprise ID.",
       required: "Required"
     },
     {
-      name: "pageType",
+      name: "TYPE",
       description: "Type of page. See Page Types table below.",
       required: "Required for Cross-Channel Journey"
     },
     {
-      name: "referringChannel",
+      name: "METHOD",
       description: "Marketing channel source.",
       required: "Required for Cross-Channel Journey"
     },
     {
-      name: "cartSubtotal",
+      name: "CJEVENT",
       description: "Cart subtotal. Applicable on cart pages only.",
       required: "Optional"
     },
-    {
-      name: "items",
-      description: "All items in the shopping cart. Only populate when the user is on a cart page. Do not include taxes or shipping costs.",
+   {
+      name: "EVENTTIME",
+      description: "Cart subtotal. Applicable on cart pages only.",
       required: "Optional"
-    }
+   },
+   {
+      name: "OID",
+      description: "Cart subtotal. Applicable on cart pages only.",
+      required: "Optional"
+   },   {
+      name: "CURRENCY",
+      description: "Cart subtotal. Applicable on cart pages only.",
+      required: "Optional"
+   },   {
+      name: "COUPON",
+      description: "Cart subtotal. Applicable on cart pages only.",
+      required: "Optional"
+   },   {
+      name: "DISCOUNT",
+      description: "Cart subtotal. Applicable on cart pages only.",
+      required: "Optional"
+   },   {
+      name: "AMOUNT",
+      description: "Cart subtotal. Applicable on cart pages only.",
+      required: "Optional"
+    },
   ]}
 />
 
