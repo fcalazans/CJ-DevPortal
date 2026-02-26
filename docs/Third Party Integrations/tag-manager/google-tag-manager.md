@@ -71,31 +71,32 @@ For a more detailed walkthrough, please watch the following video:
 
   3. Map the Page Type field to a variable for identifying the page the customer is on. In other words, for the Page Type settings, you need to create different categories based on their functional role. For example, for the home page, you can use 'homepage', for the shopping cart 'cart', etc. Please see below for the full list of accepted Page Type values and apply as many as possible that are applicable to your site.
 
-  **`pageType`accepted values**
 
-<div style={{ border:'1px solid #E2E8F0', borderRadius:'10px', overflow:'hidden', boxShadow:'0 1px 4px rgba(0,0,0,0.07)', marginBottom:'40px' }}>
+  <div style={{ border:'1px solid #E2E8F0', borderRadius:'10px', overflow:'hidden', boxShadow:'0 1px 4px rgba(0,0,0,0.07)', marginBottom:'40px' }}>
+    {/* Toolbar */}
 
-  {/* Toolbar */}
-  <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', padding:'12px 18px', background:'#F8FAFB', borderBottom:'1px solid #E2E8F0' }}>
-    <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>pageType Accepted Values</span>
-    <span style={{ fontSize:'12px', color:'#6B7280' }}>16 page types</span>
-  </div>
+    <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', padding:'12px 18px', background:'#F8FAFB', borderBottom:'1px solid #E2E8F0' }}>
+      <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>pageType Accepted Values</span>
+      <span style={{ fontSize:'12px', color:'#6B7280' }}>16 page types</span>
+    </div>
 
-  {/* Header bar */}
-  <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 1fr 1fr', padding:'12px 18px', gap:'16px' }}>
-    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Page Type</span>
-    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Advertiser Vertical</span>
-    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Additional Notes</span>
-  </div>
+    {/* Header bar */}
 
-  {/* AdvancedTable unchanged */}
-  <AdvancedTable
-    columns={[
+    <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 1fr 1fr', padding:'12px 18px', gap:'16px' }}>
+      <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Page Type</span>
+      <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Advertiser Vertical</span>
+      <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Additional Notes</span>
+    </div>
+
+    {/* AdvancedTable unchanged */}
+
+    <AdvancedTable
+      columns={[
       { key: "pageType", label: "Page Type" },
       { key: "vertical", label: "Advertiser Vertical" },
       { key: "notes", label: "Additional Notes" }
     ]}
-    data={[
+      data={[
       { pageType: "accountCenter",          vertical: "All Verticals",                              notes: "Any pages within the account center after the user has logged in" },
       { pageType: "accountSignup",          vertical: "All Verticals",                              notes: "" },
       { pageType: "applicationStart",       vertical: "Finance Only",                               notes: "" },
@@ -113,9 +114,9 @@ For a more detailed walkthrough, please watch the following video:
       { pageType: "storeLocator",           vertical: "Retail and Network Services Only",           notes: "" },
       { pageType: "subCategory",            vertical: "Retail, Network Services, and Finance Only", notes: "" }
     ]}
-  />
+    />
+  </div>
 
-</div>
 
   8. Map the remaining attributes listed in the template to your own variables.
      1. To receive Cross Channel Journey reporting from CJ, be sure to map all attributes listed in the Site Page Tag Parameters table below. Detailed descriptions of attributes for Cross Channel Tracking are listed in the Referring Channel section of this page.
