@@ -6,74 +6,74 @@ icon: fab fa-magento
 metadata:
   robots: index
 ---
-## Overview
+<br />
 
-The CJ Affiliate Magento Plugin enables seamless conversion tracking for your e-commerce store, allowing you to accurately measure and attribute affiliate-driven sales. This integration provides real-time transparency and forms the foundation for commission tracking across customer devices in a privacy-compliant manner.
+# &#x20;Overview
 
-### What You'll Accomplish
+<SectionWhite anchor="plugin">
+  The CJ Affiliate Magento Plugin enables seamless conversion tracking for your e-commerce store, allowing you to accurately measure and attribute affiliate-driven sales. This integration provides real-time transparency and forms the foundation for commission tracking across customer devices in a privacy-compliant manner.
+</SectionWhite>
 
-After completing this guide, you will:
+# What You'll Accomplish
 
-* Install and configure the CJ Affiliate plugin on your Magento 2.x store
-* Enable accurate conversion tracking for affiliate transactions
-* Implement GDPR-compliant tracking mechanisms
-* Test your integration to ensure proper functionality
+<SectionWhite anchor="what">
+  After completing this guide, you will:
 
-### Prerequisites
+  * Install and configure the CJ Affiliate plugin on your Magento 2.x store
+  * Enable accurate conversion tracking for affiliate transactions
+  * Implement GDPR-compliant tracking mechanisms
+  * Test your integration to ensure proper functionality
+</SectionWhite>
 
-Before you begin, ensure you have:
+# Prerequisities
 
-* Magento 2.0 or higher (latest version recommended)
-* Admin access to your Magento store
-* Command line access to your server
-* CJ Affiliate account credentials
-* Integration details provided by your CJ Client Integration Engineer
+<SectionWhite vanchor="prerequisities">
+  <FeatureGrid>
+    <FeatureWhite title="Magento 2.0 or higher" description="latest version recommended" />
 
-> **Important**: This plugin is designed for Magento 2.x only. We recommend using the latest version of Magento for optimal performance.
+    <FeatureWhite title="Admin access" description="Administrator access to your Magento store" />
 
-## Integration Requirements
+    <FeatureWhite title="Command Line Access" description="Command line access to your server" />
 
-### GDPR Compliance Setup
+    <FeatureWhite title="CJ Login" description="CJ Affiliate account credentials" />
 
-Your website must accept the `cjdata` URL parameter on all landing pages where affiliates drive traffic. This parameter passes GDPR consent information to ensure compliant tracking.
+    <FeatureWhite title="Integration Details" description="Integration details provided by your CJ Client Integration Engineer" />
+  </FeatureGrid>
+</SectionWhite>
 
-**Example landing page format:**
+> 📘 **Note**
+>
+> This plugin is designed for Magento 2.x only. We recommend using the latest version of Magento for optimal performance and security.
 
-```
-https://www.yourstore.com?cjdata=mx87hgm
-```
+# Integration Requirements
 
-### Content Security Policy Configuration
+<SectionWhite>
+  ### GDPR Compliance Setup
 
-If your website uses Content Security Policy (CSP), add these domains to your allowed list:
+  Your website must accept the `cjdata` URL parameter on all landing pages where affiliates drive traffic. This parameter passes GDPR consent information to ensure compliant tracking.
 
-```
-mczbf.com
-sjwoe.com  
-cj.dotomi.com
-emjcd.com
-idsync.rlcdn.com
-.cj.com
-```
+  **Example landing page format:**
 
-These endpoints are required for the CJ Universal Tag to retrieve customer location data for regulatory compliance.
+  ```
+  https://www.yourstore.com?cjdata=mx87hgm
+  ```
+</SectionWhite>
 
-## Best Practices
+<SectionWhite>
+  ### Content Security Policy Configuration
 
-### Performance Optimization
+  If your website uses Content Security Policy (CSP), add these domains to your allowed list:
 
-* Keep your Magento installation updated to the latest version
-* Regularly clear cache after configuration changes
-* Monitor server resources during peak traffic periods
+  * `mczbf.com`
+  * `sjwoe.com`
+  * `cj.dotomi.com`
+  * `emjcd.com`
+  * `idsync.rlcdn.com`
+  * `.cj.com`
 
-### Security Considerations
+  These endpoints are required for the CJ Universal Tag to retrieve customer location data for regulatory compliance.
 
-* Maintain secure file permissions on the extension directory
-* Regularly update the plugin when new versions are available
-* Follow Magento security best practices
-
-### Maintenance
-
-* Test tracking functionality after Magento updates
-* Verify configuration settings remain intact after system changes
-* Keep communication with your CJ Client Integration Engineer for optimization opportunities
+  > ❗️ **Important**
+  >
+  > Failure to add these domains to your CSP allowlist will prevent tracking from functioning correctly.
+</SectionWhite>
