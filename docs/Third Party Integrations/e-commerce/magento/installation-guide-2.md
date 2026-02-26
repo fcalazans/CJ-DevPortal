@@ -1,75 +1,78 @@
 ---
-title: Overview
+title: Testing & Troubleshooting
 deprecated: false
 hidden: true
 metadata:
   robots: index
 ---
-# CJ's Magento Plugin
+# Testing: Important Limitations
 
 <SectionWhite anchor="plugin">
-  The CJ Affiliate Magento Plugin enables seamless conversion tracking for your e-commerce store, allowing you to accurately measure and attribute affiliate-driven sales. This integration provides real-time transparency and forms the foundation for commission tracking across customer devices in a privacy-compliant manner.
-</SectionWhite>
+  Before testing, be aware of these Magento-specific constraints:
 
-# What You'll Accomplish
-
-<SectionWhite anchor="what">
-  After completing this guide, you will:
-
-  * Install and configure the CJ Affiliate plugin on your Magento 2.x store
-  * Enable accurate conversion tracking for affiliate transactions
-  * Implement GDPR-compliant tracking mechanisms
-  * Test your integration to ensure proper functionality
-</SectionWhite>
-
-# Prerequisities
-
-<SectionWhite vanchor="prerequisities">
-  <FeatureGrid>
-    <FeatureWhite title="Magento 2.0 or higher" description="latest version recommended" />
-
-    <FeatureWhite title="Admin access" description="Administrator access to your Magento store" />
-
-    <FeatureWhite title="Command Line Access" description="Command line access to your server" />
-
-    <FeatureWhite title="CJ Login" description="CJ Affiliate account credentials" />
-
-    <FeatureWhite title="Integration Details" description="Integration details provided by your CJ Client Integration Engineer" />
-  </FeatureGrid>
-</SectionWhite>
+- **Cart-based discounts**: Cannot be attributed to specific parameters due to Magento restrictions
+- **Item-level discounts**: May cause commission calculation discrepancies
+- **Whole order discounts**: Function normally (e.g., "5% off entire order")
 
 > 📘 **Note**
->
-> This plugin is designed for Magento 2.x only. We recommend using the latest version of Magento for optimal performance and security.
+> 
+> Contact your CJ Client Integration Engineer if you need item-level discount tracking.
+</SectionWhite>
 
-# Integration Requirements
+# Testing: Pre-Testing Setup
 
 <SectionWhite>
-  ### GDPR Compliance Setup
-
-  Your website must accept the `cjdata` URL parameter on all landing pages where affiliates drive traffic. This parameter passes GDPR consent information to ensure compliant tracking.
-
-  **Example landing page format:**
-
-  ```
-  https://www.yourstore.com?cjdata=mx87hgm
-  ```
+	1. **Notify your CJ Client Integration Engineer** that you're ready to test
+2. **Clear browser data**: Delete all cookies and cache, or use incognito mode
+3. **Use the test link**: Navigate to the provided testing URL 
 </SectionWhite>
+
+# Troubleshooting: Common Issues
+
 <SectionWhite>
-  ### Content Security Policy Configuration
+	#### Module Not Appearing in Admin
 
-  If your website uses Content Security Policy (CSP), add these domains to your allowed list:
+**Symptoms**: CJ Affiliate module doesn't show in Module Manager
 
-  * `mczbf.com`
-  * `sjwoe.com`
-  * `cj.dotomi.com`
-  * `emjcd.com`
-  * `idsync.rlcdn.com`
-  * `.cj.com`
+**Solutions**:
+- Verify directory structure: `app/code/CjPublicis/UniversalTag`
+- Re-run installation commands:
+  ```bash
+  bin/magento setup:upgrade
+  bin/magento cache:flush
+  ```
+- Check file permissions (should be readable by web server user)
 
-  These endpoints are required for the CJ Universal Tag to retrieve customer location data for regulatory compliance.
+#### Tracking Not Working
 
-  > ❗️ **Important**
-  >
-  > Failure to add these domains to your CSP allowlist will prevent tracking from functioning correctly.
+**Symptoms**: Conversions not appearing in CJ dashboard
+
+**Solutions**:
+- Confirm Content Security Policy includes required domains
+- Verify `cjdata` parameter acceptance on landing pages
+- Check configuration values match those provided by CJ
+- Test in incognito mode to rule out browser caching
+
+#### Installation Commands Failing
+
+**Symptoms**: Error messages during `bin/magento` commands
+
+**Solutions**:
+- Ensure proper file permissions
+- Verify Magento version compatibility (2.0+)
+- Check server resources and restart if needed
+- Review Magento log files: `var/log/system.log` and `var/log/exception.log` 
 </SectionWhite>
+
+# Getting Help
+
+<SectionWhite>
+	Contact your **CJ Client Integration Engineer** for:
+
+- Custom configuration requirements
+- Multiple action tracking setup
+- Testing verification and troubleshooting
+- Commission calculation questions 
+</SectionWhite>
+
+<br />
