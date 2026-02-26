@@ -54,7 +54,8 @@ metadata:
   ```
   https://www.yourstore.com?cjdata=mx87hgm
   ```
-
+</SectionWhite>
+<SectionWhite>
   ### Content Security Policy Configuration
 
   If your website uses Content Security Policy (CSP), add these domains to your allowed list:
