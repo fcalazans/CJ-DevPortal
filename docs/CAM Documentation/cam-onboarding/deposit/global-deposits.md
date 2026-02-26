@@ -26,9 +26,7 @@ metadata:
 </SectionWhite>
 
 <SectionWhite>
-	<featuregrid>**SEK**  <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf">https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf</Anchor></featuregrid>
+  <featuregrid>**SEK**  <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf">https\://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU\_\_\_SEK\_Remittance.pdf</Anchor></featuregrid>
 </SectionWhite>
-
-**SEK:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf">https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___SEK_Remittance.pdf</Anchor>
 
 <br />
