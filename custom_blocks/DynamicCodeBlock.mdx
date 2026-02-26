@@ -4,23 +4,22 @@ name: DynamicCodeBlock
 export const DynamicCodeBlock = ({ snippet, params: paramKeys }) => {
   const getResolved = () => {
     if (typeof window === "undefined") return snippet;
-    
     const urlParams = new URLSearchParams(window.location.search);
     let resolvedSnippet = snippet;
-
     paramKeys.forEach(({ key, fallback }) => {
       const value = urlParams.get(key) || fallback;
       const placeholder = new RegExp(`{{${key}}}`, "g");
       resolvedSnippet = resolvedSnippet.replace(placeholder, value);
     });
-
     return resolvedSnippet;
   };
 
   return (
-    <pre>
-      <code>{getResolved()}</code>
-    </pre>
+    <div className="dcb-wrapper">
+      <pre className="dcb-pre">
+        <code className="dcb-code">{getResolved()}</code>
+      </pre>
+    </div>
   );
 };
 
