@@ -1,5 +1,5 @@
 ---
-title: Installation
+title: Installation & Configuration
 deprecated: false
 hidden: true
 metadata:
