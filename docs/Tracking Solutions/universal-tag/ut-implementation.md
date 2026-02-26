@@ -10,11 +10,38 @@ next:
       title: Conversion Page Tag
       type: basic
 ---
-<br />
+# Site Page Tag
 
-## Add the CJ Script to All Pages
-
+<SectionWhite>
 Place this script on **every page** of your website, including homepage, product pages, category pages, and cart pages (but **not** on conversion confirmation pages).
+</SectionWhite>
+
+<DynamicCodeBlock
+  label="Site Page Tag"
+  snippet={`<script type='text/javascript'>
+if (!window.cj) window.cj = {};
+cj.sitePage = {
+    enterpriseId: 'YOUR_ENTERPRISE_ID',
+    pageType: 'PAGE_TYPE_VALUE',
+    referringChannel: 'REFERRING_CHANNEL', // required for Cross Channel Journey
+    cartSubtotal: CART_SUBTOTAL_VALUE,
+    items: [
+      { itemId: 'sku1', unitPrice: 9.99, quantity: 2, discount: 0 },
+      { itemId: 'sku2', unitPrice: 5.99, quantity: 1, discount: 0 }
+      ]
+};
+</script>
+<script type='text/javascript'>
+(function(a,b,c,d){
+    a='https://www.mczbf.com/tags/{{tagId}}/tag.js';
+    b=document;c='script';d=b.createElement(c);d.src=a;
+    d.type='text/java'+c;d.async=true;
+    d.id='cjapitag';
+    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
+})();
+</script>`}
+  params={[{ key: "tagId", fallback: "[TagId]" },{key:"enterpriseId", fallback: "[enterpriseId]"}]}
+/>
 
 ```html
 <!-- BEGIN CJ TRACKING CODE -->
