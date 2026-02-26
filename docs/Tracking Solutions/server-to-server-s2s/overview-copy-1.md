@@ -84,18 +84,18 @@ export const ParamTable = ({ params }) => (
     },
     {
       name: "TYPE",
-      description: "Type of page. See Page Types table below.",
-      required: "Required for Cross-Channel Journey"
+      description: "Your Action ID",
+      required: "Required"
     },
     {
       name: "METHOD",
-      description: "Marketing channel source.",
-      required: "Required for Cross-Channel Journey"
+      description: "S2S",
+      required: "Required"
     },
     {
       name: "CJEVENT",
-      description: "Cart subtotal. Applicable on cart pages only.",
-      required: "Optional"
+      description: "The cjevent click ID value",
+      required: "Required"
     },
    {
       name: "EVENTTIME",
