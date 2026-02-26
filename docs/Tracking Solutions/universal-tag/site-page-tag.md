@@ -1,7 +1,7 @@
 ---
 title: Site Page Tag
 deprecated: false
-hidden: true
+hidden: false
 metadata:
   robots: index
 next:
