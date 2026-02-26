@@ -78,39 +78,31 @@ cj.sitePage = {
   ]}
 />
 
+### Accepted values for `pageType`
 
-### Accepted Values for `pageType`
+| Page Type          | When to Use               | Business Vertical                 |
+| ------------------ | ------------------------- | --------------------------------- |
+| `homepage`         | Homepage/landing page     | All                               |
+| `category`         | Category listing pages    | Retail, Network Services, Finance |
+| `subCategory`      | Subcategory pages         | Retail, Network Services, Finance |
+| `department`       | Department pages          | Retail, Network Services, Finance |
+| `productDetail`    | Individual product pages  | Retail, Network Services, Finance |
+| `cart`             | Shopping cart page        | Retail, Network Services, Travel  |
+| `searchResults`    | Search results page       | All                               |
+| `accountCenter`    | Account/profile pages     | All                               |
+| `accountSignup`    | Registration/signup pages | All                               |
+| `applicationStart` | Application start pages   | Finance                           |
+| `branchLocator`    | Branch/location finder    | Finance                           |
+| `storeLocator`     | Store location finder     | Retail, Network Services          |
+| `information`      | Information/content pages | Travel                            |
+| `propertyDetail`   | Individual property pages | Travel                            |
+| `propertyResults`  | Property search results   | Travel                            |
 
-### Accepted Values for `referringChannel`
+### Accepted values for `referringChannel`
 
 ***Required for Cross Channel Journey insights**
 
-_ADD Cross Channel Journey Information_
-
-### 1.3 Page Types Reference
-
-Use these values for the `pageType` parameter:
-
-| Page Type                | When to Use               | Business Vertical                 |
-| ------------------------ | ------------------------- | --------------------------------- |
-| `homepage`               | Homepage/landing page     | All                               |
-| `category`               | Category listing pages    | Retail, Network Services, Finance |
-| `subCategory`            | Subcategory pages         | Retail, Network Services, Finance |
-| `department`             | Department pages          | Retail, Network Services, Finance |
-| `productDetail`          | Individual product pages  | Retail, Network Services, Finance |
-| `cart`                   | Shopping cart page        | Retail, Network Services, Travel  |
-| `searchResults`          | Search results page       | All                               |
-| `accountCenter`          | Account/profile pages     | All                               |
-| `accountSignup`          | Registration/signup pages | All                               |
-| `applicationStart`       | Application start pages   | Finance Only                      |
-| `branchLocator`          | Branch/location finder    | Finance Only                      |
-| `storeLocator`           | Store location finder     | Retail, Network Services Only     |
-| `information`            | Information/content pages | Travel Only                       |
-| `propertyDetail`         | Individual property pages | Travel Only                       |
-| `propertyResults`        | Property search results   | Travel Only                       |
-| `conversionConfirmation` | Order/conversion complete | All                               |
-
-### 1.4 Referring Channel Values
+_ADD Cross Channel Journey In### 1.4 Referring Channel Values
 
 For Cross Channel Journey tracking, use these exact values:
 
