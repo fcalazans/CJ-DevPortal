@@ -1,5 +1,5 @@
 ---
-title: Overview
+title: API Overview
 deprecated: false
 hidden: true
 link:
