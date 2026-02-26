@@ -48,6 +48,36 @@ cj.sitePage = {
 
 ## pageType Expected value
 
+<ParamTable
+  params={[
+    {
+      name: "enterpriseId",
+      description: "Your CJ Enterprise ID.",
+      required: "Required"
+    },
+    {
+      name: "pageType",
+      description: "Type of page. See Page Types table below.",
+      required: "Optional"
+    },
+    {
+      name: "referringChannel",
+      description: "Marketing channel source.",
+      required: "Optional"
+    },
+    {
+      name: "cartSubtotal",
+      description: "Cart subtotal. Applicable on cart pages only.",
+      required: "Optional"
+    },
+    {
+      name: "items",
+      description: "All items in the shopping cart. Only populate when the user is on a cart page. Do not include taxes or shipping costs.",
+      required: "Optional"
+    }
+  ]}
+/>
+
 Replace the placeholder values with your actual data:
 
 | Parameter          | Description                                                                                                                                                             | Required   |
