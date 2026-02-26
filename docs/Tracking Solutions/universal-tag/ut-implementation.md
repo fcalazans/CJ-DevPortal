@@ -21,10 +21,10 @@ next:
   snippet={`<script type='text/javascript'>
 if (!window.cj) window.cj = {};
 cj.sitePage = {
-    enterpriseId: 'YOUR_ENTERPRISE_ID',
-    pageType: 'PAGE_TYPE_VALUE',
-    referringChannel: 'REFERRING_CHANNEL', // required for Cross Channel Journey
-    cartSubtotal: CART_SUBTOTAL_VALUE,
+    enterpriseId: {{enterpriseId}},
+    pageType: {pageType},
+    referringChannel: {referringChannel},
+    cartSubtotal: {cartSubtotal},
     items: [
       { itemId: 'sku1', unitPrice: 9.99, quantity: 2, discount: 0 },
       { itemId: 'sku2', unitPrice: 5.99, quantity: 1, discount: 0 }
@@ -41,7 +41,7 @@ cj.sitePage = {
     a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 })();
 </script>`}
-  params={[{ key: "tagId", fallback: "[TagId]" },{key:"enterpriseId", fallback: "[enterpriseId]"}]}
+  params={[{ key: "tagId", fallback: "{tagId}" },{key:"enterpriseId", fallback: "{enterpriseId}"}]}
 />
 
 ```html
