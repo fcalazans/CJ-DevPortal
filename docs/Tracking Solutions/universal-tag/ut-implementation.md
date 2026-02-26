@@ -62,7 +62,7 @@ cj.sitePage = {
     },
     {
       name: "referringChannel",
-      description: <span>Marketing channel source. See <a href="accepted-values-for-referringchannel">referringChannel table</a> below. </span>,
+      description: <span>Marketing channel source. See <a href="#accepted-values-for-referringchannel">referringChannel table</a> below. </span>,
       required: "Cross-Channel"
     },
     {
