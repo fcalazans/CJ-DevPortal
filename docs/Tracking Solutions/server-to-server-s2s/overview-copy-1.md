@@ -46,6 +46,221 @@ Deploy S2S tracking alongside existing browser-based methods for comprehensive c
 
 ## Required Parameters
 
+import { useState, useEffect, useMemo } from 'react';
+
+export const AdvancedTable = ({ data }) => {
+  const [query, setQuery] = useState('');
+  const [currentPage, setCurrentPage] = useState(1);
+	const [sortOrder, setSortOrder] = useState(null);
+	const rowsPerPage = 8;
+
+  const columns = Object.keys(data[0]);
+	const firstCol = columns[0];
+ 
+	// Filter
+  const filteredData = useMemo(() => {
+    return data.filter((row) =>
+      columns.some((col) =>
+        String(row[col] ?? '')
+          .toLowerCase()
+          .includes(query.toLowerCase())
+      )
+    );
+  }, [data, query, columns]);
+  
+   // Sorting
+  const sortedData = useMemo(() => {
+    if (!sortOrder) return filteredData;
+    return [...filteredData].sort((a, b) => {
+      const aValue = String(a[firstCol] ?? '');
+      const bValue = String(b[firstCol] ?? '');
+      if (sortOrder === 'asc') return aValue.localeCompare(bValue, undefined, { numeric: true });
+      return bValue.localeCompare(aValue, undefined, { numeric: true });
+    });
+  }, [filteredData, sortOrder, firstCol]);
+
+	// Pagination
+  const totalPages = Math.ceil(sortedData.length / rowsPerPage);
+  const startIndex = (currentPage - 1) * rowsPerPage;
+  const paginatedData = sortedData.slice(startIndex, startIndex + rowsPerPage);
+
+  const goToPage = (page) => {
+    if (page >= 1 && page <= totalPages) {
+    	setCurrentPage(page);
+  	}
+  };
+  
+  const toggleSort = () => {
+    if (!sortOrder) setSortOrder('asc');
+    else if (sortOrder === 'asc') setSortOrder('desc');
+    else setSortOrder(null);
+  };
+
+  // Export as CSV
+  const handleExport = () => {
+    if (!sortedData || !sortedData.length) return;
+    
+    // Build rows
+    const csvRows = [];
+    csvRows.push(columns.join(','));
+    sortedData.forEach((row) => {
+      const values = columns.map((col) => {
+        const val = row[col] ?? '';
+        return `"${String(val).replace(/"/g, '""')}"`;
+      });
+      csvRows.push(values.join(','));
+    });
+    const csvContent = csvRows.join('\n');
+
+    // Create a blob and trigger download
+    const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.setAttribute('download', 'table-data.csv');
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
+  
+	// Reset to page 1 when filter changes
+  useEffect(() => {
+    setCurrentPage(1);
+  }, [query]);
+
+  return (
+    <div className="space-y-2">
+      <div className="flex justify-between items-center">
+        <input
+          placeholder="Filter table…"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          className="px-3 py-1 border border-gray-300 bg-inherit rounded-md text-gray-800 dark:text-white w-50"
+        />
+
+        <button
+          onClick={handleExport}
+          className="px-2 py-1 text-sm bg-inerhit border border-gray-300 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700"
+          type="button"
+        >
+          <i className="fa fa-file-csv text-gray-500 dark:text-white" />
+        </button>
+      </div>
+
+      {/* Table */}
+      <div className="overflow-x-auto mb-0">
+        <table className="min-w-full">
+          <thead>
+            <tr>
+              {columns.map((col, idx) => (
+                <th
+                  key={col}
+                  className="text-left text-gray-500! dark:text-white!"
+									onClick={idx === 0 ? toggleSort : undefined}
+                >
+                  {col.replace(/_/g, ' ').replace(/^./, (c) => c.toUpperCase())}
+                  {idx === 0 && !sortOrder && <i className="fa fa-arrow-down pl-2 text-[10px] relative bottom-[1px] text-gray-300" />}
+                  {idx === 0 && sortOrder === 'asc' && <i className="fa fa-arrow-up pl-2 text-[10px] relative bottom-[1px]" />}
+                  {idx === 0 && sortOrder === 'desc' && <i className="fa fa-arrow-down pl-2 text-[10px] relative bottom-[1px]" />}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {paginatedData.map((row, i) => (
+              <tr key={i}>
+                {columns.map((col) => (
+                  <td key={col}>
+                    {String(row[col] ?? '')}
+                  </td>
+                ))}
+              </tr>
+            ))}
+            {paginatedData.length === 0 && (
+              <tr>
+                <td
+                  colSpan={columns.length}
+                  className="text-gray-400"
+                >
+                  No matching results
+                </td>
+              </tr>
+            )}
+          </tbody>
+        </table>
+      </div>
+      
+			{/* Pagination */}
+      {filteredData.length > rowsPerPage &&
+        <div className="">
+          <div className="flex items-center gap-1">
+            <button
+              className="px-3 text-gray-500 rounded font-bold disabled:opacity-50 bg-inherit border-none hover:not-disabled:text-gray-800"
+              onClick={() => goToPage(currentPage - 1)}
+              disabled={currentPage === 1}
+              type="button"
+            >
+              <i className="fa fa-chevron-left text-xs text-gray-400 pr-1"/> Previous
+            </button>
+            {Array.from({ length: totalPages }).map((_, idx) => (
+              <button
+                key={idx}
+                aria-label={`Page ${idx}`}
+                onClick={() => goToPage(idx + 1)}
+                className={`px-3 py-1 text-sm rounded ${
+                  currentPage === idx + 1
+                    ? 'bg-blue-100 text-blue-400 font-bold rounded-md border-none'
+                    : 'text-gray-500 hover:bg-gray-100 font-bold border-none bg-inherit'
+                }`}
+                type="button"
+              >
+                {idx + 1}
+              </button>
+            ))}
+            <button
+              className="px-3 text-xsx text-gray-500 rounded font-bold disabled:opacity-50 bg-inherit border-none hover:not-disabled:text-gray-800"
+              onClick={() => goToPage(currentPage + 1)}
+              disabled={currentPage === totalPages}
+              type="button"
+            >
+              Next <i className="fa fa-chevron-right font-bold text-xs text-gray-400 pl-1"/>
+            </button>
+          </div>
+        </div>
+			}
+    </div>
+  );
+};
+
+<AdvancedTable
+  data={[
+    {
+      'code': 'APIKEY_EMPTY',
+      'status': 'Unauthorized',
+      'description': 'An API key was not supplied.',
+      'message': 'You must pass in an API key.'
+    },
+    {
+      'code': 'APPLY_INVALID_NAME',
+      'status': 'Bad Request',
+      'description': 'You need to provide a name.',
+      'message': 'You need to provide a name.'
+    },
+    {
+      'code': 'CATEGORY_INVALID',
+      'status': 'Bad Request',
+      'description': "The category couldn't be saved.",
+      'message': "We couldn't save this category ({error})."
+    },
+    {
+      'code': 'CHANGELOG_NOTFOUND',
+      'status': 'Not Found',
+      'description': "The changelog couldn't be found.",
+      'message': "The changelog with the slug '{slug}' couldn't be found."
+    }
+  ]}
+/>
+
 ### Mandatory Parameters
 
 | Parameter   | Description                                    | Format       | Example                             |
