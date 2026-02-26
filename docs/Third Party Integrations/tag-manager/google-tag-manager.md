@@ -125,45 +125,63 @@ For a more detailed walkthrough, please watch the following video:
 
   **Site Page Tag parameters**
 
+ <div style={{ border:'1px solid #E2E8F0', borderRadius:'10px', overflow:'hidden', boxShadow:'0 1px 4px rgba(0,0,0,0.07)', marginBottom:'40px' }}>
+
+  {/* Toolbar */}
+  <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', padding:'12px 18px', background:'#F8FAFB', borderBottom:'1px solid #E2E8F0' }}>
+    <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>Site Page Tag Parameters</span>
+    <span style={{ fontSize:'12px', color:'#6B7280' }}>6 parameters</span>
+  </div>
+
+  {/* Header bar */}
+  <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 1fr 2fr', padding:'12px 18px', gap:'16px' }}>
+    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Parameter</span>
+    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Type</span>
+    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Description</span>
+  </div>
+
+  {/* AdvancedTable unchanged */}
   <AdvancedTable
     columns={[
-    { key: "parameter", label: "Parameter" },
-    { key: "type", label: "Type" },
-    { key: "description", label: "Description" }
-  ]}
+      { key: "parameter", label: "Parameter" },
+      { key: "type",      label: "Type" },
+      { key: "description", label: "Description" }
+    ]}
     data={[
-    {
-      parameter: "Company ID",
-      type: "ID",
-      description: "This value is set to your CJ Enterprise ID, which is a static value provided by CJ."
-    },
-    {
-      parameter: "Page Type",
-      type: "See 'Page Type' table",
-      description: "See 'Page Type' table for a list of accepted values."
-    },
-    {
-      parameter: "User ID",
-      type: "String",
-      description: "Unique user ID you have assigned to the customer (i.e. membership ID, customer ID). This should not contain any Personally Identifiable Information."
-    },
-    {
-      parameter: "Email Hash",
-      type: "String",
-      description: "SHA-256 hash of customer's email address. Remove leading/trailing spaces and convert the email address to lowercase before hashing."
-    },
-    {
-      parameter: "Referring Channel",
-      type: "String",
-      description: "Marketing channel the user was referred by before arriving at your site. Only populate on the landing page where the user first arrives. Required for CJ's Cross Channel Journey insights. Expected values: Affiliate, Display, Social, Search, Email, Direct_Navigation."
-    },
-    {
-      parameter: "Order Subtotal",
-      type: "Decimal",
-      description: "Subtotal of the shopping cart. Only populate when the user is on a shopping cart page. Do not include taxes or shipping costs."
-    }
-  ]}
+      {
+        parameter: "Company ID",
+        type: "ID",
+        description: "This value is set to your CJ Enterprise ID, which is a static value provided by CJ."
+      },
+      {
+        parameter: "Page Type",
+        type: "See 'Page Type' table",
+        description: "See 'Page Type' table for a list of accepted values."
+      },
+      {
+        parameter: "User ID",
+        type: "String",
+        description: "Unique user ID you have assigned to the customer (i.e. membership ID, customer ID). This should not contain any Personally Identifiable Information."
+      },
+      {
+        parameter: "Email Hash",
+        type: "String",
+        description: "SHA-256 hash of customer's email address. Remove leading/trailing spaces and convert the email address to lowercase before hashing."
+      },
+      {
+        parameter: "Referring Channel",
+        type: "String",
+        description: "Marketing channel the user was referred by before arriving at your site. Only populate on the landing page where the user first arrives. Required for CJ's Cross Channel Journey insights. Expected values: Affiliate, Display, Social, Search, Email, Direct_Navigation."
+      },
+      {
+        parameter: "Order Subtotal",
+        type: "Decimal",
+        description: "Subtotal of the shopping cart. Only populate when the user is on a shopping cart page. Do not include taxes or shipping costs."
+      }
+    ]}
   />
+
+</div>
 
   9. Click on the drop down for Advanced Settings to view additional options.
   10. Select Tag Sequencing > Fire a tag after \[your current tag name] fires > CJ Universal Tag Container tag
