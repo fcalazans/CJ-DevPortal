@@ -27,47 +27,49 @@ metadata:
 <SectionWhite>
   Create the following folder structure in your Magento installation:
 
-  ````bash
+  ```bash
   # Navigate to your Magento installation directory
   cd /path/to/magento
 
   # Create directory structure
   mkdir -p app/code/CjPublicis/UniversalTag
-````
+  ```
 </SectionWhite>
 
 # Step 4: Extract and Install Files
 
 <SectionWhite>
-	1. Extract the downloaded zip file contents
-2. Copy all files to: `<Magento_Installation_Folder>/app/code/CjPublicis/UniversalTag` 
-  </SectionWhite>
+  1. Extract the downloaded zip file contents
+  2. Copy all files to: `<Magento_Installation_Folder>/app/code/CjPublicis/UniversalTag`
+</SectionWhite>
 
 # Step 5: Execute Installation Commands
 
 <SectionWhite>
-	Run these commands in your Magento root directory:
+  Run these commands in your Magento root directory:
 
-```bash
-# Upgrade Magento setup
-bin/magento setup:upgrade
+  ```bash
+  # Upgrade Magento setup
+  bin/magento setup:upgrade
 
-# Clear cache
-bin/magento cache:flush
+  # Clear cache
+  bin/magento cache:flush
 
-# Restart your server
-```
- 
+  # Restart your server
+  ```
 </SectionWhite>
 
 # Step 6: Verify Installation
 
 <SectionWhite>
-	1. Log in to your Magento Admin panel
-2. Navigate to **System** → **Web Setup Wizard** → **Module Manager**
-3. Confirm the CJ Affiliate module appears in the list
- 
+  1. Log in to your Magento Admin panel
+  2. Navigate to **System** → **Web Setup Wizard** → **Module Manager**
+  3. Confirm the CJ Affiliate module appears in the list
 </SectionWhite>
+
+# Configuration
+
+<br />
 
 <br />
 
