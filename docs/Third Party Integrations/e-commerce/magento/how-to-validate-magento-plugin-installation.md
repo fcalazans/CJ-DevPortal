@@ -1,5 +1,5 @@
 ---
-title: Installation & Configuration
+title: Installation
 deprecated: false
 hidden: true
 metadata:
@@ -67,7 +67,7 @@ metadata:
   3. Confirm the CJ Affiliate module appears in the list
 </SectionWhite>
 
-# Configuration
+<br />
 
 <br />
 
