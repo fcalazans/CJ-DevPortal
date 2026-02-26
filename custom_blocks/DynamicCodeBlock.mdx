@@ -2,21 +2,24 @@
 name: DynamicCodeBlock
 ---
 export const DynamicCodeBlock = ({ snippet, params: paramKeys }) => {
-  const urlParams = new URLSearchParams(
-    typeof window !== "undefined" ? window.location.search : ""
-  );
+  const getResolved = () => {
+    if (typeof window === "undefined") return snippet;
+    
+    const urlParams = new URLSearchParams(window.location.search);
+    let resolvedSnippet = snippet;
 
-  let resolvedSnippet = snippet;
+    paramKeys.forEach(({ key, fallback }) => {
+      const value = urlParams.get(key) || fallback;
+      const placeholder = new RegExp(`{{${key}}}`, "g");
+      resolvedSnippet = resolvedSnippet.replace(placeholder, value);
+    });
 
-  paramKeys.forEach(({ key, fallback }) => {
-    const value = urlParams.get(key) || fallback;
-    const placeholder = new RegExp(`{{${key}}}`, "g");
-    resolvedSnippet = resolvedSnippet.replace(placeholder, value);
-  });
+    return resolvedSnippet;
+  };
 
   return (
     <pre>
-      <code>{resolvedSnippet}</code>
+      <code>{getResolved()}</code>
     </pre>
   );
 };
@@ -35,5 +38,3 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
     { key: "tagId", fallback: "YOUR_TAG_ID" }
   ]}
 />
-
-
