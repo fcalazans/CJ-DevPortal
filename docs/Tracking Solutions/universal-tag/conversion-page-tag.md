@@ -6,7 +6,7 @@ excerpt: >-
   attribute them back to affiliate partners. On this page, developers will
   implement the conversion tracking script, configure essential parameters.
 deprecated: false
-hidden: true
+hidden: false
 metadata:
   robots: index
 ---
