@@ -45,7 +45,7 @@ metadata:
 # Integration Requirements
 
 <SectionWhite>
-	# GDPR Compliance Setup
+  ### GDPR Compliance Setup
 
   Your website must accept the `cjdata` URL parameter on all landing pages where affiliates drive traffic. This parameter passes GDPR consent information to ensure compliant tracking.
 
@@ -55,7 +55,7 @@ metadata:
   https://www.yourstore.com?cjdata=mx87hgm
   ```
 
-# Content Security Policy Configuration
+  ### Content Security Policy Configuration
 
   If your website uses Content Security Policy (CSP), add these domains to your allowed list:
 
@@ -71,4 +71,4 @@ metadata:
   > ❗️ **Important**
   >
   > Failure to add these domains to your CSP allowlist will prevent tracking from functioning correctly.
-</SectionWhite> 
+</SectionWhite>
