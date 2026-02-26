@@ -29,15 +29,15 @@ metadata:
 
 <SectionWhite vanchor="prerequisities">
   <FeatureGrid>
-    <FeatureWhite title="Magento 2.0 or higher" description="latest version recommended" />
+    <FeatureWhite icon="Checkmark button" title="Magento 2.0 or higher" description="latest version recommended" />
 
-    <FeatureWhite title="Admin access" description="Administrator access to your Magento store" />
+    <FeatureWhite icon="Checkmark button" title="Admin access" description="Administrator access to your Magento store" />
 
-    <FeatureWhite title="Command Line Access" description="Command line access to your server" />
+    <FeatureWhite icon="Checkmark button" title="Command Line Access" description="Command line access to your server" />
 
-    <FeatureWhite title="CJ Login" description="CJ Affiliate account credentials" />
+    <FeatureWhite icon="Checkmark button" title="CJ Login" description="CJ Affiliate account credentials" />
 
-    <FeatureWhite title="Integration Details" description="Integration details provided by your CJ Client Integration Engineer" />
+    <FeatureWhite icon="Checkmark button" title="Integration Details" description="Integration details provided by your CJ Client Integration Engineer" />
   </FeatureGrid>
 </SectionWhite>
 
