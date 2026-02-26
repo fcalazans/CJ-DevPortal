@@ -71,7 +71,6 @@ For a more detailed walkthrough, please watch the following video:
 
   3. Map the Page Type field to a variable for identifying the page the customer is on. In other words, for the Page Type settings, you need to create different categories based on their functional role. For example, for the home page, you can use 'homepage', for the shopping cart 'cart', etc. Please see below for the full list of accepted Page Type values and apply as many as possible that are applicable to your site.
 
-
   <div style={{ border:'1px solid #E2E8F0', borderRadius:'10px', overflow:'hidden', boxShadow:'0 1px 4px rgba(0,0,0,0.07)', marginBottom:'40px' }}>
     {/* Toolbar */}
 
@@ -117,37 +116,38 @@ For a more detailed walkthrough, please watch the following video:
     />
   </div>
 
-
   8. Map the remaining attributes listed in the template to your own variables.
      1. To receive Cross Channel Journey reporting from CJ, be sure to map all attributes listed in the Site Page Tag Parameters table below. Detailed descriptions of attributes for Cross Channel Tracking are listed in the Referring Channel section of this page.
      2. Detailed descriptions of attributes for Advanced Tracking are listed in the Item Level Details section of this page.
      3. Detailed descriptions of the optional attributes in the Additional Parameters section of the template are available on [this page](https://developers.cj.com/docs/advertiser-site-tracking/vertical-parameters).
 
-  **Site Page Tag parameters**
+ 
 
- <div style={{ border:'1px solid #E2E8F0', borderRadius:'10px', overflow:'hidden', boxShadow:'0 1px 4px rgba(0,0,0,0.07)', marginBottom:'40px' }}>
+  <div style={{ border:'1px solid #E2E8F0', borderRadius:'10px', overflow:'hidden', boxShadow:'0 1px 4px rgba(0,0,0,0.07)', marginBottom:'40px' }}>
+    {/* Toolbar */}
 
-  {/* Toolbar */}
-  <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', padding:'12px 18px', background:'#F8FAFB', borderBottom:'1px solid #E2E8F0' }}>
-    <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>Site Page Tag Parameters</span>
-    <span style={{ fontSize:'12px', color:'#6B7280' }}>6 parameters</span>
-  </div>
+    <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', padding:'12px 18px', background:'#F8FAFB', borderBottom:'1px solid #E2E8F0' }}>
+      <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>Site Page Tag Parameters</span>
+      <span style={{ fontSize:'12px', color:'#6B7280' }}>6 parameters</span>
+    </div>
 
-  {/* Header bar */}
-  <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 1fr 2fr', padding:'12px 18px', gap:'16px' }}>
-    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Parameter</span>
-    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Type</span>
-    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Description</span>
-  </div>
+    {/* Header bar */}
 
-  {/* AdvancedTable unchanged */}
-  <AdvancedTable
-    columns={[
+    <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 1fr 2fr', padding:'12px 18px', gap:'16px' }}>
+      <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Parameter</span>
+      <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Type</span>
+      <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Description</span>
+    </div>
+
+    {/* AdvancedTable unchanged */}
+
+    <AdvancedTable
+      columns={[
       { key: "parameter", label: "Parameter" },
       { key: "type",      label: "Type" },
       { key: "description", label: "Description" }
     ]}
-    data={[
+      data={[
       {
         parameter: "Company ID",
         type: "ID",
@@ -179,9 +179,8 @@ For a more detailed walkthrough, please watch the following video:
         description: "Subtotal of the shopping cart. Only populate when the user is on a shopping cart page. Do not include taxes or shipping costs."
       }
     ]}
-  />
-
-</div>
+    />
+  </div>
 
   9. Click on the drop down for Advanced Settings to view additional options.
   10. Select Tag Sequencing > Fire a tag after \[your current tag name] fires > CJ Universal Tag Container tag
@@ -214,33 +213,35 @@ For a more detailed walkthrough, please watch the following video:
 
   <Image align="center" border={true} src="https://files.readme.io/128574299c2eb88c546754e179042bd6e2d2f9dec3ae82c492d0100ef4e97c6b-GTM-Tag3-step7.png" />
 
-  **Conversion Tag parameters**
 
- <div style={{ border:'1px solid #E2E8F0', borderRadius:'10px', overflow:'hidden', boxShadow:'0 1px 4px rgba(0,0,0,0.07)', marginBottom:'40px' }}>
 
-  {/* Toolbar */}
-  <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', padding:'12px 18px', background:'#F8FAFB', borderBottom:'1px solid #E2E8F0' }}>
-    <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>Conversion Tag Parameters</span>
-    <span style={{ fontSize:'12px', color:'#6B7280' }}>10 parameters</span>
-  </div>
+  <div style={{ border:'1px solid #E2E8F0', borderRadius:'10px', overflow:'hidden', boxShadow:'0 1px 4px rgba(0,0,0,0.07)', marginBottom:'40px' }}>
+    {/* Toolbar */}
 
-  {/* Header bar */}
-  <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 3fr 1fr 1fr', padding:'12px 18px', gap:'16px' }}>
-    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Tag Property</span>
-    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Description and Examples</span>
-    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Expected Format</span>
-    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Requisite</span>
-  </div>
+    <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', padding:'12px 18px', background:'#F8FAFB', borderBottom:'1px solid #E2E8F0' }}>
+      <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>Conversion Tag Parameters</span>
+      <span style={{ fontSize:'12px', color:'#6B7280' }}>10 parameters</span>
+    </div>
 
-  {/* AdvancedTable unchanged */}
-  <AdvancedTable
-    columns={[
+    {/* Header bar */}
+
+    <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 3fr 1fr 1fr', padding:'12px 18px', gap:'16px' }}>
+      <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Tag Property</span>
+      <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Description and Examples</span>
+      <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Expected Format</span>
+      <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Requisite</span>
+    </div>
+
+    {/* AdvancedTable unchanged */}
+
+    <AdvancedTable
+      columns={[
       { key: "tagProperty",     label: "Tag Property" },
       { key: "description",     label: "Description & Examples" },
       { key: "expectedFormat",  label: "Expected Format" },
       { key: "requisite",       label: "Requisite" }
     ]}
-    data={[
+      data={[
       {
         tagProperty: "Action Tracker ID",
         description: "A static value provided by CJ. Each action has a unique actionTrackerId value. Example: `actionTrackerId: '123456'`",
@@ -302,9 +303,8 @@ For a more detailed walkthrough, please watch the following video:
         requisite: "Optional"
       }
     ]}
-  />
-
-</div>
+    />
+  </div>
 
   8. Map the remaining attributes listed in the template to your own variables.
      1. If your action requires item-level parameters, create a custom GTM variable that calls the product array level in your data layer.
@@ -316,33 +316,35 @@ For a more detailed walkthrough, please watch the following video:
 
   <Image align="center" border={true} src="https://files.readme.io/66207df756638dad14ca42de8287c17c001eb4bdb289c27622e76e69b335e83f-GTM-Tag3-step8.png" />
 
-  **Item-level details**
+
 
   <div style={{ border:'1px solid #E2E8F0', borderRadius:'10px', overflow:'hidden', boxShadow:'0 1px 4px rgba(0,0,0,0.07)', marginBottom:'40px' }}>
+    {/* Toolbar */}
 
-  {/* Toolbar */}
-  <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', padding:'12px 18px', background:'#F8FAFB', borderBottom:'1px solid #E2E8F0' }}>
-    <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>Item-Level Details</span>
-    <span style={{ fontSize:'12px', color:'#6B7280' }}>4 parameters</span>
-  </div>
+    <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', padding:'12px 18px', background:'#F8FAFB', borderBottom:'1px solid #E2E8F0' }}>
+      <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>Item-Level Details</span>
+      <span style={{ fontSize:'12px', color:'#6B7280' }}>4 parameters</span>
+    </div>
 
-  {/* Header bar */}
-  <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 3fr 1fr 1fr', padding:'12px 18px', gap:'16px' }}>
-    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Tag Property</span>
-    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Description and Examples</span>
-    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Expected Format</span>
-    <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Requisite</span>
-  </div>
+    {/* Header bar */}
 
-  {/* AdvancedTable unchanged */}
-  <AdvancedTable
-    columns={[
+    <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 3fr 1fr 1fr', padding:'12px 18px', gap:'16px' }}>
+      <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Tag Property</span>
+      <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Description and Examples</span>
+      <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Expected Format</span>
+      <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Requisite</span>
+    </div>
+
+    {/* AdvancedTable unchanged */}
+
+    <AdvancedTable
+      columns={[
       { key: "tagProperty",    label: "Tag Property" },
       { key: "description",    label: "Description & Examples" },
       { key: "expectedFormat", label: "Expected Format" },
       { key: "requisite",      label: "Requisite" }
     ]}
-    data={[
+      data={[
       {
         tagProperty: "SKU/Product ID",
         description: "Identifier for the item purchased. A maximum of 100 sets of item-based values is supported per order. The system supports an alphanumeric string with dashes or underscores only — spaces and other characters are not permitted. Item SKU values must be 100 characters or fewer.",
@@ -368,9 +370,8 @@ For a more detailed walkthrough, please watch the following video:
         requisite: "Mandatory where applicable"
       }
     ]}
-  />
-
-</div>
+    />
+  </div>
 
   9. Click on the drop down for Advanced Settings to view additional options.
 
