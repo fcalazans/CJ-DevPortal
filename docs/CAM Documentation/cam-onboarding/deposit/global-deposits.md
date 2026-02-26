@@ -11,6 +11,10 @@ metadata:
   If you are on <b>Prepay terms</b>, please reach out to your Client Activation Manager who can support with a set-up Invoice for the initial payment. Post launch, you will need to maintain your account balance to be over the minimum threshold to avoid any issues. \*Please see your contract/agreement for specifics
 </SectionWhite>
 
+<SectionWhite>
+	<featuregrid>**USD:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf">https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf</Anchor></featuregrid>
+</SectionWhite>
+
 **Global Advertiser Accepted Payment Methods:**
 
 **USD:** <Anchor label="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf">https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/EU___USD_Remittance.pdf</Anchor>
