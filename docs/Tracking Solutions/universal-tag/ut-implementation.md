@@ -12,9 +12,7 @@ next:
 ---
 # Site Page Tag
 
-<SectionWhite>
-  Place this script on **every page** of your website, including homepage, product pages, category pages, and cart pages (but **not** on conversion confirmation pages).
-</SectionWhite>
+Place this script on **every page** of your website, including homepage, product pages, category pages, and cart pages (but **not** on conversion confirmation pages
 
 <DynamicCodeBlock
   label="Site Page Tag"
