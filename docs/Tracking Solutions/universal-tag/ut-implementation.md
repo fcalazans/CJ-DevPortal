@@ -58,12 +58,12 @@ cj.sitePage = {
     {
       name: "pageType",
       description: "Type of page. See Page Types table below.",
-      required: "Optional"
+      required: "Required for Cross-Channel Journey"
     },
     {
       name: "referringChannel",
       description: "Marketing channel source.",
-      required: "Optional"
+      required: "Required for Cross-Channel Journey"
     },
     {
       name: "cartSubtotal",
