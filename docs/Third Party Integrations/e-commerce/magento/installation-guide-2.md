@@ -42,4 +42,33 @@ metadata:
 >
 > This plugin is designed for Magento 2.x only. We recommend using the latest version of Magento for optimal performance and security.
 
-<br />
+# Integration Requirements
+
+<SectionWhite>
+	# GDPR Compliance Setup
+
+  Your website must accept the `cjdata` URL parameter on all landing pages where affiliates drive traffic. This parameter passes GDPR consent information to ensure compliant tracking.
+
+  **Example landing page format:**
+
+  ```
+  https://www.yourstore.com?cjdata=mx87hgm
+  ```
+
+# Content Security Policy Configuration
+
+  If your website uses Content Security Policy (CSP), add these domains to your allowed list:
+
+  * `mczbf.com`
+  * `sjwoe.com`
+  * `cj.dotomi.com`
+  * `emjcd.com`
+  * `idsync.rlcdn.com`
+  * `.cj.com`
+
+  These endpoints are required for the CJ Universal Tag to retrieve customer location data for regulatory compliance.
+
+  > ❗️ **Important**
+  >
+  > Failure to add these domains to your CSP allowlist will prevent tracking from functioning correctly.
+</SectionWhite> 
