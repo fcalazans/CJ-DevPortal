@@ -2,7 +2,6 @@
 title: Magento
 deprecated: false
 hidden: true
-icon: ✅
 metadata:
   robots: index
 ---
@@ -29,15 +28,15 @@ metadata:
 
 <SectionWhite vanchor="prerequisities">
   <FeatureGrid>
-    <FeatureWhite icon="check" title="Magento 2.0 or higher" description="latest version recommended" />
+    <FeatureWhite title="Magento 2.0 or higher" description="latest version recommended" />
 
-    <FeatureWhite icon="check" title="Admin access" description="Administrator access to your Magento store" />
+    <FeatureWhite title="Admin access" description="Administrator access to your Magento store" />
 
-    <FeatureWhite icon="check" title="Command Line Access" description="Command line access to your server" />
+    <FeatureWhite title="Command Line Access" description="Command line access to your server" />
 
-    <FeatureWhite icon="check" title="CJ Login" description="CJ Affiliate account credentials" />
+    <FeatureWhite title="CJ Login" description="CJ Affiliate account credentials" />
 
-    <FeatureWhite icon="check" title="Integration Details" description="Integration details provided by your CJ Client Integration Engineer" />
+    <FeatureWhite title="Integration Details" description="Integration details provided by your CJ Client Integration Engineer" />
   </FeatureGrid>
 </SectionWhite>
 
