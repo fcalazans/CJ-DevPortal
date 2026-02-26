@@ -46,7 +46,7 @@ cj.sitePage = {
   If there are any questions regarding required parameters, please contact a Client Integration Engineer
 </Callout>
 
-## pageType Expected value
+## pageType expected value
 
 <ParamTable
   params={[
