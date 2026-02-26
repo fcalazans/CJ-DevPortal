@@ -72,7 +72,6 @@ For a more detailed walkthrough, please watch the following video:
   3. Map the Page Type field to a variable for identifying the page the customer is on. In other words, for the Page Type settings, you need to create different categories based on their functional role. For example, for the home page, you can use 'homepage', for the shopping cart 'cart', etc. Please see below for the full list of accepted Page Type values and apply as many as possible that are applicable to your site.
 
   **`pageType`accepted values**
-
   <AdvancedTable
     columns={[
     { key: "pageType", label: "Page Type" },
@@ -262,14 +261,14 @@ For a more detailed walkthrough, please watch the following video:
 
   **Item-level details**
 
- <AdvancedTable
-  columns={[
+  <AdvancedTable
+    columns={[
     { key: "tagProperty", label: "Tag Property" },
     { key: "description", label: "Description & Examples" },
     { key: "expectedFormat", label: "Expected Format" },
     { key: "requisite", label: "Requisite" }
   ]}
-  data={[
+    data={[
     {
       tagProperty: "SKU/Product ID",
       description: "Identifier for the item purchased. A maximum of 100 sets of item-based values is supported per order. The system supports an alphanumeric string with dashes or underscores only — spaces and other characters are not permitted. Item SKU values must be 100 characters or fewer.",
@@ -295,7 +294,7 @@ For a more detailed walkthrough, please watch the following video:
       requisite: "Mandatory where applicable"
     }
   ]}
-/>
+  />
 
   9. Click on the drop down for Advanced Settings to view additional options.
 
