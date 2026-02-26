@@ -36,10 +36,10 @@ metadata:
 
     <FeatureWhite title="Integration Details" description="Integration details provided by your CJ Client Integration Engineer" />
   </FeatureGrid>
-
-  > 📘 **Note**
-> 
-> This plugin is designed for Magento 2.x only. We recommend using the latest version of Magento for optimal performance and security.
 </SectionWhite>
+
+> 📘 **Note**
+>
+> This plugin is designed for Magento 2.x only. We recommend using the latest version of Magento for optimal performance and security.
 
 <br />
