@@ -12,7 +12,7 @@ next:
 ---
 # Site Page Tag
 
-This Site Page Tag should be present on all pages of your website - the only exception is conversion confirmation pages, where it should not be placed. Before copy and pasting, please ensure you replace the example values. 
+This Site Page Tag should be present on all pages of your website - the only exception is conversion confirmation pages, where it should not be placed. Before copy and pasting, please ensure you replace the example values.
 
 <DynamicCodeBlock
   label="Site Page Tag"
@@ -46,7 +46,7 @@ cj.sitePage = {
   If there are any questions regarding required parameters, please contact a Client Integration Engineer
 </Callout>
 
-### 1.2 Configure Page Visit Parameters
+## pageType Expected value
 
 Replace the placeholder values with your actual data:
 
