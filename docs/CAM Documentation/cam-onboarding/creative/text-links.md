@@ -12,9 +12,6 @@ metadata:
 ## Creating Text Links
 
 <SectionWhite>
-	This is where text will go. 
-</SectionWhite>
-
 • **Quantity**: 5 text links & 5 banners are required prior to program launch.
 
 • **Name**: Specify a unique and descriptive name for the link. This is visible to both you and your publishers and enables you to search for a specific link.
@@ -30,7 +27,6 @@ metadata:
 • **Archive URL**: Your site homepage is recommended.
 
 • **Link Scheduling**: Select "Promotional" if the link includes a coupon code, discount, etc. Select the type of promotion and the dates it will be available.
-
-<br />
+</SectionWhite>
 
 <Image align="center" border={true} width="600px" src="https://files.readme.io/d06e6a0120d5e29d810b41d51974cbcd9d34df1d0149ebc473c30318d51af56d-2025-06-27_09-44-12.png" className="border" />
