@@ -27,7 +27,7 @@ Maintains existing frontend tracking and adds server-side backup for missed conv
 
   <Step title="Construct Postback URL" description="Build out postback URL with CJ-provided static values CID and TYPE along with mapping other dynamic parameters to your data layer." />
 
-  <Step title="Automate Postback fires" description="Ensure CJ refferred transaction will fire this postback request automatically." />
+  <Step title="Automate Postback fires" description="Ensure CJ referred transaction will fire this postback request automatically." />
 
   <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that the postback is firing correctly and dynamic values are accurate." />
 </IntegrationSteps>
