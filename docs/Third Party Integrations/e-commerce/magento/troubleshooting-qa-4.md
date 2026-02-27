@@ -3,6 +3,15 @@ title: Configuration
 deprecated: false
 hidden: true
 metadata:
+  description: Magento Plugin Configuration & Parameters
+  keywords:
+    - magento
+    - configuration
+    - tracking
+    - parameters
+    - tracking parameters
+    - settings
+    - tracking settings
   robots: index
 ---
 # Access Configuration Settings
