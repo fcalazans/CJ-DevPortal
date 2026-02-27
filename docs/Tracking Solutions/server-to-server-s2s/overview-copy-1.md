@@ -128,8 +128,6 @@ For granular product tracking and enhanced reporting, include item-level paramet
 
 <Note />
 
-<br />
-
 ## Postback URL Structure
 
 ```Text Advanced (Item Level)
