@@ -10,11 +10,12 @@ metadata:
   This is where text will go.
 
   Program Term and Policies serve as the contract between you and each of your active publishers. They include details on your commission rates, SEM and other marketing policies, as well as any performance incentives you may offer.
+</SectionWhite>
 
   For more info and best practices, please review the video below:
 
   <Embed typeOfEmbed="youtube" url="https://www.youtube.com/watch?v=CjtjC-2rQKc" html="%3Ciframe%20class%3D%22embedly-embed%22%20src%3D%22%2F%2Fcdn.embedly.com%2Fwidgets%2Fmedia.html%3Fsrc%3Dhttps%253A%252F%252Fwww.youtube.com%252Fembed%252FCjtjC-2rQKc%253Ffeature%253Doembed%26display_name%3DYouTube%26url%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DCjtjC-2rQKc%26image%3Dhttps%253A%252F%252Fi.ytimg.com%252Fvi%252FCjtjC-2rQKc%252Fhqdefault.jpg%26type%3Dtext%252Fhtml%26schema%3Dyoutube%22%20width%3D%22854%22%20height%3D%22480%22%20scrolling%3D%22no%22%20title%3D%22YouTube%20embed%22%20frameborder%3D%220%22%20allow%3D%22autoplay%3B%20fullscreen%3B%20encrypted-media%3B%20picture-in-picture%3B%22%20allowfullscreen%3D%22true%22%3E%3C%2Fiframe%3E" href="https://www.youtube.com/watch?v=CjtjC-2rQKc" providerUrl="https://www.youtube.com/" providerName="YouTube" />
-</SectionWhite>
+
 
 <Image align="center" border={true} width="700px" src="https://files.readme.io/095c8a885fde0830a68c7ddf6513845b7491d4f7d5bcc2cd52fded3c6667270f-2025-06-12_09-11-30.png" className="border" />
 
@@ -23,29 +24,26 @@ metadata:
 ## Default Commission Rate
 
 <SectionWhite>
+  **Program Term Name:** Use names that describe whether a term is Default, Custom by Partner, or Custom by Business Model
 
+  **Default Commission Rate:** Use % based rates or flat $ amount payout models
 
-**Program Term Name:** Use names that describe whether a term is Default, Custom by Partner, or Custom by Business Model
+  **Referral Period (cookie window):** Up to 120 days. The recommended duration is 45 days.
 
-**Default Commission Rate:** Use % based rates or flat $ amount payout models
+  **# of Referrals (within the referral period, per customer):** Can be unlimited, or set to a maximum. For *lead-based* programs, setting this limit to one may be appropriate since commissions are generally only paid once per lead. Programs paying on *sales* generally have this set as unlimited.
 
-**Referral Period (cookie window):** Up to 120 days. The recommended duration is 45 days.
+  **Action Lifecycle** *(select 1 of 2 options below. This typically depends on your return policy and frequency of order corrections/returns/cancellations)*
 
-**# of Referrals (within the referral period, per customer):** Can be unlimited, or set to a maximum. For _lead-based_ programs, setting this limit to one may be appropriate since commissions are generally only paid once per lead. Programs paying on _sales_ generally have this set as unlimited.
+  * **Standard:** Actions will lock on the 10th of the following month and are then closed for payment to publishers, unless the transaction locking is extended (must be logged in on CJ for link to work) by one month, prior to the 10th.
 
-**Action Lifecycle** _(select 1 of 2 options below. This typically depends on your return policy and frequency of order corrections/returns/cancellations)_
+  * **Custom Locking:** Select between 7-60 days, if you would like your actions to automatically lock at an earlier or later date than the "Standard" option. The "Custom" option cannot be extended.
 
-* **Standard:** Actions will lock on the 10th of the following month and are then closed for payment to publishers, unless the transaction locking is extended (must be logged in on CJ for link to work) by one month, prior to the 10th.
+  **Policies:** Include policies that are unique to your program goals, and approved marketing tactics for your partners
 
-* **Custom Locking:** Select between 7-60 days, if you would like your actions to automatically lock at an earlier or later date than the "Standard" option. The "Custom" option cannot be extended.
-
-**Policies:** Include policies that are unique to your program goals, and approved marketing tactics for your partners
-
-* **Search Campaign** -- Is paid search allowed and, if so, state which tactics are approved.
-* **Website** -- Acceptable sites, allowable content, use of trademarks.
-* **Additional Promotional Methods** -- Confirming that you allow or don't allow unique promotional models and tactics in the program.
-* **Miscellaneous** -- Notable or custom policies covering coupon usage or non-commissionable items.
-
+  * **Search Campaign** -- Is paid search allowed and, if so, state which tactics are approved.
+  * **Website** -- Acceptable sites, allowable content, use of trademarks.
+  * **Additional Promotional Methods** -- Confirming that you allow or don't allow unique promotional models and tactics in the program.
+  * **Miscellaneous** -- Notable or custom policies covering coupon usage or non-commissionable items.
 </SectionWhite>
 
 ## Search Campaign
