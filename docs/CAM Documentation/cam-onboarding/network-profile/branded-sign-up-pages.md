@@ -32,17 +32,17 @@ _**To create branded signup pages, you must first have at least the default prog
   **Publisher Group** - Under Publisher Group, you'll find three default options: Network Recruited Publishers, Your Recruited Publishers, and Your Recruited Influencers. Additionally, if you've created more publisher groups, they will also appear here. This setting lets you choose which group new partners will be added to when they sign up using your branded Signup Link.
 </SectionWhite>
 
-<br />
-
 ### Step 3: Customize Signup Page
 
-
+<SectionWhite>
 On this page, you can add and customize the content for your branded signup page to align with your brand's look and feel. On the right-hand side, you'll find customization options where you can upload your logo, banner, choose colors, and more to create a visually consistent experience for your partners.
+</SectionWhite>
 
 <Image align="center" border={true} src="https://files.readme.io/402ed62a34de10a5b2f1767a4f89e76e6e009a090a07e44fb0edc0245cde3b69-BSU_3.png" className="border" />
 
 ### Page Content
 
+<SectionWhite>
 **Example Template:**  
 (Please update to reflect your company's information)
 
@@ -59,11 +59,22 @@ State Datafeed availability
 Add any additional information that sets your program apart from your competition_
 
 _Sign up today!_
+</SectionWhite>
 
+<SectionWhite>
 Once you've finished customizing your branded signup page, click Save Page located at the top right corner to apply and publish your changes.
 
-You have now created a branded signup page. Next, click on Preview Page to see how your page looks visually before sharing it with partners.
+  You have now created a branded signup page. Next, click on Preview Page to see how your page looks visually before sharing it with partners.
 
-[Note: Original document contained screenshots that cannot be converted to markdown]
+<Image align="center" src="https://files.readme.io/c307be01af0b15c948adf07a3a585a521b6e8322b033c5a6602d24df46679bfa-BSU_4.png" />
 
 Using the above process, you can create multiple branded signup pages tailored to different partner groups, program terms, or campaigns!
+</SectionWhite>
+
+<br />
+
+<br />
+
+<br />
+
+<br />
