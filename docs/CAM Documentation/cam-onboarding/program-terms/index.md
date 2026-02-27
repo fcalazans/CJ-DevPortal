@@ -73,6 +73,7 @@ For more info and best practices, please review the video below:
 
 ## Website
 
+<SectionWhite>
 **Web Site - Prohibited Web Site Domain Keywords**  
 Keywords that publishers are prohibited from using in the top-level domain of their Web site
 
@@ -87,6 +88,7 @@ Types of Web site content that will not be accepted into the affiliated program
 
 **Web Site - Use of Logos and Trademarks in Web sites**  
 Usage guidelines as they relate to the use of advertisers trademarks and/or logos in ad copy and Web site content
+</SectionWhite>
 
 ## Additional Promotional Methods
 
