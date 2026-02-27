@@ -32,14 +32,6 @@ Maintains existing frontend tracking and adds server-side backup for missed conv
   <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that the postback is firing correctly and dynamic values are accurate." />
 </IntegrationSteps>
 
-1. **Capture CJEVENT**: When users click affiliate links, CJ appends a unique `CJEVENT` parameter to your landing page URL
-
-2. **Store Tracking Data**: Your server captures and stores the `CJEVENT` value for the duration of the referral period ([See implementation guide](#store-tracking-data))
-
-3. **Send Conversion Data**: Upon conversion, your server sends a postback call directly to CJ's tracking servers
-
-4. **Deduplication**: CJ uses Order ID (OID) to prevent duplicate transactions in concurrent setups
-
 ## Required Parameters
 
 export const ParamTable = ({ params }) => (
