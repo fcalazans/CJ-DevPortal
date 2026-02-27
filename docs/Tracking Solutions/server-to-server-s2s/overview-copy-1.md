@@ -22,7 +22,7 @@ Maintains existing frontend tracking and adds server-side backup for missed conv
 
 ### Implementation Flow
 
-<IntegrationSteps>
+<IntegrationSteps title="S2S Postback Setup">
   <Step title="Server-Side Cookie" description="Capture CJ's click ID (cjevent) from affiliate link URLs and store it in a server-side cje cookie with a 13-month duration." />
 
   <Step title="Construct Postback URL" description="Build out postback URL with CJ-provided static values CID and TYPE along with mapping other dynamic parameters to your data layer." />
