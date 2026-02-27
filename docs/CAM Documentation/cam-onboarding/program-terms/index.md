@@ -27,14 +27,18 @@ For more info and best practices, please review the video below:
 
   **Referral Period (cookie window):** Up to 120 days. The recommended duration is 45 days.
 
-  **# of Referrals (within the referral period, per customer):** Can be unlimited, or set to a maximum. For *lead-based* programs, setting this limit to one may be appropriate since commissions are generally only paid once per lead. Programs paying on *sales* generally have this set as unlimited.
+  **# of Referrals (within the referral period, per customer):** Can be unlimited, or set to a maximum. For *lead-based* programs, setting this limit to one may be appropriate since commissions are generally only paid once per lead. Programs paying on *sales* generally have this set as unlimited. 
+</SectionWhite>
 
+<SectionWhite>
   **Action Lifecycle** *(select 1 of 2 options below. This typically depends on your return policy and frequency of order corrections/returns/cancellations)*
 
   * **Standard:** Actions will lock on the 10th of the following month and are then closed for payment to publishers, unless the transaction locking is extended (must be logged in on CJ for link to work) by one month, prior to the 10th.
 
   * **Custom Locking:** Select between 7-60 days, if you would like your actions to automatically lock at an earlier or later date than the "Standard" option. The "Custom" option cannot be extended.
+</SectionWhite>
 
+<SectionWhite>
   **Policies:** Include policies that are unique to your program goals, and approved marketing tactics for your partners
 
   * **Search Campaign** -- Is paid search allowed and, if so, state which tactics are approved.
