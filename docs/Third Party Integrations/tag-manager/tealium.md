@@ -1,5 +1,5 @@
 ---
-title: Tealium
+title: ' CJ Universal Tag Integration with Tealium'
 deprecated: false
 hidden: true
 metadata:
@@ -27,9 +27,7 @@ metadata:
 ---
 <br />
 
-# CJ Universal Tag Integration with Tealium
-
-## Overview
+# Overview
 
 <SectionWhite>
   This guide walks you through integrating CJ Affiliate tracking into your website using Tealium. The CJ Universal Tag tracks customer shopping and purchasing events across devices in a privacy-compliant way, providing the foundation for affiliate commissioning and real-time program transparency.
@@ -41,7 +39,7 @@ metadata:
 
 <br />
 
-## Five Steps to CJ Integration
+# Five Steps to CJ Integration
 
 <SectionWhite>
   1. **[Implement a reverse proxy](#step-1-implement-a-reverse-proxy)** from your domain to CJ's servers
@@ -55,7 +53,7 @@ metadata:
 
 <br />
 
-## Before You Begin
+# Before You Begin
 
 <SectionWhite>
   Complete these prerequisites before starting the five integration steps. These are server-side configurations that your back-end team handles independently from the Tealium tag work.
@@ -217,7 +215,7 @@ metadata:
   ***
 </SectionWhite>
 
-## Step 1: Implement a Reverse Proxy
+# Step 1: Implement a Reverse Proxy
 
 <SectionWhite>
   ### Why a Reverse Proxy Is Required
@@ -303,7 +301,7 @@ metadata:
   ***
 </SectionWhite>
 
-## Step 2: Add Page Visit Tags
+# Step 2: Add Page Visit Tags
 
 <SectionWhite>
   This step installs the CJ Universal Tag template in Tealium and configures it to fire on all pages from the homepage through the shopping cart.
@@ -348,7 +346,7 @@ metadata:
   Click **Finish** to save.
 </SectionWhite>
 
-## Step 3: Add a Conversion Page Tag
+# Step 3: Add a Conversion Page Tag
 
 <SectionWhite>
   This step maps your site's order data to the CJ tag so conversion events fire on your order confirmation page. You configure this by mapping variables within the same CJ Universal Tag template you added in Step 2.
@@ -461,7 +459,7 @@ metadata:
   | Referring Channel           | Additional advertiser-defined marketing channels assigned to this transaction. | Alphanumeric |
 </SectionWhite>
 
-## Step 4: Set Up Concurrent Tracking
+# Step 4: Set Up Concurrent Tracking
 
 <SectionWhite>
   ### Why Concurrent Tracking Matters
@@ -559,7 +557,7 @@ metadata:
   | **Login / Password** | Sent to you via email. Contact your CIE if you need a password reset. |
 </SectionWhite>
 
-## Step 5: Test and Publish
+# Step 5: Test and Publish
 
 <SectionWhite>
   ### Publish to Dev and QA
@@ -620,7 +618,7 @@ metadata:
   * [ ] Coordination with your CIE on go-live timing
 </SectionWhite>
 
-## Troubleshooting
+# Troubleshooting
 
 <SectionWhite>
   ### Tag Not Firing
