@@ -21,12 +21,14 @@ Modern browsers increasingly restrict third-party cookies and client-side script
 
 * [ ] Identify Action IDs (TYPE) for each conversion type
 
-* [ ] Plan CJEVENT storage strategy (session, database, etc.)
+* [ ] Plan CJEVENT storage strategy (Reverse Proxy, HTTP cookie, Database inject)
 
 * [ ] Determine concurrent vs standalone implementation
 
 <IntegrationSteps title="S2S Postback Setup">
   <Step title="Generate Postback URL" description="Create your unique S2S postback endpoint in the CJ platform." />
+
   <Step title="Configure Parameters" description="Map your conversion parameters to CJ's expected format." />
+
   <Step title="Test & Validate" description="Fire test postbacks and verify they appear in CJ's system." badge="Final Step" badgeColor="#60a5fa" />
 </IntegrationSteps>
