@@ -13,7 +13,7 @@ This automated welcome email is your brand's first impression, sent automaticall
 Include standout promotions, important guidelines, relevant links, and your promotional calendar to help them hit the ground running. Personalize the message using variable fields, and ensure both HTML and plain text formats are provided for broad deliverability.
 </SectionWhite>
 
-<Image align="center" border={true} width="700px" src="https://files.readme.io/c0ce28ca6a8239904f0f81dac58a93171dd097ba1881c9cb393bd839429e89d6-2025-06-25_09-55-39.png" className="border" />
+<Image align="center" border={true} width="700px" src="https://files.readme.io/2c9990f67333a9963cdca4bf4073ab9e49e4a2876900ddf0cadd64f61523ee57-NPE_Location.png" className="border" />
 
 ## HTML Example
 
