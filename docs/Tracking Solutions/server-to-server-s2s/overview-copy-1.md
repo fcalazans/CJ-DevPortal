@@ -25,13 +25,11 @@ Maintains existing frontend tracking and adds server-side backup for missed conv
 <IntegrationSteps>
   <Step title="Server-Side Cookie" description="Capture CJ's click ID (cjevent) from affiliate link URLs and store it in a server-side cje cookie with a 13-month duration." />
 
-  <Step title="Page Visit Tags" description="Add the CJ page visit tag to all site pages (homepage, category, product, cart, etc.) to track browsing activity." />
+  <Step title="Construct Postback URL" description="Build out postback URL with CJ-provided static values CID and TYPE along with mapping other dynamic parameters to your data layer." />
 
-  <Step title="Conversion Tag" description="Add the CJ conversion tag to your order confirmation page to report completed transactions." />
+  <Step title="Automate Postback fires" description="Ensure CJ refferred transaction will fire this postback request automatically." />
 
-  <Step title="Concurrent Tracking" description="Set up a server-side tracking method (GraphQL API, Data File Import, or S2S Postback) to run alongside the Universal Tag." badge="Recommended" badgeColor="#fbbf24" />
-
-  <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate." />
+  <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that the postback is firing correctly and dynamic values are accurate." />
 </IntegrationSteps>
 
 1. **Capture CJEVENT**: When users click affiliate links, CJ appends a unique `CJEVENT` parameter to your landing page URL
@@ -168,7 +166,7 @@ For granular product tracking and enhanced reporting, include item-level paramet
 ## Postback URL Structure
 
 ```html
-https://www.emjcd.com/u?CID=[CID]&TYPE=[TYPE]&METHOD=S2S&CJEVENT=[INBOUNDVALUE]&OID=[OID]&CURRENCY=[CURRENCY]&ITEM1=[sku]&AMT1=[price]&QTY1=[qty]
+https://www.emjcd.com/u?CID=[CID]&TYPE=[TYPE]&METHOD=S2S&CJEVENT=[INBOUNDVALUE]&OID=[OID]&CURRENCY=[CURRENCY]&ITEM1=[itemId]&AMT1=[unitPrice]&QTY1=[quantity]
 ```
 
 <br />
