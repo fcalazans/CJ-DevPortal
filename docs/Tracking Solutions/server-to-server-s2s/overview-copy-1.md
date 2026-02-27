@@ -156,7 +156,7 @@ For granular product tracking and enhanced reporting, include item-level paramet
 ## Postback URL Structure
 
 ```html
-https://www.emjcd.com/u?CID=[CID]&TYPE=[TYPE]&METHOD=S2S&CJEVENT=[INBOUNDVALUE]&OID=[OID]&CURRENCY=USD&ITEM1=[sku]&AMT1=[price]&QTY1=[qty]
+https://www.emjcd.com/u?CID=[CID]&TYPE=[TYPE]&METHOD=S2S&CJEVENT=[INBOUNDVALUE]&OID=[OID]&CURRENCY=[CURRENCY]&ITEM1=[sku]&AMT1=[price]&QTY1=[qty]
 ```
 
 <br />
