@@ -20,20 +20,6 @@ Maintains existing frontend tracking and adds server-side backup for missed conv
   </FeatureGrid>
 </SectionWhite>
 
-### Standalone S2S Tracking
-
-Replace browser-based tracking entirely with server-side implementation. Use this method when client-side tracking is unreliable or when maximum data accuracy is required.
-
-### Concurrent S2S Tracking (Recommended)
-
-Deploy S2S tracking alongside existing browser-based methods for comprehensive coverage. This approach:
-
-* Maintains existing frontend tracking
-
-* Adds server-side backup for missed conversions
-
-* Provides redundancy without duplication through Order ID deduplication
-
 ### Implementation Flow
 
 1. **Capture CJEVENT**: When users click affiliate links, CJ appends a unique `CJEVENT` parameter to your landing page URL
