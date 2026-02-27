@@ -8,9 +8,9 @@ metadata:
 ## Banner Setup
 
 <SectionWhite>
-• **File Size**: For optimal performance, use images smaller than 65k in file size (200k is the maximum size allowed). The larger the image, the longer it may take to render due to user's connection speeds. Also, some publishers may be hesitant to run creative that may increase their page load time.
+  • **File Size**: For optimal performance, use images smaller than 65k in file size (200k is the maximum size allowed). The larger the image, the longer it may take to render due to user's connection speeds. Also, some publishers may be hesitant to run creative that may increase their page load time.
 
-• **Format**: The CJ Account Manager accepts .jpg and .gif image formats of all dimensions, but the file size must be less than 200kb
+  • **Format**: The CJ Account Manager accepts .jpg and .gif image formats of all dimensions, but **the file size must be less than 200kb**
 </SectionWhite>
 
 ## Recommended Banner Sizes
@@ -24,7 +24,7 @@ metadata:
 | 234x60  | Half Banner                     | 728x90  | Banner Leaderboard                        |
 
 <SectionWhite>
-**Pro Tip**: Be sure to use the "Clone" feature to easily add additional text links and banners.
+  **Pro Tip**: Be sure to use the "Clone" feature to easily add additional text links and banners.
 </SectionWhite>
 
 ## Banner Examples
