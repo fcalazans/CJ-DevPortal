@@ -1,5 +1,5 @@
 ---
-title: ' CJ Universal Tag Integration with Tealium'
+title: Tealium
 deprecated: false
 hidden: true
 metadata:
@@ -25,7 +25,7 @@ metadata:
     - Commission Junction conversion tracking Tealium
   robots: index
 ---
-<br />
+# CJ Universal Tag Integration with Tealium
 
 # Overview
 
@@ -671,3 +671,5 @@ metadata:
 <br />
 
 _This documentation supports CJ Universal Tag integration with Tealium. For API-specific implementations or advanced configurations, consult your Client Integration Engineer._
+
+<br />
