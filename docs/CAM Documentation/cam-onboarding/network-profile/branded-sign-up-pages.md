@@ -18,7 +18,7 @@ _**To create branded signup pages, you must first have at least the default prog
 
 ### Step 1: Create New Signup Page
 
-<Image align="center" border={true} src="https://files.readme.io/a2791ea146b75bd3e32baddd2898c3e286b157ca824b3856a712cd2f0b410419-BSU_1.png" className="border" />
+<Image align="center" border={true} width="550px" src="https://files.readme.io/a2791ea146b75bd3e32baddd2898c3e286b157ca824b3856a712cd2f0b410419-BSU_1.png" className="border" />
 
 ### Step 2: Signup Page Settings
 
@@ -26,11 +26,11 @@ _**To create branded signup pages, you must first have at least the default prog
 
 **Signup Page Name** - Write a name for your Branded Signup Page.
 
+<SectionWhite>
 Program Terms - Under Program Terms, you'll find the option to select your Default Program Terms (recommended), which apply to all new partners by default. If you've created additional program terms, they will also be available here.
 
 Publisher Group - Under Publisher Group, you'll find three default options: Network Recruited Publishers, Your Recruited Publishers, and Your Recruited Influencers. Additionally, if you've created more publisher groups, they will also appear here. This setting lets you choose which group new partners will be added to when they sign up using your branded Signup Link.
-
-<br />
+</SectionWhite>
 
 ### Step 3: Customize Signup Page
 
