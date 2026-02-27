@@ -27,7 +27,7 @@ Modern browsers increasingly restrict third-party cookies and client-side script
 
 <br />
 
-<IntegrationSteps title="S2S Postback Setup">
+<IntegrationSteps title="S2S Postback Integration">
   <Step title="Server-Side Cookie" description="Capture CJ's click ID (cjevent) from affiliate link URLs and store it in a server-side cje cookie with a 13-month duration." />
 
   <Step title="Construct Postback URL" description="Build out postback URL with CJ-provided static values CID and TYPE along with mapping other dynamic parameters to your data layer." />
