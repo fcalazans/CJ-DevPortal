@@ -22,7 +22,7 @@ _**To create branded signup pages, you must first have at least the default prog
 
 ### Step 2: Signup Page Settings
 
-[Note: Original document contained a screenshot that cannot be converted to markdown]
+<Image align="center" border={true} width="550px" src="https://files.readme.io/e686072fe1f903c29e6049027ff89c557fd2ab072c2b6f20a26f4685f49d44ce-BSU_2.png" className="border" />
 
 **Signup Page Name** - Write a name for your Branded Signup Page.
 
