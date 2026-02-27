@@ -3,6 +3,14 @@ title: Installation
 deprecated: false
 hidden: true
 metadata:
+  description: How to Install the Magento Plugin
+  keywords:
+    - magento
+    - install
+    - magento marketplace
+    - download
+    - extension
+    - files
   robots: index
 ---
 # Step 1: Access Magento Marketplace
