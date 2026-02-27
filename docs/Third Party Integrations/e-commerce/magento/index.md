@@ -2,6 +2,7 @@
 title: Magento
 deprecated: false
 hidden: true
+icon: fab fa-magento
 metadata:
   robots: index
 ---
