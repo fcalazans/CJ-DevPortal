@@ -61,6 +61,55 @@ Your spreadsheet needs these columns (headers):
 
 ### Parameter Details
 
+<br />
+
+<ParamTable
+  params={[
+    {
+      name: "enterpriseId",
+      description: "Advertiser account number",
+      format: "Numeric",
+			example: "112233",
+      required: "Required"
+    },
+    {
+      name: "actionTrackerId",
+      description: "Action ID for commissionable sale or lead",
+      format: "Numeric",
+			example: "6653",
+      required: "Required"
+    },
+    {
+      name: "orderId",
+      description: "Order ID for the commissionable event, duplicate order IDs in the same file will result in only one being processed",
+      format: "Alphanumeric",
+			example: "ORDER123",
+      required: "Required"
+    },
+    {
+      name: "eventTime",
+      description: "NEED TO EDIT",
+      format: "NEED TO EDIT",
+			example: "NEED TO EDIT",
+      required: "Required"
+    },
+    {
+      name: "amount",
+      description: "All values must be in decimal format with no symbols (e.g., $, commas). If not specified, prices default to the advertiser's functional currency. Simple Sale Actions: Represents the subtotal of a sale or lead-based action.",
+ 			format: "Numeric/Decimal Format",
+			example: "49.33",
+      required: "Required for Simple Actions"
+    },
+ 		{
+      name: "currency",
+      description: "Three-character code representing the currency in which your transaction should be processed.",
+      format: "ISO 4217",
+			example: "USD",
+      required: "Required"
+    },
+  ]}
+/>
+
 | Column Header Name | Description                                                                                                                                                                                                                         | Format         | Example  | Required |
 | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- | -------- | -------- |
 | enterpriseId       | Advertiser account number                                                                                                                                                                                                           | Numeric        | 112233   | Yes      |
