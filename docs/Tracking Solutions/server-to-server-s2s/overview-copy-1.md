@@ -114,6 +114,8 @@ export const ParamTable = ({ params }) => (
 
 > 🚧 EVENTTIME Format
 >
+> Please note the two accepted formats for the EVENTTIME parameter.
+>
 > <EVENTTIME />
 
 ## Item-Level Parameters (Recommended)
