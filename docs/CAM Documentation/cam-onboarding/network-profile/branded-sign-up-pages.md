@@ -1,6 +1,6 @@
 ---
 title: Branded Signup Pages
-excerpt: Account>Network Profile>Branded Signup Settings
+excerpt: Gear Icon in Top Right>Branded Signup
 deprecated: false
 hidden: true
 metadata:
