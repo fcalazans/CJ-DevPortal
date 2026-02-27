@@ -161,29 +161,3 @@ https://www.emjcd.com/u?CID=1234567&TYPE=89&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6A
 ```text Simple (Order Subtotal Only)
 https://www.emjcd.com/u?CID=1234567&TYPE=89&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-05-25T15%3A53%3A00%2D07%3A00&OID=ORDER_12345&CURRENCY=USD&COUPON=SAVE20&DISCOUNT=10.00&AMOUNT=99.99 
 ```
-
-### Development
-
-* [ ] Implement CJEVENT capture on all landing pages
-
-* [ ] Set HTTP Response Cookie to capture CJEVENT
-
-* [ ] Build postback URL construction logic
-
-* [ ] Implement proper URL encoding for all parameters
-
-* [ ] Add error handling and retry logic for failed postbacks
-
-### Testing
-
-* [ ] Test CJEVENT capture and storage
-
-* [ ] Verify postback URL construction
-
-* [ ] Test with sample conversion data
-
-* [ ] Validate parameter formatting (especially EVENTTIME)
-
-* [ ] Test concurrent tracking deduplication (if applicable)
-
-<br />
