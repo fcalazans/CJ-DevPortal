@@ -79,12 +79,12 @@ export const ParamTable = ({ params }) => (
   params={[
     {
       name: "CID",
-      description: "Your CJ Enterprise ID.",
+      description: "Your CJ Enterprise ID (provided by CJ)",
       required: "Required"
     },
     {
       name: "TYPE",
-      description: "Your Action ID",
+      description: "Conversion action ID (provided by CJ)",
       required: "Required"
     },
     {
@@ -99,29 +99,29 @@ export const ParamTable = ({ params }) => (
     },
    {
       name: "EVENTTIME",
-      description: "Cart subtotal. Applicable on cart pages only.",
-      required: "Optional"
+      description: "ISO 8601 - Local time with UTC offset or ISO 8601 - UTC coordinated time",
+      required: "Required"
    },
    {
       name: "OID",
-      description: "Cart subtotal. Applicable on cart pages only.",
-      required: "Optional"
+      description: "Unique order identifier (no PII)",
+      required: "Required"
    },   {
       name: "CURRENCY",
-      description: "Cart subtotal. Applicable on cart pages only.",
-      required: "Optional"
+      description: "ISO currency code (e.g., 'USD')",
+      required: "Required"
    },   {
       name: "COUPON",
-      description: "Cart subtotal. Applicable on cart pages only.",
-      required: "Optional"
+      description: "Coupon/promo code used",
+      required: "Recommended"
    },   {
       name: "DISCOUNT",
-      description: "Cart subtotal. Applicable on cart pages only.",
-      required: "Optional"
+      description: "Cart-Level discount (e.g. 50% off entire order)",
+      required: "Recommended"
    },   {
       name: "AMOUNT",
-      description: "Cart subtotal. Applicable on cart pages only.",
-      required: "Optional"
+      description: "Order total (excluding tax/shipping)",
+      required: "Required"
     },
   ]}
 />
