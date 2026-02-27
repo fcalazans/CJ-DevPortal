@@ -64,7 +64,11 @@ metadata:
 
 <SectionWhite anchor="environment">
   <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "16px" }}>
-    <TrackingMethod icon="🧪" title="Test Mode (Development)" description="Endpoint: https://tracking.api.cj.com/graphqltest — Use to validate your integration without affecting live data, test API requests during development, and verify request formatting and structure. ✅ Validates your request structure ✅ Processes orders through the system ❌ Does NOT post to production reports ❌ Does NOT validate order lock status" />
+    <TrackingMethod icon="🧪" title="Test Mode (Development)" description="Endpoint: https://tracking.api.cj.com/graphqltest — Use to validate your integration without affecting live data, test API requests during development, and verify request formatting and structure. 
+✅ Validates your request structure
+✅ Processes orders through the system 
+❌ Does NOT post to production reports 
+❌ Does NOT validate order lock status" />
 
     <TrackingMethod icon="🚀" title="Live Mode (Production)" description="Endpoint: https://tracking.api.cj.com/graphql — Switch to Live Mode when your integration is fully tested, you're ready to process real orders, and you want data to appear in Commission Detail reporting." />
   </div>
