@@ -3,6 +3,15 @@ title: Uninstalling the Extension
 deprecated: false
 hidden: true
 metadata:
+  description: How to uninstall the Magento Plugin
+  keywords:
+    - magento
+    - uninstall
+    - uninstalling
+    - remove
+    - clear
+    - clean
+    - removal
   robots: index
 ---
 # Step 1: Remove Files
