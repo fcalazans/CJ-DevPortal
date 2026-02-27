@@ -92,6 +92,7 @@ Usage guidelines as they relate to the use of advertisers trademarks and/or logo
 
 ## Additional Promotional Methods
 
+<SectionWhite>
 **Incentivized Traffic**
 
 Publishers offer visitors compensations (cash back, membership points, miles, access to content or software) for purchase or advertiser offer completion.
@@ -111,6 +112,7 @@ Publishers operate a network of independent websites owned by third parties that
 **Social Media**
 
 Publishers promote your products or offers via social media sites, online communities or other social portals.
+</SectionWhite>
 
 ## Miscellaneous
 
