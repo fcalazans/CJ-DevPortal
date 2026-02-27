@@ -13,4 +13,4 @@ metadata:
   A well-crafted profile not only communicates what your brand offers but also demonstrates professionalism and commitment to the affiliate channel, ultimately determining the quality and quantity of publisher applications you receive and the success of your overall affiliate marketing efforts.
 </SectionWhite>
 
-<Image align="center" border={true} src="https://files.readme.io/c37471f58e5e2a31687ffb04f10a09435cf833fac16c1de886e96c421f073640-Network_Profile_Location.png" className="border" />
+<Image align="center" border={true} src="https://files.readme.io/7c0a9645e71e7c6412d0dd81e9b25d7389fcf72783785c75a32aca7ac9921f8f-Network_Profile_Location.png" className="border" />
