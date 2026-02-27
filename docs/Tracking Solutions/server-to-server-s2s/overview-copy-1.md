@@ -46,8 +46,6 @@ Deploy S2S tracking alongside existing browser-based methods for comprehensive c
 
 ## Required Parameters
 
-<br />
-
 export const ParamTable = ({ params }) => (
   <div className="param-table">
     <div className="param-table__header">
