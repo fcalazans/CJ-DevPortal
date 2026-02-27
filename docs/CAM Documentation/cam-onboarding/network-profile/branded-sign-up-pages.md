@@ -35,7 +35,7 @@ _**To create branded signup pages, you must first have at least the default prog
 ### Step 3: Customize Signup Page
 
 <SectionWhite>
-On this page, you can add and customize the content for your branded signup page to align with your brand's look and feel. On the right-hand side, you'll find customization options where you can upload your logo, banner, choose colors, and more to create a visually consistent experience for your partners.
+  On this page, you can add and customize the content for your branded signup page to align with your brand's look and feel. On the right-hand side, you'll find customization options where you can upload your logo, banner, choose colors, and more to create a visually consistent experience for your partners.
 </SectionWhite>
 
 <Image align="center" border={true} src="https://files.readme.io/402ed62a34de10a5b2f1767a4f89e76e6e009a090a07e44fb0edc0245cde3b69-BSU_3.png" className="border" />
@@ -43,38 +43,30 @@ On this page, you can add and customize the content for your branded signup page
 ### Page Content
 
 <SectionWhite>
-**Example Template:**  
-(Please update to reflect your company's information)
+  **Example Template:**\
+  (Please update to reflect your company's information)
 
-_[Company Name] has been a leading force in the party supply and costume business since it was founded in 1994. We offer hundreds of birthday party themes, including licensed and proprietary themes that can only be found at Website.com. As an affiliate partner, you can earn commissions by sharing Website.com with your audience as a resource for creating memorable birthday parties._
+  *\[Company Name] has been a leading force in the party supply and costume business since it was founded in 1994. We offer hundreds of birthday party themes, including licensed and proprietary themes that can only be found at Website.com. As an affiliate partner, you can earn commissions by sharing Website.com with your audience as a resource for creating memorable birthday parties.*
 
-_Our web site offers thousands of different products. New products are added regularly._
+  *Our web site offers thousands of different products. New products are added regularly.*
 
-_Program Features: (Update bullets to reflect program specifics. Specify whether program details are the same for each website or indicate that they are different.)_
+  *Program Features: (Update bullets to reflect program specifics. Specify whether program details are the same for each website or indicate that they are different.)*
 
-_State the Target Demographic Audience  
-Commission Rate
-Cookie Duration
-State Datafeed availability
-Add any additional information that sets your program apart from your competition_
+  *State the Target Demographic Audience\
+  Commission Rate
+  Cookie Duration
+  State Datafeed availability
+  Add any additional information that sets your program apart from your competition*
 
-_Sign up today!_
+  *Sign up today!*
 </SectionWhite>
 
 <SectionWhite>
-Once you've finished customizing your branded signup page, click Save Page located at the top right corner to apply and publish your changes.
+  Once you've finished customizing your branded signup page, click Save Page located at the top right corner to apply and publish your changes.
 
   You have now created a branded signup page. Next, click on Preview Page to see how your page looks visually before sharing it with partners.
 
-<Image align="center" src="https://files.readme.io/c307be01af0b15c948adf07a3a585a521b6e8322b033c5a6602d24df46679bfa-BSU_4.png" />
+  <Image align="center" src="https://files.readme.io/c307be01af0b15c948adf07a3a585a521b6e8322b033c5a6602d24df46679bfa-BSU_4.png" />
 
-Using the above process, you can create multiple branded signup pages tailored to different partner groups, program terms, or campaigns!
+  Using the above process, you can create multiple branded signup pages tailored to different partner groups, program terms, or campaigns!
 </SectionWhite>
-
-<br />
-
-<br />
-
-<br />
-
-<br />
