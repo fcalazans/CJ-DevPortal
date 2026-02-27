@@ -27,7 +27,7 @@ For more info and best practices, please review the video below:
 
   **Referral Period (cookie window):** Up to 120 days. The recommended duration is 45 days.
 
-  **# of Referrals (within the referral period, per customer):** Can be unlimited, or set to a maximum. For *lead-based* programs, setting this limit to one may be appropriate since commissions are generally only paid once per lead. Programs paying on *sales* generally have this set as unlimited. 
+  **# of Referrals (within the referral period, per customer):** Can be unlimited, or set to a maximum. For *lead-based* programs, setting this limit to one may be appropriate since commissions are generally only paid once per lead. Programs paying on *sales* generally have this set as unlimited.
 </SectionWhite>
 
 <SectionWhite>
@@ -49,6 +49,7 @@ For more info and best practices, please review the video below:
 
 ## Search Campaign
 
+<SectionWhite>
 **Protected SEM Bidding keywords:** Keywords that publishers are prohibited from bidding on for search marketing campaigns.
 
 **Negative Matching for Protected Keywords:** You can use negative match to filter out irrelevant searches and thus prevent unwanted clicks. Your ad won't show if a search query contains the keyword term you define as negative keywords. Specify if publishers are required to negative match your keywords.
@@ -68,6 +69,7 @@ For more info and best practices, please review the video below:
 **Direct Linking:** Are publishers allowed to link directly to my Web site from search marketing campaigns?
 
 **Special Instructions for Search Marketing Publishers:** Any additional usage instructions or limitations for search marketing. This includes rules for broad, exact, phrase or negative matching. If there are any sections of the Special Terms and Conditions that you would like publishers to be aware of, you may reference any relevant sections in the content for this policy.
+</SectionWhite>
 
 ## Website
 
