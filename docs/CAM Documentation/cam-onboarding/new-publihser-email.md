@@ -1,5 +1,5 @@
 ---
-title: New Publihser Email
+title: New Publisher Email
 deprecated: false
 hidden: true
 metadata:
