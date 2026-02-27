@@ -3,6 +3,9 @@ title: Best Practices & FAQs
 deprecated: false
 hidden: true
 metadata:
+  description: >-
+    magento, best practice, best practices, faqs, faq, question, questions,
+    security, maintenance
   robots: index
 ---
 # Performance Optimization
