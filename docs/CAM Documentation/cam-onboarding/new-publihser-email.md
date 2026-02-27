@@ -8,9 +8,9 @@ metadata:
 ## New Publisher Message
 
 <SectionWhite>
-This automated welcome email is your brand's first impression, sent automatically when a publisher joins your program or you're accepted into theirs, this message sets the tone for the partnership. Use this opportunity to make a strong impression. Introduce your brand, highlight your core offerings, and share key audience insights.
+  This automated welcome email is sent automatically when a publisher joins your program or you're accepted into theirs, this message sets the tone for the partnership. Use this opportunity to make a strong impression. Introduce your brand, highlight your core offerings, and share key audience insights.
 
-Include standout promotions, important guidelines, relevant links, and your promotional calendar to help them hit the ground running. Personalize the message using variable fields, and ensure both HTML and plain text formats are provided for broad deliverability.
+  Include standout promotions, important guidelines, relevant links, and your promotional calendar to help them hit the ground running. Personalize the message using variable fields, and ensure both HTML and plain text formats are provided for broad deliverability.
 </SectionWhite>
 
 <Image align="center" border={true} width="700px" src="https://files.readme.io/2c9990f67333a9963cdca4bf4073ab9e49e4a2876900ddf0cadd64f61523ee57-NPE_Location.png" className="border" />
@@ -67,9 +67,11 @@ Company Phone<br> <a href=www.Company.com>www.Company.com</a><p>
 
 ## Text Example:
 
+<SectionWhite>
 **Note:** Do not include any Links or HTML in the Text version
 
 Depending on the email client or particular settings your recipients are using, an HTML message may or may not be able to be displayed. If HTML is recognized, your recipient will see the email with images, text, and designs all displayed. If the HTML is not recognized (which may happen if the recipient is opening the email on a mobile phone, for example), it is important to have a plain text version of your email as a default.
+</SectionWhite>
 
 ```
 Dear {RECIPIENT_NAME},
