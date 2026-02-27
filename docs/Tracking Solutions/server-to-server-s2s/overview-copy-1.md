@@ -155,9 +155,8 @@ For granular product tracking and enhanced reporting, include item-level paramet
 
 ## Postback URL Structure
 
-```Text Advanced (Item Level)
-https://www.emjcd.com/u?CID=1234567&TYPE=89&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-05-25T15%3A53%3A00%2D07%3A00&OID=ORDER_12345&CURRENCY=USD&COUPON=SAVE20&DISCOUNT=10.00&AMOUNT=99.99&ITEM1=SKU123&AMT1=49.99&QTY1=1&ITEM2=SKU456&AMT2=49.99&QTY2=1
+```html
+https://www.emjcd.com/u?CID=[CID]&TYPE=[TYPE]&METHOD=S2S&CJEVENT=[INBOUNDVALUE]&OID=[OID]&CURRENCY=USD&ITEM1=[sku]&AMT1=[price]&QTY1=[qty]
 ```
-```text Simple (Order Subtotal Only)
-https://www.emjcd.com/u?CID=1234567&TYPE=89&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-05-25T15%3A53%3A00%2D07%3A00&OID=ORDER_12345&CURRENCY=USD&COUPON=SAVE20&DISCOUNT=10.00&AMOUNT=99.99 
-```
+
+<br />
