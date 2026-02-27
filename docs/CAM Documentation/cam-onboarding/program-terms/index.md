@@ -50,71 +50,73 @@ For more info and best practices, please review the video below:
 ## Search Campaign
 
 <SectionWhite>
-**Protected SEM Bidding keywords:** Keywords that publishers are prohibited from bidding on for search marketing campaigns.
+  **Protected SEM Bidding keywords:** Keywords that publishers are prohibited from bidding on for search marketing campaigns.
 
-**Negative Matching for Protected Keywords:** You can use negative match to filter out irrelevant searches and thus prevent unwanted clicks. Your ad won't show if a search query contains the keyword term you define as negative keywords. Specify if publishers are required to negative match your keywords.
+  **Negative Matching for Protected Keywords:** You can use negative match to filter out irrelevant searches and thus prevent unwanted clicks. Your ad won't show if a search query contains the keyword term you define as negative keywords. Specify if publishers are required to negative match your keywords.
 
-**Non-compete SEM Bidding keywords:** Keywords on which publishers are prohibited from outranking you in their search marketing campaigns.
+  **Non-compete SEM Bidding keywords:** Keywords on which publishers are prohibited from outranking you in their search marketing campaigns.
 
-**Recommended SEM Bidding keywords:** High-performing keywords that publishers are permitted to bid on for their search marketing campaigns
+  **Recommended SEM Bidding keywords:** High-performing keywords that publishers are permitted to bid on for their search marketing campaigns
 
-**Prohibited SEM Display URL Content:** Content that publishers are prohibited from using in the display URLs of search marketing campaigns
+  **Prohibited SEM Display URL Content:** Content that publishers are prohibited from using in the display URLs of search marketing campaigns
 
-**Limited Use SEM Display URL Content:** Content that publishers are permitted to use in the display URL of search marketing campaigns
+  **Limited Use SEM Display URL Content:** Content that publishers are permitted to use in the display URL of search marketing campaigns
 
-**Prohibited SEM Ad Copy Content:** Content that publishers are prohibited from using in the ad copy of their search marketing campaigns
+  **Prohibited SEM Ad Copy Content:** Content that publishers are prohibited from using in the ad copy of their search marketing campaigns
 
-**Limited use SEM Ad Copy Content:** Content that publishers are permitted to use in the ad copy of their search marketing campaigns.
+  **Limited use SEM Ad Copy Content:** Content that publishers are permitted to use in the ad copy of their search marketing campaigns.
 
-**Direct Linking:** Are publishers allowed to link directly to my Web site from search marketing campaigns?
+  **Direct Linking:** Are publishers allowed to link directly to my Web site from search marketing campaigns?
 
-**Special Instructions for Search Marketing Publishers:** Any additional usage instructions or limitations for search marketing. This includes rules for broad, exact, phrase or negative matching. If there are any sections of the Special Terms and Conditions that you would like publishers to be aware of, you may reference any relevant sections in the content for this policy.
+  **Special Instructions for Search Marketing Publishers:** Any additional usage instructions or limitations for search marketing. This includes rules for broad, exact, phrase or negative matching. If there are any sections of the Special Terms and Conditions that you would like publishers to be aware of, you may reference any relevant sections in the content for this policy.
 </SectionWhite>
 
 ## Website
 
 <SectionWhite>
-**Web Site - Prohibited Web Site Domain Keywords**  
-Keywords that publishers are prohibited from using in the top-level domain of their Web site
+  **Web Site - Prohibited Web Site Domain Keywords**\
+  Keywords that publishers are prohibited from using in the top-level domain of their Web site
 
-**Web Site - Prohibited Web Site URL Keywords**  
-Keywords that publishers are prohibited from using in any part of the URLs of their Web site
+  **Web Site - Prohibited Web Site URL Keywords**\
+  Keywords that publishers are prohibited from using in any part of the URLs of their Web site
 
-**Web Site - Prohibited Web Site Content**  
-Keywords or types of content that publishers are prohibited from using in Web site content or meta data
+  **Web Site - Prohibited Web Site Content**\
+  Keywords or types of content that publishers are prohibited from using in Web site content or meta data
 
-**Web Site - Unacceptable Web Sites**  
-Types of Web site content that will not be accepted into the affiliated program
+  **Web Site - Unacceptable Web Sites**\
+  Types of Web site content that will not be accepted into the affiliated program
 
-**Web Site - Use of Logos and Trademarks in Web sites**  
-Usage guidelines as they relate to the use of advertisers trademarks and/or logos in ad copy and Web site content
+  **Web Site - Use of Logos and Trademarks in Web sites**\
+  Usage guidelines as they relate to the use of advertisers trademarks and/or logos in ad copy and Web site content
 </SectionWhite>
 
 ## Additional Promotional Methods
 
 <SectionWhite>
-**Incentivized Traffic**
+  **Incentivized Traffic**
 
-Publishers offer visitors compensations (cash back, membership points, miles, access to content or software) for purchase or advertiser offer completion.
+  Publishers offer visitors compensations (cash back, membership points, miles, access to content or software) for purchase or advertiser offer completion.
 
-**Email**
+  **Email**
 
-Publishers use email marketing to drive links to your website.
+  Publishers use email marketing to drive links to your website.
 
-**Software**
+  **Software**
 
-Publishers develop a browser extension for consumers that display alerts via toolbar or popups, and may (depending on the distribution model) provide a link for the consumer to click, or redirects the browser through affiliate links when visiting a site where affiliate offers are available.
+  Publishers develop a browser extension for consumers that display alerts via toolbar or popups, and may (depending on the distribution model) provide a link for the consumer to click, or redirects the browser through affiliate links when visiting a site where affiliate offers are available.
 
-**Sub-Affiliates**
+  **Sub-Affiliates**
 
-Publishers operate a network of independent websites owned by third parties that operate collectively as an individual publisher.
+  Publishers operate a network of independent websites owned by third parties that operate collectively as an individual publisher.
 
-**Social Media**
+  **Social Media**
 
-Publishers promote your products or offers via social media sites, online communities or other social portals.
+  Publishers promote your products or offers via social media sites, online communities or other social portals.
 </SectionWhite>
 
 ## Miscellaneous
 
+<SectionWhite>
 **Non-Commissionable Items**  
 Products or services that will not qualify for publisher commissions (gift cards, gift wrapping)
+</SectionWhite>
