@@ -11,6 +11,10 @@ metadata:
 
 ## Creating Text Links
 
+<SectionWhite>
+	This is where text will go. 
+</SectionWhite>
+
 • **Quantity**: 5 text links & 5 banners are required prior to program launch.
 
 • **Name**: Specify a unique and descriptive name for the link. This is visible to both you and your publishers and enables you to search for a specific link.
