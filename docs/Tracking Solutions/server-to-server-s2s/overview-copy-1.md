@@ -124,38 +124,7 @@ export const ParamTable = ({ params }) => (
   ]}
 />
 
-### Mandatory Parameters
-
-| Parameter   | Description                                    | Format       | Example                             |
-| ----------- | ---------------------------------------------- | ------------ | ----------------------------------- |
-| `CID`       | Your CJ Enterprise ID (static value)           | Numeric      | `1234567`                           |
-| `TYPE`      | Action ID for the specific conversion type     | Numeric      | `89`                                |
-| `METHOD`    | Tracking method identifier                     | String       | `S2S`                               |
-| `CJEVENT`   | Unique tracking identifier from affiliate link | Alphanumeric | `XBMn0HYfI5Ky3Yt6AU7I`              |
-| `EVENTTIME` | Conversion timestamp                           | ISO 8601     | `2024-05-25T15%3A53%3A00%2D07%3A00` |
-| `OID`       | Unique Order ID for the transaction            | Alphanumeric | `ORDER_12345`                       |
-| `CURRENCY`  | Transaction currency                           | ISO 4217     | `USD`                               |
-| `COUPON`    | Coupon code used (if applicable)               | Alphanumeric | `SAVE20`                            |
-| `DISCOUNT`  | Total discount amount applied                  | Numeric      | `10.00`                             |
-| `AMOUNT`    | Pre-tax, pre-shipping order total              | Numeric      | `99.99`                             |
-
-### Parameter Details
-
-#### CJEVENT
-
-* **Critical**: Must be captured from every affiliate link click
-
-* **Storage**: Store for the entire referral period
-
-* **Updates**: New clicks overwrite previous CJEVENT values
-
-* **Required**: Essential for affiliate attribution
-
-#### EVENTTIME
-
-Supports two ISO 8601 formats:
-
-**Local time with UTC offset:**
+#### EVENTTIME Formatting
 
 ```javascript Local time with UTC offset
 yyyy-mm-ddThh24:mm:ss+/-hh:mm 
@@ -168,25 +137,7 @@ yyyy-mm-ddThh24:mm:ss.000Z
 Example: 2024-05-25T17:06:50.000Z
 ```
 
-#### OID (Order ID)
-
-* **Uniqueness**: Must be unique for each transaction
-
-* **Characters**: Alphanumeric, dashes, underscores only
-
-* **Length**: Maximum 96 characters
-
-* **Privacy**: No personally identifiable information (PII)
-
-#### AMOUNT vs DISCOUNT
-
-* **AMOUNT**: Order total before tax and shipping
-
-* **DISCOUNT**: If using DISCOUNT parameter, exclude discounts from AMOUNT
-
-* **Zero Discounts**: Use `DISCOUNT=0` or omit parameter entirely
-
-## Item-Level Parameters (Optional)
+## Item-Level Parameters (Recommended)
 
 For granular product tracking and enhanced reporting, include item-level parameters:
 
