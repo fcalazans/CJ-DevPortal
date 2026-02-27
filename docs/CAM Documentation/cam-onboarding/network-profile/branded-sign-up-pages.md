@@ -36,8 +36,10 @@ _**To create branded signup pages, you must first have at least the default prog
 
 ### Step 3: Customize Signup Page
 
-[Note: Original document contained a screenshot that cannot be converted to markdown]  
+
 On this page, you can add and customize the content for your branded signup page to align with your brand's look and feel. On the right-hand side, you'll find customization options where you can upload your logo, banner, choose colors, and more to create a visually consistent experience for your partners.
+
+<Image align="center" border={true} src="https://files.readme.io/402ed62a34de10a5b2f1767a4f89e76e6e009a090a07e44fb0edc0245cde3b69-BSU_3.png" className="border" />
 
 ### Page Content
 
