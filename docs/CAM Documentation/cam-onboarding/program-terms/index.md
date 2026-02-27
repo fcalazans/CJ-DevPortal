@@ -6,15 +6,19 @@ hidden: true
 metadata:
   robots: index
 ---
+<SectionWhite>
+	This is where text will go. 
+
+
 Program Term and Policies serve as the contract between you and each of your active publishers. They include details on your commission rates, SEM and other marketing policies, as well as any performance incentives you may offer.
 
 For more info and best practices, please review the video below:
 
 <Embed typeOfEmbed="youtube" url="https://www.youtube.com/watch?v=CjtjC-2rQKc" html="%3Ciframe%20class%3D%22embedly-embed%22%20src%3D%22%2F%2Fcdn.embedly.com%2Fwidgets%2Fmedia.html%3Fsrc%3Dhttps%253A%252F%252Fwww.youtube.com%252Fembed%252FCjtjC-2rQKc%253Ffeature%253Doembed%26display_name%3DYouTube%26url%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DCjtjC-2rQKc%26image%3Dhttps%253A%252F%252Fi.ytimg.com%252Fvi%252FCjtjC-2rQKc%252Fhqdefault.jpg%26type%3Dtext%252Fhtml%26schema%3Dyoutube%22%20width%3D%22854%22%20height%3D%22480%22%20scrolling%3D%22no%22%20title%3D%22YouTube%20embed%22%20frameborder%3D%220%22%20allow%3D%22autoplay%3B%20fullscreen%3B%20encrypted-media%3B%20picture-in-picture%3B%22%20allowfullscreen%3D%22true%22%3E%3C%2Fiframe%3E" href="https://www.youtube.com/watch?v=CjtjC-2rQKc" providerUrl="https://www.youtube.com/" providerName="YouTube" />
 
-<br />
+</SectionWhite>
 
-<Image align="center" className="border" border={true} width="700px" src="https://files.readme.io/095c8a885fde0830a68c7ddf6513845b7491d4f7d5bcc2cd52fded3c6667270f-2025-06-12_09-11-30.png" />
+<Image align="center" border={true} width="700px" src="https://files.readme.io/095c8a885fde0830a68c7ddf6513845b7491d4f7d5bcc2cd52fded3c6667270f-2025-06-12_09-11-30.png" className="border" />
 
 <br />
 
@@ -26,9 +30,9 @@ For more info and best practices, please review the video below:
 
 **Referral Period (cookie window):** Up to 120 days. The recommended duration is 45 days.
 
-**# of Referrals (within the referral period, per customer):** Can be unlimited, or set to a maximum. For *lead-based* programs, setting this limit to one may be appropriate since commissions are generally only paid once per lead. Programs paying on *sales* generally have this set as unlimited.
+**# of Referrals (within the referral period, per customer):** Can be unlimited, or set to a maximum. For _lead-based_ programs, setting this limit to one may be appropriate since commissions are generally only paid once per lead. Programs paying on _sales_ generally have this set as unlimited.
 
-**Action Lifecycle** *(select 1 of 2 options below. This typically depends on your return policy and frequency of order corrections/returns/cancellations)*
+**Action Lifecycle** _(select 1 of 2 options below. This typically depends on your return policy and frequency of order corrections/returns/cancellations)_
 
 * **Standard:** Actions will lock on the 10th of the following month and are then closed for payment to publishers, unless the transaction locking is extended (must be logged in on CJ for link to work) by one month, prior to the 10th.
 
@@ -65,19 +69,19 @@ For more info and best practices, please review the video below:
 
 ## Website
 
-**Web Site - Prohibited Web Site Domain Keywords**\
+**Web Site - Prohibited Web Site Domain Keywords**  
 Keywords that publishers are prohibited from using in the top-level domain of their Web site
 
-**Web Site - Prohibited Web Site URL Keywords**\
+**Web Site - Prohibited Web Site URL Keywords**  
 Keywords that publishers are prohibited from using in any part of the URLs of their Web site
 
-**Web Site - Prohibited Web Site Content**\
+**Web Site - Prohibited Web Site Content**  
 Keywords or types of content that publishers are prohibited from using in Web site content or meta data
 
-**Web Site - Unacceptable Web Sites**\
+**Web Site - Unacceptable Web Sites**  
 Types of Web site content that will not be accepted into the affiliated program
 
-**Web Site - Use of Logos and Trademarks in Web sites**\
+**Web Site - Use of Logos and Trademarks in Web sites**  
 Usage guidelines as they relate to the use of advertisers trademarks and/or logos in ad copy and Web site content
 
 ## Additional Promotional Methods
@@ -104,5 +108,5 @@ Publishers promote your products or offers via social media sites, online commun
 
 ## Miscellaneous
 
-**Non-Commissionable Items**\
+**Non-Commissionable Items**  
 Products or services that will not qualify for publisher commissions (gift cards, gift wrapping)
