@@ -61,50 +61,96 @@ Your spreadsheet needs these columns (headers):
 
 ### Parameter Details
 
-<br />
-
 <ParamTable
   params={[
     {
       name: "enterpriseId",
       description: "Advertiser account number",
-      format: "Numeric",
-			example: "112233",
       required: "Required"
     },
     {
       name: "actionTrackerId",
       description: "Action ID for commissionable sale or lead",
-      format: "Numeric",
-			example: "6653",
       required: "Required"
     },
     {
       name: "orderId",
       description: "Order ID for the commissionable event, duplicate order IDs in the same file will result in only one being processed",
-      format: "Alphanumeric",
-			example: "ORDER123",
       required: "Required"
     },
     {
       name: "eventTime",
       description: "NEED TO EDIT",
-      format: "NEED TO EDIT",
-			example: "NEED TO EDIT",
       required: "Required"
+    },
+		{
+      name: "cjEvent",
+      description: "Unique CJ-generated token passed to your site, on click, that stores referring publisher data for cookieless attribution.",
+      required: "Required"
+    },
+		{
+      name: "adId",
+      description: "Link ID that is passed in the click-through to your site.",
+      required: "Required if cjEvent is not present"
+    },
+		{
+      name: "promotionalPropertyId",
+      description: "Promotional Property ID. Referring Publisher promotional Id value that is passed in the click-through to your site.",
+      required: "Required if cjEvent is not present"
+    },
+		{
+      name: "sid",
+      description: "Shopper ID (alphanumeric value) required if passed on click-through. This value is supplied by the publisher and passed in the click-through URL. The format is a text string of no more than 64 characters and is case sensitive.",
+      required: "Not Required"
     },
     {
       name: "amount",
       description: "All values must be in decimal format with no symbols (e.g., $, commas). If not specified, prices default to the advertiser's functional currency. Simple Sale Actions: Represents the subtotal of a sale or lead-based action.",
- 			format: "Numeric/Decimal Format",
-			example: "49.33",
       required: "Required for Simple Actions"
+    },
+		{
+      name: "discount",
+      description: "Any discounts applied at the order level",
+      required: "Required"
     },
  		{
       name: "currency",
       description: "Three-character code representing the currency in which your transaction should be processed.",
-      format: "ISO 4217",
-			example: "USD",
+      required: "Required"
+    },
+		{
+      name: "coupon",
+      description: "Coupon code used",
+      required: "Required"
+    },
+		{
+      name: "items",
+      description: "Encodes all item data in one field. Includes SKU, unit price, quantity, and optional discount. Use in place of separate fields. Separate items with ;;.",
+      required: "Required"
+    },
+		{
+      name: "itemSku",
+      description: "Product SKU or identifier",
+      required: "Required"
+    },
+		{
+      name: "itemUnitPrice",
+      description: "Price per individual item",
+      required: "Required"
+    },
+		{
+      name: "itemQuantity",
+      description: "Number of items purchased",
+      required: "Required"
+    },
+		{
+      name: "itemDiscount",
+      description: "Discount applied to this item",
+      required: "Required"
+    },
+		{
+      name: "itemDiscount",
+      description: "Discount applied to this item",
       required: "Required"
     },
   ]}
