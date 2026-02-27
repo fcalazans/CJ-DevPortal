@@ -10,7 +10,7 @@ hidden: true
 metadata:
   robots: index
 ---
-## What This Guide Covers
+# What This Guide Covers
 
 By the end of this guide, you'll know how to:
 
@@ -19,7 +19,7 @@ By the end of this guide, you'll know how to:
 * Upload your file
 * Set up a regular schedule for importing orders
 
-## Why Import Order Data?
+# Why Import Order Data?
 
 When customers make purchases through your affiliate program, you will need to upload these orders, so publishers get credited and paid correctly. The New Orders import lets you send this information in batches, ensuring nothing gets missed.
 
@@ -30,15 +30,15 @@ When customers make purchases through your affiliate program, you will need to u
 * Detailed reporting for your affiliate program performance
 * Support for complex commission structures
 
-## Before You Start
+# Before You Start
 
-### What You'll Need
+## What You'll Need
 
 * Your order data from your e-commerce system
 * Access to CJ Affiliate platform or SFTP credentials
 * Your account specific IDs like Enterprise ID, Action Tracker ID, and Subscription ID
 
-### Quick Checklist
+## Quick Checklist
 
 * [ ] Gather order data from your system
 * [ ] Identify which orders came from affiliates
@@ -48,16 +48,16 @@ When customers make purchases through your affiliate program, you will need to u
 
 ***
 
-## Best Practices
+# Best Practices
 
-### Data Quality
+## Data Quality
 
 1. **Double-check attribution data** - This is what pays your publishers
 2. **Validate order amounts** - Ensure they match your actual sales
 3. **Use consistent formatting** - Especially for dates and currencies
 4. **Test with small files first** - Before uploading large batches
 
-### Workflow Efficiency
+## Workflow Efficiency
 
 1. **Set calendar reminders** if manually uploading
 2. **Create templates** for your CSV files
