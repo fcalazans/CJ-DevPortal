@@ -3,7 +3,7 @@ name: ExpandableParamTable
 ---
 import { useState } from 'react';
 
-export const ParamTable = ({ params }) => {
+export const ExpandableParamTable = ({ params }) => {
   const [expandedRow, setExpandedRow] = useState(null);
 
   const toggle = (name) =>
@@ -274,7 +274,7 @@ export const ParamTable = ({ params }) => {
   );
 };
 
-<ParamTable
+<ExpandableParamTable
   params={[
     {
       name: "enterpriseId",
