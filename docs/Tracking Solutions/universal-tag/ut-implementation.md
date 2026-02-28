@@ -91,35 +91,6 @@ cj.sitePage = {
       },
     },
     {
-      name: "userId",
-      description: "A unique ID you have assigned to the customer, such as a membership ID or customer ID.",
-      required: "Recommended",
-      expandable: true,
-      details: {
-        type: "String",
-        format: "Alphanumeric string",
-        examples: [
-          { label: "Membership ID", value: "member_00123" },
-          { label: "Customer ID", value: "cust_987654" },
-        ],
-        note: "Do not include any Personally Identifiable Information (PII) in this field. Use an internal, anonymized identifier only.",
-      },
-    },
-    {
-      name: "emailHash",
-      description: "A SHA-256 hash of the customer's email address used for identity resolution.",
-      required: "Recommended",
-      expandable: true,
-      details: {
-        type: "String",
-        format: "SHA-256 hex string",
-        examples: [
-          { label: "Hashed Email", value: "b94d27b9934d3e08a52e52d7da7dabfac484efe04294e576407f7b3f81a7a8a3" },
-        ],
-        note: "Before hashing: remove all leading and trailing whitespace, then convert the email address to lowercase. Pass the resulting SHA-256 hex digest.",
-      },
-    },
-    {
       name: "referringChannel",
       description: "The marketing channel that referred the user before they arrived at your site. Only populate this on the landing page of the session.",
       required: "Recommended",
@@ -153,7 +124,7 @@ cj.sitePage = {
       },
     },
   ]}
-  />
+/>
 
 <ParamTable
   params={[
