@@ -1,27 +1,139 @@
 ---
 name: DynamicCodeBlock
 ---
-export const DynamicCodeBlock = ({ snippet, params: paramKeys, label = "Code" }) => {
-  const getResolved = () => {
-    if (typeof window === "undefined") return snippet;
+import { useState, useEffect } from 'react';
+
+export const DynamicCodeBlock = (props) => {
+  const snippet = props.snippet;
+  const paramKeys = props.params;
+  const label = props.label || 'Code';
+
+  const knownParams = [
+    'enterpriseId',
+    'pageType',
+    'referringChannel',
+    'cartSubtotal',
+    'items',
+  ];
+
+  const [resolved, setResolved] = useState(snippet);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
     const urlParams = new URLSearchParams(window.location.search);
-    let resolvedSnippet = snippet;
-    paramKeys.forEach(({ key, fallback }) => {
-      const value = urlParams.get(key) || fallback;
-      const placeholder = new RegExp(`{{${key}}}`, "g");
-      resolvedSnippet = resolvedSnippet.replace(placeholder, value);
+    let result = snippet;
+    paramKeys.forEach((param) => {
+      const value = urlParams.get(param.key) || param.fallback;
+      result = result.replace(new RegExp('{{' + param.key + '}}', 'g'), value);
     });
-    return resolvedSnippet;
+    setResolved(result);
+  }, [snippet]);
+
+  const tokenize = (code) => {
+    if (!knownParams.length) return [{ type: 'plain', text: code }];
+
+    const keyPattern = knownParams
+      .map((k) => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+      .join('|');
+
+    const regex = new RegExp(
+      '(' + keyPattern + ')(:\\s*|=)([\'"]?)([^\'"&\\s;,)}>\\]]+)\\3',
+      'g'
+    );
+
+    const tokens = [];
+    let lastIndex = 0;
+    let match;
+
+    while ((match = regex.exec(code)) !== null) {
+      if (match.index > lastIndex) {
+        tokens.push({ type: 'plain', text: code.slice(lastIndex, match.index) });
+      }
+      const key = match[1];
+      const separator = match[2];
+      const quote = match[3];
+      const value = match[4];
+      const full = match[0];
+      tokens.push({ type: 'key',   text: key,   param: key });
+      tokens.push({ type: 'punct', text: separator + quote });
+      tokens.push({ type: 'value', text: value,  param: key });
+      if (quote) tokens.push({ type: 'punct', text: quote });
+      lastIndex = match.index + full.length;
+    }
+
+    if (lastIndex < code.length) {
+      tokens.push({ type: 'plain', text: code.slice(lastIndex) });
+    }
+
+    return tokens;
+  };
+
+  const tokens = tokenize(resolved);
+
+  const getClassName = (token) => {
+    if (token.type === 'plain') return 'dcb-token-plain';
+    if (token.type === 'punct') return 'dcb-token-punct';
+    if (token.type === 'key')   return 'dcb-token-key dcb-param-' + token.param;
+    if (token.type === 'value') return 'dcb-param-' + token.param + '-val';
+    return '';
+  };
+
+  const wrapperStyle = {
+    borderRadius: '8px',
+    overflow: 'hidden',
+    fontFamily: "'IBM Plex Mono', 'Fira Code', monospace",
+    fontSize: '13px',
+    lineHeight: '1.7',
+    marginBottom: '16px',
+    boxShadow: '0 2px 8px rgba(0,0,0,0.18)',
+  };
+
+  const headerStyle = {
+    display: 'flex',
+    alignItems: 'center',
+    gap: '8px',
+    padding: '8px 14px',
+    background: '#1a1f2e',
+    borderBottom: '1px solid #2d3448',
+  };
+
+  const dotStyle = {
+    width: '8px',
+    height: '8px',
+    borderRadius: '50%',
+    background: '#025450',
+    display: 'inline-block',
+  };
+
+  const labelStyle = {
+    fontSize: '11px',
+    fontWeight: '600',
+    letterSpacing: '0.08em',
+    textTransform: 'uppercase',
+    color: '#8892a4',
+  };
+
+  const preStyle = {
+    margin: 0,
+    padding: '16px 18px',
+    background: '#0f1117',
+    overflowX: 'auto',
+    whiteSpace: 'pre-wrap',
+    wordBreak: 'break-all',
   };
 
   return (
-    <div className="dcb-wrapper">
-      <div className="dcb-header">
-  			<span className="dcb-header-dot"></span>
-  			<span className="dcb-header-label">{label}</span>
-			</div>
-      <pre className="dcb-pre">
-        <code className="dcb-code">{getResolved()}</code>
+    <div style={wrapperStyle}>
+      <div style={headerStyle}>
+        <span style={dotStyle} />
+        <span style={labelStyle}>{label}</span>
+      </div>
+      <pre style={preStyle}>
+        <code>
+          {tokens.map((token, i) => (
+            <span key={i} className={getClassName(token)}>{token.text}</span>
+          ))}
+        </code>
       </pre>
     </div>
   );
@@ -29,6 +141,17 @@ export const DynamicCodeBlock = ({ snippet, params: paramKeys, label = "Code" })
 
 <DynamicCodeBlock
   label="JavaScript"
-  snippet={`a='https://www.mczbf.com/tags/{{tagId}}/tag.js';`}
-  params={[{ key: "tagId", fallback: "YOUR_TAG_ID" }]}
+  snippet={`cj_options = {
+  enterpriseId: '{{enterpriseId}}',
+  pageType: '{{pageType}}',
+  referringChannel: '{{referringChannel}}',
+  cartSubtotal: '{{cartSubtotal}}',
+  items: []
+};`}
+  params={[
+    { key: "enterpriseId",     fallback: "YOUR_ENTERPRISE_ID" },
+    { key: "pageType",         fallback: "homepage" },
+    { key: "referringChannel", fallback: "direct" },
+    { key: "cartSubtotal",     fallback: "0.00" },
+  ]}
 />
