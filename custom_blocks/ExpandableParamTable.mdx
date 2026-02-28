@@ -11,12 +11,174 @@ export const ParamTable = ({ params }) => {
 
   const hasAnyDetails = params.some((p) => p.details);
 
+  // ─── Shared style objects ──────────────────────────────────────────────────
+
+  const styles = {
+    wrapper: {
+      fontFamily: "'Inter', sans-serif",
+      border: '1px solid #e2e8f0',
+      borderRadius: '10px',
+      overflow: 'hidden',
+      background: '#fff',
+      boxShadow: '0 1px 4px rgba(0,0,0,0.06)',
+      marginBottom: '24px',
+    },
+    hint: {
+      display: 'flex',
+      alignItems: 'center',
+      gap: '6px',
+      padding: '8px 16px',
+      background: '#f0f7f6',
+      borderBottom: '1px solid #d1e8e5',
+      fontSize: '12px',
+      color: '#025450',
+      fontWeight: '500',
+    },
+    header: {
+      display: 'grid',
+      gridTemplateColumns: '200px 1fr 220px 32px',
+      padding: '10px 16px',
+      background: '#025450',
+      color: '#fff',
+      fontSize: '11px',
+      fontWeight: '600',
+      letterSpacing: '0.08em',
+      textTransform: 'uppercase',
+    },
+    row: (isOpen) => ({
+      borderTop: '1px solid #edf2f7',
+      cursor: 'pointer',
+      background: isOpen ? '#f0f7f6' : '#fff',
+      transition: 'background 0.15s ease',
+    }),
+    rowNoClick: {
+      borderTop: '1px solid #edf2f7',
+      background: '#fff',
+    },
+    summary: {
+      display: 'grid',
+      gridTemplateColumns: '200px 1fr 220px 32px',
+      alignItems: 'center',
+      padding: '12px 16px',
+    },
+    paramName: {
+      fontFamily: "'IBM Plex Mono', monospace",
+      fontSize: '13px',
+      fontWeight: '500',
+      color: '#025450',
+      background: '#e8f4f3',
+      padding: '2px 7px',
+      borderRadius: '4px',
+      display: 'inline-block',
+    },
+    description: {
+      fontSize: '13.5px',
+      color: '#4a5568',
+      lineHeight: '1.5',
+      paddingRight: '16px',
+    },
+    badge: (type) => {
+      const base = {
+        display: 'inline-flex',
+        alignItems: 'center',
+        padding: '3px 9px',
+        borderRadius: '20px',
+        fontSize: '11px',
+        fontWeight: '600',
+        letterSpacing: '0.03em',
+        whiteSpace: 'nowrap',
+      };
+      if (type === 'required') return { ...base, background: '#fde8e8', color: '#c53030', border: '1px solid #feb2b2' };
+      if (type === 'cross-channel') return { ...base, background: '#e8f4f3', color: '#025450', border: '1px solid #b2d8d5' };
+      return { ...base, background: '#e9ecef', color: '#495057', border: '1px solid #ced4da' };
+    },
+    chevron: (isOpen) => ({
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'center',
+      color: isOpen ? '#025450' : '#a0aec0',
+      transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+      transition: 'transform 0.22s ease, color 0.15s ease',
+    }),
+    detailsPanel: (isOpen) => ({
+      overflow: 'hidden',
+      maxHeight: isOpen ? '600px' : '0px',
+      opacity: isOpen ? 1 : 0,
+      transition: 'max-height 0.3s ease, opacity 0.25s ease',
+    }),
+    detailsInner: {
+      padding: '12px 16px 16px 220px',
+      borderTop: '1px dashed #d1e8e5',
+    },
+    detailsTypeRow: {
+      display: 'flex',
+      gap: '16px',
+      fontSize: '12.5px',
+      color: '#4a5568',
+      marginBottom: '8px',
+    },
+    detailsLabel: {
+      fontSize: '10px',
+      fontWeight: '700',
+      letterSpacing: '0.1em',
+      textTransform: 'uppercase',
+      color: '#718096',
+      margin: '10px 0 6px',
+    },
+    detailsGrid: {
+      display: 'grid',
+      gridTemplateColumns: 'repeat(auto-fill, minmax(200px, 1fr))',
+      gap: '8px',
+    },
+    chip: {
+      fontFamily: "'IBM Plex Mono', monospace",
+      fontSize: '12px',
+      background: '#fff',
+      border: '1px solid #d1e8e5',
+      borderLeft: '3px solid #025450',
+      padding: '5px 10px',
+      borderRadius: '4px',
+      color: '#2d3748',
+      display: 'flex',
+      flexDirection: 'column',
+      gap: '2px',
+    },
+    chipLabel: {
+      fontFamily: "'Inter', sans-serif",
+      fontSize: '10px',
+      fontWeight: '600',
+      textTransform: 'uppercase',
+      letterSpacing: '0.06em',
+      color: '#718096',
+    },
+    note: {
+      fontSize: '12.5px',
+      color: '#4a5568',
+      lineHeight: '1.6',
+      background: '#fffbeb',
+      border: '1px solid #f6e05e',
+      borderRadius: '6px',
+      padding: '8px 12px',
+      marginTop: '10px',
+    },
+  };
+
+  // ─── Badge type helper ─────────────────────────────────────────────────────
+
+  const getBadgeType = (required) => {
+    if (required === 'Required') return 'required';
+    if (required === 'Cross-Channel' || required === 'Required for Cross-Channel Journey') return 'cross-channel';
+    return 'optional';
+  };
+
+  // ─── Render ────────────────────────────────────────────────────────────────
+
   return (
-    <div className="param-table-wrapper">
+    <div style={styles.wrapper}>
 
       {hasAnyDetails && (
-        <div className="param-table-hint">
-          <svg width="13" height="13" viewBox="0 0 13 13" fill="none" style={{ flexShrink: 0, opacity: 0.75 }}>
+        <div style={styles.hint}>
+          <svg width="13" height="13" viewBox="0 0 13 13" fill="none" style={{ flexShrink: 0 }}>
             <circle cx="6.5" cy="6.5" r="6" stroke="#025450" strokeWidth="1.2" />
             <path d="M6.5 5.5V9.5M6.5 3.5V4.5" stroke="#025450" strokeWidth="1.4" strokeLinecap="round" />
           </svg>
@@ -24,7 +186,7 @@ export const ParamTable = ({ params }) => {
         </div>
       )}
 
-      <div className="param-table__header">
+      <div style={styles.header}>
         <span>Parameter</span>
         <span>Description</span>
         <span>Required</span>
@@ -35,26 +197,18 @@ export const ParamTable = ({ params }) => {
         const isOpen = expandedRow === name;
         const hasDetails = Boolean(details);
 
-        const badgeClass =
-          required === "Required"
-            ? "param-badge param-badge--required"
-            : required === "Cross-Channel" || required === "Required for Cross-Channel Journey"
-            ? "param-badge param-badge--cross-channel"
-            : "param-badge param-badge--optional";
-
         return (
           <div
             key={name}
-            className={"param-row" + (isOpen ? " param-row--expanded" : "")}
-            onClick={() => hasDetails && toggle(name)}
-            style={{ cursor: hasDetails ? "pointer" : "default" }}
+            style={hasDetails ? styles.row(isOpen) : styles.rowNoClick}
+            onClick={hasDetails ? () => toggle(name) : undefined}
           >
-            <div className="param-row__summary">
-              <code className="param-name">{name}</code>
-              <span className="param-description">{description}</span>
-              <span className={badgeClass}>{required}</span>
+            <div style={styles.summary}>
+              <code style={styles.paramName}>{name}</code>
+              <span style={styles.description}>{description}</span>
+              <span style={styles.badge(getBadgeType(required))}>{required}</span>
               {hasDetails ? (
-                <span className={"param-chevron" + (isOpen ? " param-chevron--open" : "")}>
+                <span style={styles.chevron(isOpen)}>
                   <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
                     <path d="M3 5L7 9L11 5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
@@ -65,11 +219,11 @@ export const ParamTable = ({ params }) => {
             </div>
 
             {hasDetails && (
-              <div className={"param-row__details" + (isOpen ? " param-row__details--open" : "")}>
-                <div className="param-row__details-inner">
+              <div style={styles.detailsPanel(isOpen)}>
+                <div style={styles.detailsInner}>
 
                   {(details.type || details.format) && (
-                    <div className="param-details-type-row">
+                    <div style={styles.detailsTypeRow}>
                       {details.type && <span><strong>Type:</strong> {details.type}</span>}
                       {details.format && <span><strong>Format:</strong> {details.format}</span>}
                     </div>
@@ -77,11 +231,11 @@ export const ParamTable = ({ params }) => {
 
                   {details.examples && details.examples.length > 0 && (
                     <div>
-                      <div className="param-details-label">Examples</div>
-                      <div className="param-details-grid">
+                      <div style={styles.detailsLabel}>Examples</div>
+                      <div style={styles.detailsGrid}>
                         {details.examples.map(({ label, value }) => (
-                          <div className="param-example-chip" key={value}>
-                            {label && <span className="param-example-chip__label">{label}</span>}
+                          <div style={styles.chip} key={value}>
+                            {label && <span style={styles.chipLabel}>{label}</span>}
                             <span>{value}</span>
                           </div>
                         ))}
@@ -91,11 +245,11 @@ export const ParamTable = ({ params }) => {
 
                   {details.allowedValues && details.allowedValues.length > 0 && (
                     <div>
-                      <div className="param-details-label">Allowed Values</div>
-                      <div className="param-details-grid">
+                      <div style={styles.detailsLabel}>Allowed Values</div>
+                      <div style={styles.detailsGrid}>
                         {details.allowedValues.map(({ label, value }) => (
-                          <div className="param-example-chip" key={value}>
-                            {label && <span className="param-example-chip__label">{label}</span>}
+                          <div style={styles.chip} key={value}>
+                            {label && <span style={styles.chipLabel}>{label}</span>}
                             <span>{value}</span>
                           </div>
                         ))}
@@ -104,7 +258,7 @@ export const ParamTable = ({ params }) => {
                   )}
 
                   {details.note && (
-                    <div className="param-details-note">
+                    <div style={styles.note}>
                       <strong>Note:</strong> {details.note}
                     </div>
                   )}
