@@ -62,6 +62,7 @@ cj.sitePage = {
       name: "enterpriseId",
       description: "Your CJ Enterprise ID. A static value provided by CJ and unique to your account.",
       required: "Required",
+      expandable: false,
       details: {
         type: "ID",
         format: "Numeric string",
@@ -75,6 +76,7 @@ cj.sitePage = {
       name: "pageType",
       description: "The type of page where the tag is deployed. Drives page-level segmentation and cross-channel journey tracking.",
       required: "Recommended",
+      expandable: true,
       details: {
         type: "PageType",
         allowedValues: [
@@ -92,6 +94,7 @@ cj.sitePage = {
       name: "userId",
       description: "A unique ID you have assigned to the customer, such as a membership ID or customer ID.",
       required: "Recommended",
+      expandable: true,
       details: {
         type: "String",
         format: "Alphanumeric string",
@@ -106,6 +109,7 @@ cj.sitePage = {
       name: "emailHash",
       description: "A SHA-256 hash of the customer's email address used for identity resolution.",
       required: "Recommended",
+      expandable: true,
       details: {
         type: "String",
         format: "SHA-256 hex string",
@@ -119,6 +123,7 @@ cj.sitePage = {
       name: "referringChannel",
       description: "The marketing channel that referred the user before they arrived at your site. Only populate this on the landing page of the session.",
       required: "Recommended",
+      expandable: true,
       details: {
         type: "String",
         allowedValues: [
@@ -136,6 +141,7 @@ cj.sitePage = {
       name: "cartSubtotal",
       description: "The subtotal of the shopping cart. Only populate this parameter on cart pages.",
       required: "Optional",
+      expandable: true,
       details: {
         type: "Decimal",
         format: "Decimal number, max 2 decimal places",
@@ -147,7 +153,8 @@ cj.sitePage = {
       },
     },
   ]}
-/>
+  />
+
 <ParamTable
   params={[
     {
