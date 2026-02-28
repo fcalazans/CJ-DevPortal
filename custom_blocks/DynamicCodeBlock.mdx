@@ -13,14 +13,12 @@ export const DynamicCodeBlock = (props) => {
   const [highlighted, setHighlighted] = useState('');
   const [prismReady, setPrismReady] = useState(false);
 
-  // Inject Prism JS + dark theme CSS into <head> once
   useEffect(() => {
     if (typeof window === 'undefined') return;
 
     const PRISM_JS  = 'https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js';
-    const PRISM_CSS = 'https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-okaidia.min.css';
+    const PRISM_CSS = 'https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css';
 
-    // Inject CSS if not already present
     if (!document.querySelector('link[href="' + PRISM_CSS + '"]')) {
       const link = document.createElement('link');
       link.rel = 'stylesheet';
@@ -28,7 +26,27 @@ export const DynamicCodeBlock = (props) => {
       document.head.appendChild(link);
     }
 
-    // Inject JS if not already present
+    // Scoped One Dark-style token overrides — only apply inside .dcb-pre
+    if (!document.querySelector('style[data-dcb]')) {
+      const style = document.createElement('style');
+      style.setAttribute('data-dcb', 'true');
+      style.textContent =
+        '.dcb-pre, .dcb-pre code { background: #1e2330 !important; color: #abb2bf !important; }' +
+        '.dcb-pre .token.keyword     { color: #c678dd !important; }' +
+        '.dcb-pre .token.string      { color: #98c379 !important; }' +
+        '.dcb-pre .token.number      { color: #d19a66 !important; }' +
+        '.dcb-pre .token.boolean     { color: #d19a66 !important; }' +
+        '.dcb-pre .token.property    { color: #e06c75 !important; }' +
+        '.dcb-pre .token.operator    { color: #56b6c2 !important; }' +
+        '.dcb-pre .token.punctuation { color: #636d83 !important; }' +
+        '.dcb-pre .token.comment     { color: #5c6370 !important; font-style: italic; }' +
+        '.dcb-pre .token.function    { color: #61afef !important; }' +
+        '.dcb-pre .token.tag         { color: #e06c75 !important; }' +
+        '.dcb-pre .token.attr-name   { color: #d19a66 !important; }' +
+        '.dcb-pre .token.attr-value  { color: #98c379 !important; }';
+      document.head.appendChild(style);
+    }
+
     if (!document.querySelector('script[src="' + PRISM_JS + '"]')) {
       const script = document.createElement('script');
       script.src = PRISM_JS;
@@ -36,12 +54,10 @@ export const DynamicCodeBlock = (props) => {
       script.onload = () => setPrismReady(true);
       document.head.appendChild(script);
     } else {
-      // Already loaded
       setPrismReady(true);
     }
   }, []);
 
-  // Resolve {{placeholders}} from URL params
   useEffect(() => {
     if (typeof window === 'undefined') return;
     const urlParams = new URLSearchParams(window.location.search);
@@ -53,7 +69,6 @@ export const DynamicCodeBlock = (props) => {
     setResolved(result);
   }, [snippet]);
 
-  // Run Prism highlight once both resolved content and Prism are ready
   useEffect(() => {
     if (!prismReady) return;
     if (typeof Prism === 'undefined') return;
@@ -64,14 +79,14 @@ export const DynamicCodeBlock = (props) => {
 
   return (
     <div style={{ borderRadius: '8px', overflow: 'hidden', fontFamily: "'IBM Plex Mono', 'Fira Code', monospace", fontSize: '13px', lineHeight: '1.7', marginBottom: '16px', boxShadow: '0 2px 8px rgba(0,0,0,0.18)' }}>
-      <div style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 14px', background: '#1a1f2e', borderBottom: '1px solid #2d3448' }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 14px', background: '#161b27', borderBottom: '1px solid #252c3d' }}>
         <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#025450', display: 'inline-block' }} />
-        <span style={{ fontSize: '11px', fontWeight: '600', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#8892a4' }}>{label}</span>
+        <span style={{ fontSize: '11px', fontWeight: '600', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#636d83' }}>{label}</span>
       </div>
-      <pre style={{ margin: 0, padding: '16px 18px', background: '#272822', overflowX: 'auto', whiteSpace: 'pre-wrap', wordBreak: 'break-all' }}>
+      <pre className="dcb-pre" style={{ margin: 0, padding: '16px 18px', background: '#1e2330', overflowX: 'auto', whiteSpace: 'pre-wrap', wordBreak: 'break-all' }}>
         {highlighted
           ? <code dangerouslySetInnerHTML={{ __html: highlighted }} />
-          : <code style={{ color: '#c9d1d9' }}>{resolved}</code>
+          : <code style={{ color: '#abb2bf' }}>{resolved}</code>
         }
       </pre>
     </div>
