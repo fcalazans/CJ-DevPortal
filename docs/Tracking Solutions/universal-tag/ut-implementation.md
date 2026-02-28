@@ -112,7 +112,7 @@ cj.sitePage = {
       name: "cartSubtotal",
       description: "The subtotal of the shopping cart. Only populate this parameter on cart pages.",
       required: "Optional",
-      expandable: true,
+      expandable: false,
       details: {
         type: "Decimal",
         format: "Decimal number, max 2 decimal places",
