@@ -8,14 +8,6 @@ export const DynamicCodeBlock = (props) => {
   const paramKeys = props.params;
   const label = props.label || 'Code';
 
-  const knownParams = [
-    'enterpriseId',
-    'pageType',
-    'referringChannel',
-    'cartSubtotal',
-    'items',
-  ];
-
   const [resolved, setResolved] = useState(snippet);
 
   useEffect(() => {
@@ -29,111 +21,14 @@ export const DynamicCodeBlock = (props) => {
     setResolved(result);
   }, [snippet]);
 
-  const tokenize = (code) => {
-    if (!knownParams.length) return [{ type: 'plain', text: code }];
-
-    const keyPattern = knownParams
-      .map((k) => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
-      .join('|');
-
-    const regex = new RegExp(
-      '(' + keyPattern + ')(:\\s*|=)([\'"]?)([^\'"&\\s;,)}>\\]]+)\\3',
-      'g'
-    );
-
-    const tokens = [];
-    let lastIndex = 0;
-    let match;
-
-    while ((match = regex.exec(code)) !== null) {
-      if (match.index > lastIndex) {
-        tokens.push({ type: 'plain', text: code.slice(lastIndex, match.index) });
-      }
-      const key = match[1];
-      const separator = match[2];
-      const quote = match[3];
-      const value = match[4];
-      const full = match[0];
-      tokens.push({ type: 'key',   text: key,   param: key });
-      tokens.push({ type: 'punct', text: separator + quote });
-      tokens.push({ type: 'value', text: value,  param: key });
-      if (quote) tokens.push({ type: 'punct', text: quote });
-      lastIndex = match.index + full.length;
-    }
-
-    if (lastIndex < code.length) {
-      tokens.push({ type: 'plain', text: code.slice(lastIndex) });
-    }
-
-    return tokens;
-  };
-
-  const tokens = tokenize(resolved);
-
-  const getClassName = (token) => {
-    if (token.type === 'plain') return 'dcb-token-plain';
-    if (token.type === 'punct') return 'dcb-token-punct';
-    if (token.type === 'key')   return 'dcb-token-key dcb-param-' + token.param;
-    if (token.type === 'value') return 'dcb-param-' + token.param + '-val';
-    return '';
-  };
-
-  const wrapperStyle = {
-    borderRadius: '8px',
-    overflow: 'hidden',
-    fontFamily: "'IBM Plex Mono', 'Fira Code', monospace",
-    fontSize: '13px',
-    lineHeight: '1.7',
-    marginBottom: '16px',
-    boxShadow: '0 2px 8px rgba(0,0,0,0.18)',
-  };
-
-  const headerStyle = {
-    display: 'flex',
-    alignItems: 'center',
-    gap: '8px',
-    padding: '8px 14px',
-    background: '#1a1f2e',
-    borderBottom: '1px solid #2d3448',
-  };
-
-  const dotStyle = {
-    width: '8px',
-    height: '8px',
-    borderRadius: '50%',
-    background: '#025450',
-    display: 'inline-block',
-  };
-
-  const labelStyle = {
-    fontSize: '11px',
-    fontWeight: '600',
-    letterSpacing: '0.08em',
-    textTransform: 'uppercase',
-    color: '#8892a4',
-  };
-
-  const preStyle = {
-    margin: 0,
-    padding: '16px 18px',
-    background: '#0f1117',
-    overflowX: 'auto',
-    whiteSpace: 'pre-wrap',
-    wordBreak: 'break-all',
-  };
-
   return (
-    <div style={wrapperStyle}>
-      <div style={headerStyle}>
-        <span style={dotStyle} />
-        <span style={labelStyle}>{label}</span>
+    <div style={{ borderRadius: '8px', overflow: 'hidden', fontFamily: "'IBM Plex Mono', 'Fira Code', monospace", fontSize: '13px', lineHeight: '1.7', marginBottom: '16px', boxShadow: '0 2px 8px rgba(0,0,0,0.18)' }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 14px', background: '#1a1f2e', borderBottom: '1px solid #2d3448' }}>
+        <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#025450', display: 'inline-block' }} />
+        <span style={{ fontSize: '11px', fontWeight: '600', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#8892a4' }}>{label}</span>
       </div>
-      <pre style={preStyle}>
-        <code>
-          {tokens.map((token, i) => (
-            <span key={i} className={getClassName(token)}>{token.text}</span>
-          ))}
-        </code>
+      <pre style={{ margin: 0, padding: '16px 18px', background: '#0f1117', overflowX: 'auto', whiteSpace: 'pre-wrap', wordBreak: 'break-all', color: '#c9d1d9' }}>
+        <code>{resolved}</code>
       </pre>
     </div>
   );
