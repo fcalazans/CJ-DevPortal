@@ -94,9 +94,9 @@ export const ExpandableParamTable = ({ params }) => {
         letterSpacing: '0.03em',
         whiteSpace: 'nowrap',
       };
-      if (type === 'required') return { ...base, background: '#fde8e8', color: '#c53030', border: '1px solid #feb2b2' };
-      if (type === 'cross-channel') return { ...base, background: '#e8f4f3', color: '#025450', border: '1px solid #b2d8d5' };
-      return { ...base, background: '#e9ecef', color: '#495057', border: '1px solid #ced4da' };
+      if (type === 'required') return { ...base, background: '#dcfce7', color: '#166534', border: '1px solid #86efac' };
+      if (type === 'recommended') return { ...base, background: '#fef3c7', color: '#92400e', border: '1px solid #fcd34d' };
+      return { ...base, background: '#f1f5f9', color: '#64748b', border: '1px solid #cbd5e1' };
     },
     chevron: (isOpen) => ({
       display: 'flex',
@@ -173,7 +173,7 @@ export const ExpandableParamTable = ({ params }) => {
 
   const getBadgeType = (required) => {
     if (required === 'Required') return 'required';
-    if (required === 'Cross-Channel' || required === 'Required for Cross-Channel Journey') return 'cross-channel';
+    if (required === 'Recommended') return 'recommended';
     return 'optional';
   };
 
@@ -307,7 +307,7 @@ export const ExpandableParamTable = ({ params }) => {
     {
       name: "pageType",
       description: "Type of page where the tag is deployed. Drives cross-channel journey segmentation.",
-      required: "Required for Cross-Channel Journey",
+      required: "Recommended",
       details: {
         type: "String",
         allowedValues: [
@@ -324,7 +324,7 @@ export const ExpandableParamTable = ({ params }) => {
     {
       name: "referringChannel",
       description: "Marketing channel that drove the session. Used to attribute credit in cross-channel reports.",
-      required: "Required for Cross-Channel Journey",
+      required: "Recommended",
       details: {
         type: "String",
         examples: [
