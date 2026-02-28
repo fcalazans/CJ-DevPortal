@@ -56,6 +56,98 @@ cj.sitePage = {
 
 ## Site Page Parameters
 
+<ExpandableParamTable
+  params={[
+    {
+      name: "enterpriseId",
+      description: "Your CJ Enterprise ID. A static value provided by CJ and unique to your account.",
+      required: "Required",
+      details: {
+        type: "ID",
+        format: "Numeric string",
+        examples: [
+          { label: "Example", value: "1234567" },
+        ],
+        note: "This value never changes. Locate it under Account > Settings in your CJ Account Manager dashboard.",
+      },
+    },
+    {
+      name: "pageType",
+      description: "The type of page where the tag is deployed. Drives page-level segmentation and cross-channel journey tracking.",
+      required: "Recommended",
+      details: {
+        type: "PageType",
+        allowedValues: [
+          { label: "Homepage", value: "homepage" },
+          { label: "Product Detail", value: "product" },
+          { label: "Category", value: "category" },
+          { label: "Cart", value: "cart" },
+          { label: "Order Confirmation", value: "confirmation" },
+          { label: "Other", value: "other" },
+        ],
+        note: "See the PageType reference table for the full list of accepted values. Mismatched values will skew funnel attribution reporting.",
+      },
+    },
+    {
+      name: "userId",
+      description: "A unique ID you have assigned to the customer, such as a membership ID or customer ID.",
+      required: "Recommended",
+      details: {
+        type: "String",
+        format: "Alphanumeric string",
+        examples: [
+          { label: "Membership ID", value: "member_00123" },
+          { label: "Customer ID", value: "cust_987654" },
+        ],
+        note: "Do not include any Personally Identifiable Information (PII) in this field. Use an internal, anonymized identifier only.",
+      },
+    },
+    {
+      name: "emailHash",
+      description: "A SHA-256 hash of the customer's email address used for identity resolution.",
+      required: "Recommended",
+      details: {
+        type: "String",
+        format: "SHA-256 hex string",
+        examples: [
+          { label: "Hashed Email", value: "b94d27b9934d3e08a52e52d7da7dabfac484efe04294e576407f7b3f81a7a8a3" },
+        ],
+        note: "Before hashing: remove all leading and trailing whitespace, then convert the email address to lowercase. Pass the resulting SHA-256 hex digest.",
+      },
+    },
+    {
+      name: "referringChannel",
+      description: "The marketing channel that referred the user before they arrived at your site. Only populate this on the landing page of the session.",
+      required: "Recommended",
+      details: {
+        type: "String",
+        allowedValues: [
+          { label: "Affiliate", value: "Affiliate" },
+          { label: "Display", value: "Display" },
+          { label: "Social", value: "Social" },
+          { label: "Search", value: "Search" },
+          { label: "Email", value: "Email" },
+          { label: "Direct Navigation", value: "Direct_Navigation" },
+        ],
+        note: "This field only needs to be populated on the page where the user first arrives. Pass the value dynamically from your UTM parameters or session attribution data.",
+      },
+    },
+    {
+      name: "cartSubtotal",
+      description: "The subtotal of the shopping cart. Only populate this parameter on cart pages.",
+      required: "Optional",
+      details: {
+        type: "Decimal",
+        format: "Decimal number, max 2 decimal places",
+        examples: [
+          { label: "Example", value: "89.99" },
+          { label: "Example", value: "124.50" },
+        ],
+        note: "Do not include taxes, shipping costs, or fees. Pass the pre-tax, pre-shipping subtotal only to ensure consistent cross-session data.",
+      },
+    },
+  ]}
+/>
 <ParamTable
   params={[
     {
