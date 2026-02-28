@@ -112,28 +112,28 @@ description: "Your guide to implementing affiliate tracking built for the modern
 
       <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
         {[
-                        { label: "Universal Tag", color: "#00c5a2" },
-                        { label: "Tracking API (GraphQL)", color: "#4f8ef7" },
-                        { label: "S2S Postback", color: "#a78bfa" },
-                        { label: "File Import", color: "#f5a623" },
-                        { label: "CDP Connectors", color: "#555c6e" }
-                      ].map(({ label, color }) => (
-                        <span key={label} style={{
-                          display: "inline-flex",
-                          alignItems: "center",
-                          gap: "7px",
-                          padding: "6px 14px",
-                          borderRadius: "8px",
-                          fontSize: "12px",
-                          fontWeight: 500,
-                          border: "1px solid rgba(255,255,255,0.08)",
-                          background: "rgba(255,255,255,0.04)",
-                          color: "#8b91a0"
-                        }}>
-                          <span style={{ width: "7px", height: "7px", borderRadius: "50%", background: color, display: "inline-block", flexShrink: 0 }} />
-                          {label}
-                        </span>
-                      ))}
+                                { label: "Universal Tag", color: "#00c5a2" },
+                                { label: "Tracking API (GraphQL)", color: "#4f8ef7" },
+                                { label: "S2S Postback", color: "#a78bfa" },
+                                { label: "File Import", color: "#f5a623" },
+                                { label: "CDP Connectors", color: "#555c6e" }
+                              ].map(({ label, color }) => (
+                                <span key={label} style={{
+                                  display: "inline-flex",
+                                  alignItems: "center",
+                                  gap: "7px",
+                                  padding: "6px 14px",
+                                  borderRadius: "8px",
+                                  fontSize: "12px",
+                                  fontWeight: 500,
+                                  border: "1px solid rgba(255,255,255,0.08)",
+                                  background: "rgba(255,255,255,0.04)",
+                                  color: "#8b91a0"
+                                }}>
+                                  <span style={{ width: "7px", height: "7px", borderRadius: "50%", background: color, display: "inline-block", flexShrink: 0 }} />
+                                  {label}
+                                </span>
+                              ))}
       </div>
     </div>
   </div>
@@ -249,12 +249,12 @@ description: "Your guide to implementing affiliate tracking built for the modern
   <div style={{ marginBottom: "56px" }}>
     <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "8px" }}>
       <div style={{
-                  width: "38px", height: "38px",
-                  borderRadius: "10px",
-                  background: "rgba(0,197,162,0.12)",
-                  display: "flex", alignItems: "center", justifyContent: "center",
-                  fontSize: "18px", flexShrink: 0
-                }}>🚀</div>
+                        width: "38px", height: "38px",
+                        borderRadius: "10px",
+                        background: "rgba(0,197,162,0.12)",
+                        display: "flex", alignItems: "center", justifyContent: "center",
+                        fontSize: "18px", flexShrink: 0
+                      }}>🚀</div>
 
       <h2 style={{ fontFamily: "'Syne', sans-serif", fontSize: "22px", fontWeight: 700, color: "#f0f2f5", margin: 0 }}>
         Setting Up New Tracking
@@ -269,11 +269,11 @@ description: "Your guide to implementing affiliate tracking built for the modern
 
     <div style={{ fontSize: "11px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#555c6e", fontWeight: 600, marginBottom: "14px", display: "flex", alignItems: "center", gap: "8px" }}>
       <span style={{
-                  display: "inline-flex", alignItems: "center", justifyContent: "center",
-                  width: "20px", height: "20px", borderRadius: "50%",
-                  background: "#181c24", border: "1px solid rgba(255,255,255,0.07)",
-                  fontSize: "10px", color: "#8b91a0", fontWeight: 700
-                }}>1</span>
+                        display: "inline-flex", alignItems: "center", justifyContent: "center",
+                        width: "20px", height: "20px", borderRadius: "50%",
+                        background: "#181c24", border: "1px solid rgba(255,255,255,0.07)",
+                        fontSize: "10px", color: "#8b91a0", fontWeight: 700
+                      }}>1</span>
       Implement the Browser-Side Foundation
     </div>
 
@@ -290,18 +290,18 @@ description: "Your guide to implementing affiliate tracking built for the modern
   }}
     >
       <div style={{
-                  width: "44px", height: "44px", borderRadius: "12px",
-                  background: "rgba(0,197,162,0.12)", border: "1px solid rgba(0,197,162,0.3)",
-                  display: "flex", alignItems: "center", justifyContent: "center",
-                  fontSize: "20px", flexShrink: 0
-                }}>🏷️</div>
+                        width: "44px", height: "44px", borderRadius: "12px",
+                        background: "rgba(0,197,162,0.12)", border: "1px solid rgba(0,197,162,0.3)",
+                        display: "flex", alignItems: "center", justifyContent: "center",
+                        fontSize: "20px", flexShrink: 0
+                      }}>🏷️</div>
 
       <div>
         <div style={{
-                        fontSize: "10px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase",
-                        color: "#00c5a2", background: "rgba(0,197,162,0.12)", border: "1px solid rgba(0,197,162,0.25)",
-                        borderRadius: "5px", padding: "2px 8px", display: "inline-block", marginBottom: "8px"
-                      }}>Required · Client-Side</div>
+                                fontSize: "10px", fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase",
+                                color: "#00c5a2", background: "rgba(0,197,162,0.12)", border: "1px solid rgba(0,197,162,0.25)",
+                                borderRadius: "5px", padding: "2px 8px", display: "inline-block", marginBottom: "8px"
+                              }}>Required · Client-Side</div>
         <div style={{ fontFamily: "'Syne', sans-serif", fontSize: "16px", fontWeight: 700, color: "#f0f2f5", marginBottom: "5px" }}>Universal Tag</div>
 
         <div style={{ fontSize: "13.5px", color: "#8b91a0", lineHeight: 1.6 }}>
@@ -314,11 +314,11 @@ description: "Your guide to implementing affiliate tracking built for the modern
 
     <div style={{ fontSize: "11px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#555c6e", fontWeight: 600, marginBottom: "10px", display: "flex", alignItems: "center", gap: "8px" }}>
       <span style={{
-                  display: "inline-flex", alignItems: "center", justifyContent: "center",
-                  width: "20px", height: "20px", borderRadius: "50%",
-                  background: "#181c24", border: "1px solid rgba(255,255,255,0.07)",
-                  fontSize: "10px", color: "#8b91a0", fontWeight: 700
-                }}>2</span>
+                        display: "inline-flex", alignItems: "center", justifyContent: "center",
+                        width: "20px", height: "20px", borderRadius: "50%",
+                        background: "#181c24", border: "1px solid rgba(255,255,255,0.07)",
+                        fontSize: "10px", color: "#8b91a0", fontWeight: 700
+                      }}>2</span>
       Choose Your Server-Side Method
     </div>
 
@@ -326,27 +326,27 @@ description: "Your guide to implementing affiliate tracking built for the modern
 
     <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))", gap: "14px", marginBottom: "14px" }}>
       {[
-                  { tag: "GraphQL API", tagColor: "#4f8ef7", tagBg: "rgba(79,142,247,0.12)", accent: "rgba(79,142,247,0.3)", title: "Advertiser Tracking API", desc: "Best for modern web applications requiring real-time, programmatic event submission." },
-                  { tag: "S2S Postback", tagColor: "#00c5a2", tagBg: "rgba(0,197,162,0.12)", accent: "rgba(0,197,162,0.3)", title: "Server-to-Server Postback", desc: "Ideal for developers who prefer traditional server-side triggers to communicate action events." },
-                  { tag: "Batch Processing", tagColor: "#f5a623", tagBg: "rgba(245,166,35,0.12)", accent: "rgba(245,166,35,0.3)", title: "Orders Data File Import", desc: "Best for high-volume, batch-processing of order data via secure file transfer." }
-                ].map(({ tag, tagColor, tagBg, accent, title, desc }) => (
-                  <div key={title} style={{
-                    background: "#111318",
-                    border: `1px solid rgba(255,255,255,0.07)`,
-                    borderTop: `2px solid ${accent}`,
-                    borderRadius: "12px",
-                    padding: "22px",
-                    transition: "border-color 0.2s"
-                  }}>
-                    <span style={{
-                      fontSize: "10px", fontWeight: 600, letterSpacing: "0.1em", textTransform: "uppercase",
-                      borderRadius: "5px", padding: "3px 8px", display: "inline-block", marginBottom: "12px",
-                      background: tagBg, color: tagColor
-                    }}>{tag}</span>
-                    <div style={{ fontFamily: "'Syne', sans-serif", fontSize: "14px", fontWeight: 700, color: "#f0f2f5", marginBottom: "6px" }}>{title}</div>
-                    <div style={{ fontSize: "13px", color: "#8b91a0", lineHeight: 1.6 }}>{desc}</div>
-                  </div>
-                ))}
+                        { tag: "GraphQL API", tagColor: "#4f8ef7", tagBg: "rgba(79,142,247,0.12)", accent: "rgba(79,142,247,0.3)", title: "Advertiser Tracking API", desc: "Best for modern web applications requiring real-time, programmatic event submission." },
+                        { tag: "S2S Postback", tagColor: "#00c5a2", tagBg: "rgba(0,197,162,0.12)", accent: "rgba(0,197,162,0.3)", title: "Server-to-Server Postback", desc: "Ideal for developers who prefer traditional server-side triggers to communicate action events." },
+                        { tag: "Batch Processing", tagColor: "#f5a623", tagBg: "rgba(245,166,35,0.12)", accent: "rgba(245,166,35,0.3)", title: "Orders Data File Import", desc: "Best for high-volume, batch-processing of order data via secure file transfer." }
+                      ].map(({ tag, tagColor, tagBg, accent, title, desc }) => (
+                        <div key={title} style={{
+                          background: "#111318",
+                          border: `1px solid rgba(255,255,255,0.07)`,
+                          borderTop: `2px solid ${accent}`,
+                          borderRadius: "12px",
+                          padding: "22px",
+                          transition: "border-color 0.2s"
+                        }}>
+                          <span style={{
+                            fontSize: "10px", fontWeight: 600, letterSpacing: "0.1em", textTransform: "uppercase",
+                            borderRadius: "5px", padding: "3px 8px", display: "inline-block", marginBottom: "12px",
+                            background: tagBg, color: tagColor
+                          }}>{tag}</span>
+                          <div style={{ fontFamily: "'Syne', sans-serif", fontSize: "14px", fontWeight: 700, color: "#f0f2f5", marginBottom: "6px" }}>{title}</div>
+                          <div style={{ fontSize: "13px", color: "#8b91a0", lineHeight: 1.6 }}>{desc}</div>
+                        </div>
+                      ))}
     </div>
 
     <div
@@ -368,11 +368,11 @@ description: "Your guide to implementing affiliate tracking built for the modern
   <div style={{ marginBottom: "56px" }}>
     <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "8px" }}>
       <div style={{
-                  width: "38px", height: "38px", borderRadius: "10px",
-                  background: "rgba(79,142,247,0.12)",
-                  display: "flex", alignItems: "center", justifyContent: "center",
-                  fontSize: "18px", flexShrink: 0
-                }}>🛠️</div>
+                        width: "38px", height: "38px", borderRadius: "10px",
+                        background: "rgba(79,142,247,0.12)",
+                        display: "flex", alignItems: "center", justifyContent: "center",
+                        fontSize: "18px", flexShrink: 0
+                      }}>🛠️</div>
 
       <h2 style={{ fontFamily: "'Syne', sans-serif", fontSize: "22px", fontWeight: 700, color: "#f0f2f5", margin: 0 }}>
         Third-Party Connectors
@@ -385,25 +385,25 @@ description: "Your guide to implementing affiliate tracking built for the modern
 
     <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(200px, 1fr))", gap: "12px", marginBottom: "14px" }}>
       {[
-                  { icon: "📡", name: "Tealium EventStream", sub: "CDP Integration" },
-                  { icon: "🏷️", name: "Server-Side GTM", sub: "via Stape.io or Addingwell" }
-                ].map(({ icon, name, sub }) => (
-                  <div key={name} style={{
-                    background: "#111318", border: "1px solid rgba(255,255,255,0.07)",
-                    borderRadius: "12px", padding: "18px 20px",
-                    display: "flex", alignItems: "center", gap: "12px"
-                  }}>
-                    <div style={{
-                      width: "36px", height: "36px", borderRadius: "9px",
-                      background: "#181c24", display: "flex", alignItems: "center",
-                      justifyContent: "center", fontSize: "17px", flexShrink: 0
-                    }}>{icon}</div>
-                    <div>
-                      <div style={{ fontFamily: "'Syne', sans-serif", fontSize: "13px", fontWeight: 700, color: "#f0f2f5", marginBottom: "2px" }}>{name}</div>
-                      <div style={{ fontSize: "11px", color: "#555c6e" }}>{sub}</div>
-                    </div>
-                  </div>
-                ))}
+                        { icon: "📡", name: "Tealium EventStream", sub: "CDP Integration" },
+                        { icon: "🏷️", name: "Server-Side GTM", sub: "via Stape.io or Addingwell" }
+                      ].map(({ icon, name, sub }) => (
+                        <div key={name} style={{
+                          background: "#111318", border: "1px solid rgba(255,255,255,0.07)",
+                          borderRadius: "12px", padding: "18px 20px",
+                          display: "flex", alignItems: "center", gap: "12px"
+                        }}>
+                          <div style={{
+                            width: "36px", height: "36px", borderRadius: "9px",
+                            background: "#181c24", display: "flex", alignItems: "center",
+                            justifyContent: "center", fontSize: "17px", flexShrink: 0
+                          }}>{icon}</div>
+                          <div>
+                            <div style={{ fontFamily: "'Syne', sans-serif", fontSize: "13px", fontWeight: 700, color: "#f0f2f5", marginBottom: "2px" }}>{name}</div>
+                            <div style={{ fontSize: "11px", color: "#555c6e" }}>{sub}</div>
+                          </div>
+                        </div>
+                      ))}
     </div>
 
     <div
@@ -425,11 +425,11 @@ description: "Your guide to implementing affiliate tracking built for the modern
   <div style={{ marginBottom: "56px" }}>
     <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "8px" }}>
       <div style={{
-                  width: "38px", height: "38px", borderRadius: "10px",
-                  background: "rgba(245,166,35,0.12)",
-                  display: "flex", alignItems: "center", justifyContent: "center",
-                  fontSize: "18px", flexShrink: 0
-                }}>✅</div>
+                        width: "38px", height: "38px", borderRadius: "10px",
+                        background: "rgba(245,166,35,0.12)",
+                        display: "flex", alignItems: "center", justifyContent: "center",
+                        fontSize: "18px", flexShrink: 0
+                      }}>✅</div>
 
       <h2 style={{ fontFamily: "'Syne', sans-serif", fontSize: "22px", fontWeight: 700, color: "#f0f2f5", margin: 0 }}>
         Integration Checklist
@@ -442,61 +442,61 @@ description: "Your guide to implementing affiliate tracking built for the modern
 
     <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
       {[
-                  {
-                    num: "01", label: "Assessment & Strategy", numColor: "#4f8ef7", numBg: "rgba(79,142,247,0.12)",
-                    items: [
-                      { title: "Data Audit", desc: "Identify current first-party data sharing protocols with third-party partners." },
-                      { title: "Method Selection", desc: "Evaluate the level of effort between GraphQL, S2S, and File Import based on internal engineering resources." }
-                    ]
-                  },
-                  {
-                    num: "02", label: "Implementation", numColor: "#00c5a2", numBg: "rgba(0,197,162,0.12)",
-                    items: [
-                      { title: "Universal Tag Deployment", desc: "Implement the browser-based tag to capture granular consumer insights." },
-                      { title: "Server-Side Configuration", desc: "Configure your selected backend method to run in parallel with the Universal Tag." },
-                      { title: "Event Mapping", desc: "Align internal event triggers with CJ-required data fields." }
-                    ]
-                  },
-                  {
-                    num: "03", label: "Validation & Launch", numColor: "#f5a623", numBg: "rgba(245,166,35,0.12)",
-                    items: [
-                      { title: "Solution Testing", desc: "Verify that both client-side and server-side implementations are working and sending data accurately." },
-                      { title: "Final Review", desc: "Consult with your CJ account team to review the integration path and address any technical nuances." }
-                    ]
-                  }
-                ].map(({ num, label, numColor, numBg, items }) => (
-                  <div key={num} style={{ background: "#111318", border: "1px solid rgba(255,255,255,0.07)", borderRadius: "12px", overflow: "hidden" }}>
-                    <div style={{
-                      display: "flex", alignItems: "center", gap: "12px",
-                      padding: "15px 20px",
-                      borderBottom: "1px solid rgba(255,255,255,0.07)",
-                      background: "#181c24"
-                    }}>
-                      <div style={{
-                        width: "26px", height: "26px", borderRadius: "8px",
-                        display: "flex", alignItems: "center", justifyContent: "center",
-                        fontFamily: "'Syne', sans-serif", fontSize: "12px", fontWeight: 800,
-                        background: numBg, color: numColor, flexShrink: 0
-                      }}>{num}</div>
-                      <div style={{ fontFamily: "'Syne', sans-serif", fontSize: "14px", fontWeight: 700, color: "#f0f2f5" }}>{label}</div>
-                    </div>
-                    <div style={{ padding: "6px 0 10px" }}>
-                      {items.map(({ title, desc }) => (
-                        <div key={title} style={{ display: "flex", alignItems: "flex-start", gap: "14px", padding: "12px 20px" }}>
+                        {
+                          num: "01", label: "Assessment & Strategy", numColor: "#4f8ef7", numBg: "rgba(79,142,247,0.12)",
+                          items: [
+                            { title: "Data Audit", desc: "Identify current first-party data sharing protocols with third-party partners." },
+                            { title: "Method Selection", desc: "Evaluate the level of effort between GraphQL, S2S, and File Import based on internal engineering resources." }
+                          ]
+                        },
+                        {
+                          num: "02", label: "Implementation", numColor: "#00c5a2", numBg: "rgba(0,197,162,0.12)",
+                          items: [
+                            { title: "Universal Tag Deployment", desc: "Implement the browser-based tag to capture granular consumer insights." },
+                            { title: "Server-Side Configuration", desc: "Configure your selected backend method to run in parallel with the Universal Tag." },
+                            { title: "Event Mapping", desc: "Align internal event triggers with CJ-required data fields." }
+                          ]
+                        },
+                        {
+                          num: "03", label: "Validation & Launch", numColor: "#f5a623", numBg: "rgba(245,166,35,0.12)",
+                          items: [
+                            { title: "Solution Testing", desc: "Verify that both client-side and server-side implementations are working and sending data accurately." },
+                            { title: "Final Review", desc: "Consult with your CJ account team to review the integration path and address any technical nuances." }
+                          ]
+                        }
+                      ].map(({ num, label, numColor, numBg, items }) => (
+                        <div key={num} style={{ background: "#111318", border: "1px solid rgba(255,255,255,0.07)", borderRadius: "12px", overflow: "hidden" }}>
                           <div style={{
-                            width: "18px", height: "18px", borderRadius: "5px",
-                            border: "2px solid rgba(255,255,255,0.12)",
-                            flexShrink: 0, marginTop: "2px"
-                          }} />
-                          <div>
-                            <div style={{ fontSize: "13.5px", fontWeight: 600, color: "#f0f2f5", marginBottom: "3px" }}>{title}</div>
-                            <div style={{ fontSize: "12.5px", color: "#555c6e", lineHeight: 1.6 }}>{desc}</div>
+                            display: "flex", alignItems: "center", gap: "12px",
+                            padding: "15px 20px",
+                            borderBottom: "1px solid rgba(255,255,255,0.07)",
+                            background: "#181c24"
+                          }}>
+                            <div style={{
+                              width: "26px", height: "26px", borderRadius: "8px",
+                              display: "flex", alignItems: "center", justifyContent: "center",
+                              fontFamily: "'Syne', sans-serif", fontSize: "12px", fontWeight: 800,
+                              background: numBg, color: numColor, flexShrink: 0
+                            }}>{num}</div>
+                            <div style={{ fontFamily: "'Syne', sans-serif", fontSize: "14px", fontWeight: 700, color: "#f0f2f5" }}>{label}</div>
+                          </div>
+                          <div style={{ padding: "6px 0 10px" }}>
+                            {items.map(({ title, desc }) => (
+                              <div key={title} style={{ display: "flex", alignItems: "flex-start", gap: "14px", padding: "12px 20px" }}>
+                                <div style={{
+                                  width: "18px", height: "18px", borderRadius: "5px",
+                                  border: "2px solid rgba(255,255,255,0.12)",
+                                  flexShrink: 0, marginTop: "2px"
+                                }} />
+                                <div>
+                                  <div style={{ fontSize: "13.5px", fontWeight: 600, color: "#f0f2f5", marginBottom: "3px" }}>{title}</div>
+                                  <div style={{ fontSize: "12.5px", color: "#555c6e", lineHeight: 1.6 }}>{desc}</div>
+                                </div>
+                              </div>
+                            ))}
                           </div>
                         </div>
                       ))}
-                    </div>
-                  </div>
-                ))}
     </div>
   </div>
 
@@ -507,11 +507,11 @@ description: "Your guide to implementing affiliate tracking built for the modern
   <div style={{ marginBottom: "40px" }}>
     <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "8px" }}>
       <div style={{
-                  width: "38px", height: "38px", borderRadius: "10px",
-                  background: "rgba(0,197,162,0.12)",
-                  display: "flex", alignItems: "center", justifyContent: "center",
-                  fontSize: "18px", flexShrink: 0
-                }}>💬</div>
+                        width: "38px", height: "38px", borderRadius: "10px",
+                        background: "rgba(0,197,162,0.12)",
+                        display: "flex", alignItems: "center", justifyContent: "center",
+                        fontSize: "18px", flexShrink: 0
+                      }}>💬</div>
 
       <h2 style={{ fontFamily: "'Syne', sans-serif", fontSize: "22px", fontWeight: 700, color: "#f0f2f5", margin: 0 }}>
         Support & Resources
@@ -524,19 +524,19 @@ description: "Your guide to implementing affiliate tracking built for the modern
 
     <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))", gap: "12px" }}>
       {[
-                  { icon: "📄", title: "Documentation", desc: "Review CJ's technical docs and example implementation guides." },
-                  { icon: "👤", title: "Account Team", desc: "Contact your dedicated CJ account representative for direct guidance." },
-                  { icon: "🎫", title: "Support Center", desc: "Submit a technical inquiry via the CJ Support Center ticketing system." }
-                ].map(({ icon, title, desc }) => (
-                  <div key={title} style={{
-                    background: "#111318", border: "1px solid rgba(255,255,255,0.07)",
-                    borderRadius: "12px", padding: "20px"
-                  }}>
-                    <div style={{ fontSize: "22px", marginBottom: "10px" }}>{icon}</div>
-                    <div style={{ fontFamily: "'Syne', sans-serif", fontSize: "14px", fontWeight: 700, color: "#f0f2f5", marginBottom: "6px" }}>{title}</div>
-                    <div style={{ fontSize: "12.5px", color: "#555c6e", lineHeight: 1.6 }}>{desc}</div>
-                  </div>
-                ))}
+                        { icon: "📄", title: "Documentation", desc: "Review CJ's technical docs and example implementation guides." },
+                        { icon: "👤", title: "Account Team", desc: "Contact your dedicated CJ account representative for direct guidance." },
+                        { icon: "🎫", title: "Support Center", desc: "Submit a technical inquiry via the CJ Support Center ticketing system." }
+                      ].map(({ icon, title, desc }) => (
+                        <div key={title} style={{
+                          background: "#111318", border: "1px solid rgba(255,255,255,0.07)",
+                          borderRadius: "12px", padding: "20px"
+                        }}>
+                          <div style={{ fontSize: "22px", marginBottom: "10px" }}>{icon}</div>
+                          <div style={{ fontFamily: "'Syne', sans-serif", fontSize: "14px", fontWeight: 700, color: "#f0f2f5", marginBottom: "6px" }}>{title}</div>
+                          <div style={{ fontSize: "12.5px", color: "#555c6e", lineHeight: 1.6 }}>{desc}</div>
+                        </div>
+                      ))}
     </div>
   </div>
 </div>
@@ -551,7 +551,7 @@ description: "Your guide to implementing affiliate tracking built for the modern
 
 `}</HTMLBlock>
 
-<ParamTable
+<ExpandableParamTable
   params={[
     {
       name: "enterpriseId",
