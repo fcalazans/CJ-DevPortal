@@ -541,9 +541,92 @@ description: "Your guide to implementing affiliate tracking built for the modern
   </div>
 </div>
 
-
 <Accordion title="My Accordion Title" icon="fa-info-circle">
   Lorem ipsum dolor sit amet, **consectetur adipiscing elit.** Ut enim
   ad minim veniam, quis nostrud exercitation ullamco. Excepteur sint
   occaecat cupidatat non proident!
 </Accordion>
+
+<HTMLBlock>{`
+
+`}</HTMLBlock>
+
+<ParamTable
+  params={[
+    {
+      name: "enterpriseId",
+      description: "Your CJ Enterprise ID. Found in your CJ Account Manager dashboard.",
+      required: "Required",
+      details: {
+        type: "String",
+        format: "Numeric string",
+        examples: [
+          { label: "Example", value: "1234567" },
+          { label: "Example", value: "9876543" },
+        ],
+        note: "Your Enterprise ID is unique to your account and never changes. Locate it under Account > Settings in CJ's platform.",
+      },
+    },
+    {
+      name: "pageType",
+      description: "Type of page where the tag is deployed. Drives cross-channel journey segmentation.",
+      required: "Required for Cross-Channel Journey",
+      details: {
+        type: "String",
+        allowedValues: [
+          { label: "Home", value: "homepage" },
+          { label: "Product Detail", value: "product" },
+          { label: "Category", value: "category" },
+          { label: "Cart", value: "cart" },
+          { label: "Order Confirmation", value: "confirmation" },
+          { label: "Other", value: "other" },
+        ],
+        note: "Use 'confirmation' exclusively on your order confirmation page. Mismatched values will skew funnel attribution.",
+      },
+    },
+    {
+      name: "referringChannel",
+      description: "Marketing channel that drove the session. Used to attribute credit in cross-channel reports.",
+      required: "Required for Cross-Channel Journey",
+      details: {
+        type: "String",
+        examples: [
+          { label: "Paid Search", value: "paid_search" },
+          { label: "Email", value: "email" },
+          { label: "Organic Social", value: "organic_social" },
+          { label: "Affiliate", value: "affiliate" },
+          { label: "Direct", value: "direct" },
+        ],
+        note: "Pass the value dynamically from your UTM parameters or session data. Use snake_case to ensure consistent reporting.",
+      },
+    },
+    {
+      name: "cartSubtotal",
+      description: "Cart subtotal. Applicable on cart pages only. Do not include taxes or shipping.",
+      required: "Optional",
+      details: {
+        type: "Number",
+        format: "Decimal, max 2 decimal places",
+        examples: [
+          { label: "Example", value: "89.99" },
+          { label: "Example", value: "124.50" },
+        ],
+        note: "Exclude taxes, shipping fees, and discounts. Pass the pre-discount subtotal to keep data consistent across sessions.",
+      },
+    },
+    {
+      name: "items",
+      description: "All items in the shopping cart. Only populate on cart pages.",
+      required: "Optional",
+      details: {
+        type: "Array of objects",
+        format: "JSON array",
+        examples: [
+          { label: "Single Item", value: '[{ "itemId": "SKU-001", "quantity": 2, "price": 49.99 }]' },
+          { label: "Multiple Items", value: '[{ "itemId": "SKU-001", "qty": 1 }, { "itemId": "SKU-042", "qty": 3 }]' },
+        ],
+        note: "Each object should include at minimum itemId, quantity, and unitPrice. Do not include taxes or shipping line items.",
+      },
+    },
+  ]}
+/>
