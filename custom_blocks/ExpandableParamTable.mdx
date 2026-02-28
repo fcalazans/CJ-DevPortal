@@ -37,13 +37,17 @@ export const ExpandableParamTable = ({ params }) => {
     header: {
       display: 'grid',
       gridTemplateColumns: '200px 1fr 220px 32px',
-      padding: '10px 16px',
       background: '#025450',
       color: '#fff',
       fontSize: '11px',
       fontWeight: '600',
       letterSpacing: '0.08em',
       textTransform: 'uppercase',
+    },
+    headerCell: {
+      padding: '10px 16px',
+      display: 'flex',
+      alignItems: 'center',
     },
     row: {
       borderTop: '1px solid #edf2f7',
@@ -193,10 +197,10 @@ export const ExpandableParamTable = ({ params }) => {
       )}
 
       <div style={styles.header}>
-        <span>Parameter</span>
-        <span>Description</span>
-        <span>Required</span>
-        <span />
+        <div style={styles.headerCell}>Parameter</div>
+        <div style={styles.headerCell}>Description</div>
+        <div style={styles.headerCell}>Required</div>
+        <div style={styles.headerCell} />
       </div>
 
       {params.map(({ name, description, required, details }) => {
