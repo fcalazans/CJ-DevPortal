@@ -1,15 +1,18 @@
 ---
 name: DynamicCodeBlock
 ---
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 
 export const DynamicCodeBlock = (props) => {
   const snippet = props.snippet;
   const paramKeys = props.params;
   const label = props.label || 'Code';
+  const language = props.language || 'javascript';
 
+  const codeRef = useRef(null);
   const [resolved, setResolved] = useState(snippet);
 
+  // Resolve {{placeholders}} from URL params
   useEffect(() => {
     if (typeof window === 'undefined') return;
     const urlParams = new URLSearchParams(window.location.search);
@@ -21,14 +24,28 @@ export const DynamicCodeBlock = (props) => {
     setResolved(result);
   }, [snippet]);
 
+  // Run Prism after resolved content updates
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    if (!codeRef.current) return;
+    if (typeof Prism === 'undefined') return;
+    Prism.highlightElement(codeRef.current);
+  }, [resolved]);
+
   return (
     <div style={{ borderRadius: '8px', overflow: 'hidden', fontFamily: "'IBM Plex Mono', 'Fira Code', monospace", fontSize: '13px', lineHeight: '1.7', marginBottom: '16px', boxShadow: '0 2px 8px rgba(0,0,0,0.18)' }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 14px', background: '#1a1f2e', borderBottom: '1px solid #2d3448' }}>
         <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#025450', display: 'inline-block' }} />
         <span style={{ fontSize: '11px', fontWeight: '600', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#8892a4' }}>{label}</span>
       </div>
-      <pre style={{ margin: 0, padding: '16px 18px', background: '#0f1117', overflowX: 'auto', whiteSpace: 'pre-wrap', wordBreak: 'break-all', color: '#c9d1d9' }}>
-        <code>{resolved}</code>
+      <pre style={{ margin: 0, padding: '16px 18px', background: '#0f1117', overflowX: 'auto', whiteSpace: 'pre-wrap', wordBreak: 'break-all' }}
+           className={'language-' + language}>
+        <code
+          ref={codeRef}
+          className={'language-' + language}
+        >
+          {resolved}
+        </code>
       </pre>
     </div>
   );
@@ -36,6 +53,7 @@ export const DynamicCodeBlock = (props) => {
 
 <DynamicCodeBlock
   label="JavaScript"
+  language="javascript"
   snippet={`cj_options = {
   enterpriseId: '{{enterpriseId}}',
   pageType: '{{pageType}}',
