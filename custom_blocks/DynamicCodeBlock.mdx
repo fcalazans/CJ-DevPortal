@@ -1,7 +1,7 @@
 ---
 name: DynamicCodeBlock
 ---
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect } from 'react';
 
 export const DynamicCodeBlock = (props) => {
   const snippet = props.snippet;
@@ -9,8 +9,37 @@ export const DynamicCodeBlock = (props) => {
   const label = props.label || 'Code';
   const language = props.language || 'javascript';
 
-  const codeRef = useRef(null);
   const [resolved, setResolved] = useState(snippet);
+  const [highlighted, setHighlighted] = useState('');
+  const [prismReady, setPrismReady] = useState(false);
+
+  // Inject Prism JS + dark theme CSS into <head> once
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+
+    const PRISM_JS  = 'https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js';
+    const PRISM_CSS = 'https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-okaidia.min.css';
+
+    // Inject CSS if not already present
+    if (!document.querySelector('link[href="' + PRISM_CSS + '"]')) {
+      const link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = PRISM_CSS;
+      document.head.appendChild(link);
+    }
+
+    // Inject JS if not already present
+    if (!document.querySelector('script[src="' + PRISM_JS + '"]')) {
+      const script = document.createElement('script');
+      script.src = PRISM_JS;
+      script.async = true;
+      script.onload = () => setPrismReady(true);
+      document.head.appendChild(script);
+    } else {
+      // Already loaded
+      setPrismReady(true);
+    }
+  }, []);
 
   // Resolve {{placeholders}} from URL params
   useEffect(() => {
@@ -24,13 +53,14 @@ export const DynamicCodeBlock = (props) => {
     setResolved(result);
   }, [snippet]);
 
-  // Run Prism after resolved content updates
+  // Run Prism highlight once both resolved content and Prism are ready
   useEffect(() => {
-    if (typeof window === 'undefined') return;
-    if (!codeRef.current) return;
+    if (!prismReady) return;
     if (typeof Prism === 'undefined') return;
-    Prism.highlightElement(codeRef.current);
-  }, [resolved]);
+    const lang = Prism.languages[language] || Prism.languages.javascript;
+    const html = Prism.highlight(resolved, lang, language);
+    setHighlighted(html);
+  }, [resolved, prismReady]);
 
   return (
     <div style={{ borderRadius: '8px', overflow: 'hidden', fontFamily: "'IBM Plex Mono', 'Fira Code', monospace", fontSize: '13px', lineHeight: '1.7', marginBottom: '16px', boxShadow: '0 2px 8px rgba(0,0,0,0.18)' }}>
@@ -38,14 +68,11 @@ export const DynamicCodeBlock = (props) => {
         <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#025450', display: 'inline-block' }} />
         <span style={{ fontSize: '11px', fontWeight: '600', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#8892a4' }}>{label}</span>
       </div>
-      <pre style={{ margin: 0, padding: '16px 18px', background: '#0f1117', overflowX: 'auto', whiteSpace: 'pre-wrap', wordBreak: 'break-all' }}
-           className={'language-' + language}>
-        <code
-          ref={codeRef}
-          className={'language-' + language}
-        >
-          {resolved}
-        </code>
+      <pre style={{ margin: 0, padding: '16px 18px', background: '#272822', overflowX: 'auto', whiteSpace: 'pre-wrap', wordBreak: 'break-all' }}>
+        {highlighted
+          ? <code dangerouslySetInnerHTML={{ __html: highlighted }} />
+          : <code style={{ color: '#c9d1d9' }}>{resolved}</code>
+        }
       </pre>
     </div>
   );
