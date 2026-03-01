@@ -91,13 +91,6 @@ export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys }
       color: "#a0aec0",
       marginBottom: "10px",
     },
-    tableWrap: {
-      border: "1px solid #e2e8f0",
-      borderRadius: "10px",
-      overflow: "hidden",
-      boxShadow: "0 1px 4px rgba(0,0,0,0.05)",
-      display: "block",
-    },
     table: {
       width: "100%",
       borderCollapse: "collapse",
@@ -114,9 +107,29 @@ export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys }
       color: "#fff",
       whiteSpace: "nowrap",
     },
+    lastColTh: {
+      padding: "10px 16px",
+      textAlign: "left",
+      fontSize: "11px",
+      fontWeight: "600",
+      letterSpacing: "0.08em",
+      textTransform: "uppercase",
+      background: "#025450",
+      color: "#fff",
+      whiteSpace: "nowrap",
+      borderRight: "1px solid #e2e8f0",
+    },
     td: {
       padding: "10px 16px",
       borderTop: "1px solid #edf2f7",
+      fontSize: "13px",
+      color: "#4a5568",
+      verticalAlign: "middle",
+    },
+    lastColTd: {
+      padding: "10px 16px",
+      borderTop: "1px solid #edf2f7",
+      borderRight: "1px solid #e2e8f0",
       fontSize: "13px",
       color: "#4a5568",
       verticalAlign: "middle",
@@ -184,40 +197,40 @@ export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys }
         {search ? ` · matching "${search}"` : ""}
       </div>
 
-      <div style={s.tableWrap}>
-        <table style={s.table}>
-          <thead>
+      <table style={s.table}>
+        <thead>
+          <tr>
+            {columns.map((col, i) => (
+              <th key={col.key} style={i === columns.length - 1 ? s.lastColTh : s.th}>
+                {col.label}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {filtered.length === 0 ? (
             <tr>
-              {columns.map((col) => (
-                <th key={col.key} style={s.th}>{col.label}</th>
-              ))}
+              <td colSpan={columns.length} style={s.empty}>
+                No results match your filter.
+              </td>
             </tr>
-          </thead>
-          <tbody>
-            {filtered.length === 0 ? (
-              <tr>
-                <td colSpan={columns.length} style={s.empty}>
-                  No results match your filter.
-                </td>
+          ) : (
+            filtered.map((row, i) => (
+              <tr key={i} style={{ background: i % 2 === 0 ? "#fff" : "#f9fafb" }}>
+                {columns.map((col, j) => (
+                  <td key={col.key} style={j === columns.length - 1 ? s.lastColTd : s.td}>
+                    {col.render
+                      ? col.render(row[col.key], row)
+                      : col.isCode
+                      ? <code style={s.defaultCode}>{row[col.key]}</code>
+                      : row[col.key]}
+                  </td>
+                ))}
               </tr>
-            ) : (
-              filtered.map((row, i) => (
-                <tr key={i} style={{ background: i % 2 === 0 ? "#fff" : "#f9fafb" }}>
-                  {columns.map((col) => (
-                    <td key={col.key} style={s.td}>
-                      {col.render
-                        ? col.render(row[col.key], row)
-                        : col.isCode
-                        ? <code style={s.defaultCode}>{row[col.key]}</code>
-                        : row[col.key]}
-                    </td>
-                  ))}
-                </tr>
-              ))
-            )}
-          </tbody>
-        </table>
-      </div>
+            ))
+          )}
+        </tbody>
+      </table>
     </div>
   );
 };
