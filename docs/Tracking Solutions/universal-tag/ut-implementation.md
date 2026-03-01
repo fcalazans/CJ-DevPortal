@@ -126,6 +126,33 @@ cj.sitePage = {
   ]}
 />
 
+<FilterableParamTable
+  columns={[
+    { key: "Parameters", label: "Parameters", isCode: true },
+    { key: "whenToUse", label: "When to Use" },
+    { key: "verticals", label: "Business Vertical" },
+    { key: "test", label: "test"},
+  ]}
+  filters={[
+    {
+      key: "verticals",
+      label: "Vertical",
+      options: ["Retail", "Finance", "Travel", "Network Services"],
+    },
+  ]}
+  searchKeys={["parameters", "whenToUse"]}
+  rows={[
+    { Parameters: "homepage", whenToUse: "Homepage and main landing pages", verticals: "All" },
+    { Parameters: "confirmation", whenToUse: "Order and booking confirmation page", verticals: "All" },
+  ]}
+  />
+
+
+
+
+
+
+
 ### Accepted values for `pageType`
 
 | Page Type          | When to Use               | Business Vertical                 |
