@@ -141,22 +141,22 @@ cj.sitePage = {
   ]}
   searchKeys={["value", "notes"]}
   rows={[
-    { value: "accountCenter", verticals: "All Verticals", notes: "Any pages within the account center after the user has logged in" },
-    { value: "accountSignup", verticals: "All Verticals", notes: "" },
+    { value: "homepage", verticals: "Retail, Network Services, Finance, Travel", notes: "" },
+    { value: "department", verticals: "Retail, Network Services, Finance", notes: "" },
+    { value: "category", verticals: "Retail, Network Services, Finance", notes: "" },
+    { value: "subCategory", verticals: "Retail, Network Services, Finance", notes: "" },
+    { value: "productDetail", verticals: "Retail, Network Services, Finance", notes: "" },
+    { value: "cart", verticals: "Retail, Network Services, Finance, Travel", notes: "Pass all items in the cart, if possible. Follow the format outlined in the Site Tag code example" },
+    { value: "searchResults", verticals: "Retail, Network Services, Finance, Travel", notes: "" },
+    { value: "storeLocator", verticals: "Retail, Network Services", notes: "" },
+    { value: "accountSignup", verticals: "Retail, Network Services, Finance, Travel", notes: "" },
+    { value: "accountCenter", verticals: "Retail, Network Services, Finance, Travel", notes: "Any pages within the account center after the user has logged in" },
+    { value: "conversionConfirmation", verticals: "Retail, Network Services, Finance, Travel", notes: "" },
+    { value: "information", verticals: "Travel", notes: "" },
+    { value: "propertyResults", verticals: "Travel", notes: "" },
+    { value: "propertyDetail", verticals: "Travel", notes: "" },
     { value: "applicationStart", verticals: "Finance", notes: "" },
     { value: "branchLocator", verticals: "Finance", notes: "" },
-    { value: "cart", verticals: "Retail, Network Services, Travel", notes: "Pass all items in the cart, if possible. Follow the format outlined in the Site Tag code example" },
-    { value: "category", verticals: "Retail, Network Services, Finance", notes: "" },
-    { value: "conversionConfirmation", verticals: "All Verticals", notes: "" },
-    { value: "department", verticals: "Retail, Network Services, Finance", notes: "" },
-    { value: "homepage", verticals: "All Verticals", notes: "" },
-    { value: "information", verticals: "Travel", notes: "" },
-    { value: "productDetail", verticals: "Retail, Network Services, Finance", notes: "" },
-    { value: "propertyDetail", verticals: "Travel", notes: "" },
-    { value: "propertyResults", verticals: "Travel", notes: "" },
-    { value: "searchResults", verticals: "All Verticals", notes: "" },
-    { value: "storeLocator", verticals: "Retail, Network Services", notes: "" },
-    { value: "subCategory", verticals: "Retail, Network Services, Finance", notes: "" },
   ]}
 />
 
