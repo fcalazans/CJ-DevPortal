@@ -219,9 +219,10 @@ export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys }
 
 <FilterableParamTable
   columns={[
-    { key: "value", label: "Value", isCode: true },
+    { key: "Parameters", label: "Parameters", isCode: true },
     { key: "whenToUse", label: "When to Use" },
     { key: "verticals", label: "Business Vertical" },
+    { key: "test", label: "test"},
   ]}
   filters={[
     {
@@ -230,9 +231,9 @@ export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys }
       options: ["Retail", "Finance", "Travel", "Network Services"],
     },
   ]}
-  searchKeys={["value", "whenToUse"]}
+  searchKeys={["parameters", "whenToUse"]}
   rows={[
-    { value: "homepage", whenToUse: "Homepage and main landing pages", verticals: "All" },
-    { value: "confirmation", whenToUse: "Order and booking confirmation page", verticals: "All" },
+    { Parameters: "homepage", whenToUse: "Homepage and main landing pages", verticals: "All" },
+    { Parameters: "confirmation", whenToUse: "Order and booking confirmation page", verticals: "All" },
   ]}
 />
