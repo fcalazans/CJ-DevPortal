@@ -126,9 +126,13 @@ cj.sitePage = {
   ]}
 />
 
+
+
+### Accepted values for `pageType`
+
 <FilterableParamTable
   description="All values are supported across verticals. The list below reflects the most common usage per vertical."
-	columns={[
+  columns={[
     { key: "value", label: "Page Type", isCode: true },
     { key: "verticals", label: "Advertiser Vertical" },
     { key: "notes", label: "Notes" },
@@ -160,26 +164,6 @@ cj.sitePage = {
     { value: "branchLocator", verticals: "Finance", notes: "" },
   ]}
 />
-
-### Accepted values for `pageType`
-
-| Page Type          | When to Use               | Business Vertical                 |
-| ------------------ | ------------------------- | --------------------------------- |
-| `homepage`         | Homepage/landing page     | All                               |
-| `category`         | Category listing pages    | Retail, Network Services, Finance |
-| `subCategory`      | Subcategory pages         | Retail, Network Services, Finance |
-| `department`       | Department pages          | Retail, Network Services, Finance |
-| `productDetail`    | Individual product pages  | Retail, Network Services, Finance |
-| `cart`             | Shopping cart page        | Retail, Network Services, Travel  |
-| `searchResults`    | Search results page       | All                               |
-| `accountCenter`    | Account/profile pages     | All                               |
-| `accountSignup`    | Registration/signup pages | All                               |
-| `applicationStart` | Application start pages   | Finance                           |
-| `branchLocator`    | Branch/location finder    | Finance                           |
-| `storeLocator`     | Store location finder     | Retail, Network Services          |
-| `information`      | Information/content pages | Travel                            |
-| `propertyDetail`   | Individual property pages | Travel                            |
-| `propertyResults`  | Property search results   | Travel                            |
 
 ### Accepted values for `referringChannel`
 
