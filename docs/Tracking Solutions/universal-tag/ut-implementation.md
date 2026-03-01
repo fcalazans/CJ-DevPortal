@@ -126,8 +126,6 @@ cj.sitePage = {
   ]}
 />
 
-
-
 ### Accepted values for `pageType`
 
 <FilterableParamTable
