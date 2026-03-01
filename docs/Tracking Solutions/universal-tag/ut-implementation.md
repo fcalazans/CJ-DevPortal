@@ -127,7 +127,8 @@ cj.sitePage = {
 />
 
 <FilterableParamTable
-  columns={[
+  description="All values are supported across verticals. The list below reflects the most common usage per vertical."
+	columns={[
     { key: "value", label: "Page Type", isCode: true },
     { key: "verticals", label: "Advertiser Vertical" },
     { key: "notes", label: "Notes" },
