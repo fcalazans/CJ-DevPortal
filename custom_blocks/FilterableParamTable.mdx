@@ -153,16 +153,6 @@ export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys, 
 
   return (
     <div style={s.wrapper}>
-			{description && (
-  			<p style={{
-    			fontSize: "13px",
-    			color: "#718096",
-    			marginBottom: "12px",
-    			lineHeight: "1.6",
-  		}}>
-    		{description}
-  </p>
-)}
       <div style={s.controls}>
         <div style={s.searchWrap}>
           <span style={s.searchIcon}>
@@ -206,7 +196,15 @@ export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys, 
           : ""}
         {search ? ` · matching "${search}"` : ""}
       </div>
-
+				{description && (
+  				<p style={{
+    				fontSize: "13px",
+    				color: "#718096",
+   	 				marginBottom: "12px",
+  	  			lineHeight: "1.6",
+          }}>
+          {description}
+					</p>)}
       <table style={s.table}>
         <thead>
           <tr>
