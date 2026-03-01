@@ -3,7 +3,6 @@ name: FilterableParamTable
 ---
 import { useState } from "react";
 
-
 export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys }) => {
   const defaultFilters = filters.reduce((acc, f) => ({ ...acc, [f.key]: "All" }), {});
   const [activeFilters, setActiveFilters] = useState(defaultFilters);
@@ -138,11 +137,7 @@ export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys }
 
   return (
     <div style={s.wrapper}>
-
-      {/* Controls */}
       <div style={s.controls}>
-
-        {/* Search */}
         <div style={s.searchWrap}>
           <span style={s.searchIcon}>
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
@@ -157,8 +152,6 @@ export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys }
             onChange={(e) => setSearch(e.target.value)}
           />
         </div>
-
-        {/* Filter tab groups */}
         {filters.map((f) => (
           <div key={f.key} style={s.filterGroup}>
             <span style={s.filterLabel}>{f.label}:</span>
@@ -177,7 +170,6 @@ export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys }
         ))}
       </div>
 
-      {/* Result count */}
       <div style={s.meta}>
         Showing {filtered.length} of {rows.length} values
         {filters.some((f) => activeFilters[f.key] !== "All")
@@ -189,7 +181,6 @@ export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys }
         {search ? ` · matching "${search}"` : ""}
       </div>
 
-      {/* Table */}
       <table style={s.table}>
         <thead>
           <tr>
@@ -222,55 +213,26 @@ export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys }
           )}
         </tbody>
       </table>
-
     </div>
   );
 };
 
-
-// ─── Example: pageType parameter ──────────────────────────────────────────────
-
-export default function Preview() {
-  return (
-    <div style={{ padding: "32px", background: "#f8fafc", minHeight: "100vh" }}>
-
-      <h3 style={{ fontFamily: "Inter, sans-serif", fontSize: "14px", fontWeight: "700", color: "#025450", marginBottom: "20px", letterSpacing: "0.02em" }}>
-        pageType — Accepted Values
-      </h3>
-
-      <FilterableParamTable
-        columns={[
-          { key: "value", label: "Value", isCode: true },
-          { key: "whenToUse", label: "When to Use" },
-          { key: "verticals", label: "Business Vertical" },
-        ]}
-        filters={[
-          {
-            key: "verticals",
-            label: "Vertical",
-            options: ["Retail", "Finance", "Travel", "Network Services"],
-          },
-        ]}
-        searchKeys={["value", "whenToUse"]}
-        rows={[
-          { value: "homepage", whenToUse: "Homepage and main landing pages", verticals: "All" },
-          { value: "category", whenToUse: "Category listing pages", verticals: "Retail, Network Services, Finance" },
-          { value: "subCategory", whenToUse: "Subcategory pages", verticals: "Retail, Network Services, Finance" },
-          { value: "department", whenToUse: "Department pages", verticals: "Retail, Network Services, Finance" },
-          { value: "productDetail", whenToUse: "Individual product pages", verticals: "Retail, Network Services, Finance" },
-          { value: "cart", whenToUse: "Shopping cart page", verticals: "Retail, Network Services, Travel" },
-          { value: "searchResults", whenToUse: "Search results page", verticals: "All" },
-          { value: "accountCenter", whenToUse: "Account and profile pages", verticals: "All" },
-          { value: "accountSignup", whenToUse: "Registration and signup pages", verticals: "All" },
-          { value: "applicationStart", whenToUse: "Application start pages", verticals: "Finance" },
-          { value: "branchLocator", whenToUse: "Branch and location finder", verticals: "Finance" },
-          { value: "storeLocator", whenToUse: "Store location finder", verticals: "Retail, Network Services" },
-          { value: "information", whenToUse: "Informational and content pages", verticals: "Travel" },
-          { value: "propertyDetail", whenToUse: "Individual property pages", verticals: "Travel" },
-          { value: "propertyResults", whenToUse: "Property search results", verticals: "Travel" },
-          { value: "confirmation", whenToUse: "Order and booking confirmation page", verticals: "All" },
-        ]}
-      />
-    </div>
-  );
-}
+<FilterableParamTable
+  columns={[
+    { key: "value", label: "Value", isCode: true },
+    { key: "whenToUse", label: "When to Use" },
+    { key: "verticals", label: "Business Vertical" },
+  ]}
+  filters={[
+    {
+      key: "verticals",
+      label: "Vertical",
+      options: ["Retail", "Finance", "Travel", "Network Services"],
+    },
+  ]}
+  searchKeys={["value", "whenToUse"]}
+  rows={[
+    { value: "homepage", whenToUse: "Homepage and main landing pages", verticals: "All" },
+    { value: "confirmation", whenToUse: "Order and booking confirmation page", verticals: "All" },
+  ]}
+/>
