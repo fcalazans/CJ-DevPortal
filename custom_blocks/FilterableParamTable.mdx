@@ -3,7 +3,7 @@ name: FilterableParamTable
 ---
 import { useState } from "react";
 
-export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys }) => {
+export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys, description }) => {
   const defaultFilters = filters.reduce((acc, f) => ({ ...acc, [f.key]: "All" }), {});
   const [activeFilters, setActiveFilters] = useState(defaultFilters);
   const [search, setSearch] = useState("");
@@ -153,6 +153,16 @@ export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys }
 
   return (
     <div style={s.wrapper}>
+			{description && (
+  			<p style={{
+    			fontSize: "13px",
+    			color: "#718096",
+    			marginBottom: "12px",
+    			lineHeight: "1.6",
+  		}}>
+    		{description}
+  </p>
+)}
       <div style={s.controls}>
         <div style={s.searchWrap}>
           <span style={s.searchIcon}>
@@ -236,7 +246,8 @@ export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys }
 };
 
 <FilterableParamTable
-  columns={[
+  description="All values are supported across verticals. The list below reflects the most common usage per vertical."
+	columns={[
     { key: "Parameters", label: "Parameters", isCode: true },
     { key: "whenToUse", label: "When to Use" },
     { key: "verticals", label: "Business Vertical" },
