@@ -126,36 +126,6 @@ cj.sitePage = {
   ]}
 />
 
-<ParamTable
-  params={[
-    {
-      name: "enterpriseId",
-      description: "Your CJ Enterprise ID.",
-      required: "Required"
-    },
-    {
-      name: "pageType",
-      description: <span>Type of page. See <a href="#accepted-values-for-pagetype">pageType table</a> below.</span>,
-      required: "Cross-Channel"
-    },
-    {
-      name: "referringChannel",
-      description: <span>Marketing channel source. See <a href="#accepted-values-for-referringchannel">referringChannel table</a> below. </span>,
-      required: "Cross-Channel"
-    },
-    {
-      name: "cartSubtotal",
-      description: "Cart subtotal. Applicable on cart pages only.",
-      required: "Optional"
-    },
-    {
-      name: "items",
-      description: "All items in the shopping cart. Only populate when the user is on a cart page. Do not include taxes or shipping costs.",
-      required: "Optional"
-    }
-  ]}
-/>
-
 ### Accepted values for `pageType`
 
 | Page Type          | When to Use               | Business Vertical                 |
