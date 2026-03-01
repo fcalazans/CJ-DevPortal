@@ -128,10 +128,9 @@ cj.sitePage = {
 
 <FilterableParamTable
   columns={[
-    { key: "Parameters", label: "Parameters", isCode: true },
-    { key: "whenToUse", label: "When to Use" },
-    { key: "verticals", label: "Business Vertical" },
-    { key: "test", label: "test"},
+    { key: "value", label: "Page Type", isCode: true },
+    { key: "verticals", label: "Advertiser Vertical" },
+    { key: "notes", label: "Notes" },
   ]}
   filters={[
     {
@@ -140,18 +139,26 @@ cj.sitePage = {
       options: ["Retail", "Finance", "Travel", "Network Services"],
     },
   ]}
-  searchKeys={["parameters", "whenToUse"]}
+  searchKeys={["value", "notes"]}
   rows={[
-    { Parameters: "homepage", whenToUse: "Homepage and main landing pages", verticals: "All" },
-    { Parameters: "confirmation", whenToUse: "Order and booking confirmation page", verticals: "All" },
+    { value: "accountCenter", verticals: "All Verticals", notes: "Any pages within the account center after the user has logged in" },
+    { value: "accountSignup", verticals: "All Verticals", notes: "" },
+    { value: "applicationStart", verticals: "Finance", notes: "" },
+    { value: "branchLocator", verticals: "Finance", notes: "" },
+    { value: "cart", verticals: "Retail, Network Services, Travel", notes: "Pass all items in the cart, if possible. Follow the format outlined in the Site Tag code example" },
+    { value: "category", verticals: "Retail, Network Services, Finance", notes: "" },
+    { value: "conversionConfirmation", verticals: "All Verticals", notes: "" },
+    { value: "department", verticals: "Retail, Network Services, Finance", notes: "" },
+    { value: "homepage", verticals: "All Verticals", notes: "" },
+    { value: "information", verticals: "Travel", notes: "" },
+    { value: "productDetail", verticals: "Retail, Network Services, Finance", notes: "" },
+    { value: "propertyDetail", verticals: "Travel", notes: "" },
+    { value: "propertyResults", verticals: "Travel", notes: "" },
+    { value: "searchResults", verticals: "All Verticals", notes: "" },
+    { value: "storeLocator", verticals: "Retail, Network Services", notes: "" },
+    { value: "subCategory", verticals: "Retail, Network Services, Finance", notes: "" },
   ]}
-  />
-
-
-
-
-
-
+/>
 
 ### Accepted values for `pageType`
 
