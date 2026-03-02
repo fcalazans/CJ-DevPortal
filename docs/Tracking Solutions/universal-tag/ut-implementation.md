@@ -197,7 +197,7 @@ Place this code **only** on order confirmation, thank you, or conversion complet
   snippet={`<script type="text/javascript">
 if (!window.cj) window.cj = {};
 cj.order = {
-		enterpriseId: {{enterpriseId}},
+enterpriseId: {{enterpriseId}},
     actionTrackerId: {{actionTrackerId}},
     orderId: {oid},
     cjeventOrder: {cjevent},
