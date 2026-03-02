@@ -197,11 +197,11 @@ Place this code **only** on order confirmation, thank you, or conversion complet
   snippet={`<script type="text/javascript">
 if (!window.cj) window.cj = {};
 cj.order = {
-    enterpriseId: {{enterpriseId}},
-    pageType: 'conversionConfirmation',
+		enterpriseId: {{enterpriseId}},
+    actionTrackerId: {{actionTrackerId}},
     orderId: {oid},
     cjeventOrder: {cjevent},
-    actionTrackerId: {{actionTrackerId}},
+    pageType: 'conversionConfirmation',
     currency: {currency},
     amount: {amount},
     discount: {cartDiscount},
@@ -230,6 +230,16 @@ cj.order = {
 <ExpandableParamTable
   params={[
     {
+      name: "enterpriseId",
+      description: "Your CJ Enterprise ID. A static value provided by CJ and unique to your account.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "ID",
+        format: "Numeric string",
+      },
+    },
+		{
       name: "actionTrackerId",
       description: "A static value provided by CJ. Each account may have multiple actions, each referenced by a different actionTrackerId.",
       required: "Required",
@@ -253,20 +263,20 @@ cj.order = {
         note: "Truncated after 96 characters. Do not include PII such as email addresses. Spaces and special characters are not permitted.",
       },
     },
-    {
-      name: "enterpriseId",
-      description: "Your CJ Enterprise ID. A static value provided by CJ and unique to your account.",
+		{
+      name: "cjeventOrder",
+      description: "The CJ Event ID from the cje cookie stored on the advertiser's site. Used to attribute the order to the correct CJ event.",
       required: "Required",
-      expandable: false,
+      expandable: true,
       details: {
-        type: "ID",
-        format: "Numeric string",
+        type: "String",
+        note: "Read this value directly from the cje cookie. If the cookie is not present, do not pass an empty string — omit the parameter entirely.",
       },
     },
     {
       name: "amount",
       description: "The order total in the currency specified by the currency parameter. Do not include shipping or tax.",
-      required: "Required",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "Decimal",
@@ -281,7 +291,7 @@ cj.order = {
     {
       name: "currency",
       description: "Three-letter currency code identifying the currency of the order amount. Defaults to the advertiser's functional currency if omitted.",
-      required: "Required",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "String",
@@ -291,13 +301,13 @@ cj.order = {
           { value: "GBP" },
           { value: "EUR" },
         ],
-        note: "Submitting an empty value will cause a transaction error. For a full list of supported currency codes, visit the CJ Support Center.",
+        note: "If a currency value is not returned, the transaction will default to your account's functional currency.",
       },
     },
     {
       name: "discount",
       description: "Discount amount applied to the order in the original currency.",
-      required: "Required",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "Decimal",
@@ -312,7 +322,7 @@ cj.order = {
     {
       name: "coupon",
       description: "The coupon or voucher code used in the transaction.",
-      required: "Optional",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "String",
@@ -321,16 +331,6 @@ cj.order = {
           { value: "WELCOME10" },
         ],
         note: "Leave empty or omit if no coupon was used.",
-      },
-    },
-    {
-      name: "cjeventOrder",
-      description: "The CJ Event ID from the cje cookie stored on the advertiser's site. Used to attribute the order to the correct CJ event.",
-      required: "Required",
-      expandable: true,
-      details: {
-        type: "String",
-        note: "Read this value directly from the cje cookie. If the cookie is not present, do not pass an empty string — omit the parameter entirely.",
       },
     },
   ]}
