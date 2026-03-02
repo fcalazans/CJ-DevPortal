@@ -6,7 +6,10 @@ icon: far fa-cookie
 metadata:
   robots: index
 ---
-This guide explains how to implement an HTTP cookie to capture CJ's Click ID during redirects, which ensures accurate tracking and conversion reporting.
+<SectionWhite anchor="plugin">
+
+This guide explains how to implement an HTTP cookie to capture CJ's Click ID during redirects, which ensures accurate tracking and conversion reporting.  
+</SectionWhite>
 
 # Overview
 
@@ -47,7 +50,7 @@ if ($clickId) {
         'path' => '/',
         'domain' => '.yoursite.com', // Include subdomain with leading dot
         'secure' => true,
-        'httponly' => true,
+        'httponly' => false,
         'samesite' => 'Lax'
     ]);
 }
