@@ -159,7 +159,7 @@ cj.sitePage = {
   ]}
 />
 
-## Site Page Examples
+## `cj.sitePage` Examples
 
 ```javascript Home Page
 cj.sitePage = {
