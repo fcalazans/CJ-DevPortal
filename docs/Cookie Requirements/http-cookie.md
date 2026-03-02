@@ -13,6 +13,18 @@ metadata:
 # Overview
 
 <SectionWhite anchor="plugin">
+   <FeatureGrid>
+    <FeatureWhite icon="📡" title="Standalone S2S Tracking" description="Replaces browser-based tracking entirely when client-side tracking is unreliable or infeasible" />
+
+    <FeatureWhite
+      icon="♾️"
+      title="Concurrent S2S Tracking (Recommended)"
+      description="
+Maintains existing frontend tracking and adds server-side backup for missed conversions"
+    />
+  </FeatureGrid>
+
+
   HTTP cookies provide a reliable mechanism for capturing and storing the Click ID when users are redirected from affiliate links to your website. This method is especially valuable for:
 
   * Maintaining tracking across redirects
