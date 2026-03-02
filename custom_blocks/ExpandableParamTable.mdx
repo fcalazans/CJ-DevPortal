@@ -251,9 +251,8 @@ export const ExpandableParamTable = ({ params }) => {
                     <div>
                       <div style={styles.detailsLabel}>Examples</div>
                       <div style={styles.detailsGrid}>
-                        {details.examples.map(({ label, value }) => (
+                        {details.examples.map(({ value }) => (
                           <div style={styles.chip} key={value}>
-                            {label && <span style={styles.chipLabel}>{label}</span>}
                             <span>{value}</span>
                           </div>
                         ))}
