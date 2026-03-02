@@ -101,7 +101,7 @@ cj.sitePage = {
           { value: "Email" },
           { value: "Direct_Navigation" },
         ],
-        note: "This field only needs to be populated on the page where the user first arrives. Pass the value dynamically from your UTM parameters or session attribution data.",
+        note: "This field only needs to be populated on the page where the user first arrives. For Cross Channel Journey tracking, use the exact values shown above",
       },
     },
     {
