@@ -151,8 +151,11 @@ metadata:
   If tracking isn't working properly:
 
   ✅  Verify the Click ID is present in incoming URLs
+
   ✅  Confirm the cookie is being set correctly (check browser dev tools)
+
   ✅  Ensure the cookie value is successfully retrieved during conversion
+
   ✅  Check that the cookie hasn't expired before conversion
 </SectionWhite>
 
