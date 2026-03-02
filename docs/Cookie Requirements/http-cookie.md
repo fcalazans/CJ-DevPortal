@@ -150,10 +150,10 @@ metadata:
 <SectionWhite anchor="plugin">
   If tracking isn't working properly:
 
-  1✅ . Verify the Click ID is present in incoming URLs
-  2. Confirm the cookie is being set correctly (check browser dev tools)
-  3. Ensure the cookie value is successfully retrieved during conversion
-  4. Check that the cookie hasn't expired before conversion
+  ✅  Verify the Click ID is present in incoming URLs
+  ✅  Confirm the cookie is being set correctly (check browser dev tools)
+  ✅  Ensure the cookie value is successfully retrieved during conversion
+  ✅  Check that the cookie hasn't expired before conversion
 </SectionWhite>
 
 # Additional Resources
