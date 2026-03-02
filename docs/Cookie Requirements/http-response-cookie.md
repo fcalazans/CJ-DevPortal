@@ -8,7 +8,7 @@ metadata:
 ---
 This guide explains how to implement a HTTP cookie to capture CJ's Event ID during redirects ensuring accurate tracking and reporting of conversions.
 
-## Overview
+# Overview
 
 HTTP cookies provide a reliable mechanism for capturing and storing CJ's Event ID when users are redirected from affiliate links to your website. This method is especially valuable for:
 
@@ -16,7 +16,7 @@ HTTP cookies provide a reliable mechanism for capturing and storing CJ's Event I
 * Handling scenarios where client-side JavaScript might not execute reliably
 * Supporting conversion attribution in multi-step purchase flows
 
-## Implementation Steps
+# Implementation Steps
 
 1. **Capture the CJEVENT parameter**
 
