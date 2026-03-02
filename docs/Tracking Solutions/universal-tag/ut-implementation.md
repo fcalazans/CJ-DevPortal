@@ -385,20 +385,20 @@ cj.order = {
         note: "Decimal quantities are not supported. For example, quantity=1.0 is read as quantity=10. Maximum 100 items per order.",
       },
     },
-    {
-      name: "discount",
-      description: "Discount applied to this specific item in the transaction. Use this for product-level promotions such as a sale price on an individual SKU. For order-wide discounts, use the top-level discount parameter.",
-      required: "Optional",
-      expandable: true,
-      details: {
-        type: "Decimal",
-        format: "Numeric, max 2 decimal places",
-        examples: [
-          { value: "5.00" },
-        ],
-        note: "The discount is spread across all units: (unitPrice - (discount / quantity)) × quantity. For example, unitPrice=10, quantity=2, discount=5 results in a subtotal of 15.00.",
-      },
-    },
+ {
+  name: "discount",
+  description: "Discount applied to this specific item in the transaction. Use this for product-level promotions such as a sale price on an individual SKU. For order-wide discounts, use the top-level discount parameter.",
+  required: "Optional",
+  expandable: true,
+  details: {
+    type: "Decimal",
+    format: "Numeric, max 2 decimal places",
+    examples: [
+      { value: "5.00" },
+    ],
+    note: "The discount is divided evenly across all units. For example, a 5.00 discount on 2 units at 10.00 each reduces each unit to 7.50, giving a subtotal of 15.00.",
+  },
+},
   ]}
 />
 
