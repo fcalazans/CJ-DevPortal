@@ -192,6 +192,38 @@ cj.sitePage = {
 
 Place this code **only** on order confirmation, thank you, or conversion complete pages:
 
+<DynamicCodeBlock
+  label="Conversion Tag"
+  snippet={`<script type="text/javascript">
+if (!window.cj) window.cj = {};
+cj.order = {
+    enterpriseId: {{enterpriseId}},
+    pageType: 'conversionConfirmation',
+    orderId: '{oid}',
+    cjeventOrder: {cjevent},
+    actionTrackerId: {{actionTrackerId}},
+    currency: {currency},
+    amount: {amount},
+    discount: {cartDiscount},
+    coupon: {coupon},
+    items: [
+        { itemId: 'sku1', unitPrice: 29.99, quantity: 2, discount: 5.00},
+        { itemId: 'sku2', unitPrice: 15.50, quantity: 1, discount: 0}
+    ]
+};
+</script>
+<script type='text/javascript'>
+(function(a,b,c,d){
+    a='https://www.mczbf.com/tags/{{tagId}}/tag.js';
+    b=document;c='script';d=b.createElement(c);d.src=a;
+    d.type='text/java'+c;d.async=true;
+    d.id='cjapitag';
+    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
+})();
+</script>`}
+  params={[{ key: "tagId", fallback: "{tagId}" },{key:"enterpriseId", fallback: "{enterpriseId}"},{key:"actionTrackerId", fallback: "{actionTrackerId}"}]}
+/>
+
 ```html Advanced (Item Level)
 <!-- BEGIN CJ CONVERSION TAG -->
 <script type="text/javascript">
