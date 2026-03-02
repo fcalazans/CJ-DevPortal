@@ -227,8 +227,6 @@ cj.order = {
 
 ## Conversion Tag Parameters
 
-<br />
-
 <ExpandableParamTable
   params={[
     {
@@ -369,14 +367,71 @@ cj.order = {
 
 ## Item-Level Parameters
 
-| Parameter   | Type    | Description                                                         | Required   |
-| ----------- | ------- | ------------------------------------------------------------------- | ---------- |
-| `itemId`    | String  | Product SKU/ID (≤100 chars, alphanumeric + dashes/underscores only) | ✅ Yes      |
-| `unitPrice` | Number  | Price per individual item                                           | ✅ Yes      |
-| `quantity`  | Integer | Number of items (no decimals)                                       | ✅ Yes      |
-| `discount`  | Number  | Item-Level discount (e.g. 20% off PRODUCT_SKU_1)                    | ⚪ Optional |
+<br />
 
-***
+<ExpandableParamTable
+  params={[
+    {
+      name: "itemId",
+      description: "The identifier for the individual item purchased, such as a SKU or product ID.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Alphanumeric, dashes, and underscores only",
+        examples: [
+          { value: "SKU-001" },
+          { value: "PROD_4521" },
+        ],
+        note: "Maximum 100 items per order. SKU values must be 100 characters or fewer. Spaces and special characters are not permitted.",
+      },
+    },
+    {
+      name: "unitPrice",
+      description: "The price of a single unit of the item. Do not multiply by quantity.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        format: "Numeric only, no currency symbols or commas",
+        examples: [
+          { value: "13.49" },
+          { value: "3.00" },
+        ],
+        note: "Pass the price of one item regardless of quantity. For example, pass 3.00 for two items at 3.00 each — not 6.00. Maximum 100 items per order.",
+      },
+    },
+    {
+      name: "quantity",
+      description: "The number of units purchased for this item. Multiplied by unitPrice to calculate the item total.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Integer",
+        format: "Whole numbers only",
+        examples: [
+          { value: "1" },
+          { value: "3" },
+        ],
+        note: "Decimal quantities are not supported. For example, quantity=1.0 is read as quantity=10. Maximum 100 items per order.",
+      },
+    },
+    {
+      name: "discount",
+      description: "An optional discount applied to this specific item in the transaction.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        format: "Numeric, max 2 decimal places",
+        examples: [
+          { value: "5.00" },
+        ],
+        note: "The discount is spread across all units: (unitPrice - (discount / quantity)) × quantity. For example, unitPrice=10, quantity=2, discount=5 results in a subtotal of 15.00.",
+      },
+    },
+  ]}
+/>
 
 ### Order Total Calculation
 
