@@ -6,11 +6,11 @@ icon: far fa-cookie
 metadata:
   robots: index
 ---
-This guide explains how to implement a HTTP cookie to capture CJ's Event ID during redirects ensuring accurate tracking and reporting of conversions.
+This guide explains how to implement an HTTP cookie to capture CJ's Click ID during redirects, which ensures accurate tracking and conversion reporting.
 
 # Overview
 
-HTTP cookies provide a reliable mechanism for capturing and storing CJ's Event ID when users are redirected from affiliate links to your website. This method is especially valuable for:
+HTTP cookies provide a reliable mechanism for capturing and storing the Click ID when users are redirected from affiliate links to your website. This method is especially valuable for:
 
 * Maintaining tracking across redirects
 * Handling scenarios where client-side JavaScript might not execute reliably
@@ -37,7 +37,7 @@ click\_id = request.args.get('cjevent')\`
 
 2. **Set the HTTP cookie**
 
-Once you've captured the click ID, set a cookie with appropriate attributes:
+Once you've captured the Click ID, set a cookie with appropriate attributes:
 
 ```php PHP
 // Example using PHP
@@ -139,7 +139,7 @@ Include the retrieved Click ID in your conversion tracking call:
 
 If tracking isn't working properly:
 
-1. Verify the click ID is present in incoming URLs
+1. Verify the Click ID is present in incoming URLs
 2. Confirm the cookie is being set correctly (check browser dev tools)
 3. Ensure the cookie value is successfully retrieved during conversion
 4. Check that the cookie hasn't expired before conversion
