@@ -28,8 +28,8 @@ This section covers the Site Page Tag implementation for all pages on your site,
 if (!window.cj) window.cj = {};
 cj.sitePage = {
     enterpriseId: {{enterpriseId}},
-    pageType: {pageType},
-    referringChannel: {referringChannel},
+    pageType: '{pageType}',
+    referringChannel: '{referringChannel}',
     cartSubtotal: {cartSubtotal},
     items: [
       { itemId: 'sku1', unitPrice: 9.99, quantity: 2, discount: 0 },
