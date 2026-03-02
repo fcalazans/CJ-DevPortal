@@ -50,7 +50,7 @@ cj.sitePage = {
   If there are any questions regarding required parameters, please contact a Client Integration Engineer
 </Callout>
 
-## Site Page Parameters
+## Site Page Tag Parameters
 
 <ExpandableParamTable
   params={[
@@ -225,21 +225,149 @@ cj.order = {
   params={[{ key: "tagId", fallback: "{tagId}" },{key:"enterpriseId", fallback: "{enterpriseId}"},{key:"actionTrackerId", fallback: "{actionTrackerId}"}]}
 />
 
-### 2.2 Conversion Parameters
+## Conversion Tag Parameters
 
-| Parameter         | Description                                     | Required   |
-| ----------------- | ----------------------------------------------- | ---------- |
-| `enterpriseId`    | Your CJ Enterprise ID (provided by CJ)          | ✅ Yes      |
-| `pageType`        | Always `'conversionConfirmation'`               | ✅ Yes      |
-| `orderId`         | Unique order identifier (no PII)                | ✅ Yes      |
-| `actionTrackerId` | Conversion action ID (provided by CJ)           | ✅ Yes      |
-| `currency`        | ISO currency code (e.g., 'USD')                 | ✅ Yes      |
-| `amount`          | Order total (excluding tax/shipping)            | ✅ Yes      |
-| `cjeventOrder`    | Value from 'cje' cookie                         | ✅ Yes      |
-| `discount`        | Cart-Level discount (e.g. 50% off entire order) | ⚪ Optional |
-| `coupon`          | Coupon/promo code used                          | ⚪ Optional |
+<br />
 
-### 2.3 Item Parameters
+<ExpandableParamTable
+  params={[
+    {
+      name: "actionTrackerId",
+      description: "A static value provided by CJ. Each account may have multiple actions, each referenced by a different actionTrackerId.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "ID",
+      },
+    },
+    {
+      name: "orderId",
+      description: "A unique identifier for the order, such as an order number or invoice ID. Used to reconcile orders between your system and CJ.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "ID",
+        format: "Alphanumeric, dashes, and underscores only",
+        examples: [
+          { value: "ORDER-00123" },
+          { value: "INV_987654" },
+        ],
+        note: "Truncated after 96 characters. Do not include PII such as email addresses. Spaces and special characters are not permitted.",
+      },
+    },
+    {
+      name: "enterpriseId",
+      description: "Your CJ Enterprise ID. A static value provided by CJ and unique to your account.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "ID",
+        format: "Numeric string",
+      },
+    },
+    {
+      name: "amount",
+      description: "The order total in the currency specified by the currency parameter. Do not include shipping or tax.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        format: "Numeric, max 2 decimal places",
+        examples: [
+          { value: "89.99" },
+          { value: "124.50" },
+        ],
+        note: "Do not include shipping or tax. If a currency other than your functional currency is specified, CJ converts the amount automatically using current exchange rates.",
+      },
+    },
+    {
+      name: "currency",
+      description: "Three-letter currency code identifying the currency of the order amount. Defaults to the advertiser's functional currency if omitted.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "ISO 4217 three-letter currency code",
+        examples: [
+          { value: "USD" },
+          { value: "GBP" },
+          { value: "EUR" },
+        ],
+        note: "Submitting an empty value will cause a transaction error. For a full list of supported currency codes, visit the CJ Support Center.",
+      },
+    },
+    {
+      name: "discount",
+      description: "Discount amount applied to the order in the original currency.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        format: "Numeric, max 2 decimal places",
+        examples: [
+          { value: "10.00" },
+          { value: "5.50" },
+        ],
+        note: "Pass 0.00 if no discount was applied. Do not omit this field.",
+      },
+    },
+    {
+      name: "coupon",
+      description: "The coupon or voucher code used in the transaction.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "String",
+        examples: [
+          { value: "SAVE20" },
+          { value: "WELCOME10" },
+        ],
+        note: "Leave empty or omit if no coupon was used.",
+      },
+    },
+    {
+      name: "cjeventOrder",
+      description: "The CJ Event ID from the cje cookie stored on the advertiser's site. Used to attribute the order to the correct CJ event.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        note: "Read this value directly from the cje cookie. If the cookie is not present, do not pass an empty string — omit the parameter entirely.",
+      },
+    },
+    {
+      name: "userId",
+      description: "A unique ID you have assigned to the customer, such as a membership ID or customer ID.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Alphanumeric string",
+        examples: [
+          { value: "member_00123" },
+          { value: "cust_987654" },
+        ],
+        note: "Do not include any Personally Identifiable Information (PII). Use an internal, anonymized identifier only.",
+      },
+    },
+    {
+      name: "emailHash",
+      description: "A SHA-256 hash of the customer's email address used for identity resolution.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "SHA-256 hex string",
+        examples: [
+          { value: "b94d27b9934d3e08a52e52d7da7dabfac484efe04294e576407f7b3f81a7a8a3" },
+        ],
+        note: "Before hashing: remove all leading and trailing whitespace, then convert the email to lowercase. Pass the resulting SHA-256 hex digest.",
+      },
+    },
+  ]}
+/>
+
+## Item-Level Parameters
 
 | Parameter   | Type    | Description                                                         | Required   |
 | ----------- | ------- | ------------------------------------------------------------------- | ---------- |
