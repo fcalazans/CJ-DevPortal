@@ -307,7 +307,7 @@ cj.order = {
     {
       name: "discount",
       description: "Discount amount applied to the whole order.",
-      required: "Recommended",
+      required: "Optional",
       expandable: true,
       details: {
         type: "Decimal",
@@ -322,7 +322,7 @@ cj.order = {
     {
       name: "coupon",
       description: "The coupon or voucher code used in the transaction.",
-      required: "Recommended",
+      required: "Optional",
       expandable: true,
       details: {
         type: "String",
