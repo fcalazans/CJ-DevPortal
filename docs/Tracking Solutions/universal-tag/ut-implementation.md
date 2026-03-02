@@ -122,7 +122,7 @@ cj.sitePage = {
   ]}
 />
 
-### Accepted values for `pageType`
+## Accepted values for `pageType`
 
 <FilterableParamTable
   description="All values are supported across verticals. The list below reflects the most common usage per vertical."
@@ -159,7 +159,7 @@ cj.sitePage = {
   ]}
 />
 
-### Site Page Examples
+## Site Page Examples
 
 ```javascript Home Page
 cj.sitePage = {
