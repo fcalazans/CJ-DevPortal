@@ -333,35 +333,6 @@ cj.order = {
         note: "Read this value directly from the cje cookie. If the cookie is not present, do not pass an empty string — omit the parameter entirely.",
       },
     },
-    {
-      name: "userId",
-      description: "A unique ID you have assigned to the customer, such as a membership ID or customer ID.",
-      required: "Optional",
-      expandable: true,
-      details: {
-        type: "String",
-        format: "Alphanumeric string",
-        examples: [
-          { value: "member_00123" },
-          { value: "cust_987654" },
-        ],
-        note: "Do not include any Personally Identifiable Information (PII). Use an internal, anonymized identifier only.",
-      },
-    },
-    {
-      name: "emailHash",
-      description: "A SHA-256 hash of the customer's email address used for identity resolution.",
-      required: "Optional",
-      expandable: true,
-      details: {
-        type: "String",
-        format: "SHA-256 hex string",
-        examples: [
-          { value: "b94d27b9934d3e08a52e52d7da7dabfac484efe04294e576407f7b3f81a7a8a3" },
-        ],
-        note: "Before hashing: remove all leading and trailing whitespace, then convert the email to lowercase. Pass the resulting SHA-256 hex digest.",
-      },
-    },
   ]}
 />
 
