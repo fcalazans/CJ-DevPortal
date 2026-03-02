@@ -126,12 +126,7 @@ metadata:
 
 # Cookie Specifications
 
-e
-
-<br />
-
 <SectionWhite anchor="plugin">
-
   * **Name**: `cje` (recommended) / Required if using **Google Tag Manager**
   * **Value**: The Click ID value from the `cjevent` URL parameter
   * **Expiration**: 13 months (recommended)
@@ -139,7 +134,6 @@ e
   * **Path**: `/` (to make the cookie available across entire site)
   * **Secure**: Set to `true`
   * **HttpOnly**: Set to `false`
-      
 </SectionWhite>
 
 # Important Considerations
