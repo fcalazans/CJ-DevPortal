@@ -30,11 +30,7 @@ cj.sitePage = {
     enterpriseId: {{enterpriseId}},
     pageType: '{pageType}',
     referringChannel: '{referringChannel}',
-    cartSubtotal: {cartSubtotal},
-    items: [
-      { itemId: 'sku1', unitPrice: 9.99, quantity: 2, discount: 0 },
-      { itemId: 'sku2', unitPrice: 5.99, quantity: 1, discount: 0 }
-      ]
+    cartSubtotal: {cartSubtotal}
 };
 </script>
 
