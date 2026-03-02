@@ -306,17 +306,17 @@ cj.order = {
     },
     {
       name: "discount",
-      description: "Discount amount applied to the order in the original currency.",
+      description: "Discount amount applied to the whole order.",
       required: "Recommended",
       expandable: true,
       details: {
         type: "Decimal",
         format: "Numeric, max 2 decimal places",
         examples: [
-          { value: "10.00" },
-          { value: "5.50" },
+          { value: 10.00 },
+          { value: 5.50 },
         ],
-        note: "Pass 0.00 if no discount was applied. Do not omit this field.",
+        note: "Total discount applied to the order as a whole. Use this for cart-level promotions such as a percentage off the entire order or a flat order discount. For item-level discounts, use the discount field within each item in the items array.",
       },
     },
     {
@@ -337,8 +337,6 @@ cj.order = {
 />
 
 ## Item-Level Parameters
-
-<br />
 
 <ExpandableParamTable
   params={[
@@ -389,7 +387,7 @@ cj.order = {
     },
     {
       name: "discount",
-      description: "An optional discount applied to this specific item in the transaction.",
+      description: "Discount applied to this specific item in the transaction. Use this for product-level promotions such as a sale price on an individual SKU. For order-wide discounts, use the top-level discount parameter.",
       required: "Optional",
       expandable: true,
       details: {
