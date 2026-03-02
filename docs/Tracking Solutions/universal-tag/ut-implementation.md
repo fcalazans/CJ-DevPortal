@@ -159,7 +159,7 @@ cj.sitePage = {
   ]}
 />
 
-## Site Page Examples
+## Examples
 
 ```javascript Home Page
 cj.sitePage = {
@@ -402,90 +402,7 @@ cj.order = {
   ]}
 />
 
-### Order Total Calculation
-
-When using item-level tracking, the order subtotal is automatically calculated from the individual item data using the following formula:
-
-**For each item:** `Item Subtotal = ((unitPrice × quantity) - itemDiscount)`
-
-**For the complete order:** `Order Total = ((Sum of all Item Subtotals) - cartDiscount)`
-
-#### Calculation Example
-
-```javascript Only Item-Level Discount
-cj.order = {
-    ...
-    discount: 0,
-    items: [
-        { itemId: 'PRODUCT_SKU_1', unitPrice: 29.99, quantity: 2, discount: 5.00},
-        { itemId: 'PRODUCT_SKU_2', unitPrice: 15.50, quantity: 1, discount: 0}
-    ]
-};
-
-//Item 1 Calculation:
-//Base total: $29.99 × 2 = $59.98
-//With discount: $59.98 - $5.00 = $54.98
-
-//Item 2 Calculation:
-//Base total: $15.50 × 1 = $15.50
-//With discount: $15.50 - $0 = $15.50
-
-Final Commissionable Subtotal: $54.98 + $15.50 = $70.48
-```
-```javascript Only Cart-Level Discount
-cj.order = {
-    ...
-    discount: 50,
-    items: [
-        { itemId: 'PRODUCT_SKU_1', unitPrice: 29.99, quantity: 2, discount: 0},
-        { itemId: 'PRODUCT_SKU_2', unitPrice: 15.50, quantity: 1, discount: 0}
-    ]
-};
-
-//Item 1 Calculation:
-//Base total: $29.99 × 2 = $59.98
-//With discount: $59.98 - $0 = $59.98
-
-//Item 2 Calculation:
-//Base total: $15.50 × 1 = $15.50
-//With discount: $15.50 - $0 = $15.50
-
-Order Total: $59.98 + $15.50 = $75.48
-Final Commissionable Subtotal: $75.48 - $50 = $25.48
-```
-```javascript Both Item-Level & Cart-Level Discounts
-cj.order = {
-    ...
-    discount: 50,
-    items: [
-        { itemId: 'PRODUCT_SKU_1', unitPrice: 29.99, quantity: 2, discount: 5.00},
-        { itemId: 'PRODUCT_SKU_2', unitPrice: 15.50, quantity: 1, discount: 0}
-    ]
-};
-
-//Item 1 Calculation:
-//Base total: $29.99 × 2 = $59.98
-//With discount: $59.98 - $5 = $54.98
-
-//Item 2 Calculation:
-//Base total: $15.50 × 1 = $15.50
-//With discount: $15.50 - $0 = $15.50
-
-Order Total: $54.98 + $15.50 = $70.48
-Final Commissionable Subtotal: $70.48 - $50 = $20.48
-```
-
-<Callout icon="💡" theme="default">
-  ### **Important Notes**
-
-  * The `discount` field **in the items array** represents the total discount amount applied to that specific item (not per-unit discount)
-  * The `discount` field **outside the items array** represents the total discount amount applied to the total order amount
-  * The final commissionable subtotal takes into consideration **both discount fields** so please ensure you are returning the discount values to each respective field to ensure the final commissionable subtotal is accurate
-</Callout>
-
-***
-
-### Example: Conversion Page Implementation
+## Examples
 
 ```html Advanced (Item Level)
 <script type="text/javascript">
