@@ -161,29 +161,21 @@ cj.sitePage = {
 
 ### Site Page Examples
 
-```html Home Page
-<script type='text/javascript'>
-if (!window.cj) window.cj = {};
+```javascript Home Page
 cj.sitePage = {
     enterpriseId: 00000000,
     pageType: 'homepage',
     referringChannel: 'Affiliate'
 };
-</script>
 ```
-```html Product Page
-<script type='text/javascript'>
-if (!window.cj) window.cj = {};
+```javascript Product Page
 cj.sitePage = {
     enterpriseId: 00000000,
     pageType: 'productDetail',
     referringChannel: 'Search'
-};
-</script>
+}
 ```
-```html Cart Page
-<script type='text/javascript'>
-if (!window.cj) window.cj = {};
+```javascript Cart Page
 cj.sitePage = {
     enterpriseId: 00000000,
     pageType: 'cart',
@@ -194,7 +186,6 @@ cj.sitePage = {
         {itemId: 'PROD-002', unitPrice: 10.45, quantity: 1}
     ]
 };
-</script>
 ```
 
 # Conversion Page Tag
