@@ -7,11 +7,12 @@ metadata:
   robots: index
 ---
 <SectionWhite anchor="plugin">
-
-This guide explains how to implement an HTTP cookie to capture CJ's Click ID during redirects, which ensures accurate tracking and conversion reporting.  
+  This guide explains how to implement an HTTP cookie to capture CJ's Click ID during redirects, which ensures accurate tracking and conversion reporting.
 </SectionWhite>
 
 # Overview
+
+<SectionWhite anchor="plugin">
 
 HTTP cookies provide a reliable mechanism for capturing and storing the Click ID when users are redirected from affiliate links to your website. This method is especially valuable for:
 
@@ -19,7 +20,11 @@ HTTP cookies provide a reliable mechanism for capturing and storing the Click ID
 * Handling scenarios where client-side JavaScript might not execute reliably
 * Supporting conversion attribution in multi-step purchase flows
 
+</SectionWhite>
+
 # Implementation Steps
+
+<SectionWhite anchor="plugin">
 
 1. **Capture the CJEVENT parameter**
 
@@ -121,7 +126,11 @@ Include the retrieved Click ID in your conversion tracking call:
 ```Text Data File (backend)
 ```
 
-## Cookie Specifications
+</SectionWhite>
+
+# Cookie Specifications
+
+<SectionWhite anchor="plugin">
 
 * **Name**: `cje` (recommended) / Required if using **Google Tag Manager**
 * **Value**: The Click ID value from the `cjevent` URL parameter
@@ -131,14 +140,22 @@ Include the retrieved Click ID in your conversion tracking call:
 * **Secure**: Set to `true`
 * **HttpOnly**: Set to `false`
 
-## Important Considerations
+</SectionWhite>
+
+# Important Considerations
+
+<SectionWhite anchor="plugin">
 
 * **GDPR/CCPA Compliance**: Ensure your cookie implementation and data processing comply with applicable privacy regulations
 * **First-Party Context**: These cookies are set in your first-party context
 * **Cookie Size**: Click IDs are typically under 100 characters, well within cookie size limits
 * **Cross-Domain Tracking**: For multi-domain scenarios, additional implementation may be required
 
-## Troubleshooting
+</SectionWhite>
+
+# Troubleshooting
+
+<SectionWhite anchor="plugin">
 
 If tracking isn't working properly:
 
@@ -147,6 +164,12 @@ If tracking isn't working properly:
 3. Ensure the cookie value is successfully retrieved during conversion
 4. Check that the cookie hasn't expired before conversion
 
-## Additional Resources
+</SectionWhite>
+
+# Additional Resources
+
+<SectionWhite anchor="plugin">
 
 For implementation questions or advanced configurations, please contact CJ support through your account manager.
+
+</SectionWhite>
