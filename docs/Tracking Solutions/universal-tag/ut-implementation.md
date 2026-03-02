@@ -159,18 +159,7 @@ cj.sitePage = {
   ]}
 />
 
-### Accepted values for `referringChannel`
-
-For Cross Channel Journey tracking, use these exact values:
-
-* `Affiliate`
-* `Display`
-* `Social`
-* `Search`
-* `Email`
-* `Direct_Navigation`
-
-#### Site Page Examples
+### Site Page Examples
 
 ```html Home Page
 <script type='text/javascript'>
@@ -201,24 +190,14 @@ cj.sitePage = {
     referringChannel: 'Affiliate',
     cartSubtotal: 89.97,
     items: [
-        {
-            itemId: 'PROD-001',
-            unitPrice: 29.99,
-            quantity: 2
-        },
-        {
-            itemId: 'PROD-002',
-            unitPrice: 29.99,
-            quantity: 1
-        }
+        {itemId: 'PROD-001',unitPrice: 29.99, quantity: 2},
+        {itemId: 'PROD-002', unitPrice: 10.45, quantity: 1}
     ]
 };
 </script>
 ```
 
-## Step 2: Implement Conversion Tracking
-
-### 2.1 Add Conversion Tag to Confirmation Pages
+# Conversion Page Tag
 
 Place this code **only** on order confirmation, thank you, or conversion complete pages:
 
