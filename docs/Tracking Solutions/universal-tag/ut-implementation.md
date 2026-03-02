@@ -165,7 +165,7 @@ cj.sitePage = {
 <script type='text/javascript'>
 if (!window.cj) window.cj = {};
 cj.sitePage = {
-    enterpriseId: '00000000',
+    enterpriseId: 00000000,
     pageType: 'homepage',
     referringChannel: 'Affiliate'
 };
@@ -175,7 +175,7 @@ cj.sitePage = {
 <script type='text/javascript'>
 if (!window.cj) window.cj = {};
 cj.sitePage = {
-    enterpriseId: '00000000',
+    enterpriseId: 00000000,
     pageType: 'productDetail',
     referringChannel: 'Search'
 };
@@ -185,7 +185,7 @@ cj.sitePage = {
 <script type='text/javascript'>
 if (!window.cj) window.cj = {};
 cj.sitePage = {
-    enterpriseId: '00000000',
+    enterpriseId: 00000000,
     pageType: 'cart',
     referringChannel: 'Affiliate',
     cartSubtotal: 89.97,
