@@ -5,6 +5,8 @@ hidden: true
 metadata:
   robots: index
 ---
+KEEP HIDDEN
+
 ## Overview
 
 This section contains example code for your CJ Conversion Tag (Orders) that will report multiple events on a single page.
