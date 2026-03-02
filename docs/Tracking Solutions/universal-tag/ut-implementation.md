@@ -199,7 +199,7 @@ if (!window.cj) window.cj = {};
 cj.order = {
     enterpriseId: {{enterpriseId}},
     pageType: 'conversionConfirmation',
-    orderId: '{oid}',
+    orderId: {oid},
     cjeventOrder: {cjevent},
     actionTrackerId: {{actionTrackerId}},
     currency: {currency},
