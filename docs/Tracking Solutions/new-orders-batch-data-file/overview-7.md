@@ -1,19 +1,12 @@
 ---
 title: Overview
-excerpt: >-
-  A **new order** is any unique order that you haven't sent to CJ Affiliate yet,
-  identified by your Order ID, CJ Action ID, and Enterprise ID. New Orders files
-  can include all order details that CJ supports, unlocking advanced features
-  like detailed insights and custom commission structures.
 deprecated: false
 hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 <SectionWhite anchor="what">
-  A new order is a unique order that has not yet been sent to CJ. We define a unique order as a unique combination of an Order ID + Action ID + Enterprise ID. New Orders files accept all CJ-supported order attributes, which can enable solutions like more advanced Insights offerings and Situational Commissioning.
+ A new order is any unique order that you haven't sent to CJ Affiliate yet, identified by your Order ID, CJ Action ID, and Enterprise ID. New Orders files can include all order details that CJ supports, unlocking advanced features like detailed insights and custom commission structures.
 </SectionWhite>
 
 # What This Guide Covers
@@ -29,14 +22,19 @@ metadata:
   ]}
 />
 
-By the end of this guide, you'll know how to:
-
-* Create a CSV file with your order data
-* Include the right information to track which publishers drove sales
-* Upload your file
-* Set up a regular schedule for importing orders
-
 # Why Import Order Data?
+
+<SectionWhite vanchor="why">
+  <FeatureGrid>
+    <FeatureWhite icon="🎯" title="Accurate Attribution" description="Accurate publisher attribution and commission payments" />
+
+    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Backup tracking alongside your website tracking" />
+
+    <FeatureWhite icon="🗺️" title="Detailed Reporting" description="Detailed reporting for your affiliate program performance" />
+
+    <FeatureWhite icon="📁" title="Commissioning Options" description="Support for complex commission structures" />
+  </FeatureGrid>
+</SectionWhite>
 
 When customers make purchases through your affiliate program, you will need to upload these orders, so publishers get credited and paid correctly. The New Orders import lets you send this information in batches, ensuring nothing gets missed.
 
