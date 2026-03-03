@@ -13,12 +13,11 @@ metadata:
 # Overview
 
 <SectionWhite anchor="plugin">
-
   HTTP cookies provide a reliable mechanism for capturing and storing the Click ID when users are redirected from affiliate links to your website. This method is especially valuable for:
 
-  * Maintaining tracking across redirects
-  * Handling scenarios where client-side JavaScript might not execute reliably
-  * Supporting conversion attribution in multi-step purchase flows
+   ✅   Maintaining tracking across redirects
+   ✅   Handling scenarios where client-side JavaScript might not execute reliably
+   ✅   Supporting conversion attribution in multi-step purchase flows
 </SectionWhite>
 
 # Implementation Steps
