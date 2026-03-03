@@ -10,7 +10,24 @@ hidden: true
 metadata:
   robots: index
 ---
+<br />
+
+<SectionWhite anchor="what">
+  A new order is a unique order that has not yet been sent to CJ. We define a unique order as a unique combination of an Order ID + Action ID + Enterprise ID. New Orders files accept all CJ-supported order attributes, which can enable solutions like more advanced Insights offerings and Situational Commissioning.
+</SectionWhite>
+
 # What This Guide Covers
+
+### By the end of this guide, you'll know how to:
+
+<PreflightNote
+  items={[
+    "Create a file with your order data",
+    "Include the correct information to track which publishers drove sales",
+    "Upload your file",
+    "Set up a regular schedule for importing orders"
+  ]}
+/>
 
 By the end of this guide, you'll know how to:
 
@@ -63,3 +80,5 @@ When customers make purchases through your affiliate program, you will need to u
 2. **Create templates** for your CSV files
 3. **Document your process** so team members can help
 4. **Keep backup copies** of uploaded files
+
+<br />
