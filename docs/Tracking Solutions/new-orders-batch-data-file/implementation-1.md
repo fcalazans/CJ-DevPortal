@@ -114,7 +114,7 @@ Your spreadsheet needs these columns (headers):
           { value: "ORDER-00123" },
           { value: "INV_987654" },
         ],
-        note: "Truncated after 96 characters. Do not include PII such as email addresses. Spaces and special characters are not permitted.",
+        note: "Future dates are not accepted. If a format with no time zone offset is used, the time zone will default to UTC.",
       },
     },
 		{
