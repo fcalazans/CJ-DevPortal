@@ -338,8 +338,7 @@ mutation {
   }
 }
 ```
-
-```graphql Order with Items and Discounts
+```graphql Order with Items & Discounts
 mutation {
   createOrders(newOrders: [{
     enterpriseId: 1588519,
@@ -367,8 +366,7 @@ mutation {
   }
 }
 ```
-
-```graphql Travel Vertical with verticalParameters
+```graphql Travel Vertical with Vertical Parameters
 mutation {
   createOrders(newOrders: [{
     enterpriseId: 1588519,
