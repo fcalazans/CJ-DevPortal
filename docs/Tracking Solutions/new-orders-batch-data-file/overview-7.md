@@ -6,7 +6,7 @@ metadata:
   robots: index
 ---
 <SectionWhite anchor="what">
- A new order is any unique order that you haven't sent to CJ Affiliate yet, identified by your Order ID, CJ Action ID, and Enterprise ID. New Orders files can include all order details that CJ supports, unlocking advanced features like detailed insights and custom commission structures.
+  A new order is any unique order that you haven't sent to CJ Affiliate yet, identified by your Order ID, CJ Action ID, and Enterprise ID. New Orders files can include all order details that CJ supports, unlocking advanced features like detailed insights and custom commission structures.
 </SectionWhite>
 
 # What This Guide Covers
@@ -24,6 +24,10 @@ metadata:
 
 # Why Import Order Data?
 
+<SectionWhite anchor="what">
+  When customers make purchases through your affiliate program, you will need to upload these orders so publishers get credited and paid correctly. The New Orders import lets you send this information in batches, ensuring nothing gets missed.
+</SectionWhite>
+
 <SectionWhite vanchor="why">
   <FeatureGrid>
     <FeatureWhite icon="🎯" title="Accurate Attribution" description="Accurate publisher attribution and commission payments" />
@@ -35,15 +39,6 @@ metadata:
     <FeatureWhite icon="📁" title="Commissioning Options" description="Support for complex commission structures" />
   </FeatureGrid>
 </SectionWhite>
-
-When customers make purchases through your affiliate program, you will need to upload these orders, so publishers get credited and paid correctly. The New Orders import lets you send this information in batches, ensuring nothing gets missed.
-
-**Key Benefits:**
-
-* Accurate publisher attribution and commission payments
-* Backup tracking alongside your website tracking
-* Detailed reporting for your affiliate program performance
-* Support for complex commission structures
 
 # Before You Start
 
