@@ -5,15 +5,19 @@ hidden: true
 metadata:
   robots: index
 ---
-## Step 1: Understanding Your Order Data
+# Step 1: Understanding Your Order Data
 
 ### What Makes an Order "New"?
 
-A new order is one you haven't entered before. Each order needs three pieces of information to be unique:
+<SectionWhite anchor="what">
+  A new order is one you haven't entered before. Each order needs three pieces of information to be unique:
 
-* **Your Order ID**: The order number from your system
-* **Action Tracker ID**: Action ID for commissionable sale or lead
-* **Your Enterprise ID**: Your account number
+  **Order ID** — The order number from your system
+
+  **Action Tracker ID** — Action ID for commissionable sale or lead
+
+  **Your Enterprise ID** — Your account number
+</SectionWhite>
 
 ### Order Limits
 
@@ -21,7 +25,7 @@ A new order is one you haven't entered before. Each order needs three pieces of 
 * Orders must be from the past (no future dates)
 * Each order can only be submitted once
 
-## Step 2: Connecting Orders to Publishers
+# Step 2: Connecting Orders to Publishers
 
 This is the most critical step — determining which publisher should receive credit for each sale.
 
@@ -49,15 +53,6 @@ If you don't have the CJ Event ID, you can use:
 ### Required Information for Every Order
 
 Your spreadsheet needs these columns (headers):
-
-| Column Name     | What It Is                                                                                                           | Example                     |
-| :-------------- | :------------------------------------------------------------------------------------------------------------------- | :-------------------------- |
-| enterpriseId    | Your CJ account number                                                                                               | 112233                      |
-| actionTrackerId | Action ID for commissionable sale or lead                                                                            | 6653                        |
-| orderId         | Order ID for the commissionable event, duplicate order IDs in the same file will result in only one being processed. | ORDER123                    |
-| eventTime       | When the order was placed                                                                                            | 2021-05-12T03:04:05.6-07:00 |
-| amount          | Total order value                                                                                                    | 49.33                       |
-| currency        | Currency code                                                                                                        | USD                         |
 
 ### Parameter Details
 
@@ -166,6 +161,72 @@ Your spreadsheet needs these columns (headers):
 | currency           | Three-character code representing the currency in which your transaction should be processed.                                                                                                                                       | ISO 4217       | USD      | Yes      |
 
 ### Item Level Details **NEED TO REWRITE THIS SECTION**
+
+<br />
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "itemId",
+      description: "The identifier for the individual item purchased, such as a SKU or product ID.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Alphanumeric, dashes, and underscores only",
+        examples: [
+          { value: "SKU-001" },
+          { value: "PROD_4521" },
+        ],
+        note: "Maximum 100 items per order. SKU values must be 100 characters or fewer. Spaces and special characters are not permitted.",
+      },
+    },
+    {
+      name: "unitPrice",
+      description: "The price of a single unit of the item. Do not multiply by quantity.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        format: "Numeric only, no currency symbols or commas",
+        examples: [
+          { value: "13.49" },
+          { value: "3.00" },
+        ],
+        note: "Pass the price of one item regardless of quantity. For example, pass 3.00 for two items at 3.00 each — not 6.00. Maximum 100 items per order.",
+      },
+    },
+    {
+      name: "quantity",
+      description: "The number of units purchased for this item. Multiplied by unitPrice to calculate the item total.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Integer",
+        format: "Whole numbers only",
+        examples: [
+          { value: "1" },
+          { value: "3" },
+        ],
+        note: "Decimal quantities are not supported. For example, quantity=1.0 is read as quantity=10. Maximum 100 items per order.",
+      },
+    },
+ {
+  name: "discount",
+  description: "Discount applied to this specific item in the transaction. Use this for product-level promotions such as a sale price on an individual SKU. For order-wide discounts, use the top-level discount parameter.",
+  required: "Optional",
+  expandable: true,
+  details: {
+    type: "Decimal",
+    format: "Numeric, max 2 decimal places",
+    examples: [
+      { value: "5.00" },
+    ],
+    note: "The discount is divided evenly across all units. For example, a 5.00 discount on 2 units at 10.00 each reduces each unit to 7.50, giving a subtotal of 15.00.",
+  },
+},
+  ]}
+/>
 
 ### Item-Level Details (Advanced)
 
