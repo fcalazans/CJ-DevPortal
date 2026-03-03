@@ -48,13 +48,147 @@ If you don't have the CJ Event ID, you can use:
 2. If you don't have CJ Event ID, include both Ad ID and Publisher ID
 3. If you don't have any of these, the order will fail to process
 
-## Step 3: Creating Your CSV File
+# Step 3: Creating Your CSV File
 
 ### Required Information for Every Order
 
 Your spreadsheet needs these columns (headers):
 
 ### Parameter Details
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "enterpriseId",
+      description: "Your CJ Enterprise ID. A static value provided by CJ and unique to your account.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "ID",
+        format: "Numeric string",
+      },
+    },
+		{
+      name: "subscriptionId",
+      description: "The Subscription ID for the new order data file. This ID is provided by CJ. Only one Subscription ID and Enterprise ID combination is accepted per file.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "ID",
+        format: "Numeric string",
+      },
+    },
+		{
+      name: "orderId",
+      description: "A unique identifier for the order, such as an order number or invoice ID. Used to reconcile orders between your system and CJ.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "ID",
+        format: "Alphanumeric, dashes, and underscores only",
+        examples: [
+          { value: "ORDER-00123" },
+          { value: "INV_987654" },
+        ],
+        note: "Truncated after 96 characters. Do not include PII such as email addresses. Spaces and special characters are not permitted.",
+      },
+    },
+		{
+      name: "actionTrackerId",
+      description: "A static value provided by CJ. Each account may have multiple actions, each referenced by a different actionTrackerId.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "ID",
+      },
+    },
+		{
+      name: "eventTime",
+      description: "The date and time of the transaction event.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "ID",
+        format: "ISO 8601 standard format",
+        examples: [
+          { value: "ORDER-00123" },
+          { value: "INV_987654" },
+        ],
+        note: "Truncated after 96 characters. Do not include PII such as email addresses. Spaces and special characters are not permitted.",
+      },
+    },
+		{
+      name: "cjeventOrder",
+      description: "The CJ Event ID from the cje cookie stored on the advertiser's site. Used to attribute the order to the correct CJ event.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        note: "Read this value directly from the cje cookie. If the cookie is not present, do not pass an empty string — omit the parameter entirely.",
+      },
+    },
+    {
+      name: "amount",
+      description: "The order total in the currency specified by the currency parameter. Do not include shipping or tax.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        format: "Numeric, max 2 decimal places",
+        examples: [
+          { value: "89.99" },
+          { value: "124.50" },
+        ],
+        note: "Do not include shipping or tax. If a currency other than your functional currency is specified, CJ converts the amount automatically using current exchange rates.",
+      },
+    },
+    {
+      name: "currency",
+      description: "Three-letter currency code identifying the currency of the order amount. Defaults to the advertiser's functional currency if omitted.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "ISO 4217 three-letter currency code",
+        examples: [
+          { value: "USD" },
+          { value: "GBP" },
+          { value: "EUR" },
+        ],
+        note: "If a currency value is not returned, the transaction will default to your account's functional currency.",
+      },
+    },
+    {
+      name: "discount",
+      description: "Discount amount applied to the whole order.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        format: "Numeric, max 2 decimal places",
+        examples: [
+          { value: 10.00 },
+          { value: 5.50 },
+        ],
+        note: "Total discount applied to the order as a whole. Use this for cart-level promotions such as a percentage off the entire order or a flat order discount. For item-level discounts, use the discount field within each item in the items array.",
+      },
+    },
+    {
+      name: "coupon",
+      description: "The coupon or voucher code used in the transaction.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "String",
+        examples: [
+          { value: "SAVE20" },
+          { value: "WELCOME10" },
+        ],
+        note: "Leave empty or omit if no coupon was used.",
+      },
+    },
+  ]}
+/>
 
 <ParamTable
   params={[
