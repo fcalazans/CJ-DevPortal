@@ -37,21 +37,16 @@ metadata:
 
 **Getting Started**
 
-
-	
-
-
 <SectionWhite>
-Don't hesitate to reach out to your Onboarding Team with any questions or concerns during your setup process. They're here to ensure your successful launch on the CJ network.
+  Don't hesitate to reach out to your Onboarding Team with any questions or concerns during your setup process. They're here to ensure your successful launch on the CJ network.
 
-# [Deposit](https://developer-portal-example.readme.io/docs/deposit#/)
+  # [Deposit](https://https://docs.cj.com/docs/deposit)
 
-# [Network Profile](https://developer-portal-example.readme.io/docs/network-profile#/)
+  # [Network Profile](https://developer-portal-example.readme.io/docs/network-profile#/)
 
-# [Creative](https://developer-portal-example.readme.io/docs/creative#/)
+  # [Creative](https://developer-portal-example.readme.io/docs/creative#/)
 
-# [New Publisher Email](https://developer-portal-example.readme.io/update/docs/new-publihser-email#/)
+  # [New Publisher Email](https://developer-portal-example.readme.io/update/docs/new-publihser-email#/)
 
-# [Program Terms](https://developer-portal-example.readme.io/update/docs/program-terms#/)
-
+  # [Program Terms](https://developer-portal-example.readme.io/update/docs/program-terms#/)
 </SectionWhite>
