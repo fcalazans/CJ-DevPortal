@@ -61,11 +61,10 @@ metadata:
   ```
 
   All valid requests are processed and appear in production reporting. Processing can take up to an hour.
-
-  <Callout icon="📋" theme="default">
-    ### **Note:** A CJ team member can provide testing results during your development process.
-  </Callout>
 </SectionWhite>
+  <Callout icon="📋" theme="default">
+    ### If your account is still being onboarded, you can submit directly to the production endpoint — your program isn't active on the CJ Network yet, so test orders won't affect real publisher commissions.
+  </Callout>
 
 # Error Handling
 
