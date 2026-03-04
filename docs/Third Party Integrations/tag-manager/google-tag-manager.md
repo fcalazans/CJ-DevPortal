@@ -374,8 +374,6 @@ For a more detailed walkthrough, please watch the following video:
 
 <br />
 
-# Tag #3 – Conversion Tag
-
 # Tag #3 — Conversion Tag
 
 <div style={{ background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'20px 24px', marginBottom:'24px' }}>
@@ -385,10 +383,11 @@ For a more detailed walkthrough, please watch the following video:
 </div>
 
 <div style={{ display:'flex', flexDirection:'column', gap:'16px' }}>
-
   {/* Step 1 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>1</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Within the <strong>Tags</strong> tab, click <code style={{ fontFamily:'monospace', fontSize:'12px', background:'#F1F5F9', color:'#0F5499', padding:'1px 6px', borderRadius:'4px', border:'1px solid #DDE4EE' }}>New</code>
@@ -397,8 +396,10 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 2 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>2</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Click <strong>Tag Configuration</strong>.
@@ -407,8 +408,10 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 3 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>3</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Select <strong>Discover more tag types in the Community Template Gallery</strong>.
@@ -417,8 +420,10 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 4 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>4</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Click the search icon and search for <strong>CJ Affiliate - Universal Tag</strong>.
@@ -427,8 +432,10 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 5 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>5</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Click on the tag template and select <strong>Choose Template</strong>.
@@ -437,8 +444,10 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 6 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>6</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Under <strong>Data Type</strong>, enable the toggle for <strong>Order Data</strong>.
@@ -447,8 +456,10 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 7 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>7</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0 0 12px 0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Enter your account-specific fields below. Contact your CJ team member if you do not have these values.
@@ -457,12 +468,15 @@ For a more detailed walkthrough, please watch the following video:
       <div style={{ display:'flex', flexDirection:'column', gap:'10px', marginBottom:'16px' }}>
         <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'8px', padding:'12px 16px' }}>
           <span style={{ fontSize:'16px', flexShrink:'0' }}>🏢</span>
+
           <p style={{ margin:'0', fontSize:'13px', color:'#3D3D3D', lineHeight:'1.6' }}>
             <strong>Company ID</strong> — Contact your CJ team member to receive this value.
           </p>
         </div>
+
         <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'8px', padding:'12px 16px' }}>
           <span style={{ fontSize:'16px', flexShrink:'0' }}>🔑</span>
+
           <p style={{ margin:'0', fontSize:'13px', color:'#3D3D3D', lineHeight:'1.6' }}>
             <strong>Action Tracker ID</strong> — Contact your CJ team member to receive this value.
           </p>
@@ -476,12 +490,14 @@ For a more detailed walkthrough, please watch the following video:
           <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>Conversion Tag Parameters</span>
           <span style={{ fontSize:'12px', color:'#6B7280' }}>10 parameters</span>
         </div>
+
         <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 3fr 1fr 1fr', padding:'12px 18px', gap:'16px' }}>
           <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Tag Property</span>
           <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Description and Examples</span>
           <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Expected Format</span>
           <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Requisite</span>
         </div>
+
         <AdvancedTable
           columns={[
             { key: "tagProperty",    label: "Tag Property" },
@@ -507,8 +523,10 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 8 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>8</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0 0 12px 0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Map the remaining attributes in the template to your own variables.
@@ -517,30 +535,39 @@ For a more detailed walkthrough, please watch the following video:
       <div style={{ display:'flex', flexDirection:'column', gap:'10px', marginBottom:'16px' }}>
         <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'8px', padding:'12px 16px' }}>
           <span style={{ fontSize:'16px', flexShrink:'0' }}>📦</span>
+
           <p style={{ margin:'0', fontSize:'13px', color:'#3D3D3D', lineHeight:'1.6' }}>
             If your action requires item-level parameters, create a custom GTM variable that calls the product array level in your data layer.
           </p>
         </div>
+
         <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'8px', padding:'12px 16px' }}>
           <span style={{ fontSize:'16px', flexShrink:'0' }}>✅</span>
+
           <p style={{ margin:'0', fontSize:'13px', color:'#3D3D3D', lineHeight:'1.6' }}>
             Under <strong>Advanced Tracking</strong>, check <strong>I would like to track item level data</strong>. If your action does not require item-level parameters, contact your Client Integration Engineer.
           </p>
         </div>
+
         <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'8px', padding:'12px 16px' }}>
           <span style={{ fontSize:'16px', flexShrink:'0' }}>🔗</span>
+
           <p style={{ margin:'0', fontSize:'13px', color:'#3D3D3D', lineHeight:'1.6' }}>
             Call the custom variable you created in the <strong>Product Array</strong> field.
           </p>
         </div>
+
         <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'8px', padding:'12px 16px' }}>
           <span style={{ fontSize:'16px', flexShrink:'0' }}>⌨️</span>
+
           <p style={{ margin:'0', fontSize:'13px', color:'#3D3D3D', lineHeight:'1.6' }}>
             In the subsequent fields — <strong>Product Array</strong>, <strong>SKU/Product ID</strong>, <strong>Product Price</strong>, <strong>Product Quantity</strong>, <strong>Product Discount</strong> — type the key of the key:value pair for each field. Do not include quotes around the string.
           </p>
         </div>
+
         <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'8px', padding:'12px 16px' }}>
           <span style={{ fontSize:'16px', flexShrink:'0' }}>📋</span>
+
           <p style={{ margin:'0', fontSize:'13px', color:'#3D3D3D', lineHeight:'1.6' }}>
             Descriptions for optional attributes in the Additional Parameters section are available on <a href="https://developers.cj.com/docs/advertiser-site-tracking/vertical-parameters" style={{ color:'#025450', fontWeight:'600' }}>this page</a>.
           </p>
@@ -554,12 +581,14 @@ For a more detailed walkthrough, please watch the following video:
           <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>Item-Level Details</span>
           <span style={{ fontSize:'12px', color:'#6B7280' }}>4 parameters</span>
         </div>
+
         <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 3fr 1fr 1fr', padding:'12px 18px', gap:'16px' }}>
           <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Tag Property</span>
           <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Description and Examples</span>
           <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Expected Format</span>
           <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Requisite</span>
         </div>
+
         <AdvancedTable
           columns={[
             { key: "tagProperty",    label: "Tag Property" },
@@ -579,8 +608,10 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 9 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>9</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Click the <strong>Advanced Settings</strong> dropdown to view additional options.
@@ -589,18 +620,22 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 10 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>10</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Select <strong>Tag Sequencing</strong> and set <strong>Fire a tag after [your current tag name] fires</strong> to <strong>CJ Universal Tag Container</strong>.
+        Select <strong>Tag Sequencing</strong> and set <strong>Fire a tag after \[your current tag name] fires</strong> to <strong>CJ Universal Tag Container</strong>.
       </p>
     </div>
   </div>
 
   {/* Step 11 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>11</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0 0 12px 0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Under <strong>Triggering</strong>, select the trigger used on <strong>the confirmation page</strong> of your site for this action.
@@ -608,6 +643,7 @@ For a more detailed walkthrough, please watch the following video:
 
       <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F0FDF4', border:'1px solid #BBF7D0', borderRadius:'8px', padding:'12px 16px', marginBottom:'16px' }}>
         <span style={{ fontSize:'16px', flexShrink:'0' }}>💡</span>
+
         <p style={{ margin:'0', fontSize:'13px', color:'#14532D', lineHeight:'1.6' }}>
           We recommend firing this tag on <strong>DOM Ready</strong> to ensure it triggers promptly and prevents tracking loss if a customer leaves the confirmation page before the tag fires.
         </p>
@@ -618,21 +654,24 @@ For a more detailed walkthrough, please watch the following video:
   </div>
 
   {/* Step 12 */}
+
   <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
     <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>12</div>
+
     <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
       <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
         Select <strong>Save</strong>.
       </p>
     </div>
   </div>
-
 </div>
 
 <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#E9F4F4', border:'1px solid #C7E7DE', borderRadius:'10px', padding:'16px 20px', marginTop:'24px' }}>
   <span style={{ fontSize:'20px', flexShrink:'0' }}>🎉</span>
+
   <div>
     <p style={{ margin:'0 0 4px 0', fontSize:'14px', fontWeight:'700', color:'#025450' }}>All three tags are configured</p>
+
     <p style={{ margin:'0', fontSize:'13px', color:'#025450', lineHeight:'1.6' }}>
       Work with your CJ Client Integration Engineering team to place test orders and confirm the integration is working correctly end-to-end.
     </p>
