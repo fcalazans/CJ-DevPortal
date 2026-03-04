@@ -41,18 +41,6 @@ metadata:
   <Step title="Add Restatements & Cancellations" description="Implement restateOrders and cancelOrders to manage the full order lifecycle." badge="Recommended" badgeColor="#fbbf24" href="/docs/advertiser-api-tracking/restatements" />
 </IntegrationSteps>
 
-# Transaction Lifecycle
-
-<SectionWhite anchor="lifecycle">
-  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "12px" }}>
-    <TrackingMethod icon="🆕" title="New Orders" description="Submit a unique order that has not yet been sent to CJ. A unique order is defined by a combination of Order ID + Action ID + Enterprise ID." />
-
-    <TrackingMethod icon="✏️" title="Restatements" description="Send the full current state of an order to overwrite its existing record. Used to correct or add attributes before an order locks." />
-
-    <TrackingMethod icon="❌" title="Cancellations" description="Cancel a commissionable order and prevent a commission from being paid. Equivalent to a full correction in CJ's batch file process." />
-  </div>
-</SectionWhite>
-
 # Endpoints
 
 <SectionWhite anchor="endpoints">
