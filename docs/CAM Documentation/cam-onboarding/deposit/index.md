@@ -5,7 +5,7 @@ hidden: true
 metadata:
   robots: index
 ---
-## Deposit Funds -- US/EU
+## Deposit Funds - US
 
 <SectionWhite>
   To avoid launch delays, **please plan to make the initial Deposit within 7 days of the onboarding kickoff**. Deposits can be made via Wire Transfer. Please note, Deposits may take up to 1-2 weeks to process.
@@ -49,12 +49,9 @@ metadata:
 ## If Your Account is Pre Pay
 
 <SectionWhite>
+  Once your Program is live, the Advertiser Order Form (AOF) is an automated statement you can generate on demand or have sent to you automatically on a monthly basis. The statement will prompt you to make a deposit to ensure proper funding for a specified period of time. We generally recommend 30-45 days. The prompted amount is based on your historical daily activity for your selected number of days as well as your current balance and any Value-Added Services you may be responsible for. Please note, the automated AOF will only be sent to the SuperUser of the account.
 
-
-Once your Program is live, the Advertiser Order Form (AOF) is an automated statement you can generate on demand or have sent to you automatically on a monthly basis. The statement will prompt you to make a deposit to ensure proper funding for a specified period of time. We generally recommend 30-45 days. The prompted amount is based on your historical daily activity for your selected number of days as well as your current balance and any Value-Added Services you may be responsible for. Please note, the automated AOF will only be sent to the SuperUser of the account.
-
-* <Anchor label="Click here" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/Auto+Deposit+GTM+One+Sheeter.pdf">Click here</Anchor>  to learn more about our Auto Deposit feature.
-
+  * <Anchor label="Click here" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/Auto+Deposit+GTM+One+Sheeter.pdf">Click here</Anchor>  to learn more about our Auto Deposit feature.
 </SectionWhite>
 
 **W-9 Form**
