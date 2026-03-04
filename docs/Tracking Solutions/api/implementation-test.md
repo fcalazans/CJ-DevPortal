@@ -460,3 +460,23 @@ mutation {
 </SectionWhite>
 
 # Error Handling
+
+<SectionWhite anchor="errors">
+  The API returns immediate errors for issues related to authentication, schema, authorization, and field-level validation. Errors are returned in this order — fix each layer before the next becomes visible.
+
+  <AdvancedTable
+    data={[
+      { "Category": "Authentication", "Description": "Missing authentication token", "Error Message": "Missing Token" },
+      { "Category": "Authentication", "Description": "Invalid authentication token", "Error Message": "Invalid Token" },
+      { "Category": "Authorization", "Description": "Enterprise ID not associated with the token provided", "Error Message": "Unauthorized" },
+      { "Category": "Malformed Request", "Description": "Incorrectly formatted request body", "Error Message": "Invalid Syntax" },
+      { "Category": "Schema Validation", "Description": "Missing required fields", "Error Message": "Validation error of type WrongType: argument ... is missing required fields" },
+      { "Category": "Schema Validation", "Description": "Incorrect data format or type", "Error Message": "Validation error of type WrongType: argument ... is not a valid $FIELD_TYPE" },
+      { "Category": "Field Validation", "Description": "Order contains more than 100 items", "Error Message": "Order may not have more than 100 items" },
+      { "Category": "Field Validation", "Description": "Event time or update time is in the future", "Error Message": "Order may not have a eventTime/updateTime in the future" },
+      { "Category": "Generic", "Description": "Excessive load on CJ system. Reduce batch size to 10,000 or fewer records.", "Error Message": "504 error code" },
+    ]}
+  />
+
+  **Processing errors** — failures that occur after a successful API receipt — will not appear in Commission Detail reporting. Contact your CJ team member if orders are accepted but not appearing in reports.
+</SectionWhite>
