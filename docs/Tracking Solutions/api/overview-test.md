@@ -34,11 +34,9 @@ metadata:
 
   <Step title="Capture CJ's click-id (cjevent)" description="Set either a HTTP cookie or reverse proxy solution to capture CJ's click-id (cjevent) on landing." href="/docs/http-cookie" />
 
-  <Step title="Integrate New Orders API" description="Submit your first createOrders mutation to the test endpoint to validate your integration without affecting production data." href="/docs/advertiser-api-tracking/new-orders" badge="Required" />
+  <Step title="Implement New Orders API" description="Submit your first createOrders mutation to the test endpoint to validate your integration without affecting production data." href="/docs/advertiser-api-tracking/new-orders" badge="Required" />
 
-  <Step title="Verify in Commission Detail" description="Confirm processed orders appear in the Commission Detail report or via the Commission Detail API." href="/graphql/reference/Commission%20Detail" />
-
-  <Step title="Go Live" description="Switch your endpoint to production and begin submitting real orders." href="/docs/advertiser-api-tracking/new-orders" />
+  <Step title="Validate API Response" description="Check the response for a `submissionId` to confirm CJ received your order. A valid ID means the request passed initial validation" href="/graphql/reference/Commission%20Detail" />
 
   <Step title="Add Restatements & Cancellations" description="Implement restateOrders and cancelOrders to manage the full order lifecycle." badge="Recommended" badgeColor="#fbbf24" href="/docs/advertiser-api-tracking/restatements" />
 </IntegrationSteps>
