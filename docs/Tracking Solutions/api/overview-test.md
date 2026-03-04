@@ -32,7 +32,9 @@ metadata:
 <IntegrationSteps title="Getting Started with the New Orders API">
   <Step title="Authenticate" description="Generate a Personal Access Token in CJ Account Manager and include it as a Bearer token in all API requests." href="/docs/authentication/overview" />
 
-  <Step title="Send a Test Order" description="Submit your first createOrders mutation to the test endpoint to validate your integration without affecting production data." href="/docs/advertiser-api-tracking/new-orders" badge="Start Here" badgeColor="#38bdf8" />
+  <Step title="Capture CJ's click-id (cjevent)" description="Set either a HTTP cookie or reverse proxy solution to capture CJ's click-id (cjevent) on landing." href="/docs/http-cookie" />
+
+  <Step title="Integrate New Orders API" description="Submit your first createOrders mutation to the test endpoint to validate your integration without affecting production data." href="/docs/advertiser-api-tracking/new-orders" badge="Start Here" badgeColor="#38bdf8" />
 
   <Step title="Verify in Commission Detail" description="Confirm processed orders appear in the Commission Detail report or via the Commission Detail API." href="/graphql/reference/Commission%20Detail" />
 
