@@ -81,7 +81,7 @@ This section covers the `createOrders` mutation — the request structure, all s
   ]}
 />
 
-## Request Parameters
+## createOrders Parameters
 
 <ExpandableParamTable
   params={[
@@ -111,7 +111,7 @@ This section covers the `createOrders` mutation — the request structure, all s
     {
       name: "eventTime",
       description: "The date and time the order was placed. Must not be in the future.",
-      required: "Required",
+      required: "Optional",
       expandable: true,
       details: {
         type: "String",
@@ -140,7 +140,7 @@ This section covers the `createOrders` mutation — the request structure, all s
     {
       name: "cjEvent",
       description: "The CJ Event ID used to attribute the order to the correct publisher. This is the primary attribution signal — use this whenever available.",
-      required: "Recommended",
+      required: "Required",
       expandable: true,
       details: {
         type: "String",
@@ -213,7 +213,7 @@ This section covers the `createOrders` mutation — the request structure, all s
     {
       name: "items",
       description: "Array of line items in the order. Enables item-level attribution, Situational Commissioning, and advanced Insights reporting.",
-      required: "Optional",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "Array[OrderItemInput]",
@@ -275,7 +275,7 @@ This section covers the `createOrders` mutation — the request structure, all s
     {
       name: "discount",
       description: "Discount applied to this specific item. Use for product-level promotions such as a sale price on an individual SKU.",
-      required: "Optional",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "Float",
