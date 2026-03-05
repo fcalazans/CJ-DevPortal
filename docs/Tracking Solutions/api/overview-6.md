@@ -5,8 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 # New Orders API
 
 <SectionWhite anchor="what">
