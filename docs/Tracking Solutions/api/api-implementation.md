@@ -446,16 +446,7 @@ mutation {
 }
 ```
 
-# Verifying Your Submission
-
-<SectionWhite anchor="verify">
-  After submitting a request, processing can take **up to an hour**. Verify successful submissions in:
-
-  * **Commission Detail API** — query `https://developers.cj.com/graphql/reference/Commission%20Detail`
-  * **CJ Account Manager** — navigate to Commission Detail reporting
-
-  A `submissionId` in the response confirms the API received your request. This does not guarantee successful processing. If an order was accepted but does not appear in Commission Detail, contact your CJ team member with the `submissionId` for investigation.
-</SectionWhite>
+<br />
 
 # Error Handling
 
