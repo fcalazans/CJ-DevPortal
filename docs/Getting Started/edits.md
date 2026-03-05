@@ -34,7 +34,7 @@ metadata:
   ]}
 />
 
-* [ ] Submit a maximum of 10,000 orders per request. New orders cannot include more than 100 line items per order. Event times must not be set in the future.
-* [ ] Submit a maximum of 10,000 orders per request. New orders cannot include more than 100 line items per order. Event times must not be set in the future.
-* [ ] Submit a maximum of 10,000 orders per request. New orders cannot include more than 100 line items per order. Event times must not be set in the future.
-* [ ] Submit a maximum of 10,000 orders per request. New orders cannot include more than 100 line items per order. Event times must not be set in the future.
+* [x] Submit a maximum of 10,000 orders per request. New orders cannot include more than 100 line items per order. Event times must not be set in the future.
+* [x] Submit a maximum of 10,000 orders per request. New orders cannot include more than 100 line items per order. Event times must not be set in the future.
+* [x] Submit a maximum of 10,000 orders per request. New orders cannot include more than 100 line items per order. Event times must not be set in the future.
+* [x] Submit a maximum of 10,000 orders per request. New orders cannot include more than 100 line items per order. Event times must not be set in the future.
