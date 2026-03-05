@@ -7,173 +7,483 @@ metadata:
 ---
 <br />
 
-# Step 1: Choose Your Environment
+<br />
 
-<SectionWhite anchor="environment">
-  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "16px" }}>
-    <TrackingMethod
-      icon="🧪"
-      title="Test Mode (Development)"
-      description="Endpoint: https://tracking.api.cj.com/graphqltest — Use to validate your integration without affecting live data, test API requests during development, and verify request formatting and structure. 
-✅ Validates your request structure
-✅ Processes orders through the system 
-❌ Does NOT post to production reports 
-❌ Does NOT validate order lock status"
-    />
+# createOrders Mutation
 
-    <TrackingMethod icon="🚀" title="Live Mode (Production)" description="Endpoint: https://tracking.api.cj.com/graphql — Switch to Live Mode when your integration is fully tested, you're ready to process real orders, and you want data to appear in Commission Detail reporting." />
-  </div>
-</SectionWhite>
+This section covers the `createOrders` mutation — the request structure, all supported parameters, code examples, and a sample response.
 
-# Step 2: Implement the createOrders Mutation
+<PreflightNote
+  items={[
+    "Authenticate all requests with a Bearer token from your CJ Personal Access Token. Include it in the Authorization header.",
+    "A unique order is defined as a unique combination of Order ID + Action ID + Enterprise ID. Duplicate combinations will be rejected.",
+    "Submit test requests to https://tracking.api.cj.com/graphqltest before switching to the production endpoint.",
+    "Processing can take up to an hour. Verify orders in the Commission Detail report or Commission Detail API once processing is complete.",
+    "Replace all placeholder values with your actual data. Angle brackets are for illustration only and should not appear in your final request."
+  ]}
+/>
 
-<SectionWhite anchor="mutation">
-  ### Basic Request Structure
-
-  ```graphql
-    mutation { 
-      createOrders(newOrders:[{ 
-        enterpriseId: YOUR_ENTERPRISE_ID, 
-        actionTrackerId: YOUR_ACTION_ID, 
-        eventTime: "2025-05-09T18:08:36.089Z", 
-        orderId: "unique-order-id", 
-        cjEvent: "your-cj-event-id", 
-        amount: 200.75, 
-        discount: 50.50, 
-        items: [ 
-          { unitPrice: 100.75, quantity: 1, sku: "sku1", discount: 50.50 }, 
-          { unitPrice: 100, quantity: 1, sku: "sku2", discount: 0.00 } 
-        ], 
-        coupon: "PROMO20", 
-        currency: "USD" 
-      }]) { 
-        orders { 
-          submissionId, 
-          orderReceivedTime, 
-          orderId, 
-          amount 
-        } 
-        errors { 
-          message,  
-          fields 
-        } 
-      } 
+<DynamicCodeBlock
+  label="GraphQL Mutation"
+  language="graphql"
+  snippet={`mutation {
+  createOrders(newOrders: [{
+    enterpriseId: {{enterpriseId}},
+    actionTrackerId: {{actionTrackerId}},
+    eventTime: "2024-01-15T18:08:36.089Z",
+    orderId: "ORD-2024-001234",
+    cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
+    amount: 89.97,
+    discount: 10.00,
+    coupon: "SAVE10",
+    currency: "USD",
+    items: [
+      { sku: "SKU-001", unitPrice: 29.99, quantity: 2, discount: 5.00 },
+      { sku: "SKU-002", unitPrice: 15.50, quantity: 1, discount: 0.00 }
+    ]
+  }]) {
+    orders {
+      submissionId
+      orderReceivedTime
+      advertiser { enterpriseId }
+      actionTracker { id }
+      eventTime
+      orderId
+      cjEvent
+      amount
+      discount
+      coupon
+      currency
+      items {
+        sku
+        unitPrice
+        quantity
+        discount
+      }
     }
-  ```
-
-  ### cURL Example
-
-  ```bash
-    curl 'https://tracking.api.cj.com/graphql' \ 
-     -X POST \ 
-     -H 'Authorization: Bearer YOUR_ACCESS_TOKEN' \ 
-     -H 'Content-Type: application/json' \ 
-     -d '{ 
-       "query": "mutation { createOrders(newOrders: [{ enterpriseId: YOUR_ENTERPRISE_ID, actionTrackerId: YOUR_ACTION_ID, eventTime: \"2025-05-09T18:08:36.089Z\", orderId: \"unique-order-id\", cjEvent: \"your-cj-event-id\", amount: 200.75, discount: 50.50, items: [{ unitPrice: 100.75, quantity: 1, sku: \"sku1\", discount: 50.50 }], currency: \"USD\" }]) { orders { submissionId orderReceivedTime orderId amount } errors { message fields } } }" 
-     }'
-  ```
-</SectionWhite>
-
-# Step 3: Handle Responses and Verify Processing
-
-<SectionWhite anchor="response">
-  ### Successful Response Example
-
-  ```json
-    { 
-      "data": { 
-        "createOrders": { 
-          "orders": [ 
-            { 
-              "submissionId": "19fdbe99-9220-11ea-8141-00000a00011b", 
-              "orderReceivedTime": "2025-05-12T14:43:31.018Z", 
-              "orderId": "unique-order-id", 
-              "amount": 200.75 
-            } 
-          ], 
-          "errors": null 
-        } 
-      } 
+    errors {
+      message
+      fields
     }
-  ```
+  }
+}`}
+  params={[
+    { key: "enterpriseId", fallback: "<your-enterprise-id>" },
+    { key: "actionTrackerId", fallback: "<your-action-tracker-id>" }
+  ]}
+/>
 
-  ### Verify Your Orders Were Processed
+<DynamicCodeBlock
+  label="cURL"
+  language="bash"
+  snippet={`curl 'https://tracking.api.cj.com/graphql' \\
+  -X POST \\
+  -H 'Authorization: Bearer <your-personal-access-token>' \\
+  -H 'Content-Type: application/json' \\
+  -d '{"query":"mutation { createOrders(newOrders: [{ enterpriseId: {{enterpriseId}}, actionTrackerId: {{actionTrackerId}}, eventTime: \\"2024-01-15T18:08:36.089Z\\", orderId: \\"ORD-2024-001234\\", cjEvent: \\"7166ddf3b35b11eb834200a10a1eb972\\", amount: 89.97, discount: 10.00, coupon: \\"SAVE10\\", currency: \\"USD\\", items: [{ sku: \\"SKU-001\\", unitPrice: 29.99, quantity: 2, discount: 5.00 }, { sku: \\"SKU-002\\", unitPrice: 15.50, quantity: 1, discount: 0.00 }] }]) { orders { submissionId orderReceivedTime advertiser { enterpriseId } actionTracker { id } eventTime orderId cjEvent amount discount coupon currency items { sku unitPrice quantity discount } } errors { message fields } } }"}'`}
+  params={[
+    { key: "enterpriseId", fallback: "<your-enterprise-id>" },
+    { key: "actionTrackerId", fallback: "<your-action-tracker-id>" }
+  ]}
+/>
 
-  **Processing time:** Up to 2 hours or longer
+## Request Parameters
 
-  **Where to check:**
+<ExpandableParamTable
+  params={[
+    {
+      name: "enterpriseId",
+      description: "Your CJ Enterprise ID. A static value provided by CJ and unique to your account.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "Integer",
+        format: "Numeric",
+        examples: [{ value: "1588519" }],
+        note: "Locate this under Account > Settings in your CJ Account Manager dashboard. This value never changes.",
+      },
+    },
+    {
+      name: "actionTrackerId",
+      description: "The CJ Action Tracker ID that identifies which action this order should be attributed to. Provided by CJ — each account may have multiple action trackers.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "Integer",
+        examples: [{ value: "494152" }],
+        note: "The Action ID must belong to the same account as the Enterprise ID provided in the request.",
+      },
+    },
+    {
+      name: "eventTime",
+      description: "The date and time the order was placed. Must not be in the future.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "ISO 8601 datetime in UTC",
+        examples: [
+          { value: "2024-01-15T18:08:36.089Z" },
+        ],
+        note: "Orders with an eventTime in the future will fail field-level validation.",
+      },
+    },
+    {
+      name: "orderId",
+      description: "A unique identifier for the order in your system, such as an order number or invoice ID. Used to reconcile orders between your system and CJ.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Alphanumeric, dashes, and underscores only",
+        examples: [
+          { value: "ORD-2024-001234" },
+          { value: "INV_987654" },
+        ],
+        note: "A unique order is defined by the combination of Order ID + Action ID + Enterprise ID. Do not include PII such as email addresses.",
+      },
+    },
+    {
+      name: "cjEvent",
+      description: "The CJ Event ID used to attribute the order to the correct publisher. This is the primary attribution signal — use this whenever available.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        examples: [
+          { value: "7166ddf3b35b11eb834200a10a1eb972" },
+        ],
+        note: "Read this value from the cje cookie stored on your site. If cjEvent, AID, and PID are all provided, cjEvent takes precedence. If none are provided, the order will be accepted but will fail during processing.",
+      },
+    },
+    {
+      name: "amount",
+      description: "The order total in the currency specified. Do not include shipping or tax.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Float",
+        format: "Numeric, max 2 decimal places",
+        examples: [
+          { value: "89.97" },
+          { value: "124.50" },
+        ],
+        note: "If a currency other than your functional currency is specified, CJ converts the amount automatically using current exchange rates.",
+      },
+    },
+    {
+      name: "currency",
+      description: "Three-letter ISO 4217 currency code for the order amount. Defaults to the advertiser's functional currency if omitted.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "ISO 4217 three-letter code",
+        examples: [
+          { value: "USD" },
+          { value: "GBP" },
+          { value: "EUR" },
+        ],
+        note: "If omitted, the transaction defaults to your account's functional currency.",
+      },
+    },
+    {
+      name: "discount",
+      description: "Total discount applied to the order as a whole. Use for cart-level promotions such as a percentage off the entire order.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "Float",
+        format: "Numeric, max 2 decimal places",
+        examples: [
+          { value: "10.00" },
+          { value: "5.50" },
+        ],
+        note: "For item-level discounts, use the discount field within each item in the items array instead.",
+      },
+    },
+    {
+      name: "coupon",
+      description: "The coupon or voucher code applied to the transaction.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "String",
+        examples: [
+          { value: "SAVE10" },
+          { value: "WELCOME20" },
+        ],
+        note: "Omit this field if no coupon was applied.",
+      },
+    },
+    {
+      name: "items",
+      description: "Array of line items in the order. Enables item-level attribution, Situational Commissioning, and advanced Insights reporting.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "Array[OrderItemInput]",
+        note: "Maximum 100 items per order. Each item must include sku, unitPrice, and quantity. See Item-Level Parameters below.",
+      },
+    },
+  ]}
+/>
 
-  1. **Commission Detail Report** in CJ Account Manager
-  2. **Commission Detail API** for programmatic access
+## Item-Level Parameters
 
-  > **Note:** Only successfully processed orders appear in these reports. If your order doesn't appear, it may have encountered an error during processing.
-</SectionWhite>
+<ExpandableParamTable
+  params={[
+    {
+      name: "sku",
+      description: "The product identifier for the individual item purchased, such as a SKU or product ID.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Alphanumeric, dashes, and underscores only",
+        examples: [
+          { value: "SKU-001" },
+          { value: "PROD_4521" },
+        ],
+        note: "Maximum 100 characters. Spaces and special characters are not permitted. Maximum 100 items per order.",
+      },
+    },
+    {
+      name: "unitPrice",
+      description: "The price of a single unit of the item. Do not multiply by quantity.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Float",
+        format: "Numeric only — no currency symbols or commas",
+        examples: [
+          { value: "29.99" },
+          { value: "3.00" },
+        ],
+        note: "Pass the price of one item regardless of quantity. For two items at 3.00 each, pass 3.00 — not 6.00.",
+      },
+    },
+    {
+      name: "quantity",
+      description: "The number of units purchased for this item.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Integer",
+        format: "Whole numbers only",
+        examples: [
+          { value: "1" },
+          { value: "3" },
+        ],
+        note: "Decimal quantities are not supported. For example, quantity=1.0 is read as quantity=10.",
+      },
+    },
+    {
+      name: "discount",
+      description: "Discount applied to this specific item. Use for product-level promotions such as a sale price on an individual SKU.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "Float",
+        format: "Numeric, max 2 decimal places",
+        examples: [
+          { value: "5.00" },
+        ],
+        note: "The discount is divided evenly across all units. A 5.00 discount on 2 units at 10.00 each reduces each unit to 7.50, giving a subtotal of 15.00.",
+      },
+    },
+  ]}
+/>
 
-# Industry-Specific Features
+## Attribution Parameters
 
-<SectionWhite anchor="verticals">
-  ### Travel Industry Example
+When `cjEvent` is not available, you may optionally provide an Ad ID (AID) and Promotional Property ID (PID) for attribution. If `cjEvent` and AID/PID are all passed, `cjEvent` takes precedence and AID/PID are ignored.
 
-  For travel bookings, you can include additional vertical parameters:
+<ExpandableParamTable
+  params={[
+    {
+      name: "aid",
+      description: "CJ Ad ID. Used as a fallback attribution signal when cjEvent is not available.",
+      required: "Optional",
+      expandable: false,
+      details: {
+        type: "Integer",
+        note: "If none of cjEvent, aid, or pid are passed, the order will be accepted by the API but will fail during processing.",
+      },
+    },
+    {
+      name: "pid",
+      description: "CJ Promotional Property ID. Used as a fallback attribution signal when cjEvent is not available.",
+      required: "Optional",
+      expandable: false,
+      details: {
+        type: "Integer",
+        note: "Must be passed together with aid for fallback attribution.",
+      },
+    },
+  ]}
+/>
 
-  ```graphql
-    verticalParameters: { 
-      advertiserVertical: Travel, 
-      confirmationNumber: "YN25890C", 
-      originCity: "Los Angeles", 
-      originState: "California", 
-      destinationCity: "Seattle", 
-      destinationState: "Washington", 
-      noCancellation: "true" 
+## Examples
+
+```graphql Standard Order
+mutation {
+  createOrders(newOrders: [{
+    enterpriseId: 1588519,
+    actionTrackerId: 494152,
+    eventTime: "2024-01-15T18:08:36.089Z",
+    orderId: "ORD-2024-001234",
+    cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
+    amount: 89.97,
+    currency: "USD"
+  }]) {
+    orders { submissionId orderId cjEvent amount }
+    errors { message fields }
+  }
+}
+```
+```graphql Order with Items & Discounts
+mutation {
+  createOrders(newOrders: [{
+    enterpriseId: 1588519,
+    actionTrackerId: 494152,
+    eventTime: "2024-01-15T18:08:36.089Z",
+    orderId: "ORD-2024-001234",
+    cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
+    amount: 89.97,
+    discount: 10.00,
+    coupon: "SAVE10",
+    currency: "USD",
+    items: [
+      { sku: "SKU-001", unitPrice: 29.99, quantity: 2, discount: 5.00 },
+      { sku: "SKU-002", unitPrice: 15.50, quantity: 1, discount: 0.00 }
+    ]
+  }]) {
+    orders {
+      submissionId
+      orderReceivedTime
+      orderId
+      amount
+      items { sku unitPrice quantity discount }
     }
-  ```
+    errors { message fields }
+  }
+}
+```
+```graphql Travel Vertical with Vertical Parameters
+mutation {
+  createOrders(newOrders: [{
+    enterpriseId: 1588519,
+    actionTrackerId: 18,
+    eventTime: "2024-01-15T18:08:36.089Z",
+    orderId: "BOOKING-YN25890C",
+    cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
+    amount: 200.75,
+    discount: 50.50,
+    currency: "USD",
+    verticalParameters: {
+      advertiserVertical: Travel,
+      confirmationNumber: "YN25890C",
+      originCity: "Los Angeles",
+      originState: "California",
+      destinationCity: "Seattle",
+      destinationState: "Washington",
+      noCancellation: "true"
+    },
+    items: [
+      { sku: "FLIGHT-001", unitPrice: 100.75, quantity: 1, discount: 50.50 },
+      { sku: "SEAT-UPG", unitPrice: 100.00, quantity: 1, discount: 0.00 }
+    ]
+  }]) {
+    orders {
+      submissionId
+      orderId
+      verticalParameters { advertiserVertical confirmationNumber }
+    }
+    errors { message fields }
+  }
+}
+```
 
-  ### Other Industries and Parameters
+# Sample Response
 
-  For all other verticals and additional available vertical parameters, visit the [Vertical Parameters page](https://developers.cj.com/docs/advertiser-site-tracking/vertical-parameters) on the CJ Developer Portal.
+```json Success
+{
+  "data": {
+    "createOrders": {
+      "orders": [
+        {
+          "submissionId": "19fdbe99-9220-11ea-8141-00000a00011b",
+          "orderReceivedTime": "2024-01-15T14:43:31.018Z",
+          "advertiser": { "enterpriseId": "1588519" },
+          "actionTracker": { "id": "494152" },
+          "eventTime": "2024-01-15T18:08:36.089Z",
+          "orderId": "ORD-2024-001234",
+          "cjEvent": "7166ddf3b35b11eb834200a10a1eb972",
+          "amount": 89.97,
+          "discount": 10.0,
+          "coupon": "SAVE10",
+          "currency": "USD",
+          "items": [
+            { "sku": "SKU-001", "unitPrice": 29.99, "quantity": 2, "discount": 5.0 },
+            { "sku": "SKU-002", "unitPrice": 15.50, "quantity": 1, "discount": 0.0 }
+          ]
+        }
+      ],
+      "errors": null
+    }
+  }
+}
+```
+
+```json Validation Error
+{
+  "data": {
+    "createOrders": {
+      "orders": [],
+      "errors": [
+        {
+          "message": "Order may not have a eventTime in the future",
+          "fields": ["eventTime"]
+        }
+      ]
+    }
+  }
+}
+```
+
+# Verifying Your Submission
+
+<SectionWhite anchor="verify">
+  After submitting a request, processing can take **up to an hour**. Verify successful submissions in:
+
+  * **Commission Detail API** — query `https://developers.cj.com/graphql/reference/Commission%20Detail`
+  * **CJ Account Manager** — navigate to Commission Detail reporting
+
+  A `submissionId` in the response confirms the API received your request. This does not guarantee successful processing. If an order was accepted but does not appear in Commission Detail, contact your CJ team member with the `submissionId` for investigation.
 </SectionWhite>
 
-# Troubleshooting Common Issues
+# Error Handling
 
-<SectionWhite anchor="troubleshooting">
-  <FeatureGrid>
-    <FeatureWhite icon="🔍" title="Order Not Appearing in Reports" description="Possible causes: Order failed validation during processing, duplicate order ID detected, missing or invalid attribution data (cjEvent, AID, or PID), Action ID doesn't belong to your Enterprise ID, incorrect eventTime submission (order occurs before the cjEvent click time). Solutions: 1) Verify your cjEvent is valid and recent 2) Ensure orderId is unique within your system 3) Confirm actionTrackerId belongs to your account 4) Confirm your eventTime conversion is accurate." />
+<SectionWhite anchor="errors">
+  The API returns immediate errors for issues related to authentication, schema, authorization, and field-level validation. Errors are returned in this order — fix each layer before the next becomes visible.
 
-    <FeatureWhite icon="❌" title="API Request Rejected" description="Common issues: Invalid authentication token, malformed GraphQL query, future event times, more than 100 items in a single order. Quick fixes: Check your Authorization header format, validate JSON structure, ensure event times are in the past, split large orders into smaller batches." />
+  <AdvancedTable
+    data={[
+      { "Category": "Authentication", "Description": "Missing authentication token", "Error Message": "Missing Token" },
+      { "Category": "Authentication", "Description": "Invalid authentication token", "Error Message": "Invalid Token" },
+      { "Category": "Authorization", "Description": "Enterprise ID not associated with the token provided", "Error Message": "Unauthorized" },
+      { "Category": "Malformed Request", "Description": "Incorrectly formatted request body", "Error Message": "Invalid Syntax" },
+      { "Category": "Schema Validation", "Description": "Missing required fields", "Error Message": "Validation error of type WrongType: argument ... is missing required fields" },
+      { "Category": "Schema Validation", "Description": "Incorrect data format or type", "Error Message": "Validation error of type WrongType: argument ... is not a valid $FIELD_TYPE" },
+      { "Category": "Field Validation", "Description": "Order contains more than 100 items", "Error Message": "Order may not have more than 100 items" },
+      { "Category": "Field Validation", "Description": "Event time or update time is in the future", "Error Message": "Order may not have a eventTime/updateTime in the future" },
+      { "Category": "Generic", "Description": "Excessive load on CJ system. Reduce batch size to 10,000 or fewer records.", "Error Message": "504 error code" },
+    ]}
+  />
 
-    <FeatureWhite icon="⚙️" title="Test Mode vs. Production Discrepancies" description="Some validation rules only apply in production: order lock status checking, open-ended locking validation. Always perform final testing in production with small test orders." />
-  </FeatureGrid>
+  **Processing errors** — failures that occur after a successful API receipt — will not appear in Commission Detail reporting. Contact your CJ team member if orders are accepted but not appearing in reports.
 </SectionWhite>
-
-# Best Practices
-
-<SectionWhite anchor="best-practices">
-  ### Development Workflow
-
-  <IntegrationSteps>
-    <Step title="Start in Test Mode" description="Validate your integration." />
-
-    <Step title="Use Small Batches" description="Begin with 1–10 orders." />
-
-    <Step title="Monitor Commission Reports" description="Verify orders appear correctly." />
-
-    <Step title="Scale Gradually" description="Increase batch sizes once stable." />
-  </IntegrationSteps>
-
-  ### Data Quality
-
-  * **Consistent formatting** — Use the same date/time format throughout
-  * **Accurate attribution** — Always include valid `cjEvent` when possible
-  * **Complete item data** — Include all required fields for items
-
-  ### Performance
-
-  * **Batch efficiently** — Send up to 10,000 orders per request
-  * **Handle errors gracefully** — Implement retry logic for failed requests
-  * **Monitor processing times** — Allow up to 2 hours for order processing
-</SectionWhite>
-
-# Quick Reference
 
 <SectionWhite anchor="reference">
   | Environment | Endpoint                                  | Use Case              |
