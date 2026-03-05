@@ -56,7 +56,7 @@ metadata:
 
   <Step title="Capture CJEVENT" description="Set either a HTTP cookie or reverse proxy solution to capture CJ's click-id (cjevent) on landing." href="/docs/http-cookie" />
 
-  <Step title="Implement New Orders API" description="Submit your first createOrders mutation to the test endpoint to validate your integration without affecting production data." href="/docs/advertiser-api-tracking/new-orders" badge="Required" />
+  <Step title="Implement " description="Submit your first createOrders mutation to the test endpoint to validate your integration without affecting production data." href="/docs/advertiser-api-tracking/new-orders" badge="Required" />
 
   <Step title="Validate API Response" description="Check the response for a `submissionId` to confirm CJ received your order. A valid ID means the request passed initial validation" href="/graphql/reference/Commission%20Detail" />
 
