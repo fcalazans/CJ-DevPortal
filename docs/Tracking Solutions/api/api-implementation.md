@@ -350,9 +350,9 @@ mutation {
 ```graphql Travel w/ Vertical Parameters & Item-Level
 mutation {
   createOrders(newOrders: [{
-    enterpriseId: 1588519,
-    actionTrackerId: 18,
-    eventTime: "2024-01-15T18:08:36.089Z",
+    enterpriseId: 2321234,
+    actionTrackerId: 542321,
+    eventTime: "2026-01-15T18:08:36.089Z",
     orderId: "BOOKING-YN25890C",
     cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
     amount: 200.75,
@@ -369,15 +369,15 @@ mutation {
     },
     items: [
       { sku: "FLIGHT-001", unitPrice: 100.75, quantity: 1, discount: 50.50 },
-      { sku: "SEAT-UPG", unitPrice: 100.00, quantity: 1, discount: 0.00 }
+      { sku: "SEAT-UPG", unitPrice: 25.00, quantity: 1, discount: 0.00 }
     ]
   }]) {
     orders {
-      submissionId
-      orderId
-      verticalParameters { advertiserVertical confirmationNumber }
+      submissionId,
+      orderId,
+      verticalParameters { advertiserVertical, confirmationNumber, originCity, originState },
     }
-    errors { message fields }
+    errors { message, fields }
   }
 }
 ```
@@ -392,12 +392,8 @@ mutation {
     amount: 89.97,
     currency: "USD"
   }]) {
-    orders { submissionId,
-             orderId, 
-             cjEvent, 
-             amount }
-    errors { message, 
-             fields }
+    orders { submissionId, orderId, cjEvent, amount }
+    errors { message, fields }
   }
 }
 ```
@@ -415,15 +411,15 @@ mutation {
           "advertiser": { "enterpriseId": "1588519" },
           "actionTracker": { "id": "494152" },
           "eventTime": "2024-01-15T18:08:36.089Z",
-          "orderId": "ORD-2024-001234",
+          "orderId": "ORD2024-001234",
           "cjEvent": "7166ddf3b35b11eb834200a10a1eb972",
           "amount": 89.97,
-          "discount": 10.0,
+          "discount": 10.00,
           "coupon": "SAVE10",
           "currency": "USD",
           "items": [
-            { "sku": "SKU-001", "unitPrice": 29.99, "quantity": 2, "discount": 5.0 },
-            { "sku": "SKU-002", "unitPrice": 15.50, "quantity": 1, "discount": 0.0 }
+            { "sku": "SKU-001", "unitPrice": 29.99, "quantity": 2, "discount": 5.00 },
+            { "sku": "SKU-002", "unitPrice": 15.50, "quantity": 1, "discount": 0 }
           ]
         }
       ],
@@ -433,6 +429,32 @@ mutation {
 }
 ```
 ```json Travel w/ Vertical Parameters & Item-Level
+{
+  "data": {
+    "createOrders": {
+      "orders": [
+        {
+          "submissionId": "19fdbe99-9220-11ea-8141-00000a00011b",
+          "orderReceivedTime": "2024-01-15T14:43:31.018Z",
+          "advertiser": { "enterpriseId": "1588519" },
+          "actionTracker": { "id": "494152" },
+          "eventTime": "2024-01-15T18:08:36.089Z",
+          "orderId": "ORD2024-001234",
+          "cjEvent": "7166ddf3b35b11eb834200a10a1eb972",
+          "amount": 89.97,
+          "discount": 10.00,
+          "coupon": "SAVE10",
+          "currency": "USD",
+          "items": [
+            { "sku": "SKU-001", "unitPrice": 29.99, "quantity": 2, "discount": 5.00 },
+            { "sku": "SKU-002", "unitPrice": 15.50, "quantity": 1, "discount": 0 }
+          ]
+        }
+      ],
+      "errors": null
+    }
+  }
+}
 ```
 ```json Finance w/o Item-Level
 ```
