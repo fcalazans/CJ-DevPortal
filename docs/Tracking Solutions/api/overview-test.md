@@ -29,10 +29,6 @@ metadata:
 
 # Endpoints
 
-<Callout icon="📋" theme="default">
-  If your account is still being onboarded, you can submit directly to the production endpoint — your program isn't active on the CJ Network yet, so test orders won't affect real publisher commissions.
-</Callout>
-
 <SectionWhite anchor="endpoints">
   Use the **test endpoint** during development to validate requests without affecting production data. Switch to the **production endpoint** when you are ready to go live.
 
@@ -53,6 +49,10 @@ metadata:
   All valid requests are processed and appear in production reporting. Processing can take up to an hour.
 </SectionWhite>
 
+<Callout icon="📋" theme="default">
+  If your account is still being onboarded, you can submit directly to the production endpoint — your program isn't active on the CJ Network yet, so test orders won't affect real publisher commissions.
+</Callout>
+
 # Integration Steps
 
 <IntegrationSteps title="Getting Started with the New Orders API">
@@ -66,10 +66,6 @@ metadata:
 
   <Step title="Add Restatements & Cancellations" description="Implement restateOrders and cancelOrders to manage the full order lifecycle." badge="Recommended" badgeColor="#fbbf24" href="/docs/advertiser-api-tracking/restatements" />
 </IntegrationSteps>
-
-<Callout icon="📋" theme="default">
-  ### If your account is still being onboarded, you can submit directly to the production endpoint — your program isn't active on the CJ Network yet, so test orders won't affect real publisher commissions.
-</Callout>
 
 # Error Handling
 
