@@ -1,5 +1,5 @@
 ---
-title: Implementation-TEST
+title: Implementation
 deprecated: false
 hidden: true
 metadata:
