@@ -63,38 +63,12 @@ metadata:
   <Step title="Add Restatements & Cancellations" description="Implement restateOrders and cancelOrders to manage the full order lifecycle." badge="Recommended" badgeColor="#fbbf24" href="/docs/advertiser-api-tracking/restatements" />
 </IntegrationSteps>
 
-# Open-Ended Locking
+# Open-Ended Lifecycle
 
 <SectionWhite anchor="open-ended">
-  For orders that use an open-ended locking cycle (Pending Actions), you must pass the `status` field in all `restateOrders` and `cancelOrders` requests. If `status` is omitted, the request will be accepted but will fail during processing.
+  For orders that use an open-ended lifecycle (Pending Actions), you must pass the `status` field in all `restateOrders` and `cancelOrders` requests. If `status` is omitted, the request will be accepted but will fail during processing.
 
   The `restateOrders` mutation supports statuses of `Accepted` and `Pending`. The `cancelOrders` mutation supports a status of `Declined`.
 
   > ⚠️ **Important:** Cancellations sent with a status field will not process for non-open-ended actions.
-</SectionWhite>
-
-<SectionWhite anchor="best-practices">
-  ### Development Workflow
-
-  <IntegrationSteps>
-    <Step title="Start in Test Mode" description="Validate your integration." />
-
-    <Step title="Use Small Batches" description="Begin with 1–10 orders." />
-
-    <Step title="Monitor Commission Reports" description="Verify orders appear correctly." />
-
-    <Step title="Scale Gradually" description="Increase batch sizes once stable." />
-  </IntegrationSteps>
-
-  ### Data Quality
-
-  * **Consistent formatting** — Use the same date/time format throughout
-  * **Accurate attribution** — Always include valid `cjEvent` when possible
-  * **Complete item data** — Include all required fields for items
-
-  ### Performance
-
-  * **Batch efficiently** — Send up to 10,000 orders per request
-  * **Handle errors gracefully** — Implement retry logic for failed requests
-  * **Monitor processing times** — Allow up to 2 hours for order processing
 </SectionWhite>
