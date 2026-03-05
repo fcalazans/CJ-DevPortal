@@ -5,10 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
-<br />
-
 # createOrders Mutation
 
 This section covers the `createOrders` mutation — the request structure, all supported parameters, code examples, and a sample response.
