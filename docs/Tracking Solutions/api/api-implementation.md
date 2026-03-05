@@ -62,8 +62,8 @@ This section covers the `createOrders` mutation — the request structure, all s
   }
 }`}
   params={[
-    { key: "enterpriseId", fallback: "<your-enterprise-id>" },
-    { key: "actionTrackerId", fallback: "<your-action-tracker-id>" }
+    { key: "enterpriseId", fallback: "{enterpriseId}" },
+    { key: "actionTrackerId", fallback: "{actionTrackerId}" }
   ]}
 />
 
