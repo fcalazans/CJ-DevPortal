@@ -24,13 +24,13 @@ This section covers the `createOrders` mutation — the request structure, all s
   createOrders(newOrders: [{
     enterpriseId: {{enterpriseId}},
     actionTrackerId: {{actionTrackerId}},
-    eventTime: "2024-01-15T18:08:36.089Z",
-    orderId: "ORD-2024-001234",
-    cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
-    amount: 89.97,
-    discount: 10.00,
-    coupon: "SAVE10",
-    currency: "USD",
+    eventTime: {eventTime},
+    orderId: {OID},
+    cjEvent: {cjeventOrder},
+    amount: {amount},
+    discount: {cartDiscount},
+    coupon: {coupon},
+    currency: {currency},
     items: [
       { sku: "SKU-001", unitPrice: 29.99, quantity: 2, discount: 5.00 },
       { sku: "SKU-002", unitPrice: 15.50, quantity: 1, discount: 0.00 }
@@ -320,29 +320,13 @@ When `cjEvent` is not available, you may optionally provide an Ad ID (AID) and P
 
 ## Examples
 
-```graphql Standard Order
+```graphql Retail w/ Item-Level Details
 mutation {
   createOrders(newOrders: [{
-    enterpriseId: 1588519,
-    actionTrackerId: 494152,
-    eventTime: "2024-01-15T18:08:36.089Z",
-    orderId: "ORD-2024-001234",
-    cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
-    amount: 89.97,
-    currency: "USD"
-  }]) {
-    orders { submissionId orderId cjEvent amount }
-    errors { message fields }
-  }
-}
-```
-```graphql Order with Items & Discounts
-mutation {
-  createOrders(newOrders: [{
-    enterpriseId: 1588519,
-    actionTrackerId: 494152,
-    eventTime: "2024-01-15T18:08:36.089Z",
-    orderId: "ORD-2024-001234",
+    enterpriseId: 1234567,
+    actionTrackerId: 123456,
+    eventTime: "2026-02-15T18:08:36.089Z",
+    orderId: "ORD2024-001234",
     cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
     amount: 89.97,
     discount: 10.00,
@@ -364,7 +348,7 @@ mutation {
   }
 }
 ```
-```graphql Travel Vertical with Vertical Parameters
+```graphql Travel w/ Vertical Parameters & Item-Level
 mutation {
   createOrders(newOrders: [{
     enterpriseId: 1588519,
@@ -394,6 +378,22 @@ mutation {
       orderId
       verticalParameters { advertiserVertical confirmationNumber }
     }
+    errors { message fields }
+  }
+}
+```
+```graphql Finance w/o Item-Level
+mutation {
+  createOrders(newOrders: [{
+    enterpriseId: 1588519,
+    actionTrackerId: 494152,
+    eventTime: "2026-01-15T18:00:00.000Z",
+    orderId: "BNK-123",
+    cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
+    amount: 89.97,
+    currency: "USD"
+  }]) {
+    orders { submissionId orderId cjEvent amount }
     errors { message fields }
   }
 }
