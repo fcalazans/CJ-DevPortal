@@ -11,7 +11,6 @@ This section covers the `createOrders` mutation — the request structure, all s
 
 <PreflightNote
   items={[
-    "Authenticate all requests with a Bearer token from your CJ Personal Access Token. Include it in the Authorization header.",
     "Submit a maximum of 10,000 orders per request. New orders cannot include more than 100 line items per order. Event times must not be set in the future.",
     "Processing can take up to an hour. Verify orders in the Commission Detail report or Commission Detail API once processing is complete.",
     "Replace all placeholder values with your actual data. Angle brackets are for illustration only and should not appear in your final request."
