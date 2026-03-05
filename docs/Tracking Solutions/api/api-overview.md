@@ -10,7 +10,7 @@ metadata:
 <SectionWhite anchor="what">
   The New Orders API is CJ's GraphQL Tracking API for submitting affiliate conversion data directly from your server. Use the `createOrders` mutation to send new orders, attribute them to the correct publisher, and unlock advanced capabilities like Situational Commissioning and enhanced Insights reporting.
 
-  This API is part of CJ's full transaction lifecycle suite, which also includes <a href="https://docs.cj.com/docs/api-restatements" target="_blank" rel="noopener noreferrer">restateOrders</a> for modifications and [cancelOrders](https://docs.cj.com/docs/api-cancellation) for cancellations.
+  This API is part of CJ's full transaction lifecycle suite, which also includes <a href="https://docs.cj.com/docs/api-restatements" target="_blank" rel="noopener noreferrer">restateOrders</a> for modifications and <a href="https://docs.cj.com/docs/api-cancellation" target="_blank" rel="noopener noreferrer">cancelOrders</a> for cancellations.
 </SectionWhite>
 
 # Why Use the New Orders API?
