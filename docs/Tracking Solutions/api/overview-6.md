@@ -110,18 +110,3 @@ metadata:
   * **Handle errors gracefully** — Implement retry logic for failed requests
   * **Monitor processing times** — Allow up to 2 hours for order processing
 </SectionWhite>
-
-# Quick Reference
-
-<SectionWhite anchor="reference">
-  | Environment | Endpoint                                  | Use Case              |
-  | ----------- | ----------------------------------------- | --------------------- |
-  | Test        | `https://tracking.api.cj.com/graphqltest` | Development & Testing |
-  | Production  | `https://tracking.api.cj.com/graphql`     | Live Order Processing |
-
-  **Key Limits:**
-
-  * 100 items per order maximum
-  * 10,000 orders per submission maximum
-  * Processing time: Up to 2+ hours
-</SectionWhite>
