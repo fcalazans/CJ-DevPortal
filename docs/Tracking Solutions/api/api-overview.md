@@ -63,12 +63,6 @@ metadata:
   <Step title="Add Restatements & Cancellations" description="Implement restateOrders and cancelOrders to manage the full order lifecycle." badge="Recommended" badgeColor="#fbbf24" href="/docs/advertiser-api-tracking/restatements" />
 </IntegrationSteps>
 
-# Submission Limits
-
-<SectionWhite anchor="limits">
-  Submit a maximum of **10,000 orders per request**. New orders cannot include more than **100 line items** per order. Event times must not be set in the future.
-</SectionWhite>
-
 # Open-Ended Locking
 
 <SectionWhite anchor="open-ended">
