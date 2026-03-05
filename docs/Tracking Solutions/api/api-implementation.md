@@ -393,9 +393,11 @@ mutation {
     currency: "USD"
   }]) {
     orders { submissionId,
-      orderId, 
-cjEvent amount }
-    errors { message fields }
+             orderId, 
+             cjEvent, 
+             amount }
+    errors { message, 
+             fields }
   }
 }
 ```
