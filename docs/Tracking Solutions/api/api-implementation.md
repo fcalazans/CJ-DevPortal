@@ -75,8 +75,8 @@ This section covers the `createOrders` mutation — the request structure, all s
   -H 'Content-Type: application/json' \\
   -d '{"query":"mutation { createOrders(newOrders: [{ enterpriseId: {{enterpriseId}}, actionTrackerId: {{actionTrackerId}}, eventTime: \\"2024-01-15T18:08:36.089Z\\", orderId: \\"ORD-2024-001234\\", cjEvent: \\"7166ddf3b35b11eb834200a10a1eb972\\", amount: 89.97, discount: 10.00, coupon: \\"SAVE10\\", currency: \\"USD\\", items: [{ sku: \\"SKU-001\\", unitPrice: 29.99, quantity: 2, discount: 5.00 }, { sku: \\"SKU-002\\", unitPrice: 15.50, quantity: 1, discount: 0.00 }] }]) { orders { submissionId orderReceivedTime advertiser { enterpriseId } actionTracker { id } eventTime orderId cjEvent amount discount coupon currency items { sku unitPrice quantity discount } } errors { message fields } } }"}'`}
   params={[
-    { key: "enterpriseId", fallback: "<your-enterprise-id>" },
-    { key: "actionTrackerId", fallback: "<your-action-tracker-id>" }
+    { key: "enterpriseId", fallback: "{enterpriseId}" },
+    { key: "actionTrackerId", fallback: "{actionTrackerId}" }
   ]}
 />
 
@@ -183,7 +183,7 @@ This section covers the `createOrders` mutation — the request structure, all s
     {
       name: "discount",
       description: "Total discount applied to the order as a whole. Use for cart-level promotions such as a percentage off the entire order.",
-      required: "Optional",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "Float",
@@ -198,7 +198,7 @@ This section covers the `createOrders` mutation — the request structure, all s
     {
       name: "coupon",
       description: "The coupon or voucher code applied to the transaction.",
-      required: "Optional",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "String",
