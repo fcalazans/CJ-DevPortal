@@ -49,10 +49,6 @@ metadata:
   All valid requests are processed and appear in production reporting. Processing can take up to an hour.
 </SectionWhite>
 
-<Callout icon="📋" theme="default">
-  If your account is still being onboarded, you can submit directly to the production endpoint — your program isn't active on the CJ Network yet, so test orders won't affect real publisher commissions.
-</Callout>
-
 # Integration Steps
 
 <IntegrationSteps title="Getting Started with the New Orders API">
