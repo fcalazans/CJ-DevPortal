@@ -18,7 +18,7 @@ This section covers the `createOrders` mutation — the request structure, all s
 />
 
 <DynamicCodeBlock
-  label="GraphQL Mutation"
+  label="createOrders"
   language="graphql"
   snippet={`mutation {
   createOrders(newOrders: [{
