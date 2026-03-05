@@ -324,8 +324,8 @@ mutation {
   createOrders(newOrders: [{
     enterpriseId: 1234567,
     actionTrackerId: 123456,
-    eventTime: "2026-02-15T18:08:36.089Z",
-    orderId: "ORD2024-001234",
+    eventTime: "2026-01-18T11:00:00.000Z",
+    orderId: "ORD2026-001234",
     cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
     amount: 89.97,
     discount: 10.00,
@@ -336,23 +336,19 @@ mutation {
       { sku: "SKU-002", unitPrice: 15.50, quantity: 1, discount: 0.00 }
     ]
   }]) {
-    orders {
-      submissionId
-      orderReceivedTime
-      orderId
-      amount
-      items { sku unitPrice quantity discount }
+    orders { submissionId, orderReceivedTime, orderId, amount,
+             items { sku, unitPrice, quantity, discount }
     }
-    errors { message fields }
+    errors { message, fields }
   }
 }
 ```
 ```graphql Travel w/ Vertical Parameters & Item-Level
 mutation {
   createOrders(newOrders: [{
-    enterpriseId: 2321234,
-    actionTrackerId: 542321,
-    eventTime: "2026-01-15T18:08:36.089Z",
+    enterpriseId: 1234567,
+    actionTrackerId: 123456,
+    eventTime: "2026-02-0218:00:00.000Z",
     orderId: "BOOKING-YN25890C",
     cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
     amount: 200.75,
@@ -372,10 +368,8 @@ mutation {
       { sku: "SEAT-UPG", unitPrice: 25.00, quantity: 1, discount: 0.00 }
     ]
   }]) {
-    orders {
-      submissionId,
-      orderId,
-      verticalParameters { advertiserVertical, confirmationNumber, originCity, originState },
+    orders { submissionId, orderId,
+             verticalParameters { advertiserVertical, confirmationNumber, originCity, originState },
     }
     errors { message, fields }
   }
@@ -384,9 +378,9 @@ mutation {
 ```graphql Finance w/o Item-Level
 mutation {
   createOrders(newOrders: [{
-    enterpriseId: 1588519,
-    actionTrackerId: 494152,
-    eventTime: "2026-01-15T18:00:00.000Z",
+    enterpriseId: 1234567,
+    actionTrackerId: 123456,
+    eventTime: "2026-03-15T18:00:00.000Z",
     orderId: "BNK-123",
     cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
     amount: 89.97,
