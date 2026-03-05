@@ -37,27 +37,26 @@ This section covers the `createOrders` mutation — the request structure, all s
     ]
   }]) {
     orders {
-      submissionId
-      orderReceivedTime
-      advertiser { enterpriseId }
-      actionTracker { id }
-      eventTime
-      orderId
-      cjEvent
-      amount
-      discount
-      coupon
-      currency
+      submissionId,
+      orderReceivedTime,
+      advertiser { enterpriseId },
+      actionTracker { id },
+      eventTime,
+      orderId,
+      cjEvent,
+      amount,
+      discount,
+      coupon,
+      currency,
       items {
-        sku
-        unitPrice
-        quantity
+        sku,
+        unitPrice,
+        quantity,
         discount
       }
     }
     errors {
-      message
-      fields
+      message, fields
     }
   }
 }`}
@@ -318,7 +317,7 @@ When `cjEvent` is not available, you may optionally provide an Ad ID (AID) and P
   ]}
 />
 
-## Examples
+## Example Requests
 
 ```graphql Retail w/ Item-Level Details
 mutation {
@@ -393,15 +392,17 @@ mutation {
     amount: 89.97,
     currency: "USD"
   }]) {
-    orders { submissionId orderId cjEvent amount }
+    orders { submissionId,
+      orderId, 
+cjEvent amount }
     errors { message fields }
   }
 }
 ```
 
-# Sample Response
+## Example Responses
 
-```json Success
+```json Retail w/ Item-Level Details
 {
   "data": {
     "createOrders": {
@@ -428,6 +429,10 @@ mutation {
     }
   }
 }
+```
+```json Travel w/ Vertical Parameters & Item-Level
+```
+```json Finance w/o Item-Level
 ```
 
 ```json Validation Error
