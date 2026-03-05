@@ -9,196 +9,81 @@ hidden: true
 metadata:
   robots: index
 ---
-# What Counts as a "New Order"?
+<br />
 
-<SectionWhite anchor="new-order">
-  A new order is a customer event defined by a unique combination of:
+# New Orders API
 
-  **Order ID** + **Action ID** + **Enterprise ID**
+<SectionWhite anchor="what">
+  The New Orders API is CJ's GraphQL Tracking API for submitting affiliate conversion data directly from your server. Use the `createOrders` mutation to send new orders, attribute them to the correct publisher, and unlock advanced capabilities like Situational Commissioning and enhanced Insights reporting.
 
-  Each new order must not have been previously sent to CJ's system.
+  This API is part of CJ's full transaction lifecycle suite, which also includes [restateOrders](https://docs.cj.com/docs/api-restatements) for modifications and [cancelOrders](https://docs.cj.com/docs/api-cancellation) for cancellations.
 </SectionWhite>
 
-# Before You Start: Essential Requirements
+# Why Use the New Orders API?
 
-<SectionWhite anchor="requirements">
-  ### Authentication
-
-  You'll need a Personal Access Token to authenticate your API requests. If you don't have one yet, you can [generate a Personal Access Token](https://developers.cj.com/account/personal-access-tokens) in your CJ Developer account.
-
-  > **Note for developers:** To access the CJ Developer Portal, your email address must first be added to the CJ Account Manager by your account SuperUser (administrator).
-
-  ### Prerequisites
-
-  Before starting, ensure you have:
-
-  * **Enterprise ID** — Your unique CJ enterprise identifier (provided by CJ)
-  * **Action Tracker ID** — Your tracking action identifier (provided by CJ)
-
-  ### Required Attribution Data
-
-  To attribute an order to a publisher partner, every new order **must** include data that allows CJ to attribute the order to a publisher. You have three options (in order of preference):
-
-  <IntegrationSteps>
-    <Step title="CJ Event ID (Recommended)" description="Pass this in the cjEvent field." badge="Recommended" badgeColor="#fbbf24" />
-
-    <Step title="Ad ID (AID) + Promotional Property ID (PID)" description="Alternative attribution method. A publisher's Shopper ID (SID) is required for loyalty and cashback publisher partners." />
-
-    <Step title="Coupon Code Attribution" description="Order will be attributed through promotional coupon codes." />
-  </IntegrationSteps>
-
-  > **Important:** If you provide both `cjEvent` and `AID/PID`, only the `cjEvent` will be used.
-
-  ### Technical Limitations
-
-  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "12px" }}>
-    <TrackingMethod icon="❌" title="No Future Event Times" description="Event times cannot be in the future." />
-
-    <TrackingMethod icon="❌" title="100 Items Per Order Maximum" description="Maximum 100 items per order." />
-
-    <TrackingMethod icon="❌" title="10,000 Orders Per Submission Maximum" description="Maximum 10,000 orders per submission." />
-  </div>
-</SectionWhite>
-
-# Step 1: Choose Your Environment
-
-<SectionWhite anchor="environment">
-  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "16px" }}>
-    <TrackingMethod
-      icon="🧪"
-      title="Test Mode (Development)"
-      description="Endpoint: https://tracking.api.cj.com/graphqltest — Use to validate your integration without affecting live data, test API requests during development, and verify request formatting and structure. 
-✅ Validates your request structure
-✅ Processes orders through the system 
-❌ Does NOT post to production reports 
-❌ Does NOT validate order lock status"
-    />
-
-    <TrackingMethod icon="🚀" title="Live Mode (Production)" description="Endpoint: https://tracking.api.cj.com/graphql — Switch to Live Mode when your integration is fully tested, you're ready to process real orders, and you want data to appear in Commission Detail reporting." />
-  </div>
-</SectionWhite>
-
-# Step 2: Implement the createOrders Mutation
-
-<SectionWhite anchor="mutation">
-  ### Basic Request Structure
-
-  ```graphql
-    mutation { 
-      createOrders(newOrders:[{ 
-        enterpriseId: YOUR_ENTERPRISE_ID, 
-        actionTrackerId: YOUR_ACTION_ID, 
-        eventTime: "2025-05-09T18:08:36.089Z", 
-        orderId: "unique-order-id", 
-        cjEvent: "your-cj-event-id", 
-        amount: 200.75, 
-        discount: 50.50, 
-        items: [ 
-          { unitPrice: 100.75, quantity: 1, sku: "sku1", discount: 50.50 }, 
-          { unitPrice: 100, quantity: 1, sku: "sku2", discount: 0.00 } 
-        ], 
-        coupon: "PROMO20", 
-        currency: "USD" 
-      }]) { 
-        orders { 
-          submissionId, 
-          orderReceivedTime, 
-          orderId, 
-          amount 
-        } 
-        errors { 
-          message,  
-          fields 
-        } 
-      } 
-    }
-  ```
-
-  ### cURL Example
-
-  ```bash
-    curl 'https://tracking.api.cj.com/graphql' \ 
-     -X POST \ 
-     -H 'Authorization: Bearer YOUR_ACCESS_TOKEN' \ 
-     -H 'Content-Type: application/json' \ 
-     -d '{ 
-       "query": "mutation { createOrders(newOrders: [{ enterpriseId: YOUR_ENTERPRISE_ID, actionTrackerId: YOUR_ACTION_ID, eventTime: \"2025-05-09T18:08:36.089Z\", orderId: \"unique-order-id\", cjEvent: \"your-cj-event-id\", amount: 200.75, discount: 50.50, items: [{ unitPrice: 100.75, quantity: 1, sku: \"sku1\", discount: 50.50 }], currency: \"USD\" }]) { orders { submissionId orderReceivedTime orderId amount } errors { message fields } } }" 
-     }'
-  ```
-</SectionWhite>
-
-# Step 3: Handle Responses and Verify Processing
-
-<SectionWhite anchor="response">
-  ### Successful Response Example
-
-  ```json
-    { 
-      "data": { 
-        "createOrders": { 
-          "orders": [ 
-            { 
-              "submissionId": "19fdbe99-9220-11ea-8141-00000a00011b", 
-              "orderReceivedTime": "2025-05-12T14:43:31.018Z", 
-              "orderId": "unique-order-id", 
-              "amount": 200.75 
-            } 
-          ], 
-          "errors": null 
-        } 
-      } 
-    }
-  ```
-
-  ### Verify Your Orders Were Processed
-
-  **Processing time:** Up to 2 hours or longer
-
-  **Where to check:**
-
-  1. **Commission Detail Report** in CJ Account Manager
-  2. **Commission Detail API** for programmatic access
-
-  > **Note:** Only successfully processed orders appear in these reports. If your order doesn't appear, it may have encountered an error during processing.
-</SectionWhite>
-
-# Industry-Specific Features
-
-<SectionWhite anchor="verticals">
-  ### Travel Industry Example
-
-  For travel bookings, you can include additional vertical parameters:
-
-  ```graphql
-    verticalParameters: { 
-      advertiserVertical: Travel, 
-      confirmationNumber: "YN25890C", 
-      originCity: "Los Angeles", 
-      originState: "California", 
-      destinationCity: "Seattle", 
-      destinationState: "Washington", 
-      noCancellation: "true" 
-    }
-  ```
-
-  ### Other Industries and Parameters
-
-  For all other verticals and additional available vertical parameters, visit the [Vertical Parameters page](https://developers.cj.com/docs/advertiser-site-tracking/vertical-parameters) on the CJ Developer Portal.
-</SectionWhite>
-
-# Troubleshooting Common Issues
-
-<SectionWhite anchor="troubleshooting">
+<SectionWhite anchor="why">
   <FeatureGrid>
-    <FeatureWhite icon="🔍" title="Order Not Appearing in Reports" description="Possible causes: Order failed validation during processing, duplicate order ID detected, missing or invalid attribution data (cjEvent, AID, or PID), Action ID doesn't belong to your Enterprise ID, incorrect eventTime submission (order occurs before the cjEvent click time). Solutions: 1) Verify your cjEvent is valid and recent 2) Ensure orderId is unique within your system 3) Confirm actionTrackerId belongs to your account 4) Confirm your eventTime conversion is accurate." />
+    <FeatureWhite icon="⚡" title="Real-Time Attribution" description="Submit orders programmatically the moment a transaction completes — no batch delays or file uploads required." />
 
-    <FeatureWhite icon="❌" title="API Request Rejected" description="Common issues: Invalid authentication token, malformed GraphQL query, future event times, more than 100 items in a single order. Quick fixes: Check your Authorization header format, validate JSON structure, ensure event times are in the past, split large orders into smaller batches." />
+    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Run alongside the Universal Tag for full measurement redundancy. Capture conversions even when browser-based tracking is blocked." />
 
-    <FeatureWhite icon="⚙️" title="Test Mode vs. Production Discrepancies" description="Some validation rules only apply in production: order lock status checking, open-ended locking validation. Always perform final testing in production with small test orders." />
+    <FeatureWhite icon="🎯" title="Situational Commissioning" description="Pass item-level SKU, price, quantity, and discount data to enable dynamic, rules-based commission structures." />
+
+    <FeatureWhite icon="🛡️" title="Full Lifecycle Control" description="Manage the complete order lifecycle — create, restate, and cancel orders — through a single deterministic API." />
   </FeatureGrid>
 </SectionWhite>
 
-# Best Practices
+# Endpoints
+
+<SectionWhite anchor="endpoints">
+  Use the **test endpoint** during development to validate requests without affecting production data. Switch to the **production endpoint** when you are ready to go live.
+
+  **Test Mode**
+
+  ```
+  https://tracking.api.cj.com/graphqltest
+  ```
+
+  Requests sent to the test endpoint run through full validation and order processing but are not posted to production reporting. Test Mode does not validate order lock or closed status — it is possible for a request to succeed in test but fail in production.
+
+  **Live Mode**
+
+  ```
+  https://tracking.api.cj.com/graphql
+  ```
+
+  All valid requests are processed and appear in production reporting. Processing can take up to an hour.
+</SectionWhite>
+
+# Integration Steps
+
+<IntegrationSteps title="Getting Started with the New Orders API">
+  <Step title="Authenticate" description="Generate a Personal Access Token in CJ Account Manager and include it as a Bearer token in all API requests." href="/docs/authentication/overview" />
+
+  <Step title="Capture CJ's click-id (cjevent)" description="Set either a HTTP cookie or reverse proxy solution to capture CJ's click-id (cjevent) on landing." href="/docs/http-cookie" />
+
+  <Step title="Implement New Orders API" description="Submit your first createOrders mutation to the test endpoint to validate your integration without affecting production data." href="/docs/advertiser-api-tracking/new-orders" badge="Required" />
+
+  <Step title="Validate API Response" description="Check the response for a `submissionId` to confirm CJ received your order. A valid ID means the request passed initial validation" href="/graphql/reference/Commission%20Detail" />
+
+  <Step title="Add Restatements & Cancellations" description="Implement restateOrders and cancelOrders to manage the full order lifecycle." badge="Recommended" badgeColor="#fbbf24" href="/docs/advertiser-api-tracking/restatements" />
+</IntegrationSteps>
+
+# Submission Limits
+
+<SectionWhite anchor="limits">
+  Submit a maximum of **10,000 orders per request**. New orders cannot include more than **100 line items** per order. Event times must not be set in the future.
+</SectionWhite>
+
+# Open-Ended Locking
+
+<SectionWhite anchor="open-ended">
+  For orders that use an open-ended locking cycle (Pending Actions), you must pass the `status` field in all `restateOrders` and `cancelOrders` requests. If `status` is omitted, the request will be accepted but will fail during processing.
+
+  The `restateOrders` mutation supports statuses of `Accepted` and `Pending`. The `cancelOrders` mutation supports a status of `Declined`.
+
+  > ⚠️ **Important:** Cancellations sent with a status field will not process for non-open-ended actions.
+</SectionWhite>
 
 <SectionWhite anchor="best-practices">
   ### Development Workflow
