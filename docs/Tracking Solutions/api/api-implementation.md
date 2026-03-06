@@ -295,23 +295,33 @@ When `cjEvent` is not available, you may optionally provide an Ad ID (AID) and P
 <ExpandableParamTable
   params={[
     {
-      name: "aid",
-      description: "CJ Ad ID. Used as a fallback attribution signal when cjEvent is not available.",
+      name: "adId",
+      description: "Link ID that is passed in the click-through to your site.",
       required: "Optional",
-      expandable: false,
+      expandable: true,
       details: {
         type: "Integer",
         note: "If none of cjEvent, aid, or pid are passed, the order will be accepted by the API but will fail during processing.",
       },
     },
     {
-      name: "pid",
-      description: "CJ Promotional Property ID. Used as a fallback attribution signal when cjEvent is not available.",
+      name: "promotionalPropertyId",
+      description: "Promotional Property ID. Referring Publisher promotional Id value that is passed in the click-through to your site.",
       required: "Optional",
       expandable: false,
       details: {
         type: "Integer",
         note: "Must be passed together with aid for fallback attribution.",
+      },
+    },
+    {
+      name: "sid",
+      description: "Shopper ID (alphanumeric value) required if passed on click-through. This value is supplied by the publisher and passed in the click-through URL.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "alphanumeric",
+        note: "The format is a text string of no more than 64 characters and is case sensitive.",
       },
     },
   ]}
