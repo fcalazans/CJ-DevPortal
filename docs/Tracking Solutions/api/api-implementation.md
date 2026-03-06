@@ -25,7 +25,7 @@ This section covers the `createOrders` mutation — the request and response sam
     enterpriseId: {{enterpriseId}},
     actionTrackerId: {{actionTrackerId}},
     eventTime: {eventTime},
-    orderId: {OID},
+    orderId: {orderId},
     cjEvent: {cjeventOrder},
     amount: {amount},
     discount: {cartDiscount},
