@@ -433,37 +433,10 @@ mutation {
 }
 ```
 ```json Travel w/ Vertical Parameters & Item-Level
-{
-  "data": {
-    "createOrders": {
-      "orders": [
-        {
-          "submissionId": "19fdbe99-9220-11ea-8141-00000a00011b",
-          "orderReceivedTime": "2024-01-15T14:43:31.018Z",
-          "advertiser": { "enterpriseId": "1588519" },
-          "actionTracker": { "id": "494152" },
-          "eventTime": "2024-01-15T18:08:36.089Z",
-          "orderId": "ORD2024-001234",
-          "cjEvent": "7166ddf3b35b11eb834200a10a1eb972",
-          "amount": 89.97,
-          "discount": 10.00,
-          "coupon": "SAVE10",
-          "currency": "USD",
-          "items": [
-            { "sku": "SKU-001", "unitPrice": 29.99, "quantity": 2, "discount": 5.00 },
-            { "sku": "SKU-002", "unitPrice": 15.50, "quantity": 1, "discount": 0 }
-          ]
-        }
-      ],
-      "errors": null
-    }
-  }
-}
 ```
 ```json Finance w/o Item-Level
 ```
-
-```json Validation Error
+```Text Validation Error
 {
   "data": {
     "createOrders": {
@@ -478,8 +451,6 @@ mutation {
   }
 }
 ```
-
-<br />
 
 # Error Handling
 
