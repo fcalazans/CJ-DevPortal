@@ -308,7 +308,7 @@ When `cjEvent` is not available, you may optionally provide an Ad ID (AID) and P
       name: "promotionalPropertyId",
       description: "Promotional Property ID. Referring Publisher promotional Id value that is passed in the click-through to your site.",
       required: "Optional",
-      expandable: false,
+      expandable: true,
       details: {
         type: "Integer",
         note: "Must be passed together with aid for fallback attribution.",
