@@ -7,7 +7,7 @@ metadata:
 ---
 # createOrders Mutation
 
-This section covers the `createOrders` mutation — the request structure, all supported parameters, code examples, and a sample response.
+This section covers the `createOrders` mutation — the request and response samples, all supported parameters, and code examples.
 
 <PreflightNote
   items={[
