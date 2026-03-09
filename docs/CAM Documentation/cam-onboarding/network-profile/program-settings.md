@@ -90,3 +90,9 @@ Go to _**Settings "Gear" in top right > Network Profile > Program Description**_
 <Image align="center" border={true} width="500px" src="https://files.readme.io/0e549fc152d5f53bbf519dadcd2fd303d7d4db93f78ebd9e0dee3acc7f89764a-2025-06-20_08-47-11.png" className="border" />
 
 # Program Categories
+
+<SectionWhite>
+  Use the dropdown within the Program Settings section to select the primary category identification for your affiliate program. Publishers may search for advertisers based on category, so it's important to select a category that best represents all the products and services that you offer.
+
+  **Note:** This page is view only. The Primary Category can be updated in the Program Settings section. Be aware updating/changing the Primary category may effect and Secondary Categories that may be set.
+</SectionWhite>
