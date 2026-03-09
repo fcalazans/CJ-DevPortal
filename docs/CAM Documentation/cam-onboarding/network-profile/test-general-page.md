@@ -25,19 +25,73 @@ Welcome to your **Network Profile** setup. This page walks you through every sec
 
 ## Program Settings
 
-<FeatureGrid>
-  <FeatureWhite icon="🖼️" title="Logo" description="Upload a 150×40 JPG or GIF. A logo is required before you can save any changes to Program Settings — upload one first, even a temporary placeholder, then replace it with your company logo before requesting Activation." />
-
-  <FeatureWhite icon="🌐" title="Website" description="Enter your company homepage URL. Only a single URL is supported in this field. If your program spans multiple websites, list the additional URLs in your Program Description." />
-
-  <FeatureWhite icon="🔗" title="Website Info URL" description="If you have a page on your site about your CJ Affiliate program, enter that URL here. This helps customers who blog or want to promote your brand. If you don't have a dedicated affiliate page, enter your main website URL." />
-
-  <FeatureWhite icon="🌍" title="Primary Language" description="Select the main language used on your website and in the ad links you provide to publishers. Publishers can search for your program by language." />
-
-  <FeatureWhite icon="🏷️" title="Program Category" description="Use the dropdown to select the primary category for your affiliate program. Publishers search by category, so choose the one that best represents all products and services you offer." />
-
-  <FeatureWhite icon="💬" title="Social Media Presence" description="Provide your company's X (Twitter), Facebook, Blog, or LinkedIn pages so publishers can learn more about your brand. These fields are optional, but filling them in builds trust with potential partners." />
-</FeatureGrid>
+<FilterableParamTable
+  columns={[
+    { key: "field", label: "Field" },
+    { key: "description", label: "Description" },
+    { key: "required", label: "Required" }
+  ]}
+  filters={[
+    {
+      key: "required",
+      label: "Status",
+      options: ["Required", "Optional"]
+    }
+  ]}
+  rows={[
+    {
+      field: "Logo",
+      description: "Upload a 150×40 JPG or GIF file. A logo must be uploaded before you can save any other changes to Program Settings. You may use a temporary image initially — just replace it with your official company logo before requesting Activation.",
+      required: "Required"
+    },
+    {
+      field: "Website",
+      description: "The URL of your company homepage. Only a single URL is supported here. If your program covers multiple websites, list the additional URLs in your Program Description.",
+      required: "Required"
+    },
+    {
+      field: "Website Info URL",
+      description: "A URL to a page on your site that describes your CJ Affiliate program. Great for promoting the affiliate channel to customers with blogs. If you don't have a dedicated affiliate page, enter your main website URL.",
+      required: "Optional"
+    },
+    {
+      field: "Primary Language",
+      description: "The main language used on your website and in the ad links you provide to publishers. Publishers can search for your program by language.",
+      required: "Required"
+    },
+    {
+      field: "Program Category",
+      description: "The primary category for your affiliate program, selected from the dropdown. Choose the category that best represents all products and services you offer — publishers search and browse by category.",
+      required: "Required"
+    },
+    {
+      field: "Social Media Presence",
+      description: "Your company's X (Twitter), Facebook, Blog, or LinkedIn pages. These help publishers learn more about your brand before joining your program.",
+      required: "Optional"
+    },
+    {
+      field: "Keywords",
+      description: "Words and phrases publishers use to find your program. Up to 400 characters, comma-separated. Include your brand name, nicknames, and popular product categories. You may not use another company's trademarked name as a keyword.",
+      required: "Required"
+    },
+    {
+      field: "Secondary Language",
+      description: "Additional languages supported by your affiliate program or website. Listing all supported languages maximizes your discoverability in publisher searches.",
+      required: "Optional"
+    },
+    {
+      field: "Currencies",
+      description: "All currencies accepted on your websites. Publishers can filter advertisers by currency, so list every currency you support to maximize visibility.",
+      required: "Required"
+    },
+    {
+      field: "Serviceable Areas",
+      description: "All countries where you provide goods and services, selected via dropdown. This surfaces your profile in geographic searches and shows publishers exactly where you operate.",
+      required: "Required"
+    }
+  ]}
+  searchKeys={["field", "description"]}
+/>
 
 ***
 
