@@ -6,72 +6,102 @@ icon: far fa-eraser
 metadata:
   robots: index
 ---
-# Cancellation API Documentation
+<br />
 
-## Overview
+// ─── BLOCK 1: Overview ────────────────────────────────────────────────────────
 
-The Cancellation API enables advertisers to cancel existing orders programmatically, ensuring no commission or fees are charged for cancelled transactions. This functionality is equivalent to the traditional "full correction" process available through batch corrections.
+<SectionWhite anchor="overview">
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", margin: 0 }}>
+    The Cancellation API enables advertisers to cancel existing orders programmatically,
+    ensuring no commission or fees are charged for cancelled transactions. This functionality
+    is equivalent to the traditional "full correction" process available through batch corrections.
+  </p>
+</SectionWhite>
 
-### Key Benefits
+// ─── BLOCK 2: Key Benefits ────────────────────────────────────────────────────
 
-* **Automated order management** - Cancel orders programmatically without manual intervention
-* **Commission control** - Prevent commission payments on invalid or cancelled orders
-* **Real-time processing** - Submit cancellations that process within 2 hours
-* **Flexible integration** - Use GraphQL mutations for modern API integration
+<FeatureGrid>
+  <FeatureWhite icon="⚙️" title="Automated Order Management" description="Cancel orders programmatically without manual intervention." />
 
-### Authentication
+  <FeatureWhite icon="💰" title="Commission Control" description="Prevent commission payments on invalid or cancelled orders." />
 
-You'll need a Personal Access Token to authenticate your API requests. If you don't have one yet, you can [generate a Personal Access Token](https://developers.cj.com/account/personal-access-tokens) in your CJ Developer account.
+  <FeatureWhite icon="⚡" title="Real-Time Processing" description="Submit cancellations that process within 2 hours." />
 
-> **Note for developers:** To access the CJ Developer Portal, your email address must first be added to the CJ Account Manager by your account SuperUser (administrator).
+  <FeatureWhite icon="🔗" title="Flexible Integration" description="Use GraphQL mutations for modern API integration." />
+</FeatureGrid>
 
-### Prerequisites
+// ─── BLOCK 3: Authentication ──────────────────────────────────────────────────
 
-Before starting, ensure you have:
+<SectionWhite anchor="authentication">
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", margin: "0 0 8px" }}>
+    You'll need a <strong>Personal Access Token</strong> to authenticate your API requests.
+    If you don't have one yet, you can generate a Personal Access Token in your CJ Developer account.
+  </p>
 
-* **Enterprise ID** - Your unique CJ enterprise identifier (provided by CJ)
-* **Action Tracker ID** - Your tracking action identifier (provided by CJ)
-* **Order ID** - Unique identifier for the order to cancel (from your original order submission or Commission Detail reports)
+  <p style={{ fontSize: "13px", color: "#64748b", lineHeight: 1.6, fontFamily: "'IBM Plex Sans', sans-serif", margin: 0 }}>
+    <strong>Note for developers:</strong> To access the CJ Developer Portal, your email address
+    must first be added to the CJ Account Manager by your account SuperUser (administrator).
+  </p>
+</SectionWhite>
 
-## How Order Cancellations Work
+// ─── BLOCK 4: Prerequisites ───────────────────────────────────────────────────
 
-When you cancel an order through the `cancelOrders` mutation:
+<PreflightNote
+  items={[
+    "Enterprise ID — Your unique CJ enterprise identifier (provided by CJ).",
+    "Action Tracker ID — Your tracking action identifier (provided by CJ).",
+    "Order ID — Unique identifier for the order to cancel (from your original order submission or Commission Detail reports).",
+  ]}
+/>
 
-1. CJ's system identifies the specified order
-2. The system sets all financial values to zero:
-   * Sale amount → $0
-   * Item quantities → 0
-   * Publisher commission → $0
-   * CJ fee → $0
-3. The cancellation appears as a new line item in Commission Detail reporting
+// ─── BLOCK 5: How Cancellations Work ─────────────────────────────────────────
 
-### Important Considerations
+<SectionWhite anchor="how-it-works">
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", marginBottom: "12px" }}>
+    When you cancel an order through the <code>cancelOrders</code> mutation, CJ's system identifies
+    the specified order and sets all financial values to zero: sale amount → $0, item quantities → 0,
+    publisher commission → $0, and CJ fee → $0.
+  </p>
 
-> **Note:** Cancellations cannot modify order attributes. To change order details before cancelling, use the `restateOrders` mutation first.
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", margin: "0 0 12px" }}>
+    The cancellation appears as a new line item in Commission Detail reporting.
+  </p>
 
-## Cancellation Rules and Requirements
+  <div style={{ background: "#fffbeb", border: "1px solid #f6e05e", borderRadius: "8px", padding: "12px 16px", fontSize: "13px", color: "#4a5568", lineHeight: 1.6, fontFamily: "'IBM Plex Sans', sans-serif" }}>
+    <strong>⚠️ Important:</strong> Cancellations cannot modify order attributes. To change order
+    details before cancelling, use the <code>restateOrders</code> mutation first.
+  </div>
+</SectionWhite>
 
-### Basic Requirements
+// ─── BLOCK 6: Cancellation Rules table ───────────────────────────────────────
 
-| Requirement             | Description                                                                          |
-| ----------------------- | ------------------------------------------------------------------------------------ |
-| **Order State**         | Orders must be in an editable state and not locked for processing                    |
-| **Order Modifications** | Use `restateOrders` for partial order returns or before cancelling if changes needed |
-| **Correction Reason**   | Optional but recommended for tracking                                                |
+<AdvancedTable
+  data={[
+    { Requirement: "Order State", Description: "Orders must be in an editable state and not locked for processing" },
+    { Requirement: "Order Modifications", Description: "Use restateOrders for partial returns or before cancelling if attribute changes are needed" },
+    { Requirement: "Correction Reason", Description: "Optional but recommended for tracking and auditing purposes" },
+  ]}
+/>
 
-### Programs with Open-ended Locking Cycles
+// ─── BLOCK 7: Open-ended Locking note ────────────────────────────────────────
 
-Programs using open-ended locking (pending actions) have additional requirements for order cancellations. To ensure successful processing, review the specific parameters and implementation details at: URL:XXX
+<SectionWhite anchor="open-ended-locking">
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", margin: 0 }}>
+    <strong>Programs with Open-ended Locking Cycles:</strong> Programs using open-ended locking
+    (pending actions) have additional requirements for order cancellations. Review specific
+    parameters and implementation details at: <a href="URL:XXX" style={{ color: "#025450" }}>URL:XXX</a>.
+  </p>
+</SectionWhite>
 
-## API Implementation
+// ─── BLOCK 8: GraphQL mutation ────────────────────────────────────────────────
 
-### GraphQL Mutation Structure
-
-```graphql
-mutation cancelOrder {
+<DynamicCodeBlock
+  label="GraphQL"
+  language="graphql"
+  snippet={`mutation cancelOrder {
   cancelOrders(cancelledOrders: {
-    enterpriseId: [your_enterprise_id]
-    actionTrackerId: [your_action_tracker_id]
+    enterpriseId: {{enterpriseId}}
+    actionTrackerId: {{actionTrackerId}}
     orderId: "myorderId"
     updateTime: "2025-05-01T01:01:01.0-07:00"
     correctionReason: InvalidCreditCard
@@ -79,37 +109,95 @@ mutation cancelOrder {
     orders {
       submissionId
     }
-    errors { 
+    errors {
       message
-      fields 
+      fields
     }
   }
-}
-```
+}`}
+  params={[
+    { key: "enterpriseId", fallback: "[your_enterprise_id]" },
+    { key: "actionTrackerId", fallback: "[your_action_tracker_id]" },
+  ]}
+/>
 
-### cURL Example
+// ─── BLOCK 9: cURL example ────────────────────────────────────────────────────
 
-```bash
-curl 'https://tracking.api.cj.com/graphql' \
- -X POST \
- -H 'Authorization: Bearer <your-personal-access-token>' \
- -d '{"query":"mutation { cancelOrders(cancelledOrders:{ enterpriseId: [your_enterprise_id], actionTrackerId: [your_action_tracker_id], orderId: \"myorderId\", updateTime: \"2025-05-01T01:01:01.0-07:00\", correctionReason: InvalidCreditCard }) { orders { submissionId } errors { message, fields } } }"}'
-```
+<DynamicCodeBlock
+  label="Bash"
+  language="bash"
+  snippet={`curl 'https://tracking.api.cj.com/graphql' \\
+ -X POST \\
+ -H 'Authorization: Bearer <your-personal-access-token>' \\
+ -d '{"query":"mutation { cancelOrders(cancelledOrders:{ enterpriseId: [your_enterprise_id], actionTrackerId: [your_action_tracker_id], orderId: \\"myorderId\\", updateTime: \\"2025-05-01T01:01:01.0-07:00\\", correctionReason: InvalidCreditCard }) { orders { submissionId } errors { message, fields } } }"}'`}
+  params={[]}
+/>
 
-### Required Parameters
+// ─── BLOCK 10: Required Parameters ───────────────────────────────────────────
 
-| Parameter          | Type              | Description                       | Required |
-| ------------------ | ----------------- | --------------------------------- | -------- |
-| `enterpriseId`     | Integer           | Your CJ Enterprise ID             | Yes      |
-| `actionTrackerId`  | Integer           | The action ID for the order       | Yes      |
-| `orderId`          | String            | Unique order identifier           | Yes      |
-| `updateTime`       | ISO 8601 DateTime | Timestamp of cancellation request | Yes      |
-| `correctionReason` | String            | Reason for cancellation           | No       |
+<ExpandableParamTable
+  params={[
+    {
+      name: "enterpriseId",
+      description: "Your CJ Enterprise ID.",
+      required: "Required",
+      details: {
+        type: "Integer",
+        format: "Numeric",
+        note: "Provided by CJ on account setup.",
+      },
+    },
+    {
+      name: "actionTrackerId",
+      description: "The action ID for the order.",
+      required: "Required",
+      details: {
+        type: "Integer",
+        note: "Provided by CJ.",
+      },
+    },
+    {
+      name: "orderId",
+      description: "Unique order identifier.",
+      required: "Required",
+      details: {
+        type: "String",
+        note: "From your original order submission or Commission Detail reports.",
+      },
+    },
+    {
+      name: "updateTime",
+      description: "Timestamp of the cancellation request.",
+      required: "Required",
+      details: {
+        type: "String",
+        format: "ISO 8601 DateTime",
+        examples: [{ value: "2025-05-01T01:01:01.0-07:00" }],
+      },
+    },
+    {
+      name: "correctionReason",
+      description: "Reason for cancellation. Recommended for tracking.",
+      required: "Optional",
+      details: {
+        type: "String",
+        allowedValues: [
+          { value: "InvalidCreditCard" },
+          { value: "CustomerCancelled" },
+          { value: "Fraud" },
+          { value: "ReturnedItem" },
+        ],
+      },
+    },
+  ]}
+/>
 
-### Sample Response
+// ─── BLOCK 11: Sample Response ────────────────────────────────────────────────
 
-```json
-{
+<DynamicCodeBlock
+  label="JSON"
+  language="json"
+  snippet={`{
   "data": {
     "cancelOrders": {
       "orders": [
@@ -120,89 +208,74 @@ curl 'https://tracking.api.cj.com/graphql' \
       "errors": null
     }
   }
-}
-```
+}`}
+  params={[]}
+/>
 
-## Testing Your Integration
+// ─── BLOCK 12: Testing steps ──────────────────────────────────────────────────
 
-### Test Mode Endpoint
+<IntegrationSteps title="Testing Workflow">
+  <Step title="Use Test Endpoint" description="Point requests to https://tracking.api.cj.com/graphqltest to avoid any impact on production data." badge="Start Here" badgeColor="#38bdf8" />
 
-Use the test endpoint during development to avoid impacting production data:
+  <Step title="Validate Requests" description="Confirm full validation, simulated processing, and zero production impact before proceeding." badge="Required" badgeColor="#34d399" />
 
-```
-https://tracking.api.cj.com/graphqltest
-```
+  <Step title="Switch to Production" description="Once validated, switch to https://tracking.api.cj.com/graphql for live processing." badge="Final Step" badgeColor="#a78bfa" />
+</IntegrationSteps>
 
-**Test Mode Features:**
+// ─── BLOCK 13: Verifying Cancellations ───────────────────────────────────────
 
-* Full validation of API requests
-* Simulated order processing
-* No impact on production data or reporting
-* Results available from CJ support team
+<SectionWhite anchor="verifying">
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", marginBottom: "8px" }}>
+    <strong>Commission Detail Reporting:</strong> Successful cancellations create one new record in Commission Detail.
+  </p>
 
-### Production Endpoint
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", marginBottom: "8px" }}>
+    <strong>Processing Time:</strong> Up to 2 hours.
+  </p>
 
-Once testing is complete, switch to the production endpoint:
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", margin: 0 }}>
+    <strong>Verification Methods:</strong> Commission Detail API · Commission Detail Report in CJ Account Manager · Contact CJ support for details on failed processing.
+  </p>
+</SectionWhite>
 
-```
-https://tracking.api.cj.com/graphql
-```
+// ─── BLOCK 14: Best Practices ─────────────────────────────────────────────────
 
-## Verifying Cancellations
+<FeatureGrid>
+  <FeatureWhite icon="📦" title="Submission Limits" description="Maximum 10,000 orders per API request. Each modification creates two new reporting records." />
 
-### Commission Detail Reporting
+  <FeatureWhite icon="🔍" title="Validate First" description="Validate order state before attempting cancellation and use correction reasons to track patterns." />
 
-Successful cancellations create one new record in Commission Detail.
+  <FeatureWhite icon="🧪" title="Test Thoroughly" description="Always test in Test Mode before switching to production deployment." />
+</FeatureGrid>
 
-### Checking Processing Status
+// ─── BLOCK 15: Troubleshooting table ─────────────────────────────────────────
 
-* **Processing Time**: Up to 2 hours
-* **Verification Methods**:
-  * Commission Detail API
-  * Commission Detail Report in CJ Account Manager
-  * Contact CJ support for failed processing details
+<AdvancedTable
+  data={[
+    { Issue: "Request accepted but order not cancelled", "Possible Cause": "Order is locked or closed", Solution: "Verify order status before cancelling" },
+    { Issue: "Order not found", "Possible Cause": "Incorrect orderId or enterpriseId", Solution: "Verify order exists and belongs to your account" },
+    { Issue: "Processing delays", "Possible Cause": "High volume period", Solution: "Allow up to 2 hours for processing" },
+  ]}
+/>
 
-## Best Practices
+// ─── BLOCK 16: Getting Help ───────────────────────────────────────────────────
 
-### Submission Limits
+<SectionWhite anchor="getting-help">
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", marginBottom: "8px" }}>
+    If cancellations fail to process after a successful submission:
+  </p>
 
-* Maximum 10,000 orders per API request
-* No limit on modifications per individual order
-* Each modification creates two new reporting records
+  <ul style={{ margin: "0 0 12px", paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "4px" }}>
+    <li style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif" }}>Check Commission Detail reports for error indicators.</li>
+    <li style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif" }}>Verify all required fields were included.</li>
+    <li style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif" }}>Contact CJ by logging into the Support Center to update an existing case or open a new one.</li>
+  </ul>
 
-Common error scenarios:
+  <p style={{ fontSize: "13px", color: "#64748b", lineHeight: 1.6, fontFamily: "'IBM Plex Sans', sans-serif", margin: 0 }}>
+    Include with your support request: Submission ID · API mutation details · Time of request.
+  </p>
+</SectionWhite>
 
-* Order not found
-* Order already locked/closed
-* Invalid Enterprise ID or Action ID
-
-### Workflow Recommendations
-
-1. **Validate order state** before attempting cancellation
-2. **Use correction reasons** to track cancellation patterns
-3. **Monitor processing** through Commission Detail reports
-4. **Test thoroughly** in Test Mode before production deployment
-
-## Troubleshooting Guide
-
-### Common Issues and Solutions
-
-| Issue                                    | Possible Cause                    | Solution                                        |
-| ---------------------------------------- | --------------------------------- | ----------------------------------------------- |
-| Request accepted but order not cancelled | Order is locked or closed         | Verify order status before cancelling           |
-| Order not found                          | Incorrect orderId or enterpriseId | Verify order exists and belongs to your account |
-| Processing delays                        | High volume period                | Allow up to 2 hours for processing              |
-
-### Getting Help
-
-If cancellations fail to process after successful submission:
-
-1. Check Commission Detail reports for error indicators
-2. Verify all required fields were included
-3. Contact CJ by logging into the [Support Center](https://members.cj.com/member/login/) to update an existing case or create a new one. Include:
-   * Submission ID
-   * API mutation details
-   * Time of request
 
 ## Metadata Description
 
