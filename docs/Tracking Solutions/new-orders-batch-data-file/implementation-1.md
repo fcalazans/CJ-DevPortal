@@ -206,10 +206,6 @@ The first row of your file must contain the field names you intend to submit. On
   ]}
 />
 
-<Callout icon="☑️" theme="default">
-  Custom Parameters may also be added by prepending "cp." to a Custom Parameter name.
-</Callout>
-
 ## Item-Level Fields
 
 Item-level data is required for Advanced Sale Actions (item-based commissions). You can provide item data using either the **combined `items` field** or the **four separate item fields** (`itemSku`, `itemUnitPrice`, `itemQuantity`, `itemDiscount`). Do not mix both approaches in the same file.
