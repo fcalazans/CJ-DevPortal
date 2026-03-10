@@ -6,7 +6,9 @@ metadata:
   robots: index
 ---
 <SectionWhite anchor="what">
-  A new order is any unique order that you haven't sent to CJ Affiliate yet, identified by your Order ID, CJ Action ID, and Enterprise ID. New Orders files can include all order details that CJ supports, unlocking advanced features like detailed insights and custom commission structures.
+  The New Orders Data File is a batch-based method for submitting affiliate order data to CJ on a scheduled basis. Upload a structured ASCII or CSV file containing your order records and CJ will process and attribute them to the correct publishers.
+
+  This is one of three methods in CJ's Data Import System — which also supports order restatements and cancellations — and can run alongside other tracking methods like the Universal Tag or the GraphQL Tracking API.
 </SectionWhite>
 
 # What This Guide Covers
