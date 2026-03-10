@@ -63,16 +63,38 @@ When you submit a restatement through the `restateOrders` mutation, here is what
 
 ### Basic Requirements
 
-| Requirement        | Description                                                                                                                                      |
-| :----------------- | :----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Order State        | Orders must be commissionable and not locked or closed                                                                                           |
-| Order Type         | Can only be sent for commissionable orders. Restatements cannot change a non-commissionable order to commissionable — submit those as new orders |
-| Complete Overwrite | Restatements completely overwrite existing order details. CJ's system will not calculate deltas on restatements                                  |
-| Key Fields         | Cannot be sent with update times in the future                                                                                                   |
-| cjEvent Value      | You can send a cjEvent value, but CJ's system will not use it if it differs from the original order                                              |
-| Commissionability  | Restatements do not allow for changing whether an order is or is not commissionable, nor changing which publisher receives commission            |
-
-
+<AdvancedTable
+  data={[
+    {
+      "Requirement": "Order State",
+      "Description": "Orders must be commissionable and not locked or closed."
+    },
+    {
+      "Requirement": "Order Type",
+      "Description": "Can only be sent for commissionable orders. Restatements cannot change a non-commissionable order to commissionable — submit those as new orders."
+    },
+    {
+      "Requirement": "Complete Overwrite",
+      "Description": "Restatements completely overwrite existing order details. CJ's system will not calculate deltas on restatements."
+    },
+    {
+      "Requirement": "Key Fields",
+      "Description": "Cannot change the Enterprise ID, Order ID, or Action Tracker ID."
+    },
+    {
+      "Requirement": "Update Time",
+      "Description": "Cannot be sent with update times in the future."
+    },
+    {
+      "Requirement": "cjEvent Value",
+      "Description": "You can send a cjEvent value, but CJ's system will not use it if it differs from the original order."
+    },
+    {
+      "Requirement": "Commissionability",
+      "Description": "Restatements do not allow for changing whether an order is or is not commissionable, nor changing which publisher receives commission."
+    }
+  ]}
+/>
 
 ### Open-ended Locking (Pending Actions)
 
