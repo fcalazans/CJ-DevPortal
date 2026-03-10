@@ -23,19 +23,19 @@ metadata:
 
   <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
     {[
-          { label: "GTM Container Access", color: "#0369a1" },
-          { label: "3 Tags Required",      color: "#047857" },
-          { label: "CJ Credentials",       color: "#92400e" },
-        ].map(({ label, color }) => (
-          <span key={label} style={{
-            fontFamily: "'IBM Plex Mono', monospace",
-            fontSize: "11px", fontWeight: 500,
-            color, background: `${color}18`, border: `1px solid ${color}30`,
-            padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
-          }}>
-            {label}
-          </span>
-        ))}
+              { label: "GTM Container Access", color: "#0369a1" },
+              { label: "3 Tags Required",      color: "#047857" },
+              { label: "CJ Credentials",       color: "#92400e" },
+            ].map(({ label, color }) => (
+              <span key={label} style={{
+                fontFamily: "'IBM Plex Mono', monospace",
+                fontSize: "11px", fontWeight: 500,
+                color, background: `${color}18`, border: `1px solid ${color}30`,
+                padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
+              }}>
+                {label}
+              </span>
+            ))}
   </div>
 
   {/* ── What you are building ────────────────────────────────────────────── */}
@@ -84,79 +84,84 @@ For a more detailed walkthrough, please watch the following video:
 
 # Tag #1 - Custom HTML
 
-<div style={{ background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'20px 24px', marginBottom:'24px' }}>
-  <p style={{ fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7', margin:'0' }}>
-    This section contains the hardcoded script tag for the network call to CJ's tracking server.
+<h2 id="tag-1" style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "36px 0 6px", letterSpacing: "-0.01em", scrollMarginTop: "80px" }}>
+    Tag #1 — Custom HTML
+  </h2>
+  <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 20px" }}>
+    This tag contains the hardcoded script that makes the network call to CJ's
+    tracking server. It must be present on every page of your site.
   </p>
-</div>
 
-<div style={{ display:'flex', flexDirection:'column', gap:'16px' }}>
   {/* Step 1 */}
-
-  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
-    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>1</div>
-
-    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
-      <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Within the <strong>Tags</strong> tab, click <code style={{ fontFamily:'monospace', fontSize:'12px', background:'#F1F5F9', color:'#0F5499', padding:'1px 6px', borderRadius:'4px', border:'1px solid #DDE4EE' }}>New</code>
+  <div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
+    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
+      <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(4,120,87,0.08)", border: "1px solid rgba(52,211,153,0.25)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#047857" }}>1</span>
+      </div>
+      <div style={{ width: "1px", flex: 1, background: "rgba(4,120,87,0.08)", marginTop: "6px" }} />
+    </div>
+    <div style={{ flex: 1, paddingTop: "5px" }}>
+      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>
+        Within the <strong>Tags</strong> tab of your GTM container, click{" "}
+        <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>New</code>.
       </p>
     </div>
   </div>
 
   {/* Step 2 */}
-
-  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
-    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>2</div>
-
-    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
-      <p style={{ margin:'0 0 16px 0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Under <strong>Tag Configuration</strong>, click the pencil icon and select <strong>Custom HTML Tag</strong>.
+  <div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
+    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
+      <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(4,120,87,0.08)", border: "1px solid rgba(52,211,153,0.25)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#047857" }}>2</span>
+      </div>
+      <div style={{ width: "1px", flex: 1, background: "rgba(4,120,87,0.08)", marginTop: "6px" }} />
+    </div>
+    <div style={{ flex: 1, paddingTop: "5px" }}>
+      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>
+        Under <strong>Tag Configuration</strong>, click the pencil icon and
+        select <strong>Custom HTML Tag</strong>.
       </p>
-
-      <Image align="center" border={true} src="https://files.readme.io/091b0dadd1b3a0303b8c4819da0c59b4c4113ea25955e89f87cfe925817cc90d-GTM-Tag1-step2.png" />
     </div>
   </div>
 
-  {/* Step 3 */}
-
-  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
-    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>3</div>
-
-    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
-      <p style={{ margin:'0 0 12px 0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Paste the script tag below. Include the <strong>Tag ID</strong> specific to your account.
+  {/* Step 3 — code block */}
+  <div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
+    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
+      <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(4,120,87,0.08)", border: "1px solid rgba(52,211,153,0.25)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#047857" }}>3</span>
+      </div>
+    </div>
+    <div style={{ flex: 1, paddingTop: "5px" }}>
+      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
+        Paste the script tag below into the HTML field. Replace{" "}
+        <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>&lt;tagId&gt;</code>{" "}
+        with the <strong>Tag ID</strong> specific to your account.
       </p>
 
-      ```javascript
-            <script type='text/javascript'>
-            (function(a,b,c,d){
-              a='https://www.mczbf.com/tags/<tagId>/tag.js';
-              b=document;c='script';d=b.createElement(c);d.src=a;
-              d.type='text/java'+c;d.async=true;
-              d.id='cjapitag';
-              a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
-            })();
-            </script>
-      ```
+      {/* 📷 Visual Aid: Screenshot of the GTM Custom HTML tag editor with this script pasted in */}
 
-      <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#FFFBEB', border:'1px solid #FCD9A8', borderRadius:'8px', padding:'12px 16px', marginTop:'12px' }}>
-        <span style={{ fontSize:'16px', flexShrink:'0' }}>⚠️</span>
-
-        <div>
-          <p style={{ margin:'0 0 4px 0', fontSize:'13px', fontWeight:'700', color:'#B45309' }}>Wait — before you copy and paste</p>
-
-          <p style={{ margin:'0', fontSize:'13px', color:'#92400E', lineHeight:'1.6' }}>
-            The <code style={{ fontFamily:'monospace', fontSize:'12px', background:'#FEF3C7', color:'#92400E', padding:'1px 5px', borderRadius:'4px', border:'1px solid #FCD9A8' }}>tagId</code> in the script URL is unique to your account and will be provided by your CJ Client Integration Engineer.
-          </p>
+      <div style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e2e8f0", marginBottom: "12px" }}>
+        <div style={{ padding: "8px 14px", background: "#f1f5f9", borderBottom: "1px solid #e2e8f0", fontFamily: "'IBM Plex Mono', monospace", fontSize: "10px", fontWeight: 600, letterSpacing: "0.08em", textTransform: "uppercase", color: "#6b7280" }}>
+          JavaScript
         </div>
+        <pre style={{ margin: 0, padding: "14px 16px", background: "#f8fafc", overflowX: "auto", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", lineHeight: 1.7, color: "#0f172a", whiteSpace: "pre" }}>{`<script type='text/javascript'>
+  (function(a,b,c,d){
+    a='https://www.mczbf.com/tags/<tagId>/tag.js';
+    b=document;c='script';d=b.createElement(c);d.src=a;
+    d.type='text/java'+c;d.async=true;
+    d.id='cjapitag';
+    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
+  })();
+</script>`}</pre>
       </div>
 
-      <div style={{ marginTop:'16px' }}>
-        <Image align="center" border={true} src="https://files.readme.io/38c503897a0e9b72d17dc34df2577b78a07a435fd925248f2d9dad9b29dd6aaa-GTM-Tag1-step5.png" />
-      </div>
+      <PreflightNote
+        items={[
+          "The <tagId> value in the script URL is unique to your account and will be provided by your CJ Client Integration Engineer. Do not use a placeholder value in production.",
+        ]}
+      />
     </div>
   </div>
-</div>
 
 <br />
 
