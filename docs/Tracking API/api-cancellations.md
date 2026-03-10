@@ -4,6 +4,21 @@ deprecated: false
 hidden: true
 icon: far fa-eraser
 metadata:
+  description: >-
+    Learn how to use CJ's Order Cancellation API to programmatically cancel
+    orders, prevent commission charges, and manage transactions. Complete guide
+    with GraphQL examples, testing procedures, and troubleshooting tips for
+    developers and marketers.
+  keywords:
+    - '**Primary**: CJ cancellation API'
+    - order cancellation
+    - cancelOrders mutation
+    - 'commission correction * **Secondary**: GraphQL cancellation'
+    - CJ tracking API
+    - order management
+    - 'commission reversal * **Long-tail**: how to cancel CJ orders'
+    - CJ API order cancellation guide
+    - troubleshoot CJ cancellation errors
   robots: index
 ---
 <br />
@@ -284,13 +299,3 @@ metadata:
 </SectionWhite>
 
 <br />
-
-## Metadata Description
-
-**Meta Description**: Learn how to use CJ's Order Cancellation API to programmatically cancel orders, prevent commission charges, and manage transactions. Complete guide with GraphQL examples, testing procedures, and troubleshooting tips for developers and marketers.
-
-**Keywords and Phrases**:
-
-* **Primary**: CJ cancellation API, order cancellation, cancelOrders mutation, commission correction
-* **Secondary**: GraphQL cancellation, CJ tracking API, order management, commission reversal
-* **Long-tail**: how to cancel CJ orders, CJ API order cancellation guide, troubleshoot CJ cancellation errors
