@@ -45,7 +45,8 @@ Bulk file upload is the right choice when you:
 
 ### File Format Requirements
 
-CJ accepts cancellation files in CSV format with specific column requirements:
+CJ accepts cancellation files in **CSV format only**. Each file must
+follow the column structure below.
 
 **Required Columns:**
 
