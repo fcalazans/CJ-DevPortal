@@ -13,19 +13,15 @@ metadata:
 
 # Why Use the Data File Import?
 
-<SectionWhite anchor="what">
-  When customers make purchases through your affiliate program, you will need to upload these orders so publishers get credited and paid correctly. The New Orders import lets you send this information in batches, ensuring nothing gets missed.
-</SectionWhite>
-
-<SectionWhite vanchor="why">
+<SectionWhite anchor="why">
   <FeatureGrid>
-    <FeatureWhite icon="🎯" title="Accurate Attribution" description="Accurate publisher attribution and commission payments" />
+    <FeatureWhite icon="📁" title="Batch Submission" description="Upload thousands of orders at once on a scheduled basis — ideal for advertisers with existing order pipelines or delayed confirmation workflows." />
 
-    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Backup tracking alongside your website tracking" />
+    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Use alongside the Universal Tag or GraphQL API for redundant tracking coverage without replacing your existing setup." />
 
-    <FeatureWhite icon="🗺️" title="Detailed Reporting" description="Detailed reporting for your affiliate program performance" />
+    <FeatureWhite icon="🎯" title="Situational Commissioning" description="Pass item-level SKU, price, and quantity data to enable dynamic, rules-based commission structures across your product catalog." />
 
-    <FeatureWhite icon="📁" title="Commissioning Options" description="Support for complex commission structures" />
+    <FeatureWhite icon="📊" title="Vertical Parameters" description="Include industry-specific data fields for Travel, Finance, Retail, and more to power advanced Insights reporting." />
   </FeatureGrid>
 </SectionWhite>
 
