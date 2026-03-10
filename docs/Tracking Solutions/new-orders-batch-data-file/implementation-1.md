@@ -206,15 +206,83 @@ The first row of your file must contain the field names you intend to submit. On
   ]}
 />
 
-<Callout icon="☑️">
+<Callout icon="☑️" theme="default">
   Custom Parameters may also be added by prepending "cp." to a Custom Parameter name.
 </Callout>
 
-<br />
+## Item-Level Fields
 
-<br />
+Item-level data is required for Advanced Sale Actions (item-based commissions). You can provide item data using either the **combined `items` field** or the **four separate item fields** (`itemSku`, `itemUnitPrice`, `itemQuantity`, `itemDiscount`). Do not mix both approaches in the same file.
 
-<br />
+<ExpandableParamTable
+  params={[
+    {
+      name: "items",
+      description: "Combined field for passing all item-level data in a single column. Includes SKU, unit price, quantity, and optional item discount per line item. Separate multiple items with double semicolons (;;).",
+      required: "Conditionally Required for Advanced Actions",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "sku;unitPrice;quantity or sku;unitPrice;quantity;discount — separate multiple items with ;;",
+        examples: [
+          { value: "sku123;19.99;1" },
+          { value: "sku123;19.99;1;1.99" },
+          { value: "sku123;19.99;1;;sku456;10.47;3" },
+          { value: "sku123;19.99;1;1.99;;sku456;10.47;3;2.99" },
+        ],
+        note: "SKU values must be alphanumeric, max 100 characters, and must not contain semicolons. SKU values must exactly match values in your CJ item lists and product catalog for item-based commissions to function correctly. Item discount applies to the total for that SKU — a 2.56 discount on quantity 2 distributes to 1.28 per unit.",
+      },
+    },
+    {
+      name: "itemSku",
+      description: "Item SKU for each product in the cart. Use as an alternative to the combined items field. Multiple values separated by a semicolon.",
+      required: "Conditionally Required for Advanced Actions",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Alphanumeric, max 100 characters per SKU, semicolon-delimited",
+        examples: [{ value: "sku123;sku456;sku789" }],
+        note: "SKU values must exactly match values in your item lists and product catalog. Do not include semicolons within individual SKU values.",
+      },
+    },
+    {
+      name: "itemUnitPrice",
+      description: "Unit price for each item in the cart. Corresponds positionally to itemSku values. Multiple values separated by a semicolon.",
+      required: "Conditionally Required for Advanced Actions",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        format: "Numeric, semicolon-delimited",
+        examples: [{ value: "10.99;19.99;25.55" }],
+        note: "Represents the unit price of one item — do not multiply by quantity.",
+      },
+    },
+    {
+      name: "itemQuantity",
+      description: "Quantity of each item purchased. Corresponds positionally to itemSku values. Multiple values separated by a semicolon.",
+      required: "Conditionally Required for Advanced Actions",
+      expandable: true,
+      details: {
+        type: "Integer",
+        format: "Whole numbers ≥ 1, semicolon-delimited",
+        examples: [{ value: "2;1;4" }],
+        note: "Decimal quantities are not supported.",
+      },
+    },
+    {
+      name: "itemDiscount",
+      description: "Item-level discount for each SKU. Applies to the total for that SKU across all units. Multiple values separated by a semicolon. Use 0 for items with no discount.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        format: "Numeric, semicolon-delimited",
+        examples: [{ value: "1.50;0;3.25" }],
+        note: "A discount of 2.56 on an item with quantity 2 distributes to 1.28 per unit. Can be used alongside the whole order discount field to track both levels of discount simultaneously.",
+      },
+    },
+  ]}
+/>
 
 <br />
 
