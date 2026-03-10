@@ -508,18 +508,4 @@ Include the following when contacting support:
 * Time of request
 * Original order details
 
-***
-
-## Technical Specifications
-
-<SectionWhite anchor="technical-specs">
-  **API Type:** `restateOrders`
-
-  **Objects:**
-
-  * `OrderRestateRequest`
-  * `customParameters`
-  * `VerticalParametersInput`
-</SectionWhite>
-
 <br />
