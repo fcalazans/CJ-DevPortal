@@ -8,8 +8,6 @@ metadata:
 ---
 <br />
 
-// ─── BLOCK 1: Overview ────────────────────────────────────────────────────────
-
 <SectionWhite anchor="overview">
   <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", margin: 0 }}>
     The Cancellation API enables advertisers to cancel existing orders programmatically,
@@ -18,7 +16,7 @@ metadata:
   </p>
 </SectionWhite>
 
-// ─── BLOCK 2: Key Benefits ────────────────────────────────────────────────────
+<h2>Key Benefits</h2>
 
 <FeatureGrid>
   <FeatureWhite icon="⚙️" title="Automated Order Management" description="Cancel orders programmatically without manual intervention." />
@@ -30,7 +28,7 @@ metadata:
   <FeatureWhite icon="🔗" title="Flexible Integration" description="Use GraphQL mutations for modern API integration." />
 </FeatureGrid>
 
-// ─── BLOCK 3: Authentication ──────────────────────────────────────────────────
+<h2>Authentication</h2>
 
 <SectionWhite anchor="authentication">
   <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", margin: "0 0 8px" }}>
@@ -44,7 +42,7 @@ metadata:
   </p>
 </SectionWhite>
 
-// ─── BLOCK 4: Prerequisites ───────────────────────────────────────────────────
+<h2>Prerequisites</h2>
 
 <PreflightNote
   items={[
@@ -54,7 +52,7 @@ metadata:
   ]}
 />
 
-// ─── BLOCK 5: How Cancellations Work ─────────────────────────────────────────
+<h2>How Order Cancellations Work</h2>
 
 <SectionWhite anchor="how-it-works">
   <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", marginBottom: "12px" }}>
@@ -73,7 +71,9 @@ metadata:
   </div>
 </SectionWhite>
 
-// ─── BLOCK 6: Cancellation Rules table ───────────────────────────────────────
+<h2>Cancellation Rules & Requirements</h2>
+
+<h3>Basic Requirements</h3>
 
 <AdvancedTable
   data={[
@@ -83,17 +83,18 @@ metadata:
   ]}
 />
 
-// ─── BLOCK 7: Open-ended Locking note ────────────────────────────────────────
+<h3>Programs with Open-ended Locking Cycles</h3>
 
 <SectionWhite anchor="open-ended-locking">
   <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", margin: 0 }}>
-    <strong>Programs with Open-ended Locking Cycles:</strong> Programs using open-ended locking
-    (pending actions) have additional requirements for order cancellations. Review specific
+    Programs using open-ended locking (pending actions) have additional requirements for order cancellations. Review specific
     parameters and implementation details at: <a href="URL:XXX" style={{ color: "#025450" }}>URL:XXX</a>.
   </p>
 </SectionWhite>
 
-// ─── BLOCK 8: GraphQL mutation ────────────────────────────────────────────────
+<h2>API Implementation</h2>
+
+<h3>GraphQL Mutation Structure</h3>
 
 <DynamicCodeBlock
   label="GraphQL"
@@ -121,7 +122,7 @@ metadata:
   ]}
 />
 
-// ─── BLOCK 9: cURL example ────────────────────────────────────────────────────
+<h3>cURL Example</h3>
 
 <DynamicCodeBlock
   label="Bash"
@@ -133,7 +134,7 @@ metadata:
   params={[]}
 />
 
-// ─── BLOCK 10: Required Parameters ───────────────────────────────────────────
+<h3>Required Parameters</h3>
 
 <ExpandableParamTable
   params={[
@@ -192,7 +193,7 @@ metadata:
   ]}
 />
 
-// ─── BLOCK 11: Sample Response ────────────────────────────────────────────────
+<h3>Sample Response</h3>
 
 <DynamicCodeBlock
   label="JSON"
@@ -212,7 +213,7 @@ metadata:
   params={[]}
 />
 
-// ─── BLOCK 12: Testing steps ──────────────────────────────────────────────────
+<h2>Testing Your Integration</h2>
 
 <IntegrationSteps title="Testing Workflow">
   <Step title="Use Test Endpoint" description="Point requests to https://tracking.api.cj.com/graphqltest to avoid any impact on production data." badge="Start Here" badgeColor="#38bdf8" />
@@ -222,11 +223,13 @@ metadata:
   <Step title="Switch to Production" description="Once validated, switch to https://tracking.api.cj.com/graphql for live processing." badge="Final Step" badgeColor="#a78bfa" />
 </IntegrationSteps>
 
-// ─── BLOCK 13: Verifying Cancellations ───────────────────────────────────────
+<h2>Verifying Cancellations</h2>
+
+<h3>Commission Detail Reporting</h3>
 
 <SectionWhite anchor="verifying">
   <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", marginBottom: "8px" }}>
-    <strong>Commission Detail Reporting:</strong> Successful cancellations create one new record in Commission Detail.
+    Successful cancellations create one new record in Commission Detail.
   </p>
 
   <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", marginBottom: "8px" }}>
@@ -238,7 +241,9 @@ metadata:
   </p>
 </SectionWhite>
 
-// ─── BLOCK 14: Best Practices ─────────────────────────────────────────────────
+<h2>Best Practices</h2>
+
+<h3>Submission Limits</h3>
 
 <FeatureGrid>
   <FeatureWhite icon="📦" title="Submission Limits" description="Maximum 10,000 orders per API request. Each modification creates two new reporting records." />
@@ -248,7 +253,9 @@ metadata:
   <FeatureWhite icon="🧪" title="Test Thoroughly" description="Always test in Test Mode before switching to production deployment." />
 </FeatureGrid>
 
-// ─── BLOCK 15: Troubleshooting table ─────────────────────────────────────────
+<h2>Troubleshooting Guide</h2>
+
+<h3>Common Issues and Solutions</h3>
 
 <AdvancedTable
   data={[
@@ -258,7 +265,7 @@ metadata:
   ]}
 />
 
-// ─── BLOCK 16: Getting Help ───────────────────────────────────────────────────
+<h3>Getting Help</h3>
 
 <SectionWhite anchor="getting-help">
   <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", marginBottom: "8px" }}>
@@ -276,6 +283,7 @@ metadata:
   </p>
 </SectionWhite>
 
+<br />
 
 ## Metadata Description
 
