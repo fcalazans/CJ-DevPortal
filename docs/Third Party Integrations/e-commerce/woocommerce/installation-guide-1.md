@@ -14,25 +14,6 @@ metadata:
     conversion tracking automatically once your CJ credentials are entered.
   </p>
 
-  {/* Metadata pills */}
-
-  <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
-    {[
-                  { label: "~10 min",         color: "#047857" },
-                  { label: "WordPress Admin", color: "#0369a1" },
-                  { label: "CJ Credentials",  color: "#92400e" },
-                ].map(({ label, color }) => (
-                  <span key={label} style={{
-                    fontFamily: "'IBM Plex Mono', monospace",
-                    fontSize: "11px", fontWeight: 500,
-                    color, background: `${color}18`, border: `1px solid ${color}30`,
-                    padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
-                  }}>
-                    {label}
-                  </span>
-                ))}
-  </div>
-
   {/* ── Steps at a Glance ────────────────────────────────────────────────── */}
 
   <h2 style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "0 0 14px", letterSpacing: "-0.01em" }}>
