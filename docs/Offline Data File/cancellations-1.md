@@ -347,6 +347,21 @@ follow the column structure below.
 | 123456    | 34526          | Order123  | 765432          | 2025-06-18T14:00:00Z |
 | 123456    | 34526          | Order 124 | 765432          | 2025-06-18T14:00:00Z |
 
+<br />
+
+## Manual Upload
+
+To upload a cancellation file directly through the CJ interface:
+
+1. Log in to **CJ Account Manager**
+2. Navigate to **Reports > Transactions > Corrections**
+3. Select **Upload Cancellation File**
+4. Choose your formatted CSV file and submit
+
+Processing begins immediately upon upload. You will receive a
+confirmation email when the file has been received and again when
+processing is complete.
+
 ### SFTP File Upload Process
 
 #### Prerequisites for SFTP Access
