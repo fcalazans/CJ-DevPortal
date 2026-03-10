@@ -50,6 +50,112 @@ follow the column structure below.
 
 **Required Columns:**
 
+<br />
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "companyId",
+      description: "Advertiser Company ID (CID) assigned by CJ.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "String",
+        format: "Numeric string",
+        examples: [{ value: "123456" }]
+      }
+    },
+    {
+      name: "subscriptionId",
+      description: "The Subscription ID for the Cancellations data file, provided by CJ. Only one subscriptionId and enterpriseId combination is accepted per file.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "String",
+        format: "Numeric string",
+        examples: [{ value: "224468" }]
+      }
+    },
+    {
+      name: "orderId",
+      description: "Advertiser-supplied Order ID identifying the transaction. Maximum 96 alphanumeric characters.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "String",
+        format: "Alphanumeric, max 96 characters. No spaces.",
+        examples: [{ value: "Order1234" }, { value: "ORD-20250618-001" }]
+      }
+    },
+    {
+      name: "actionTrackerId",
+      description: "The CJ-assigned Action Tracker ID for the commissionable sale or lead.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "String",
+        format: "Numeric string",
+        examples: [{ value: "56346" }]
+      }
+    },
+    {
+      name: "updateTime",
+      description: "The timestamp of the cancellation event. Must use ISO 8601 format. Future dates are not accepted.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "ISO 8601: yyyy-mm-ddThh:mm:ss±hh:mm or Z for UTC",
+        examples: [
+          { value: "2025-06-18T14:00:00Z" },
+          { value: "2025-06-18T12:13:14-05:00" },
+          { value: "2025-06-18" }
+        ],
+        note: "Future dates are rejected. Use the current date or a past date only."
+      }
+    },
+    {
+      name: "enterpriseId",
+      description: "Advertiser account number provided by CJ. Include this field when your account uses multiple enterprise IDs.",
+      required: "Optional",
+      expandable: false,
+      details: {
+        type: "String",
+        format: "Numeric string",
+        examples: [{ value: "2532539" }]
+      }
+    },
+    {
+      name: "status",
+      description: "Required when the order uses open-ended commission locking. Set the value to Declined.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "String",
+        allowedValues: [{ value: "Declined" }],
+        note: "Only required for programs with open-ended locking cycles. Omit for standard orders."
+      }
+    },
+    {
+      name: "correctionReason",
+      description: "The reason for cancelling the order. Optional but recommended for accurate reporting and compliance.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "String",
+        allowedValues: [
+          { label: "Credit card declined or invalid", value: "InvalidCreditCard" },
+          { label: "Lead did not meet qualification criteria", value: "UnqualifiedLead" },
+          { label: "Item out of stock at time of order", value: "CannotShipSoldOut" },
+          { label: "Same order submitted more than once", value: "DuplicateOrder" },
+          { label: "Customer returned the item", value: "ReturnedMerchandise" },
+          { label: "Any reason not listed above", value: "Other" }
+        ]
+      }
+    }
+  ]}
+/>
+
 <Table align={["left","left","left","left"]}>
   <thead>
     <tr>
