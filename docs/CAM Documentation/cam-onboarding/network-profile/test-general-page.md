@@ -111,18 +111,6 @@ Welcome to your **Network Profile** setup. This page walks you through every sec
   > **Important:** As a general rule, you may not use another company's trademark (e.g., their company name) as a keyword without their permission. CJ prohibits the use of any company name other than your own. Advertisers violating this policy risk deactivation from the CJ network.
 </SectionWhite>
 
-***
-
-## Secondary Language & Currencies
-
-<FeatureGrid>
-  <FeatureWhite icon="🗣️" title="Secondary Language" description="Select any additional languages your affiliate program or website supports. Publishers can search for advertisers by language, so listing all supported languages maximizes your discoverability." />
-
-  <FeatureWhite icon="💱" title="Currencies" description="List all currencies you accept on your websites. Publishers can find advertisers based on currency support, so make sure to include every currency you offer to maximize your visibility." />
-
-  <FeatureWhite icon="🗺️" title="Serviceable Areas" description="Use the dropdown to select all countries where you provide goods and services. This surfaces your profile in geographic searches and gives publishers a clear picture of your business reach." />
-</FeatureGrid>
-
 <Callout theme="default">
   Once all Program Settings fields are complete, refer to the [Program Settings article](https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099) for full details on saving and updating your configuration.
 </Callout>
