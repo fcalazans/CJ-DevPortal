@@ -11,20 +11,7 @@ metadata:
   This is one of three methods in CJ's Data Import System, which also supports **restatements** and **cancellations**, and can run alongside other tracking methods like the Universal Tag or the GraphQL Tracking API.
 </SectionWhite>
 
-# What This Guide Covers
-
-### By the end of this guide, you'll know how to:
-
-<PreflightNote
-  items={[
-    "Create a file with your order data",
-    "Include the correct information to track which publishers drove sales",
-    "Upload your file",
-    "Set up a regular schedule for importing orders"
-  ]}
-/>
-
-# Why Import Order Data?
+# Why Use the Data File Import?
 
 <SectionWhite anchor="what">
   When customers make purchases through your affiliate program, you will need to upload these orders so publishers get credited and paid correctly. The New Orders import lets you send this information in batches, ensuring nothing gets missed.
