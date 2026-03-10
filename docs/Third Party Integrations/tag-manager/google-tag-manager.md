@@ -23,19 +23,19 @@ metadata:
 
   <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
     {[
-                                  { label: "GTM Container Access", color: "#0369a1" },
-                                  { label: "3 Tags Required",      color: "#047857" },
-                                  { label: "CJ Credentials",       color: "#92400e" },
-                                ].map(({ label, color }) => (
-                                  <span key={label} style={{
-                                    fontFamily: "'IBM Plex Mono', monospace",
-                                    fontSize: "11px", fontWeight: 500,
-                                    color, background: `${color}18`, border: `1px solid ${color}30`,
-                                    padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
-                                  }}>
-                                    {label}
-                                  </span>
-                                ))}
+                                      { label: "GTM Container Access", color: "#0369a1" },
+                                      { label: "3 Tags Required",      color: "#047857" },
+                                      { label: "CJ Credentials",       color: "#92400e" },
+                                    ].map(({ label, color }) => (
+                                      <span key={label} style={{
+                                        fontFamily: "'IBM Plex Mono', monospace",
+                                        fontSize: "11px", fontWeight: 500,
+                                        color, background: `${color}18`, border: `1px solid ${color}30`,
+                                        padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
+                                      }}>
+                                        {label}
+                                      </span>
+                                    ))}
   </div>
 
   {/* ── What you are building ────────────────────────────────────────────── */}
@@ -152,14 +152,14 @@ For a more detailed walkthrough, please watch the following video:
 
       <pre style={{ margin: 0, padding: "14px 16px", background: "#f8fafc", overflowX: "auto", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", lineHeight: 1.7, color: "#0f172a", whiteSpace: "pre" }}>
         {`<script type='text/javascript'>
-                                          (function(a,b,c,d){
-                                            a='https://www.mczbf.com/tags/<tagId>/tag.js';
-                                            b=document;c='script';d=b.createElement(c);d.src=a;
-                                            d.type='text/java'+c;d.async=true;
-                                            d.id='cjapitag';
-                                            a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
-                                          })();
-                                        </script>`}
+                                                  (function(a,b,c,d){
+                                                    a='https://www.mczbf.com/tags/<tagId>/tag.js';
+                                                    b=document;c='script';d=b.createElement(c);d.src=a;
+                                                    d.type='text/java'+c;d.async=true;
+                                                    d.id='cjapitag';
+                                                    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
+                                                  })();
+                                                </script>`}
       </pre>
     </div>
 
@@ -367,14 +367,15 @@ For a more detailed walkthrough, please watch the following video:
 # Tag #3 — Conversion Tag
 
 <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 20px" }}>
-    This tag fires <strong>only on the order confirmation page</strong> and
-    reports completed transactions to CJ. It uses the same CJ Community
-    Template as Tag #2, but with <strong>Order Data</strong> enabled instead
-    of Page Data.
-  </p>
+  This tag fires <strong>only on the order confirmation page</strong> and
+  reports completed transactions to CJ. It uses the same CJ Community
+  Template as Tag #2, but with <strong>Order Data</strong> enabled instead
+  of Page Data.
+</p>
 
-  {/* Steps 1–6 */}
-  {[
+{/* Steps 1–6 */}
+
+{[
     { n: "1", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Within the <strong>Tags</strong> tab, click <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>New</code>.</p> },
     { n: "2", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Click <strong>Tag Configuration</strong>.</p> },
     { n: "3", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Select <strong>Discover more tag types in the Community Template Gallery</strong>.</p> },
@@ -393,49 +394,59 @@ For a more detailed walkthrough, please watch the following video:
     </div>
   ))}
 
-  {/* Step 7 — credentials */}
-  <div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-      <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(146,64,14,0.08)", border: "1px solid rgba(146,64,14,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#92400e" }}>7</span>
-      </div>
-      <div style={{ width: "1px", flex: 1, background: "rgba(146,64,14,0.08)", marginTop: "6px" }} />
+{/* Step 7 — credentials */}
+
+<div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
+  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
+    <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(146,64,14,0.08)", border: "1px solid rgba(146,64,14,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#92400e" }}>7</span>
     </div>
-    <div style={{ flex: 1, paddingTop: "5px" }}>
-      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 10px" }}>
-        Enter your account-specific fields. Contact your CJ team member if you
-        do not have these values.
-      </p>
-      <div style={{ background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)", borderLeft: "3px solid #047857", borderRadius: "6px", padding: "10px 14px", marginBottom: "8px" }}>
-        <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-          🏢 <strong>Company ID</strong> — Your CJ Enterprise ID. A static
-          value provided by CJ.
-        </p>
-      </div>
-      <div style={{ background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)", borderLeft: "3px solid #047857", borderRadius: "6px", padding: "10px 14px" }}>
-        <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-          🔑 <strong>Action Tracker ID</strong> — A static value provided by
-          CJ. Each action type has a unique Action Tracker ID value.
-        </p>
-      </div>
-    </div>
+
+    <div style={{ width: "1px", flex: 1, background: "rgba(146,64,14,0.08)", marginTop: "6px" }} />
   </div>
 
-  {/* Step 8 — map remaining + conversion param table */}
-  <div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-      <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(146,64,14,0.08)", border: "1px solid rgba(146,64,14,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#92400e" }}>8</span>
-      </div>
-      <div style={{ width: "1px", flex: 1, background: "rgba(146,64,14,0.08)", marginTop: "6px" }} />
-    </div>
-    <div style={{ flex: 1, paddingTop: "5px" }}>
-      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
-        Map the remaining template attributes to your own data layer variables.
+  <div style={{ flex: 1, paddingTop: "5px" }}>
+    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 10px" }}>
+      Enter your account-specific fields. Contact your CJ team member if you
+      do not have these values.
+    </p>
+
+    <div style={{ background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)", borderLeft: "3px solid #047857", borderRadius: "6px", padding: "10px 14px", marginBottom: "8px" }}>
+      <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
+        🏢 <strong>Company ID</strong> — Your CJ Enterprise ID. A static
+        value provided by CJ.
       </p>
-      <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>Conversion Tag Parameters</h3>
-      <ExpandableParamTable
-        params={[
+    </div>
+
+    <div style={{ background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)", borderLeft: "3px solid #047857", borderRadius: "6px", padding: "10px 14px" }}>
+      <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
+        🔑 <strong>Action Tracker ID</strong> — A static value provided by
+        CJ. Each action type has a unique Action Tracker ID value.
+      </p>
+    </div>
+  </div>
+</div>
+
+{/* Step 8 — map remaining + conversion param table */}
+
+<div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
+  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
+    <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(146,64,14,0.08)", border: "1px solid rgba(146,64,14,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#92400e" }}>8</span>
+    </div>
+
+    <div style={{ width: "1px", flex: 1, background: "rgba(146,64,14,0.08)", marginTop: "6px" }} />
+  </div>
+
+  <div style={{ flex: 1, paddingTop: "5px" }}>
+    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
+      Map the remaining template attributes to your own data layer variables.
+    </p>
+
+    <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>Conversion Tag Parameters</h3>
+
+    <ExpandableParamTable
+      params={[
           {
             name: "Action Tracker ID",
             description: "A static value provided by CJ. Each action type has a unique Action Tracker ID. Example: 123456.",
@@ -504,48 +515,57 @@ For a more detailed walkthrough, please watch the following video:
             details: { type: "String" },
           },
         ]}
-      />
+    />
+  </div>
+</div>
+
+{/* Item-level sub-steps */}
+
+<div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
+  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
+    <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(146,64,14,0.08)", border: "1px solid rgba(146,64,14,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "9px", fontWeight: 700, color: "#92400e" }}>8b</span>
     </div>
+
+    <div style={{ width: "1px", flex: 1, background: "rgba(146,64,14,0.08)", marginTop: "6px" }} />
   </div>
 
-  {/* Item-level sub-steps */}
-  <div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-      <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(146,64,14,0.08)", border: "1px solid rgba(146,64,14,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "9px", fontWeight: 700, color: "#92400e" }}>8b</span>
-      </div>
-      <div style={{ width: "1px", flex: 1, background: "rgba(146,64,14,0.08)", marginTop: "6px" }} />
-    </div>
-    <div style={{ flex: 1, paddingTop: "5px" }}>
-      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 10px" }}>
-        <strong>If your action requires item-level parameters,</strong> complete
-        the following sub-steps.
-      </p>
-      <ol style={{ margin: "0 0 14px", paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "8px" }}>
-        <li style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6 }}>
-          Create a custom GTM variable that references the product array in
-          your data layer.
-        </li>
-        <li style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6 }}>
-          Under <strong>Advanced Tracking</strong>, check{" "}
-          <strong>I would like to track item level data</strong>. If your
-          action does not require item-level data, contact your Client
-          Integration Engineer.
-        </li>
-        <li style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6 }}>
-          Set the <strong>Product Array</strong> field to the custom GTM
-          variable you created.
-        </li>
-        <li style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6 }}>
-          In the fields — <strong>SKU/Product ID</strong>,{" "}
-          <strong>Product Price</strong>, <strong>Product Quantity</strong>,{" "}
-          <strong>Product Discount</strong> — type the key of the key:value
-          pair for each field. Do not include quote marks around the string.
-        </li>
-      </ol>
-      <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>Item-Level Parameters</h3>
-      <ExpandableParamTable
-        params={[
+  <div style={{ flex: 1, paddingTop: "5px" }}>
+    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 10px" }}>
+      <strong>If your action requires item-level parameters,</strong> complete
+      the following sub-steps.
+    </p>
+
+    <ol style={{ margin: "0 0 14px", paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "8px" }}>
+      <li style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6 }}>
+        Create a custom GTM variable that references the product array in
+        your data layer.
+      </li>
+
+      <li style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6 }}>
+        Under <strong>Advanced Tracking</strong>, check{" "}
+        <strong>I would like to track item level data</strong>. If your
+        action does not require item-level data, contact your Client
+        Integration Engineer.
+      </li>
+
+      <li style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6 }}>
+        Set the <strong>Product Array</strong> field to the custom GTM
+        variable you created.
+      </li>
+
+      <li style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6 }}>
+        In the fields — <strong>SKU/Product ID</strong>,{" "}
+        <strong>Product Price</strong>, <strong>Product Quantity</strong>,{" "}
+        <strong>Product Discount</strong> — type the key of the key:value
+        pair for each field. Do not include quote marks around the string.
+      </li>
+    </ol>
+
+    <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>Item-Level Parameters</h3>
+
+    <ExpandableParamTable
+      params={[
           {
             name: "SKU / Product ID",
             description: "Identifier for the item purchased. Maximum 100 characters. Alphanumeric characters, dashes, and underscores only — spaces and other characters are not permitted. Maximum of 100 line items per order.",
@@ -579,12 +599,13 @@ For a more detailed walkthrough, please watch the following video:
             details: { type: "Decimal", note: "The discount applies to the total line, not per unit." },
           },
         ]}
-      />
-    </div>
+    />
   </div>
+</div>
 
-  {/* Steps 9–12 */}
-  {[
+{/* Steps 9–12 */}
+
+{[
     { n: "9",  body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Click the <strong>Advanced Settings</strong> dropdown to view additional options.</p> },
     { n: "10", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Select <strong>Tag Sequencing</strong> and set <em>Fire a tag after [your current tag name] fires</em> to <strong>CJ Universal Tag Container</strong>.</p> },
     { n: "11", body: <>
@@ -625,6 +646,34 @@ For a more detailed walkthrough, please watch the following video:
   }}
 >
   <span style={{ fontSize: "22px" }}>🔧</span>
+
+<br />
+
+{/* ── All three tags configured ─────────────────────────────────────────── */}
+
+<div
+  style={{
+    background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)",
+    borderLeft: "3px solid #047857", borderRadius: "6px",
+    padding: "14px 16px", margin: "8px 0 36px",
+    display: "flex", gap: "12px", alignItems: "flex-start",
+  }}
+>
+  <span style={{ fontSize: "20px", flexShrink: 0, marginTop: "1px" }}>🎉</span>
+
+  <div>
+    <div style={{ fontSize: "11px", fontWeight: 700, color: "#047857", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
+      All Three Tags Configured
+    </div>
+
+    <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.65, margin: 0 }}>
+      Work with your <strong>CJ Client Integration Engineering team</strong>{" "}
+      to place test orders and confirm the integration is working correctly
+      end-to-end before activating live affiliate traffic.
+    </p>
+  </div>
+</div>
+
 
   <div>
     <div style={{ fontSize: "14px", fontWeight: 600, color: "#0f172a", marginBottom: "6px" }}>
