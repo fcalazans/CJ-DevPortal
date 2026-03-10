@@ -23,19 +23,19 @@ metadata:
 
   <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
     {[
-                  { label: "GTM Container Access", color: "#0369a1" },
-                  { label: "3 Tags Required",      color: "#047857" },
-                  { label: "CJ Credentials",       color: "#92400e" },
-                ].map(({ label, color }) => (
-                  <span key={label} style={{
-                    fontFamily: "'IBM Plex Mono', monospace",
-                    fontSize: "11px", fontWeight: 500,
-                    color, background: `${color}18`, border: `1px solid ${color}30`,
-                    padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
-                  }}>
-                    {label}
-                  </span>
-                ))}
+                      { label: "GTM Container Access", color: "#0369a1" },
+                      { label: "3 Tags Required",      color: "#047857" },
+                      { label: "CJ Credentials",       color: "#92400e" },
+                    ].map(({ label, color }) => (
+                      <span key={label} style={{
+                        fontFamily: "'IBM Plex Mono', monospace",
+                        fontSize: "11px", fontWeight: 500,
+                        color, background: `${color}18`, border: `1px solid ${color}30`,
+                        padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
+                      }}>
+                        {label}
+                      </span>
+                    ))}
   </div>
 
   {/* ── What you are building ────────────────────────────────────────────── */}
@@ -152,14 +152,14 @@ For a more detailed walkthrough, please watch the following video:
 
       <pre style={{ margin: 0, padding: "14px 16px", background: "#f8fafc", overflowX: "auto", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", lineHeight: 1.7, color: "#0f172a", whiteSpace: "pre" }}>
         {`<script type='text/javascript'>
-          (function(a,b,c,d){
-            a='https://www.mczbf.com/tags/<tagId>/tag.js';
-            b=document;c='script';d=b.createElement(c);d.src=a;
-            d.type='text/java'+c;d.async=true;
-            d.id='cjapitag';
-            a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
-          })();
-        </script>`}
+                  (function(a,b,c,d){
+                    a='https://www.mczbf.com/tags/<tagId>/tag.js';
+                    b=document;c='script';d=b.createElement(c);d.src=a;
+                    d.type='text/java'+c;d.async=true;
+                    d.id='cjapitag';
+                    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
+                  })();
+                </script>`}
       </pre>
     </div>
 
@@ -176,13 +176,14 @@ For a more detailed walkthrough, please watch the following video:
 # Tag #2 — Site Page Tag
 
 <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 20px" }}>
-    This tag fires on all pages of your site <strong>except</strong> the order
-    confirmation page. It sends page visit data to CJ using the Community
-    Template from the GTM gallery.
-  </p>
+  This tag fires on all pages of your site <strong>except</strong> the order
+  confirmation page. It sends page visit data to CJ using the Community
+  Template from the GTM gallery.
+</p>
 
-  {/* Steps 1–5 */}
-  {[
+{/* Steps 1–5 */}
+
+{[
     { n: "1", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Within the <strong>Tags</strong> tab, click <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>New</code>.</p> },
     { n: "2", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Click <strong>Tag Configuration</strong>.</p> },
     { n: "3", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Select <strong>Discover more tag types in the Community Template Gallery</strong>.</p> },
@@ -201,26 +202,31 @@ For a more detailed walkthrough, please watch the following video:
     </div>
   ))}
 
-  {/* Step 7 — pageType mapping + AdvancedTable */}
-  <div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-      <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(3,105,161,0.08)", border: "1px solid rgba(3,105,161,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#0369a1" }}>7</span>
-      </div>
-      <div style={{ width: "1px", flex: 1, background: "rgba(3,105,161,0.1)", marginTop: "6px" }} />
+{/* Step 7 — pageType mapping + AdvancedTable */}
+
+<div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
+  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
+    <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(3,105,161,0.08)", border: "1px solid rgba(3,105,161,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#0369a1" }}>7</span>
     </div>
-    <div style={{ flex: 1, paddingTop: "5px" }}>
-      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
-        Map the <strong>Page Type</strong> field to a variable that identifies
-        the current page — for example,{" "}
-        <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>homepage</code>{" "}
-        or{" "}
-        <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>cart</code>.
-        Apply all accepted values below that are relevant to your site.
-      </p>
-      <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>pageType Accepted Values</h3>
-      <AdvancedTable
-        data={[
+
+    <div style={{ width: "1px", flex: 1, background: "rgba(3,105,161,0.1)", marginTop: "6px" }} />
+  </div>
+
+  <div style={{ flex: 1, paddingTop: "5px" }}>
+    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
+      Map the <strong>Page Type</strong> field to a variable that identifies
+      the current page — for example,{" "}
+      <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>homepage</code>{" "}
+      or{" "}
+      <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>cart</code>.
+      Apply all accepted values below that are relevant to your site.
+    </p>
+
+    <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>pageType Accepted Values</h3>
+
+    <AdvancedTable
+      data={[
           { page_type: "accountCenter",          advertiser_vertical: "All Verticals",                          notes: "Any pages within the account center after the user has logged in." },
           { page_type: "accountSignup",          advertiser_vertical: "All Verticals",                          notes: "" },
           { page_type: "applicationStart",       advertiser_vertical: "Finance Only",                           notes: "" },
@@ -238,38 +244,45 @@ For a more detailed walkthrough, please watch the following video:
           { page_type: "travelSearch",           advertiser_vertical: "Travel Only",                            notes: "" },
           { page_type: "other",                  advertiser_vertical: "All Verticals",                          notes: "Use for any page that does not match another accepted value." },
         ]}
-      />
+    />
+  </div>
+</div>
+
+{/* Step 8 — map remaining attributes + param table */}
+
+<div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
+  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
+    <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(3,105,161,0.08)", border: "1px solid rgba(3,105,161,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#0369a1" }}>8</span>
     </div>
+
+    <div style={{ width: "1px", flex: 1, background: "rgba(3,105,161,0.1)", marginTop: "6px" }} />
   </div>
 
-  {/* Step 8 — map remaining attributes + param table */}
-  <div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-      <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(3,105,161,0.08)", border: "1px solid rgba(3,105,161,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#0369a1" }}>8</span>
-      </div>
-      <div style={{ width: "1px", flex: 1, background: "rgba(3,105,161,0.1)", marginTop: "6px" }} />
-    </div>
-    <div style={{ flex: 1, paddingTop: "5px" }}>
-      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
-        Map the remaining template attributes to your own data layer variables.
+  <div style={{ flex: 1, paddingTop: "5px" }}>
+    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
+      Map the remaining template attributes to your own data layer variables.
+    </p>
+
+    <div style={{ background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)", borderLeft: "3px solid #047857", borderRadius: "6px", padding: "12px 14px", marginBottom: "8px" }}>
+      <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
+        🗺️ To receive <strong>Cross Channel Journey</strong> reporting, map
+        all attributes in the Site Page Tag Parameters table — including{" "}
+        <strong>Referring Channel</strong>.
       </p>
-      <div style={{ background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)", borderLeft: "3px solid #047857", borderRadius: "6px", padding: "12px 14px", marginBottom: "8px" }}>
-        <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-          🗺️ To receive <strong>Cross Channel Journey</strong> reporting, map
-          all attributes in the Site Page Tag Parameters table — including{" "}
-          <strong>Referring Channel</strong>.
-        </p>
-      </div>
-      <div style={{ background: "rgba(3,105,161,0.06)", border: "1px solid rgba(3,105,161,0.2)", borderLeft: "3px solid #0369a1", borderRadius: "6px", padding: "12px 14px", marginBottom: "14px" }}>
-        <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-          📋 Detailed descriptions for <strong>Advanced Tracking</strong>{" "}
-          (item-level) attributes are in the Tag #3 section below.
-        </p>
-      </div>
-      <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>Site Page Tag Parameters</h3>
-      <ExpandableParamTable
-        params={[
+    </div>
+
+    <div style={{ background: "rgba(3,105,161,0.06)", border: "1px solid rgba(3,105,161,0.2)", borderLeft: "3px solid #0369a1", borderRadius: "6px", padding: "12px 14px", marginBottom: "14px" }}>
+      <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
+        📋 Detailed descriptions for <strong>Advanced Tracking</strong>{" "}
+        (item-level) attributes are in the Tag #3 section below.
+      </p>
+    </div>
+
+    <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>Site Page Tag Parameters</h3>
+
+    <ExpandableParamTable
+      params={[
           {
             name: "Company ID",
             description: "Your CJ Enterprise ID. A static value provided by CJ — hard-code this into the tag.",
@@ -324,12 +337,13 @@ For a more detailed walkthrough, please watch the following video:
             details: { type: "Decimal", note: "Only send this value when pageType is cart. Exclude taxes, shipping, and discounts." },
           },
         ]}
-      />
-    </div>
+    />
   </div>
+</div>
 
-  {/* Steps 9–14 */}
-  {[
+{/* Steps 9–14 */}
+
+{[
     { n: "9",  body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Click the <strong>Advanced Settings</strong> dropdown to view additional options.</p> },
     { n: "10", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Select <strong>Tag Sequencing</strong> and set <em>Fire a tag after [your current tag name] fires</em> to <strong>CJ Universal Tag Container</strong>.</p> },
     { n: "11", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Under <strong>Triggering</strong>, select a trigger that fires the tag on all pages <strong>except</strong> the confirmation page.</p> },
@@ -353,13 +367,14 @@ For a more detailed walkthrough, please watch the following video:
 # Tag #3 — Conversion Tag
 
 <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 20px" }}>
-    This tag fires on all pages of your site <strong>except</strong> the order
-    confirmation page. It sends page visit data to CJ using the Community
-    Template from the GTM gallery.
-  </p>
+  This tag fires on all pages of your site <strong>except</strong> the order
+  confirmation page. It sends page visit data to CJ using the Community
+  Template from the GTM gallery.
+</p>
 
-  {/* Steps 1–5 */}
-  {[
+{/* Steps 1–5 */}
+
+{[
     { n: "1", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Within the <strong>Tags</strong> tab, click <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>New</code>.</p> },
     { n: "2", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Click <strong>Tag Configuration</strong>.</p> },
     { n: "3", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Select <strong>Discover more tag types in the Community Template Gallery</strong>.</p> },
@@ -378,26 +393,31 @@ For a more detailed walkthrough, please watch the following video:
     </div>
   ))}
 
-  {/* Step 7 — pageType mapping + AdvancedTable */}
-  <div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-      <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(3,105,161,0.08)", border: "1px solid rgba(3,105,161,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#0369a1" }}>7</span>
-      </div>
-      <div style={{ width: "1px", flex: 1, background: "rgba(3,105,161,0.1)", marginTop: "6px" }} />
+{/* Step 7 — pageType mapping + AdvancedTable */}
+
+<div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
+  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
+    <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(3,105,161,0.08)", border: "1px solid rgba(3,105,161,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#0369a1" }}>7</span>
     </div>
-    <div style={{ flex: 1, paddingTop: "5px" }}>
-      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
-        Map the <strong>Page Type</strong> field to a variable that identifies
-        the current page — for example,{" "}
-        <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>homepage</code>{" "}
-        or{" "}
-        <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>cart</code>.
-        Apply all accepted values below that are relevant to your site.
-      </p>
-      <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>pageType Accepted Values</h3>
-      <AdvancedTable
-        data={[
+
+    <div style={{ width: "1px", flex: 1, background: "rgba(3,105,161,0.1)", marginTop: "6px" }} />
+  </div>
+
+  <div style={{ flex: 1, paddingTop: "5px" }}>
+    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
+      Map the <strong>Page Type</strong> field to a variable that identifies
+      the current page — for example,{" "}
+      <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>homepage</code>{" "}
+      or{" "}
+      <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>cart</code>.
+      Apply all accepted values below that are relevant to your site.
+    </p>
+
+    <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>pageType Accepted Values</h3>
+
+    <AdvancedTable
+      data={[
           { page_type: "accountCenter",          advertiser_vertical: "All Verticals",                          notes: "Any pages within the account center after the user has logged in." },
           { page_type: "accountSignup",          advertiser_vertical: "All Verticals",                          notes: "" },
           { page_type: "applicationStart",       advertiser_vertical: "Finance Only",                           notes: "" },
@@ -415,38 +435,45 @@ For a more detailed walkthrough, please watch the following video:
           { page_type: "travelSearch",           advertiser_vertical: "Travel Only",                            notes: "" },
           { page_type: "other",                  advertiser_vertical: "All Verticals",                          notes: "Use for any page that does not match another accepted value." },
         ]}
-      />
+    />
+  </div>
+</div>
+
+{/* Step 8 — map remaining attributes + param table */}
+
+<div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
+  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
+    <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(3,105,161,0.08)", border: "1px solid rgba(3,105,161,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#0369a1" }}>8</span>
     </div>
+
+    <div style={{ width: "1px", flex: 1, background: "rgba(3,105,161,0.1)", marginTop: "6px" }} />
   </div>
 
-  {/* Step 8 — map remaining attributes + param table */}
-  <div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-      <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(3,105,161,0.08)", border: "1px solid rgba(3,105,161,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#0369a1" }}>8</span>
-      </div>
-      <div style={{ width: "1px", flex: 1, background: "rgba(3,105,161,0.1)", marginTop: "6px" }} />
-    </div>
-    <div style={{ flex: 1, paddingTop: "5px" }}>
-      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
-        Map the remaining template attributes to your own data layer variables.
+  <div style={{ flex: 1, paddingTop: "5px" }}>
+    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
+      Map the remaining template attributes to your own data layer variables.
+    </p>
+
+    <div style={{ background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)", borderLeft: "3px solid #047857", borderRadius: "6px", padding: "12px 14px", marginBottom: "8px" }}>
+      <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
+        🗺️ To receive <strong>Cross Channel Journey</strong> reporting, map
+        all attributes in the Site Page Tag Parameters table — including{" "}
+        <strong>Referring Channel</strong>.
       </p>
-      <div style={{ background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)", borderLeft: "3px solid #047857", borderRadius: "6px", padding: "12px 14px", marginBottom: "8px" }}>
-        <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-          🗺️ To receive <strong>Cross Channel Journey</strong> reporting, map
-          all attributes in the Site Page Tag Parameters table — including{" "}
-          <strong>Referring Channel</strong>.
-        </p>
-      </div>
-      <div style={{ background: "rgba(3,105,161,0.06)", border: "1px solid rgba(3,105,161,0.2)", borderLeft: "3px solid #0369a1", borderRadius: "6px", padding: "12px 14px", marginBottom: "14px" }}>
-        <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-          📋 Detailed descriptions for <strong>Advanced Tracking</strong>{" "}
-          (item-level) attributes are in the Tag #3 section below.
-        </p>
-      </div>
-      <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>Site Page Tag Parameters</h3>
-      <ExpandableParamTable
-        params={[
+    </div>
+
+    <div style={{ background: "rgba(3,105,161,0.06)", border: "1px solid rgba(3,105,161,0.2)", borderLeft: "3px solid #0369a1", borderRadius: "6px", padding: "12px 14px", marginBottom: "14px" }}>
+      <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
+        📋 Detailed descriptions for <strong>Advanced Tracking</strong>{" "}
+        (item-level) attributes are in the Tag #3 section below.
+      </p>
+    </div>
+
+    <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>Site Page Tag Parameters</h3>
+
+    <ExpandableParamTable
+      params={[
           {
             name: "Company ID",
             description: "Your CJ Enterprise ID. A static value provided by CJ — hard-code this into the tag.",
@@ -501,12 +528,13 @@ For a more detailed walkthrough, please watch the following video:
             details: { type: "Decimal", note: "Only send this value when pageType is cart. Exclude taxes, shipping, and discounts." },
           },
         ]}
-      />
-    </div>
+    />
   </div>
+</div>
 
-  {/* Steps 9–14 */}
-  {[
+{/* Steps 9–14 */}
+
+{[
     { n: "9",  body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Click the <strong>Advanced Settings</strong> dropdown to view additional options.</p> },
     { n: "10", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Select <strong>Tag Sequencing</strong> and set <em>Fire a tag after [your current tag name] fires</em> to <strong>CJ Universal Tag Container</strong>.</p> },
     { n: "11", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Under <strong>Triggering</strong>, select a trigger that fires the tag on all pages <strong>except</strong> the confirmation page.</p> },
@@ -526,3 +554,28 @@ For a more detailed walkthrough, please watch the following video:
   ))}
 
 <br />
+
+{/* ── All three tags configured ─────────────────────────────────────────── */}
+
+<div
+  style={{
+    background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)",
+    borderLeft: "3px solid #047857", borderRadius: "6px",
+    padding: "14px 16px", margin: "8px 0 36px",
+    display: "flex", gap: "12px", alignItems: "flex-start",
+  }}
+>
+  <span style={{ fontSize: "20px", flexShrink: 0, marginTop: "1px" }}>🎉</span>
+
+  <div>
+    <div style={{ fontSize: "11px", fontWeight: 700, color: "#047857", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
+      All Three Tags Configured
+    </div>
+
+    <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.65, margin: 0 }}>
+      Work with your <strong>CJ Client Integration Engineering team</strong>{" "}
+      to place test orders and confirm the integration is working correctly
+      end-to-end before activating live affiliate traffic.
+    </p>
+  </div>
+</div>
