@@ -98,7 +98,7 @@ Welcome to your **Network Profile** setup. This page walks you through every sec
 ## Keywords
 
 <SectionWhite>
-  Keywords are words and phrases that *publishers use to search for your program in the CJ network.*
+  Keywords are words and phrases that **publishers use to search for your program in the CJ network.**
 
   **Guidelines:**
 
