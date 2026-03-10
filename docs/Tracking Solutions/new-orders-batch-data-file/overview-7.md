@@ -21,7 +21,7 @@ metadata:
 
     <FeatureWhite icon="🎯" title="Situational Commissioning" description="Pass item-level SKU, price, and quantity data to enable dynamic, rules-based commission structures across your product catalog." />
 
-    <FeatureWhite icon="📊" title="Vertical Parameters" description="Include industry-specific data fields for Travel, Finance, Retail, and more to power advanced Insights reporting." />
+    <FeatureWhite icon="📊" title="Open-Ended Lifecycle" description="Utilized in conjunction with other tracking solutions to close out (Accepted/Declined) pending transactions for the Travel vertical." />
   </FeatureGrid>
 </SectionWhite>
 
