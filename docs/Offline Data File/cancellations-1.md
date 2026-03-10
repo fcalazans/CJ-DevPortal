@@ -324,7 +324,23 @@ follow the column structure below.
   </tbody>
 </Table>
 
-**Sample CSV File**
+<br />
+
+### Sample CSV File
+
+<DynamicCodeBlock
+  label="CSV"
+  language="text"
+  snippet={`companyId,subscriptionId,orderId,actionTrackerId,updateTime
+{{companyId}},34526,Order1234,765432,2025-06-18T14:00:00Z
+{{companyId}},34526,Order1235,765432,2025-06-18T14:05:00Z`}
+  params={[
+    { key: "companyId", fallback: "123456" }
+  ]}
+/>
+
+> **Note:** `orderId` values must not contain spaces. The field supports
+> alphanumeric characters only, up to 96 characters.
 
 | companyId | subscriptionId | orderId   | actionTrackerId | updateTime           |
 | --------- | -------------- | --------- | --------------- | -------------------- |
