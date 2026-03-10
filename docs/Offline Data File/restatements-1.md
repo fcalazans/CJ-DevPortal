@@ -6,10 +6,6 @@ icon: far fa-arrows-repeat
 metadata:
   robots: index
 ---
-<br />
-
-<br />
-
 ## Overview
 
 Order restatements allow you to update or correct commission-eligible transactions that have already been tracked in the system. When you need to modify order details like amounts, item information, or other transaction attributes, restatements provide a structured way to ensure accurate commission calculations.
