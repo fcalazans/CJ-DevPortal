@@ -16,7 +16,7 @@ This section covers how to submit new order data to CJ using a CSV file. It incl
     "Orders must use past dates — future event times are not accepted.",
     "Save your file in CSV (Comma Separated Values) format. Do not include commas within field values, as they will break parsing."
   ]}
-  />
+/>
 
 # Building Your New Orders File
 
@@ -206,7 +206,9 @@ The first row of your file must contain the field names you intend to submit. On
   ]}
 />
 
-<br />
+<Callout icon="☑️">
+  Custom Parameters may also be added by prepending "cp." to a Custom Parameter name.
+</Callout>
 
 <br />
 
