@@ -16,24 +16,6 @@ metadata:
     real-time transparency for your affiliate marketing program.
   </p>
 
-  {/* Platform pills */}
-
-  <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
-    {[
-              { label: "WordPress 5.8+",      color: "#0369a1" },
-              { label: "WooCommerce 6.0+",    color: "#5b21b6" },
-              { label: "CJ Account Required", color: "#92400e" },
-            ].map(({ label, color }) => (
-              <span key={label} style={{
-                fontFamily: "'IBM Plex Mono', monospace",
-                fontSize: "11px", fontWeight: 500,
-                color, background: `${color}18`, border: `1px solid ${color}30`,
-                padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
-              }}>
-                {label}
-              </span>
-            ))}
-  </div>
 
   {/* ── What the Plugin Delivers ─────────────────────────────────────────── */}
 
@@ -261,16 +243,16 @@ metadata:
         </div>
 
         {["mczbf.com", "cj.dotomi.com", "emjcd.com", ".cj.com"].map((domain, i, arr) => (
-                          <div key={domain} style={{
-                            padding: "9px 16px",
-                            borderBottom: i < arr.length - 1 ? "1px solid rgba(51,65,85,0.3)" : "none",
-                            fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#047857",
-                            display: "flex", alignItems: "center", gap: "10px",
-                          }}>
-                            <span style={{ color: "#6b7280", fontSize: "10px" }}>›</span>
-                            {domain}
-                          </div>
-                        ))}
+                                  <div key={domain} style={{
+                                    padding: "9px 16px",
+                                    borderBottom: i < arr.length - 1 ? "1px solid rgba(51,65,85,0.3)" : "none",
+                                    fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#047857",
+                                    display: "flex", alignItems: "center", gap: "10px",
+                                  }}>
+                                    <span style={{ color: "#6b7280", fontSize: "10px" }}>›</span>
+                                    {domain}
+                                  </div>
+                                ))}
       </div>
 
       <div
