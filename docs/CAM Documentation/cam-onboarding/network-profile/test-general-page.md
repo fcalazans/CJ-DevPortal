@@ -1,5 +1,5 @@
 ---
-title: Test General Page
+title: Program Settings
 deprecated: false
 hidden: true
 metadata:
