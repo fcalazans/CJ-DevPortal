@@ -98,7 +98,7 @@ Welcome to your **Network Profile** setup. This page walks you through every sec
 ## Keywords
 
 <SectionWhite>
-  Keywords are words and phrases that publishers use to search for your program in the CJ network.
+  Keywords are words and phrases that *publishers use to search for your program in the CJ network.*
 
   **Guidelines:**
 
@@ -142,8 +142,6 @@ Need a starting point? Download and customize the official template, then review
 * 📖 <Anchor label="Article in Junction" target="_blank" href="https://junction.cj.com/article/how-create-attractive-program-description">Article in Junction</Anchor>
 
 <br />
-
-
 
 <Callout theme="default">
   **Ready to activate?** Once your profile is complete, contact your CJ account team to initiate the Activation review process.
