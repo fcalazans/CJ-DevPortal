@@ -23,19 +23,19 @@ metadata:
 
   <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
     {[
-                      { label: "GTM Container Access", color: "#0369a1" },
-                      { label: "3 Tags Required",      color: "#047857" },
-                      { label: "CJ Credentials",       color: "#92400e" },
-                    ].map(({ label, color }) => (
-                      <span key={label} style={{
-                        fontFamily: "'IBM Plex Mono', monospace",
-                        fontSize: "11px", fontWeight: 500,
-                        color, background: `${color}18`, border: `1px solid ${color}30`,
-                        padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
-                      }}>
-                        {label}
-                      </span>
-                    ))}
+                          { label: "GTM Container Access", color: "#0369a1" },
+                          { label: "3 Tags Required",      color: "#047857" },
+                          { label: "CJ Credentials",       color: "#92400e" },
+                        ].map(({ label, color }) => (
+                          <span key={label} style={{
+                            fontFamily: "'IBM Plex Mono', monospace",
+                            fontSize: "11px", fontWeight: 500,
+                            color, background: `${color}18`, border: `1px solid ${color}30`,
+                            padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
+                          }}>
+                            {label}
+                          </span>
+                        ))}
   </div>
 
   {/* ── What you are building ────────────────────────────────────────────── */}
@@ -152,14 +152,14 @@ For a more detailed walkthrough, please watch the following video:
 
       <pre style={{ margin: 0, padding: "14px 16px", background: "#f8fafc", overflowX: "auto", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", lineHeight: 1.7, color: "#0f172a", whiteSpace: "pre" }}>
         {`<script type='text/javascript'>
-                  (function(a,b,c,d){
-                    a='https://www.mczbf.com/tags/<tagId>/tag.js';
-                    b=document;c='script';d=b.createElement(c);d.src=a;
-                    d.type='text/java'+c;d.async=true;
-                    d.id='cjapitag';
-                    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
-                  })();
-                </script>`}
+                          (function(a,b,c,d){
+                            a='https://www.mczbf.com/tags/<tagId>/tag.js';
+                            b=document;c='script';d=b.createElement(c);d.src=a;
+                            d.type='text/java'+c;d.async=true;
+                            d.id='cjapitag';
+                            a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
+                          })();
+                        </script>`}
       </pre>
     </div>
 
@@ -579,3 +579,59 @@ For a more detailed walkthrough, please watch the following video:
     </p>
   </div>
 </div>
+
+# Next Steps
+
+<h2 style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "0 0 14px", letterSpacing: "-0.01em" }}>
+    Next Steps
+  </h2>
+
+  <IntegrationSteps title="After Setup">
+    <Step
+      title="Testing & Validation — Universal Tag"
+      description="Follow the step-by-step QA guide to confirm all three tags fire on the correct pages with accurate data."
+      badge="Next"
+      badgeColor="#0369a1"
+      href="/docs/how-to-validate-universal-tag"
+    />
+    <Step
+      title="Troubleshooting & FAQ — Universal Tag"
+      description="Resolve common issues such as tags not firing, missing order values, or incorrect pageType mapping."
+      badge="Reference"
+      badgeColor="#6b7280"
+      href="/docs/troubleshooting-faq-universal-tag"
+    />
+    <Step
+      title="Set Up Concurrent Tracking"
+      description="Add a server-side tracking method alongside GTM for more resilient, cookieless attribution."
+      badge="Recommended"
+      badgeColor="#92400e"
+      href="/docs/concurrent-tracking"
+    />
+  </IntegrationSteps>
+
+  {/* ── Need help footer ─────────────────────────────────────────────────── */}
+  <div style={{
+    background: "linear-gradient(135deg, rgba(4,120,87,0.06) 0%, rgba(3,105,161,0.04) 100%)",
+    border: "1px solid rgba(4,120,87,0.2)",
+    borderRadius: "10px", padding: "20px 24px",
+    display: "flex", gap: "16px", alignItems: "flex-start",
+  }}>
+    <span style={{ fontSize: "22px" }}>🔧</span>
+    <div>
+      <div style={{ fontSize: "14px", fontWeight: 600, color: "#0f172a", marginBottom: "6px" }}>
+        Need Help?
+      </div>
+      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.65, margin: 0 }}>
+        Contact your{" "}
+        <strong style={{ color: "#047857" }}>CJ Client Integration Engineer</strong>{" "}
+        for assistance with your Tag ID, Action Tracker ID, or any
+        configuration questions. You can also{" "}
+        <a href="/docs/submitting-a-support-request" style={{ color: "#0369a1", textDecoration: "none" }}>
+          submit a support request
+        </a>{" "}
+        via the developer portal.
+      </p>
+    </div>
+  </div>
+
