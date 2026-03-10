@@ -352,306 +352,177 @@ For a more detailed walkthrough, please watch the following video:
 
 # Tag #3 — Conversion Tag
 
-<div style={{ background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'20px 24px', marginBottom:'24px' }}>
-  <p style={{ fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7', margin:'0' }}>
-    This section contains steps for your CJ Conversion Tag that will report transactions that occur on your website to CJ. This section also contains the list of required and optional parameters you will send in your conversion tag.
+<p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 20px" }}>
+    This tag fires on all pages of your site <strong>except</strong> the order
+    confirmation page. It sends page visit data to CJ using the Community
+    Template from the GTM gallery.
   </p>
-</div>
 
-<div style={{ display:'flex', flexDirection:'column', gap:'16px' }}>
-  {/* Step 1 */}
-
-  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
-    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>1</div>
-
-    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
-      <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Within the <strong>Tags</strong> tab, click <code style={{ fontFamily:'monospace', fontSize:'12px', background:'#F1F5F9', color:'#0F5499', padding:'1px 6px', borderRadius:'4px', border:'1px solid #DDE4EE' }}>New</code>
-      </p>
-    </div>
-  </div>
-
-  {/* Step 2 */}
-
-  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
-    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>2</div>
-
-    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
-      <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Click <strong>Tag Configuration</strong>.
-      </p>
-    </div>
-  </div>
-
-  {/* Step 3 */}
-
-  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
-    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>3</div>
-
-    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
-      <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Select <strong>Discover more tag types in the Community Template Gallery</strong>.
-      </p>
-    </div>
-  </div>
-
-  {/* Step 4 */}
-
-  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
-    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>4</div>
-
-    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
-      <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Click the search icon and search for <strong>CJ Affiliate - Universal Tag</strong>.
-      </p>
-    </div>
-  </div>
-
-  {/* Step 5 */}
-
-  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
-    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>5</div>
-
-    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
-      <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Click on the tag template and select <strong>Choose Template</strong>.
-      </p>
-    </div>
-  </div>
-
-  {/* Step 6 */}
-
-  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
-    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>6</div>
-
-    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
-      <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Under <strong>Data Type</strong>, enable the toggle for <strong>Order Data</strong>.
-      </p>
-    </div>
-  </div>
-
-  {/* Step 7 */}
-
-  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
-    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>7</div>
-
-    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
-      <p style={{ margin:'0 0 12px 0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Enter your account-specific fields below. Contact your CJ team member if you do not have these values.
-      </p>
-
-      <div style={{ display:'flex', flexDirection:'column', gap:'10px', marginBottom:'16px' }}>
-        <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'8px', padding:'12px 16px' }}>
-          <span style={{ fontSize:'16px', flexShrink:'0' }}>🏢</span>
-
-          <p style={{ margin:'0', fontSize:'13px', color:'#3D3D3D', lineHeight:'1.6' }}>
-            <strong>Company ID</strong> — Contact your CJ team member to receive this value.
-          </p>
+  {/* Steps 1–5 */}
+  {[
+    { n: "1", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Within the <strong>Tags</strong> tab, click <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>New</code>.</p> },
+    { n: "2", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Click <strong>Tag Configuration</strong>.</p> },
+    { n: "3", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Select <strong>Discover more tag types in the Community Template Gallery</strong>.</p> },
+    { n: "4", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Click the search icon and search for <strong>CJ Affiliate - Universal Tag</strong>.</p> },
+    { n: "5", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Click on the tag template and select <strong>Add to workspace</strong>.</p> },
+    { n: "6", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Under <strong>Data Type</strong>, enable the toggle for <strong>Page Data</strong>.</p> },
+  ].map(({ n, body }, i, arr) => (
+    <div key={n} style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
+      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
+        <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(3,105,161,0.08)", border: "1px solid rgba(3,105,161,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#0369a1" }}>{n}</span>
         </div>
-
-        <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'8px', padding:'12px 16px' }}>
-          <span style={{ fontSize:'16px', flexShrink:'0' }}>🔑</span>
-
-          <p style={{ margin:'0', fontSize:'13px', color:'#3D3D3D', lineHeight:'1.6' }}>
-            <strong>Action Tracker ID</strong> — Contact your CJ team member to receive this value.
-          </p>
-        </div>
+        {i < arr.length - 1 && <div style={{ width: "1px", flex: 1, background: "rgba(3,105,161,0.1)", marginTop: "6px" }} />}
       </div>
+      <div style={{ flex: 1, paddingTop: "5px" }}>{body}</div>
+    </div>
+  ))}
 
-      <Image align="center" border={true} src="https://files.readme.io/128574299c2eb88c546754e179042bd6e2d2f9dec3ae82c492d0100ef4e97c6b-GTM-Tag3-step7.png" />
-
-      <div style={{ border:'1px solid #E2E8F0', borderRadius:'10px', overflow:'hidden', boxShadow:'0 1px 4px rgba(0,0,0,0.07)', marginTop:'16px' }}>
-        <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', padding:'12px 18px', background:'#F8FAFB', borderBottom:'1px solid #E2E8F0' }}>
-          <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>Conversion Tag Parameters</span>
-          <span style={{ fontSize:'12px', color:'#6B7280' }}>10 parameters</span>
-        </div>
-
-        <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 3fr 1fr 1fr', padding:'12px 18px', gap:'16px' }}>
-          <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Tag Property</span>
-          <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Description and Examples</span>
-          <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Expected Format</span>
-          <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Requisite</span>
-        </div>
-
-        <AdvancedTable
-          columns={[
-            { key: "tagProperty",    label: "Tag Property" },
-            { key: "description",    label: "Description & Examples" },
-            { key: "expectedFormat", label: "Expected Format" },
-            { key: "requisite",      label: "Requisite" }
-          ]}
-          data={[
-            { tagProperty: "Action Tracker ID",    description: "A static value provided by CJ. Each action has a unique actionTrackerId value. Example: `actionTrackerId: '123456'`",                                                                                                                                                                                                                     expectedFormat: "Numeric",          requisite: "Mandatory" },
-            { tagProperty: "Company ID",           description: "This value is set to your CJ Enterprise ID, which is a static value provided by CJ.",                                                                                                                                                                                                                                                    expectedFormat: "Numeric",          requisite: "Mandatory" },
-            { tagProperty: "Order ID",             description: "A unique identifier, such as an order identifier or invoice number, required for each action. Used to reconcile orders in your system with CJ to validate each sale or lead. Truncated after the 96th character. Only alphanumeric characters, dashes, and underscores are permitted. CJ prohibits personally identifiable information in this field, such as a full or partial email address.", expectedFormat: "Alphanumeric",      requisite: "Mandatory" },
-            { tagProperty: "Order Subtotal",       description: "Do not include shipping or tax. CJ assumes the amount is in the currency specified in the currency parameter. If you specify a different currency, the system converts the amount to your functional currency using a current conversion rate.",                                                                                             expectedFormat: "Decimal",          requisite: "Mandatory" },
-            { tagProperty: "Whole Order Discount", description: "Discount associated with the order in the currency parameter.",                                                                                                                                                                                                                                                                           expectedFormat: "Decimal",          requisite: "Optional" },
-            { tagProperty: "Currency",             description: "Identifies the currency used to determine the order amount. This three-letter code is static and can be hard-coded into the cj.order object. If omitted, product prices display in your functional currency. A blank value will cause a transaction error. For supported currencies and codes, visit the Support Center.",                  expectedFormat: "ISO Currency Code", requisite: "Mandatory" },
-            { tagProperty: "Coupon",               description: "The coupon or voucher code used in the transaction.",                                                                                                                                                                                                                                                                                     expectedFormat: "String",           requisite: "Recommended where applicable" },
-            { tagProperty: "Page Type",            description: "Must always be 'conversionConfirmation' on transaction and conversion confirmation pages.",                                                                                                                                                                                                                                               expectedFormat: "Alphanumeric",      requisite: "Mandatory" },
-            { tagProperty: "User ID",              description: "Unique user ID you have assigned to the customer (e.g., membership ID, customer ID). Must not contain any Personally Identifiable Information.",                                                                                                                                                                                          expectedFormat: "String",           requisite: "Optional" },
-            { tagProperty: "Email Hash",           description: "SHA-256 hash of the customer's email address. Remove leading/trailing spaces and convert to lowercase before hashing.",                                                                                                                                                                                                                   expectedFormat: "String",           requisite: "Optional" }
-          ]}
-        />
+  {/* Step 7 — pageType mapping + AdvancedTable */}
+  <div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
+    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
+      <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(3,105,161,0.08)", border: "1px solid rgba(3,105,161,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#0369a1" }}>7</span>
       </div>
+      <div style={{ width: "1px", flex: 1, background: "rgba(3,105,161,0.1)", marginTop: "6px" }} />
+    </div>
+    <div style={{ flex: 1, paddingTop: "5px" }}>
+      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
+        Map the <strong>Page Type</strong> field to a variable that identifies
+        the current page — for example,{" "}
+        <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>homepage</code>{" "}
+        or{" "}
+        <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>cart</code>.
+        Apply all accepted values below that are relevant to your site.
+      </p>
+      <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>pageType Accepted Values</h3>
+      <AdvancedTable
+        data={[
+          { page_type: "accountCenter",          advertiser_vertical: "All Verticals",                          notes: "Any pages within the account center after the user has logged in." },
+          { page_type: "accountSignup",          advertiser_vertical: "All Verticals",                          notes: "" },
+          { page_type: "applicationStart",       advertiser_vertical: "Finance Only",                           notes: "" },
+          { page_type: "branchLocator",          advertiser_vertical: "Finance Only",                           notes: "" },
+          { page_type: "cart",                   advertiser_vertical: "Retail, Network Services, Travel Only",  notes: "Pass all items in the cart if possible." },
+          { page_type: "category",               advertiser_vertical: "Retail, Network Services, Finance Only", notes: "" },
+          { page_type: "conversionConfirmation", advertiser_vertical: "All Verticals",                          notes: "Required on the order confirmation page." },
+          { page_type: "department",             advertiser_vertical: "Retail, Network Services, Finance Only", notes: "" },
+          { page_type: "homepage",               advertiser_vertical: "All Verticals",                          notes: "" },
+          { page_type: "interstitial",           advertiser_vertical: "All Verticals",                          notes: "" },
+          { page_type: "product",                advertiser_vertical: "Retail, Network Services Only",          notes: "" },
+          { page_type: "search",                 advertiser_vertical: "All Verticals",                          notes: "" },
+          { page_type: "serviceDetail",          advertiser_vertical: "Finance, Network Services Only",         notes: "" },
+          { page_type: "travelDetail",           advertiser_vertical: "Travel Only",                            notes: "" },
+          { page_type: "travelSearch",           advertiser_vertical: "Travel Only",                            notes: "" },
+          { page_type: "other",                  advertiser_vertical: "All Verticals",                          notes: "Use for any page that does not match another accepted value." },
+        ]}
+      />
     </div>
   </div>
 
-  {/* Step 8 */}
-
-  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
-    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>8</div>
-
-    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
-      <p style={{ margin:'0 0 12px 0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Map the remaining attributes in the template to your own variables.
-      </p>
-
-      <div style={{ display:'flex', flexDirection:'column', gap:'10px', marginBottom:'16px' }}>
-        <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'8px', padding:'12px 16px' }}>
-          <span style={{ fontSize:'16px', flexShrink:'0' }}>📦</span>
-
-          <p style={{ margin:'0', fontSize:'13px', color:'#3D3D3D', lineHeight:'1.6' }}>
-            If your action requires item-level parameters, create a custom GTM variable that calls the product array level in your data layer.
-          </p>
-        </div>
-
-        <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'8px', padding:'12px 16px' }}>
-          <span style={{ fontSize:'16px', flexShrink:'0' }}>✅</span>
-
-          <p style={{ margin:'0', fontSize:'13px', color:'#3D3D3D', lineHeight:'1.6' }}>
-            Under <strong>Advanced Tracking</strong>, check <strong>I would like to track item level data</strong>. If your action does not require item-level parameters, contact your Client Integration Engineer.
-          </p>
-        </div>
-
-        <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'8px', padding:'12px 16px' }}>
-          <span style={{ fontSize:'16px', flexShrink:'0' }}>🔗</span>
-
-          <p style={{ margin:'0', fontSize:'13px', color:'#3D3D3D', lineHeight:'1.6' }}>
-            Call the custom variable you created in the <strong>Product Array</strong> field.
-          </p>
-        </div>
-
-        <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'8px', padding:'12px 16px' }}>
-          <span style={{ fontSize:'16px', flexShrink:'0' }}>⌨️</span>
-
-          <p style={{ margin:'0', fontSize:'13px', color:'#3D3D3D', lineHeight:'1.6' }}>
-            In the subsequent fields — <strong>Product Array</strong>, <strong>SKU/Product ID</strong>, <strong>Product Price</strong>, <strong>Product Quantity</strong>, <strong>Product Discount</strong> — type the key of the key:value pair for each field. Do not include quotes around the string.
-          </p>
-        </div>
-
-        <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F8FAFB', border:'1px solid #E2E8F0', borderRadius:'8px', padding:'12px 16px' }}>
-          <span style={{ fontSize:'16px', flexShrink:'0' }}>📋</span>
-
-          <p style={{ margin:'0', fontSize:'13px', color:'#3D3D3D', lineHeight:'1.6' }}>
-            Descriptions for optional attributes in the Additional Parameters section are available on <a href="https://developers.cj.com/docs/advertiser-site-tracking/vertical-parameters" style={{ color:'#025450', fontWeight:'600' }}>this page</a>.
-          </p>
-        </div>
+  {/* Step 8 — map remaining attributes + param table */}
+  <div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
+    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
+      <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(3,105,161,0.08)", border: "1px solid rgba(3,105,161,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#0369a1" }}>8</span>
       </div>
-
-      <Image align="center" border={true} src="https://files.readme.io/66207df756638dad14ca42de8287c17c001eb4bdb289c27622e76e69b335e83f-GTM-Tag3-step8.png" />
-
-      <div style={{ border:'1px solid #E2E8F0', borderRadius:'10px', overflow:'hidden', boxShadow:'0 1px 4px rgba(0,0,0,0.07)', marginTop:'16px' }}>
-        <div style={{ display:'flex', alignItems:'center', justifyContent:'space-between', padding:'12px 18px', background:'#F8FAFB', borderBottom:'1px solid #E2E8F0' }}>
-          <span style={{ fontSize:'13px', fontWeight:'600', color:'#3D3D3D' }}>Item-Level Details</span>
-          <span style={{ fontSize:'12px', color:'#6B7280' }}>4 parameters</span>
-        </div>
-
-        <div style={{ background:'#025450', display:'grid', gridTemplateColumns:'1fr 3fr 1fr 1fr', padding:'12px 18px', gap:'16px' }}>
-          <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Tag Property</span>
-          <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Description and Examples</span>
-          <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Expected Format</span>
-          <span style={{ fontSize:'11px', fontWeight:'600', letterSpacing:'0.07em', textTransform:'uppercase', color:'rgba(255,255,255,0.9)' }}>Requisite</span>
-        </div>
-
-        <AdvancedTable
-          columns={[
-            { key: "tagProperty",    label: "Tag Property" },
-            { key: "description",    label: "Description & Examples" },
-            { key: "expectedFormat", label: "Expected Format" },
-            { key: "requisite",      label: "Requisite" }
-          ]}
-          data={[
-            { tagProperty: "SKU/Product ID",   description: "Identifier for the item purchased. A maximum of 100 sets of item-based values is supported per order. The system supports an alphanumeric string with dashes or underscores only — spaces and other characters are not permitted. Item SKU values must be 100 characters or fewer.",                                                                                                                                                                                                                                           expectedFormat: "Alphanumeric", requisite: "Mandatory" },
-            { tagProperty: "Product Price",    description: "Amount corresponding to each individual item in the transaction. Values must be numeric and may include a decimal point — no dollar signs or commas. A maximum of 100 sets of item-based values is supported per order. If the currency parameter is omitted or empty, products default to the program's functional currency. The system assumes unitPrice is in the currency specified in the currency parameter and converts if needed. Do not adjust the amount when quantity is greater than one (e.g., do not provide `unitPrice=6.00` for two items at 3.00 each).", expectedFormat: "Decimal",       requisite: "Mandatory" },
-            { tagProperty: "Product Quantity", description: "Quantity corresponding to each item in the transaction. Multiplied by unitPrice to determine the item total (e.g., quantity 2 at unitPrice 3.00 = 6.00 recorded). A maximum of 100 sets of item-based values is supported per order. Decimal amounts are not recognized — for example, `quantity=1.0` is read as `quantity=10`.",                                                                                                                                                                                          expectedFormat: "Integer",      requisite: "Mandatory" },
-            { tagProperty: "Product Discount", description: "Discount corresponding to each itemId in the transaction. The item-level discount is spread across all units to produce a new individual item amount, which is then multiplied by quantity to get the subtotal: `(unitPrice - (discount/quantity)) * quantity`. For example, if `unitPrice=10`, `quantity=2`, and `discount=5`, the new per-item amount is 7.50 and the subtotal is 15.00.",                                                                                                                                    expectedFormat: "Decimal",      requisite: "Mandatory where applicable" }
-          ]}
-        />
-      </div>
+      <div style={{ width: "1px", flex: 1, background: "rgba(3,105,161,0.1)", marginTop: "6px" }} />
     </div>
-  </div>
-
-  {/* Step 9 */}
-
-  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
-    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>9</div>
-
-    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
-      <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Click the <strong>Advanced Settings</strong> dropdown to view additional options.
+    <div style={{ flex: 1, paddingTop: "5px" }}>
+      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
+        Map the remaining template attributes to your own data layer variables.
       </p>
-    </div>
-  </div>
-
-  {/* Step 10 */}
-
-  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
-    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>10</div>
-
-    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
-      <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Select <strong>Tag Sequencing</strong> and set <strong>Fire a tag after \[your current tag name] fires</strong> to <strong>CJ Universal Tag Container</strong>.
-      </p>
-    </div>
-  </div>
-
-  {/* Step 11 */}
-
-  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
-    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>11</div>
-
-    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
-      <p style={{ margin:'0 0 12px 0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Under <strong>Triggering</strong>, select the trigger used on <strong>the confirmation page</strong> of your site for this action.
-      </p>
-
-      <div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#F0FDF4', border:'1px solid #BBF7D0', borderRadius:'8px', padding:'12px 16px', marginBottom:'16px' }}>
-        <span style={{ fontSize:'16px', flexShrink:'0' }}>💡</span>
-
-        <p style={{ margin:'0', fontSize:'13px', color:'#14532D', lineHeight:'1.6' }}>
-          We recommend firing this tag on <strong>DOM Ready</strong> to ensure it triggers promptly and prevents tracking loss if a customer leaves the confirmation page before the tag fires.
+      <div style={{ background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)", borderLeft: "3px solid #047857", borderRadius: "6px", padding: "12px 14px", marginBottom: "8px" }}>
+        <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
+          🗺️ To receive <strong>Cross Channel Journey</strong> reporting, map
+          all attributes in the Site Page Tag Parameters table — including{" "}
+          <strong>Referring Channel</strong>.
         </p>
       </div>
-
-      <Image align="center" border={true} src="https://files.readme.io/ca427aad957760c6f516c896461c1f6ca6506c56e453194f7508037be2eeadde-GTM-Tag3-step11.png" />
+      <div style={{ background: "rgba(3,105,161,0.06)", border: "1px solid rgba(3,105,161,0.2)", borderLeft: "3px solid #0369a1", borderRadius: "6px", padding: "12px 14px", marginBottom: "14px" }}>
+        <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
+          📋 Detailed descriptions for <strong>Advanced Tracking</strong>{" "}
+          (item-level) attributes are in the Tag #3 section below.
+        </p>
+      </div>
+      <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>Site Page Tag Parameters</h3>
+      <ExpandableParamTable
+        params={[
+          {
+            name: "Company ID",
+            description: "Your CJ Enterprise ID. A static value provided by CJ — hard-code this into the tag.",
+            required: "Required",
+            expandable: false,
+            details: { type: "Numeric ID", note: "Provided by your CJ Client Integration Engineer. Do not confuse with Action Tracker ID." },
+          },
+          {
+            name: "Page Type",
+            description: "Identifies the type of page where the tag is firing. Must match one of the accepted values in the pageType table above.",
+            required: "Required",
+            expandable: true,
+            details: { type: "String", note: "Mismatched values will skew funnel attribution reporting in CJ." },
+          },
+          {
+            name: "User ID",
+            description: "A unique identifier you assign to the customer, such as a membership ID or customer ID. Must not contain any Personally Identifiable Information (PII).",
+            required: "Optional",
+            expandable: false,
+            details: { type: "String" },
+          },
+          {
+            name: "Email Hash",
+            description: "A SHA-256 hash of the customer's email address. Remove leading and trailing spaces and convert the email to lowercase before hashing.",
+            required: "Optional",
+            expandable: true,
+            details: { type: "String", format: "SHA-256 hash", note: "Always lowercase and trim the raw email before hashing. Never send the unhashed email address." },
+          },
+          {
+            name: "Referring Channel",
+            description: "The marketing channel the user was referred by before arriving at your site. Populate only on the first landing page. Required for CJ Cross Channel Journey insights.",
+            required: "Recommended",
+            expandable: true,
+            details: {
+              type: "String",
+              allowedValues: [
+                { value: "Affiliate" },
+                { value: "Display" },
+                { value: "Social" },
+                { value: "Search" },
+                { value: "Email" },
+                { value: "Direct_Navigation" },
+              ],
+              note: "Only populate on the first landing page of the session. Do not populate on subsequent page views.",
+            },
+          },
+          {
+            name: "Order Subtotal",
+            description: "Subtotal of the shopping cart. Populate only on cart page types. Do not include taxes or shipping costs.",
+            required: "Optional",
+            expandable: true,
+            details: { type: "Decimal", note: "Only send this value when pageType is cart. Exclude taxes, shipping, and discounts." },
+          },
+        ]}
+      />
     </div>
   </div>
 
-  {/* Step 12 */}
-
-  <div style={{ display:'flex', gap:'16px', alignItems:'flex-start' }}>
-    <div style={{ minWidth:'32px', height:'32px', borderRadius:'50%', background:'#025450', color:'#ffffff', fontSize:'13px', fontWeight:'700', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:'0', marginTop:'2px' }}>12</div>
-
-    <div style={{ flex:'1', border:'1px solid #E2E8F0', borderRadius:'10px', padding:'16px 20px', background:'#ffffff' }}>
-      <p style={{ margin:'0', fontSize:'14px', color:'#3D3D3D', lineHeight:'1.7' }}>
-        Select <strong>Save</strong>.
-      </p>
+  {/* Steps 9–14 */}
+  {[
+    { n: "9",  body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Click the <strong>Advanced Settings</strong> dropdown to view additional options.</p> },
+    { n: "10", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Select <strong>Tag Sequencing</strong> and set <em>Fire a tag after [your current tag name] fires</em> to <strong>CJ Universal Tag Container</strong>.</p> },
+    { n: "11", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Under <strong>Triggering</strong>, select a trigger that fires the tag on all pages <strong>except</strong> the confirmation page.</p> },
+    { n: "12", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Choose the <strong>Add Exception</strong> option under Triggering.</p> },
+    { n: "13", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Choose or create a trigger exception that prevents this tag from firing on the confirmation page.</p> },
+    { n: "14", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Select <strong>Save</strong>.</p> },
+  ].map(({ n, body }, i, arr) => (
+    <div key={n} style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
+      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
+        <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(3,105,161,0.08)", border: "1px solid rgba(3,105,161,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#0369a1" }}>{n}</span>
+        </div>
+        {i < arr.length - 1 && <div style={{ width: "1px", flex: 1, background: "rgba(3,105,161,0.1)", marginTop: "6px" }} />}
+      </div>
+      <div style={{ flex: 1, paddingTop: "5px" }}>{body}</div>
     </div>
-  </div>
-</div>
-
-<div style={{ display:'flex', gap:'12px', alignItems:'flex-start', background:'#E9F4F4', border:'1px solid #C7E7DE', borderRadius:'10px', padding:'16px 20px', marginTop:'24px' }}>
-  <span style={{ fontSize:'20px', flexShrink:'0' }}>🎉</span>
-
-  <div>
-    <p style={{ margin:'0 0 4px 0', fontSize:'14px', fontWeight:'700', color:'#025450' }}>All three tags are configured</p>
-
-    <p style={{ margin:'0', fontSize:'13px', color:'#025450', lineHeight:'1.6' }}>
-      Work with your CJ Client Integration Engineering team to place test orders and confirm the integration is working correctly end-to-end.
-    </p>
-  </div>
-</div>
+  ))}
 
 <br />
