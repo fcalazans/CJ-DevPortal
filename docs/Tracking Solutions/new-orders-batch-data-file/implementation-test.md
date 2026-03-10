@@ -7,19 +7,6 @@ metadata:
 ---
 # Building Your New Orders File
 
-This section covers the file structure, all supported fields, item-level data formats, and a complete file example.
-
-<PreflightNote
-  items={[
-    "Obtain your Company ID (companyId), Subscription ID (subscriptionId), and Action Tracker ID (actionTrackerId) from your CJ team before building your file.",
-    "Every field listed in the header row must have a corresponding value in each data row. Use a placeholder value if data is unavailable for a given field.",
-    "Only one Subscription ID and Enterprise ID combination is accepted per file.",
-    "Do not include characters that break your file format — for example, unescaped commas in a CSV file.",
-    "Custom Parameters can be included by prepending cp. to the parameter name (e.g., cp.mkt_channel).",
-    "Replace all placeholder values with your actual data. Angle brackets are for illustration only and should not appear in your final file."
-  ]}
-/>
-
 ## Header Row
 
 The first row of your file must contain the field names you intend to submit. Only include fields you are populating — unused fields do not need to appear in the header. The order of columns in the header determines the order of values in every data row.
