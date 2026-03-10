@@ -6,13 +6,7 @@ icon: far fa-eraser
 metadata:
   robots: index
 ---
-# Cancellation Guide - Data Imports
-
-## Overview
-
-<br />
-
-<br />
+# Cancellation Guide - Bulk File Upload
 
 Use bulk file upload to cancel orders in CJ by submitting a formatted
 CSV file manually through the UI or automatically via SFTP. This method
@@ -24,6 +18,19 @@ is best suited for high-volume, scheduled, or batch cancellation workflows.
 >   programmatically via GraphQL mutation
 > * [UI Cancellations](/docs/ui-cancellations) — Cancel individual
 >   orders manually in CJ Account Manager
+
+<br />
+
+<PreflightNote
+  items={[
+    "Each file may contain only one subscriptionId and enterpriseId combination. Split orders across multiple files if needed.",
+    "Future dates in the updateTime field are not accepted. Use the current date or a past date only.",
+    "Place your file in the root of the SFTP directory — subdirectories are not supported.",
+    "Replace all placeholder values before uploading. Brackets are for illustration only.",
+    "Your subscriptionId is provided by your CJ Client Integration team and is unique to your cancellations data feed.",
+    "Code and file examples are for reference only. CJ does not guarantee compatibility with all platforms or setups."
+  ]}
+/>
 
 Managing affiliate program transactions includes handling order cancellations for various reasons such as returns or refunds. CJ Affiliate provides three distinct methods for processing order cancellations, each designed to meet different operational needs and technical capabilities.
 
