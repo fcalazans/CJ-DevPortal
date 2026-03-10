@@ -141,37 +141,9 @@ Need a starting point? Download and customize the official template, then review
 * 📄 <Anchor label="Example Template" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/Onboarding+Guide+Program+Description.docx">Example Template</Anchor>
 * 📖 <Anchor label="Article in Junction" target="_blank" href="https://junction.cj.com/article/how-create-attractive-program-description">Article in Junction</Anchor>
 
-***
+<br />
 
-## Program Categories
 
-<SectionWhite>
-  Your primary program category is set in the **Program Settings** section (see above). This page is **view only** — it shows which categories are currently assigned to your program.
-
-  **Note:** Updating or changing your Primary Category may affect any Secondary Categories that are currently set. Review your full category configuration carefully before making changes.
-</SectionWhite>
-
-***
-
-## Quick Reference Checklist
-
-<SectionWhite>
-  Use this checklist to make sure your Network Profile is complete before you request Activation:
-
-  * ☐ Logo uploaded (150×40 JPG or GIF)
-  * ☐ Website URL entered
-  * ☐ Website Info URL entered (or main website URL if no dedicated affiliate page)
-  * ☐ Primary Language selected
-  * ☐ Program Category selected
-  * ☐ Social Media pages added (optional but recommended)
-  * ☐ Keywords entered (up to 400 characters, comma-separated)
-  * ☐ Secondary Languages selected (if applicable)
-  * ☐ Currencies listed
-  * ☐ Serviceable Areas selected
-  * ☐ Program Description written and saved
-
-  Once all items above are complete, you're ready to request Activation!
-</SectionWhite>
 
 <Callout theme="default">
   **Ready to activate?** Once your profile is complete, contact your CJ account team to initiate the Activation review process.
