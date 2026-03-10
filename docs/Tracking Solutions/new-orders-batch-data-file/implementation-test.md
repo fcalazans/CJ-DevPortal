@@ -5,8 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<NewOrdersDataFile />
-
 # Building Your New Orders File
 
 This section covers the file structure, all supported fields, item-level data formats, and a complete file example.
