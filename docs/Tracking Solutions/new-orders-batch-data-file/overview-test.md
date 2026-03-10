@@ -43,18 +43,6 @@ metadata:
   <Step title="Add Restatements & Cancellations" description="Implement the restatements and cancellations data files to manage the full order lifecycle." badge="Recommended" badgeColor="#fbbf24" href="/docs/data-imports/order-restatements-data" />
 </IntegrationSteps>
 
-# Transaction Lifecycle
-
-<SectionWhite anchor="lifecycle">
-  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "12px" }}>
-    <TrackingMethod icon="🆕" title="New Orders" description="Submit orders that have not yet been sent to CJ. A unique order is defined by the combination of Order ID + Action ID + Enterprise ID." />
-
-    <TrackingMethod icon="✏️" title="Restatements" description="Send the full current state of an existing order to overwrite its record. Used to correct or update attributes before an order locks." />
-
-    <TrackingMethod icon="❌" title="Cancellations" description="Cancel a commissionable order to prevent a commission from being paid. Equivalent to a full correction in CJ's legacy batch corrections process." />
-  </div>
-</SectionWhite>
-
 # Concurrent Tracking Methods
 
 <SectionWhite anchor="concurrent">
