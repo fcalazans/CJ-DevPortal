@@ -16,11 +16,211 @@ This section covers how to submit new order data to CJ using a CSV file. It incl
     "Orders must use past dates — future event times are not accepted.",
     "Save your file in CSV (Comma Separated Values) format. Do not include commas within field values, as they will break parsing."
   ]}
+  />
+
+# Building Your New Orders File
+
+## Header Row
+
+The first row of your file must contain the field names you intend to submit. Only include fields you are populating — unused fields do not need to appear in the header. The order of columns in the header determines the order of values in every data row.
+
+## Header Fields
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "companyId",
+      description: "Your CJ Advertiser Company ID (CID). Provided by CJ and unique to your account.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "Integer",
+        examples: [{ value: "123456" }],
+        note: "Locate this in your CJ Account Manager dashboard under Account > Settings.",
+      },
+    },
+    {
+      name: "enterpriseId",
+      description: "Your CJ Advertiser account number. Provided by CJ.",
+      required: "Optional",
+      expandable: false,
+      details: {
+        type: "Integer",
+        examples: [{ value: "2532539845" }],
+      },
+    },
+    {
+      name: "subscriptionId",
+      description: "The Subscription ID for this new order data file. Provided by CJ. Only one Subscription ID and Enterprise ID combination is accepted per file.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "Integer",
+        examples: [{ value: "224468" }],
+        note: "Contact your CJ team if you do not have a Subscription ID.",
+      },
+    },
+    {
+      name: "orderId",
+      description: "Your internal Order ID that uniquely identifies the transaction. Used to reconcile orders between your system and CJ.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Alphanumeric only. Truncated after 96 characters.",
+        examples: [
+          { value: "Order145683" },
+          { value: "ORD-2024-001234" },
+        ],
+        note: "Do not include PII such as full or partial email addresses. URL-encode any special characters or extra spaces. A unique order is defined by Order ID + Action ID + Enterprise ID.",
+      },
+    },
+    {
+      name: "actionTrackerId",
+      description: "The CJ-assigned Action Tracker ID for the commissionable sale or lead.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "Integer",
+        examples: [{ value: "5634" }],
+        note: "The Action ID must belong to the same account as the Enterprise ID in the request.",
+      },
+    },
+    {
+      name: "eventTime",
+      description: "The date and time the order was placed. Future dates are not accepted.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "ISO 8601 preferred. Multiple formats supported — see note.",
+        examples: [
+          { value: "1970-03-27T12:13:14-05:00" },
+          { value: "1970-03-27T12:18:14Z" },
+          { value: "09/15/2023 14:30:45" },
+          { value: "2023-09-15 14:30:45" },
+          { value: "15-Sep-2023 14:30" },
+        ],
+        note: "ISO 8601 with Z as the UTC zone designator is preferred. If no time zone offset is provided, CJ interprets the time as UTC. Future dates are rejected.",
+      },
+    },
+    {
+      name: "cjEvent",
+      description: "The unique CJ-generated token passed to your site on click. Stores referring publisher data and is the primary attribution signal for cookieless tracking.",
+      required: "Conditionally Required",
+      expandable: true,
+      details: {
+        type: "String",
+        examples: [{ value: "adlj3gw5WWjns97fgwsf" }],
+        note: "Either cjEvent or the adId + promotionalPropertyId combination must be provided. If cjEvent and AID/PID are all passed, cjEvent takes precedence. If none are provided, the order will fail in processing.",
+      },
+    },
+    {
+      name: "adId",
+      description: "The CJ Link ID passed in the affiliate click-through URL to your site. Used as a fallback attribution signal when cjEvent is unavailable.",
+      required: "Conditionally Required",
+      expandable: false,
+      details: {
+        type: "Integer",
+        examples: [{ value: "9876543" }],
+        note: "Must be provided together with promotionalPropertyId if cjEvent is not available.",
+      },
+    },
+    {
+      name: "promotionalPropertyId",
+      description: "The referring publisher's Promotional Property ID passed in the affiliate click-through URL. Used as a fallback attribution signal when cjEvent is unavailable.",
+      required: "Conditionally Required",
+      expandable: false,
+      details: {
+        type: "Integer",
+        examples: [{ value: "1122567" }],
+        note: "Must be provided together with adId if cjEvent is not available.",
+      },
+    },
+    {
+      name: "sid",
+      description: "Shopper ID supplied by the publisher and passed in the click-through URL. Include this only if it was passed on click-through.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Alphanumeric, max 64 characters, case sensitive",
+        examples: [{ value: "shoPPer8675309" }],
+      },
+    },
+    {
+      name: "amount",
+      description: "The order subtotal for Simple Sale or Simple Lead actions. Do not include shipping, tax, or fees. Required for standard (non-item-based) actions.",
+      required: "Required for Simple Sale / Simple Lead Actions",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        format: "Numeric only — no dollar signs, commas, or currency symbols",
+        examples: [
+          { value: "19.99" },
+          { value: "124.50" },
+        ],
+        note: "Values default to the advertiser's functional currency if currency is not specified.",
+      },
+    },
+    {
+      name: "discount",
+      description: "Whole order discount applied to the transaction. Supported for both standard and item-based orders.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        format: "Numeric, max 2 decimal places",
+        examples: [{ value: "10.99" }],
+        note: "For item-level discounts on advanced actions, use itemDiscount or the discount value within the items field instead.",
+      },
+    },
+    {
+      name: "currency",
+      description: "Three-character ISO 4217 code representing the currency in which the transaction should be processed.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "ISO 4217 three-letter currency code",
+        examples: [
+          { value: "USD" },
+          { value: "GBP" },
+          { value: "EUR" },
+        ],
+        note: "Refer to the CJ Support Center for the full list of supported currency codes.",
+      },
+    },
+    {
+      name: "coupon",
+      description: "The coupon or promotional code applied to the order.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 256 characters",
+        examples: [{ value: "SPRING25" }],
+        note: "Omit this field if no coupon was applied.",
+      },
+    },
+  ]}
 />
 
-<Callout icon="📋" theme="default">
-  If there are any questions regarding required parameters, please contact a Client Integration Engineer.
-</Callout>
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
 
 ## Step 1: Understanding Your Order Data
 
