@@ -8,21 +8,10 @@ metadata:
 ---
 <br />
 
-// ─────────────────────────────────────────────────────────────────────────────
-// WooCommerce — Overview
-//
-// Paste into: readme.io → WooCommerce → Overview page → Edit → React/JSX block
-//
-// Components used on this page (all defined in your Custom Components editor):
-//   FeatureGrid, TrackingMethod, PreflightNote, IntegrationSteps, Step
-//
-// No imports or exports — page content only.
-// ─────────────────────────────────────────────────────────────────────────────
-
 <div style={{ fontFamily: "'IBM Plex Sans', sans-serif", maxWidth: "820px" }}>
   {/* ── Lead paragraph ───────────────────────────────────────────────────── */}
 
-  <p style={{ fontSize: "14px", color: "#94a3b8", lineHeight: 1.75, margin: "0 0 20px" }}>
+  <p style={{ fontSize: "14px", color: "#000000", lineHeight: 1.75, margin: "0 0 20px" }}>
     This guide walks you through integrating the CJ Affiliate WooCommerce plugin
     into your WordPress e-commerce site. The CJ tag integration provides
     long-term tracking capabilities, enabling accurate commission tracking and
@@ -33,19 +22,19 @@ metadata:
 
   <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
     {[
-              { label: "WordPress 5.8+",      color: "#38bdf8" },
-              { label: "WooCommerce 6.0+",    color: "#a78bfa" },
-              { label: "CJ Account Required", color: "#fbbf24" },
-            ].map(({ label, color }) => (
-              <span key={label} style={{
-                fontFamily: "'IBM Plex Mono', monospace",
-                fontSize: "11px", fontWeight: 500,
-                color, background: `${color}18`, border: `1px solid ${color}30`,
-                padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
-              }}>
-                {label}
-              </span>
-            ))}
+                  { label: "WordPress 5.8+",      color: "#38bdf8" },
+                  { label: "WooCommerce 6.0+",    color: "#a78bfa" },
+                  { label: "CJ Account Required", color: "#fbbf24" },
+                ].map(({ label, color }) => (
+                  <span key={label} style={{
+                    fontFamily: "'IBM Plex Mono', monospace",
+                    fontSize: "11px", fontWeight: 500,
+                    color, background: `${color}18`, border: `1px solid ${color}30`,
+                    padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
+                  }}>
+                    {label}
+                  </span>
+                ))}
   </div>
 
   {/* ── What the Plugin Delivers ─────────────────────────────────────────── */}
@@ -274,16 +263,16 @@ metadata:
         </div>
 
         {["mczbf.com", "cj.dotomi.com", "emjcd.com", ".cj.com"].map((domain, i, arr) => (
-                          <div key={domain} style={{
-                            padding: "9px 16px",
-                            borderBottom: i < arr.length - 1 ? "1px solid rgba(51,65,85,0.3)" : "none",
-                            fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#34d399",
-                            display: "flex", alignItems: "center", gap: "10px",
-                          }}>
-                            <span style={{ color: "#475569", fontSize: "10px" }}>›</span>
-                            {domain}
-                          </div>
-                        ))}
+                                  <div key={domain} style={{
+                                    padding: "9px 16px",
+                                    borderBottom: i < arr.length - 1 ? "1px solid rgba(51,65,85,0.3)" : "none",
+                                    fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#34d399",
+                                    display: "flex", alignItems: "center", gap: "10px",
+                                  }}>
+                                    <span style={{ color: "#475569", fontSize: "10px" }}>›</span>
+                                    {domain}
+                                  </div>
+                                ))}
       </div>
 
       <div
