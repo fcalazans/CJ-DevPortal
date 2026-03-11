@@ -481,6 +481,23 @@ Once your cancellation file is processed:
 * Transaction Reporting Documentation
 * Account Management Best Practices
 
+## Support
+
+<br />
+
+
+
+**CJ Client Integration team** — Your assigned integration engineer can 
+verify your file configuration, review error reports with you, and 
+confirm your `subscriptionId`. Reach out through your account contact or 
+the [CJ Developer Portal](/docs/support).
+
+**CJ Account Manager** — Contact your account manager for guidance on 
+reconciliation processes, locking cycle questions, or commission 
+reversal timing.
+
+<br />
+
 ### Summary
 
 This documentation provides comprehensive guidance for implementing any of CJ's three cancellation methods. Choose the approach that best fits your operational needs and technical capabilities, and don't hesitate to contact CJ support for additional assistance with implementation.
