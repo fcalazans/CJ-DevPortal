@@ -89,10 +89,8 @@ All valid requests will be run through order processing and posted into producti
 
 Use the `restateOrders` mutation to submit order restatements. Send the full current state of the order — not a partial update.
 
-<DynamicCodeBlock
-  label="GraphQL"
-  language="graphql"
-  snippet={`mutation {
+```graphql
+mutation {
   restateOrders(
     restatedOrders: {
       enterpriseId:     {{enterpriseId}}
@@ -142,24 +140,18 @@ Use the `restateOrders` mutation to submit order restatements. Send the full cur
     { key: "enterpriseId",    fallback: "YOUR_ENTERPRISE_ID" },
     { key: "actionTrackerId", fallback: "YOUR_ACTION_TRACKER_ID" }
   ]}
-/>
+```
 
 ### cURL Example
 
 For orders with open-ended locking, include the `status` field as shown below.
 
-<DynamicCodeBlock
-  label="Bash"
-  language="bash"
-  snippet={`curl 'https://tracking.api.cj.com/graphql' \\
-  -X POST \\
-  -H 'Authorization: Bearer <your-personal-access-token>' \\
-  -d '{"query":"mutation { restateOrders(restatedOrders:{ enterpriseId: {{enterpriseId}}, actionTrackerId: {{actionTrackerId}}, orderId: \\"myorderId\\", updateTime: \\"2025-05-01T01:01:01.0-07:00\\", status: Pending, amount: 200.75, discount: 50.50, items: [{ unitPrice: 100.75, quantity: 1, sku: \\"sku1\\", discount: \\"50.50\\" }, { unitPrice: 100, quantity: 1, sku: \\"sku2\\", discount: \\"0.00\\" }] }) { orders { submissionId orderId updateTime amount discount items { unitPrice quantity sku discount } } errors { message, fields } } }"}'`}
-  params={[
-    { key: "enterpriseId",    fallback: "YOUR_ENTERPRISE_ID" },
-    { key: "actionTrackerId", fallback: "YOUR_ACTION_TRACKER_ID" }
-  ]}
-/>
+```bash bash
+curl 'https://tracking.api.cj.com/graphql' \
+  -X POST \
+  -H 'Authorization: Bearer <your-personal-access-token>' \
+  -d '{"query":"mutation { restateOrders(restatedOrders:{ enterpriseId: <your-enterprise-id>, actionTrackerId: <your-action-tracker-id>, orderId: \"myorderId\", updateTime: \"2025-05-01T01:01:01.0-07:00\", status: Pending, amount: 200.75, discount: 50.50, items: [{ unitPrice: 100.75, quantity: 1, sku: \"sku1\", discount: \"50.50\" }, { unitPrice: 100, quantity: 1, sku: \"sku2\", discount: \"0.00\" }] }) { orders { submissionId orderId updateTime amount discount items { unitPrice quantity sku discount } } errors { message, fields } } }"}'
+```
 
 ***
 
