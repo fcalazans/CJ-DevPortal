@@ -288,8 +288,6 @@ Item-level data is required for Advanced Sale Actions (item-based commissions). 
 
 <NewOrdersDataFile />
 
- 
-
 # Verifying Your Submission
 
 <SectionWhite anchor="verify">
@@ -302,49 +300,38 @@ Item-level data is required for Advanced Sale Actions (item-based commissions). 
   Successfully processed orders appear in the Commission Detail report. You can also access this data via the [Commission Detail API](/graphql/reference/Commission%20Detail).
 </SectionWhite>
 
-<br />
+## Step 4: Upload Your File
 
-### Custom Parameters
-
-Track additional details by prefixing any column name with `cp.`:
-
-* `cp.customer_type` — customer segment
-* `cp.marketing_channel` — traffic source
-* `cp.campaign_name` — specific campaign
-
-## Step 4: Uploading Your File
+Choose the method that fits your workflow. Both methods accept the same CSV format.
 
 ### Method 1: Manual Upload
 
-1. Log into your CJ Affiliate account.
+1. Log into your [CJ Affiliate account](https://members.cj.com).
 2. Navigate to **Account** → **Subscriptions**.
 3. Select **Upload a File**.
-4. Choose your CSV file and click **Upload**.
+4. Choose your prepared CSV file and click **Upload**.
 
-### Method 2: SFTP Upload (Automated)
+### Method 2: SFTP Upload
 
-If you do not have your CJ SFTP login credentials, contact your CJ Client Integration Engineer. Once you have credentials:
+> 📘 **Before you begin**
+>
+> If you don't have your CJ SFTP credentials, contact your CJ Client Integration Engineer before continuing.
 
-1. Connect to CJ's SFTP server.
+1. Connect to CJ's SFTP server using your credentials.
 2. Upload your CSV file to the root folder.
-3. The file will be processed automatically.
+3. The file will be processed automatically — no further action required.
+
+***
 
 ## Step 5: Upload Schedule
 
-To ensure timely tracking and reduce the risk of missing or delayed commissions, upload new order files on a **daily or weekly basis**.
+<Callout icon="⏱️" theme="default">
+  ### **Upload frequency recommendation**
 
-* **Daily uploads** — Ideal for high order volume or time-sensitive reporting.
-* **Weekly uploads** — Suitable for moderate volume or batch processing workflows.
+  To ensure timely tracking and reduce the risk of missing or delayed commissions, upload new order files on a **daily or weekly** basis.
 
-## Monitoring Your Uploads
+  * **Daily** — Best for high order volume or time-sensitive commission reporting.
+  * **Weekly** — Suitable for moderate volume or batch processing workflows.
+</Callout>
 
-After uploading, you will receive two emails:
-
-1. **Receipt Confirmation** — Confirms the file was received.
-2. **Processing Results** — Reports what was processed.
-
-### Processing Statuses
-
-* **Success** — All orders processed correctly ✅
-* **Partial Failure** — Some orders processed, some did not ⚠️
-* **Failure** — No orders processed; check your file for errors ❌
+<br />
