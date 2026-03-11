@@ -8,7 +8,7 @@ metadata:
 ---
 # Order Restatements
 
-Use the `restateOrders` GraphQL mutation to programmatically modify existing order attributes — commissions, item quantities, discounts, and more. Restatements can be sent for any commissionable order that is not already locked or closed. Because each restatement is a complete overwrite, you must send the order's full current state; only the information included will be retained.
+Use the `restateOrders` GraphQL mutation to programmatically modify existing order attributes — commissions, item quantities, discounts, and more. Restatements can be sent for any commissionable order that is not already locked or closed. 
 
 ***
 
