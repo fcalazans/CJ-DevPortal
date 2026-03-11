@@ -57,68 +57,6 @@ When you submit a restatement through the `restateOrders` mutation, here is what
   <Step number="04" title="Two New Line Items Appear in Commission Detail" description="A zero record is created as a full reversal of the original order, followed by a record representing the new order state. Original data is preserved for audit purposes." badge="Automatic" badgeColor="#60a5fa" />
 </IntegrationSteps>
 
-***
-
-## Restatement Rules & Requirements
-
-### Basic Requirements
-
-<AdvancedTable
-  data={[
-    {
-      "Requirement": "Order State",
-      "Description": "Orders must be commissionable and not locked or closed."
-    },
-    {
-      "Requirement": "Order Type",
-      "Description": "Can only be sent for commissionable orders. Restatements cannot change a non-commissionable order to commissionable — submit those as new orders."
-    },
-    {
-      "Requirement": "Complete Overwrite",
-      "Description": "Restatements completely overwrite existing order details. CJ's system will not calculate deltas on restatements."
-    },
-    {
-      "Requirement": "Key Fields",
-      "Description": "Cannot change the Enterprise ID, Order ID, or Action Tracker ID."
-    },
-    {
-      "Requirement": "Update Time",
-      "Description": "Cannot be sent with update times in the future."
-    },
-    {
-      "Requirement": "cjEvent Value",
-      "Description": "You can send a cjEvent value, but CJ's system will not use it if it differs from the original order."
-    },
-    {
-      "Requirement": "Commissionability",
-      "Description": "Restatements do not allow for changing whether an order is or is not commissionable, nor changing which publisher receives commission."
-    }
-  ]}
-/>
-
-### Open-ended Locking (Pending Actions)
-
-For orders with an open-ended locking cycle, you must always pass the `status` field in the `restateOrders` and `cancelOrders` requests.
-
-> **⚠️ Important:** If `status` is not passed for open-ended locking orders, the request **will not fail at receipt** — it will fail during processing. CJ's system identifies the locking cycle only when it attempts to process the change.
-
-* The `restateOrders` mutation supports statuses of `Accepted` and `Pending`.
-* The `cancelOrders` mutation supports a status of `Declined`.
-* Cancellations sent with a status will not process for non-open-ended actions.
-
-### Restatement Restrictions
-
-The following changes **cannot** be made via restatement:
-
-* ❌ Cannot change whether an order is commissionable or non-commissionable
-* ❌ Cannot change which publisher receives commission
-* ❌ Cannot modify key identifying fields: `enterpriseId`, `orderId`, `actionTrackerId`
-* ❌ Cannot send cjEvent values that differ from the original order
-* ❌ Cannot process with future update timestamps
-* ❌ Will fail if any attributes would make a commissionable order non-commissionable (e.g., an excluded or exclusive coupon code)
-
-***
-
 ## API Implementation
 
 ### GraphQL Mutation
@@ -183,6 +121,88 @@ Use the `restateOrders` mutation to submit order restatements. Send the full cur
 ### cURL Example
 
 For orders with open-ended locking, include the `status` field as shown below.
+
+<DynamicCodeBlock
+  label="Bash"
+  language="bash"
+  snippet={`curl 'https://tracking.api.cj.com/graphql' \\
+  -X POST \\
+  -H 'Authorization: Bearer <your-personal-access-token>' \\
+  -d '{"query":"mutation { restateOrders(restatedOrders:{ enterpriseId: {{enterpriseId}}, actionTrackerId: {{actionTrackerId}}, orderId: \\"myorderId\\", updateTime: \\"2025-05-01T01:01:01.0-07:00\\", status: Pending, amount: 200.75, discount: 50.50, items: [{ unitPrice: 100.75, quantity: 1, sku: \\"sku1\\", discount: \\"50.50\\" }, { unitPrice: 100, quantity: 1, sku: \\"sku2\\", discount: \\"0.00\\" }] }) { orders { submissionId orderId updateTime amount discount items { unitPrice quantity sku discount } } errors { message, fields } } }"}'`}
+  params={[
+    { key: "enterpriseId",    fallback: "YOUR_ENTERPRISE_ID" },
+    { key: "actionTrackerId", fallback: "YOUR_ACTION_TRACKER_ID" }
+  ]}
+/>
+
+## Restatement Rules & Requirements
+
+### Basic Requirements
+
+<AdvancedTable
+  data={[
+    {
+      "Requirement": "Order State",
+      "Description": "Orders must be commissionable and not locked or closed."
+    },
+    {
+      "Requirement": "Order Type",
+      "Description": "Can only be sent for commissionable orders. Restatements cannot change a non-commissionable order to commissionable — submit those as new orders."
+    },
+    {
+      "Requirement": "Complete Overwrite",
+      "Description": "Restatements completely overwrite existing order details. CJ's system will not calculate deltas on restatements."
+    },
+    {
+      "Requirement": "Key Fields",
+      "Description": "Cannot change the Enterprise ID, Order ID, or Action Tracker ID."
+    },
+    {
+      "Requirement": "Update Time",
+      "Description": "Cannot be sent with update times in the future."
+    },
+    {
+      "Requirement": "cjEvent Value",
+      "Description": "You can send a cjEvent value, but CJ's system will not use it if it differs from the original order."
+    },
+    {
+      "Requirement": "Commissionability",
+      "Description": "Restatements do not allow for changing whether an order is or is not commissionable, nor changing which publisher receives commission."
+    }
+  ]}
+  />
+
+
+### Open-ended Locking (Pending Actions)
+
+For orders with an open-ended locking cycle, you must always pass the `status` field in the `restateOrders` and `cancelOrders` requests.
+
+> **⚠️ Important:** If `status` is not passed for open-ended locking orders, the request **will not fail at receipt** — it will fail during processing. CJ's system identifies the locking cycle only when it attempts to process the change.
+
+* The `restateOrders` mutation supports statuses of `Accepted` and `Pending`.
+* The `cancelOrders` mutation supports a status of `Declined`.
+* Cancellations sent with a status will not process for non-open-ended actions.
+
+### Restatement Restrictions
+
+The following changes **cannot** be made via restatement:
+
+* ❌ Cannot change whether an order is commissionable or non-commissionable
+* ❌ Cannot change which publisher receives commission
+* ❌ Cannot modify key identifying fields: `enterpriseId`, `orderId`, `actionTrackerId`
+* ❌ Cannot send cjEvent values that differ from the original order
+* ❌ Cannot process with future update timestamps
+* ❌ Will fail if any attributes would make a commissionable order non-commissionable (e.g., an excluded or exclusive coupon code)
+
+***
+
+<br />
+
+<br />
+
+
+
+<br />
 
 <DynamicCodeBlock
   label="Bash"
