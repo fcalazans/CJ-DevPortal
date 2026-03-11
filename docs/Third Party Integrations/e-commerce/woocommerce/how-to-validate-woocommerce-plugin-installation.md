@@ -8,8 +8,8 @@ metadata:
 <br />
 
 <div style={{ fontFamily: "'IBM Plex Sans', sans-serif", maxWidth: "820px" }}>
-  {/* ── Lead paragraph ───────────────────────────────────────────────────── */}
 
+  {/* ── Lead paragraph ───────────────────────────────────────────────────── */}
   <p style={{ fontSize: "14px", color: "#374151", lineHeight: 1.75, margin: "0 0 20px" }}>
     Follow this guide after completing plugin installation and configuration.
     You will place two test orders to confirm that CJ's conversion tag fires
@@ -18,47 +18,64 @@ metadata:
   </p>
 
   {/* ── Metadata pills ───────────────────────────────────────────────────── */}
-
   <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
     {[
-                  { label: "~30 min",               color: "#047857" },
-                  { label: "Incognito / Private",   color: "#0369a1" },
-                  { label: "CJ Credentials",        color: "#92400e" },
-                  { label: "Test Orders Required",  color: "#5b21b6" },
-                ].map(({ label, color }) => (
-                  <span key={label} style={{
-                    fontFamily: "'IBM Plex Mono', monospace",
-                    fontSize: "11px", fontWeight: 500,
-                    color, background: `${color}18`, border: `1px solid ${color}30`,
-                    padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
-                  }}>
-                    {label}
-                  </span>
-                ))}
+      { label: "~30 min",               color: "#047857" },
+      { label: "Incognito / Private",   color: "#0369a1" },
+      { label: "CJ Credentials",        color: "#92400e" },
+      { label: "Test Orders Required",  color: "#5b21b6" },
+    ].map(({ label, color }) => (
+      <span key={label} style={{
+        fontFamily: "'IBM Plex Mono', monospace",
+        fontSize: "11px", fontWeight: 500,
+        color, background: `${color}18`, border: `1px solid ${color}30`,
+        padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
+      }}>
+        {label}
+      </span>
+    ))}
   </div>
 
   {/* ── Validation at a Glance ───────────────────────────────────────────── */}
-
   <h2 style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "0 0 14px", letterSpacing: "-0.01em" }}>
     Validation at a Glance
   </h2>
 
   <IntegrationSteps title="WooCommerce Plugin Validation">
-    <Step title="Pre-Validation Checklist" description="Confirm your plugin is active and your CJ credentials are saved before placing any test orders." badge="Start Here" badgeColor="#047857" href="#checklist" />
-
-    <Step title="Get Your Test Link" description="Generate a test link in CJAM or request one from your CJ Client Integration Engineer." badge="Step 1" badgeColor="#6b7280" href="#test-link" />
-
-    <Step title="Place Test Orders" description="Complete Test 1 (cart discount) and Test 2 (item discount) — or the equivalent for your site." badge="Step 2" badgeColor="#6b7280" href="#test-orders" />
-
-    <Step title="Submit Results to CJ" description="Send order screenshots and Order IDs to your CJ Client Integration Engineer for sign-off." badge="Step 3" badgeColor="#6b7280" href="#submit" />
+    <Step
+      title="Pre-Validation Checklist"
+      description="Confirm your plugin is active and your CJ credentials are saved before placing any test orders."
+      badge="Start Here"
+      badgeColor="#047857"
+      href="#checklist"
+    />
+    <Step
+      title="Get Your Test Link"
+      description="Generate a test link in CJAM or request one from your CJ Client Integration Engineer."
+      badge="Step 1"
+      badgeColor="#6b7280"
+      href="#test-link"
+    />
+    <Step
+      title="Place Test Orders"
+      description="Complete Test 1 (cart discount) and Test 2 (item discount) — or the equivalent for your site."
+      badge="Step 2"
+      badgeColor="#6b7280"
+      href="#test-orders"
+    />
+    <Step
+      title="Submit Results to CJ"
+      description="Send order screenshots and Order IDs to your CJ Client Integration Engineer for sign-off."
+      badge="Step 3"
+      badgeColor="#6b7280"
+      href="#submit"
+    />
   </IntegrationSteps>
 
   {/* ── Pre-Validation Checklist ─────────────────────────────────────────── */}
-
   <h2 id="checklist" style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "32px 0 10px", letterSpacing: "-0.01em", scrollMarginTop: "80px" }}>
     Pre-Validation Checklist
   </h2>
-
   <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 14px" }}>
     Confirm all of the following before placing any test orders. Running tests
     without these in place will produce inaccurate results.
@@ -74,157 +91,6 @@ metadata:
     ]}
   />
 
-  
-
- 
-
-  {/* ── Step 3: Submit Results ───────────────────────────────────────────── */}
-
-  <div id="submit" style={{ scrollMarginTop: "80px" }}>
-    <h2 style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "32px 0 6px", letterSpacing: "-0.01em" }}>
-      Step 3 — Submit Results to CJ
-    </h2>
-
-    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 14px" }}>
-      After completing both test orders, send the following to your CJ Client
-      Integration Engineer so they can verify the transactions in the CJ
-      platform.
-    </p>
-
-    {/* What to send */}
-
-    <div
-      style={{
-      borderRadius: "8px", overflow: "hidden",
-      border: "1px solid #e2e8f0", marginBottom: "20px",
-    }}
-    >
-      <div
-        style={{
-        padding: "8px 14px", background: "#f1f5f9",
-        borderBottom: "1px solid #e2e8f0",
-        fontFamily: "'IBM Plex Mono', monospace", fontSize: "10px",
-        fontWeight: 600, letterSpacing: "0.08em",
-        textTransform: "uppercase", color: "#6b7280",
-      }}
-      >
-        Required Submission Items
-      </div>
-
-      {[
-                          { icon: "🖼️", label: "Order summary screenshot", detail: "Must clearly show all line items, individual prices, taxes, shipping costs, any discounts applied, and the final order total." },
-                          { icon: "🔢", label: "Order ID", detail: "The unique order identifier shown on your WooCommerce order confirmation page. CJ uses this to locate the transaction in the platform." },
-                          { icon: "📦", label: "One submission per test", detail: "Submit a separate screenshot and Order ID for each test order (Test 1 and Test 2)." },
-                        ].map(({ icon, label, detail }, i, arr) => (
-                          <div key={label} style={{
-                            padding: "12px 16px",
-                            borderBottom: i < arr.length - 1 ? "1px solid #f1f5f9" : "none",
-                            display: "flex", gap: "12px", alignItems: "flex-start",
-                          }}>
-                            <span style={{ fontSize: "16px", flexShrink: 0, marginTop: "1px" }}>{icon}</span>
-                            <div>
-                              <div style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", marginBottom: "3px" }}>{label}</div>
-                              <div style={{ fontSize: "12px", color: "#374151", lineHeight: 1.55 }}>{detail}</div>
-                            </div>
-                          </div>
-                        ))}
-    </div>
-
-    {/* 📷 Visual Aid: Annotated example of a WooCommerce order confirmation page showing which values to include in the screenshot (Order ID, items, taxes, shipping, discount, total) */}
-
-    <div
-      style={{
-      background: "rgba(4,120,87,0.06)", border: "1px solid rgba(4,120,87,0.2)",
-      borderLeft: "3px solid #047857", borderRadius: "6px",
-      padding: "12px 16px", marginBottom: "32px",
-    }}
-    >
-      <div style={{ fontSize: "11px", fontWeight: 700, color: "#047857", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
-        What CJ Validates
-      </div>
-
-      <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-        Your CJ Client Integration Engineer will verify that the{" "}
-        <strong>Order ID, order subtotal, item prices, discount values,
-        and currency</strong> reported by the CJ conversion tag exactly match
-        what appears in your order confirmation. Any discrepancies will be
-        flagged before go-live.
-      </p>
-    </div>
-  </div>
-
-  {/* ── Completion callout ───────────────────────────────────────────────── */}
-
-  <div
-    style={{
-    background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)",
-    borderLeft: "3px solid #047857", borderRadius: "6px",
-    padding: "14px 16px", margin: "0 0 36px",
-    display: "flex", gap: "12px", alignItems: "flex-start",
-  }}
-  >
-    <span style={{ fontSize: "20px", flexShrink: 0, marginTop: "1px" }}>🎉</span>
-
-    <div>
-      <div style={{ fontSize: "11px", fontWeight: 700, color: "#047857", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
-        Validation Complete
-      </div>
-
-      <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.65, margin: 0 }}>
-        Once your CJ Client Integration Engineer has reviewed the test results
-        and confirmed everything looks correct, your WooCommerce integration is
-        approved and ready for live affiliate traffic.
-      </p>
-    </div>
-  </div>
-
-  {/* ── Next Steps ───────────────────────────────────────────────────────── */}
-
-  <h2 style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "0 0 14px", letterSpacing: "-0.01em" }}>
-    Next Steps
-  </h2>
-
-  <IntegrationSteps title="After Validation">
-    <Step title="Troubleshooting & QA" description="Resolve common issues such as missing cookies, duplicate conversion tags, or incorrect order values." badge="Reference" badgeColor="#6b7280" href="/docs/woocommerce-troubleshooting" />
-
-    <Step title="Set Up Concurrent Tracking" description="Add a server-side method (S2S Postback or New Orders API) alongside the plugin for more resilient, cookieless tracking." badge="Recommended" badgeColor="#92400e" href="/docs/concurrent-tracking" />
-
-    <Step title="Installation Guide" description="Return to the Installation Guide if you need to re-enter credentials or reinstall the plugin." badge="Reference" badgeColor="#6b7280" href="/docs/woocommerce-installation-guide" />
-  </IntegrationSteps>
-
-  {/* ── Need Help ────────────────────────────────────────────────────────── */}
-
-  <div
-    style={{
-    background: "linear-gradient(135deg, rgba(52,211,153,0.06) 0%, rgba(56,189,248,0.04) 100%)",
-    border: "1px solid rgba(52,211,153,0.25)",
-    borderRadius: "10px", padding: "20px 24px",
-    display: "flex", gap: "16px", alignItems: "flex-start",
-  }}
-  >
-    <span style={{ fontSize: "22px" }}>🔧</span>
-
-    <div>
-      <div style={{ fontSize: "14px", fontWeight: 600, color: "#0f172a", marginBottom: "6px" }}>
-        Need Help?
-      </div>
-
-      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.65, margin: 0 }}>
-        Contact your{" "}
-        <strong style={{ color: "#065f46" }}>CJ Client Integration Engineer</strong>{" "}
-        for assistance with test links, tag validation, or any questions about
-        your results. You can also{" "}
-
-        <a href="/docs/submitting-a-support-request" style={{ color: "#0369a1", textDecoration: "none" }}>
-          submit a support request
-        </a>
-
-        {" "}
-
-        via the developer portal.
-      </p>
-    </div>
-  </div>
 </div>
 
 # Step 1
@@ -519,145 +385,153 @@ metadata:
 
 # Step 3
 
-
 {/* ── Step 3: Submit Results ───────────────────────────────────────────── */}
-  <div id="submit" style={{ scrollMarginTop: "80px" }}>
-    <h2 style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "32px 0 6px", letterSpacing: "-0.01em" }}>
-      Step 3 — Submit Results to CJ
-    </h2>
-    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 14px" }}>
-      After completing both test orders, send the following to your CJ Client
-      Integration Engineer so they can verify the transactions in the CJ
-      platform.
-    </p>
 
-    {/* What to send */}
-    <div style={{
+<div id="submit" style={{ scrollMarginTop: "80px" }}>
+  <h2 style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "32px 0 6px", letterSpacing: "-0.01em" }}>
+    Step 3 — Submit Results to CJ
+  </h2>
+
+  <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 14px" }}>
+    After completing both test orders, send the following to your CJ Client
+    Integration Engineer so they can verify the transactions in the CJ
+    platform.
+  </p>
+
+  {/* What to send */}
+
+  <div
+    style={{
       borderRadius: "8px", overflow: "hidden",
       border: "1px solid #e2e8f0", marginBottom: "20px",
-    }}>
-      <div style={{
+    }}
+  >
+    <div
+      style={{
         padding: "8px 14px", background: "#f1f5f9",
         borderBottom: "1px solid #e2e8f0",
         fontFamily: "'IBM Plex Mono', monospace", fontSize: "10px",
         fontWeight: 600, letterSpacing: "0.08em",
         textTransform: "uppercase", color: "#6b7280",
-      }}>
-        Required Submission Items
-      </div>
-      {[
-        { icon: "🖼️", label: "Order summary screenshot", detail: "Must clearly show all line items, individual prices, taxes, shipping costs, any discounts applied, and the final order total." },
-        { icon: "🔢", label: "Order ID", detail: "The unique order identifier shown on your WooCommerce order confirmation page. CJ uses this to locate the transaction in the platform." },
-        { icon: "📦", label: "One submission per test", detail: "Submit a separate screenshot and Order ID for each test order (Test 1 and Test 2)." },
-      ].map(({ icon, label, detail }, i, arr) => (
-        <div key={label} style={{
-          padding: "12px 16px",
-          borderBottom: i < arr.length - 1 ? "1px solid #f1f5f9" : "none",
-          display: "flex", gap: "12px", alignItems: "flex-start",
-        }}>
-          <span style={{ fontSize: "16px", flexShrink: 0, marginTop: "1px" }}>{icon}</span>
-          <div>
-            <div style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", marginBottom: "3px" }}>{label}</div>
-            <div style={{ fontSize: "12px", color: "#374151", lineHeight: 1.55 }}>{detail}</div>
-          </div>
-        </div>
-      ))}
+      }}
+    >
+      Required Submission Items
     </div>
 
-    {/* 📷 Visual Aid: Annotated example of a WooCommerce order confirmation page showing which values to include in the screenshot (Order ID, items, taxes, shipping, discount, total) */}
+    {[
+            { icon: "🖼️", label: "Order summary screenshot", detail: "Must clearly show all line items, individual prices, taxes, shipping costs, any discounts applied, and the final order total." },
+            { icon: "🔢", label: "Order ID", detail: "The unique order identifier shown on your WooCommerce order confirmation page. CJ uses this to locate the transaction in the platform." },
+            { icon: "📦", label: "One submission per test", detail: "Submit a separate screenshot and Order ID for each test order (Test 1 and Test 2)." },
+          ].map(({ icon, label, detail }, i, arr) => (
+            <div key={label} style={{
+              padding: "12px 16px",
+              borderBottom: i < arr.length - 1 ? "1px solid #f1f5f9" : "none",
+              display: "flex", gap: "12px", alignItems: "flex-start",
+            }}>
+              <span style={{ fontSize: "16px", flexShrink: 0, marginTop: "1px" }}>{icon}</span>
+              <div>
+                <div style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", marginBottom: "3px" }}>{label}</div>
+                <div style={{ fontSize: "12px", color: "#374151", lineHeight: 1.55 }}>{detail}</div>
+              </div>
+            </div>
+          ))}
+  </div>
 
-    <div style={{
+  {/* 📷 Visual Aid: Annotated example of a WooCommerce order confirmation page showing which values to include in the screenshot (Order ID, items, taxes, shipping, discount, total) */}
+
+  <div
+    style={{
       background: "rgba(4,120,87,0.06)", border: "1px solid rgba(4,120,87,0.2)",
       borderLeft: "3px solid #047857", borderRadius: "6px",
       padding: "12px 16px", marginBottom: "32px",
-    }}>
-      <div style={{ fontSize: "11px", fontWeight: 700, color: "#047857", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
-        What CJ Validates
-      </div>
-      <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-        Your CJ Client Integration Engineer will verify that the{" "}
-        <strong>Order ID, order subtotal, item prices, discount values,
-        and currency</strong> reported by the CJ conversion tag exactly match
-        what appears in your order confirmation. Any discrepancies will be
-        flagged before go-live.
-      </p>
+    }}
+  >
+    <div style={{ fontSize: "11px", fontWeight: 700, color: "#047857", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
+      What CJ Validates
     </div>
-  </div>
 
-  {/* ── Completion callout ───────────────────────────────────────────────── */}
-  <div style={{
+    <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
+      Your CJ Client Integration Engineer will verify that the{" "}
+      <strong>Order ID, order subtotal, item prices, discount values,
+      and currency</strong> reported by the CJ conversion tag exactly match
+      what appears in your order confirmation. Any discrepancies will be
+      flagged before go-live.
+    </p>
+  </div>
+</div>
+
+{/* ── Completion callout ───────────────────────────────────────────────── */}
+
+<div
+  style={{
     background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)",
     borderLeft: "3px solid #047857", borderRadius: "6px",
     padding: "14px 16px", margin: "0 0 36px",
     display: "flex", gap: "12px", alignItems: "flex-start",
-  }}>
-    <span style={{ fontSize: "20px", flexShrink: 0, marginTop: "1px" }}>🎉</span>
-    <div>
-      <div style={{ fontSize: "11px", fontWeight: 700, color: "#047857", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
-        Validation Complete
-      </div>
-      <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.65, margin: 0 }}>
-        Once your CJ Client Integration Engineer has reviewed the test results
-        and confirmed everything looks correct, your WooCommerce integration is
-        approved and ready for live affiliate traffic.
-      </p>
+  }}
+>
+  <span style={{ fontSize: "20px", flexShrink: 0, marginTop: "1px" }}>🎉</span>
+
+  <div>
+    <div style={{ fontSize: "11px", fontWeight: 700, color: "#047857", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
+      Validation Complete
     </div>
+
+    <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.65, margin: 0 }}>
+      Once your CJ Client Integration Engineer has reviewed the test results
+      and confirmed everything looks correct, your WooCommerce integration is
+      approved and ready for live affiliate traffic.
+    </p>
   </div>
+</div>
 
-  {/* ── Next Steps ───────────────────────────────────────────────────────── */}
-  <h2 style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "0 0 14px", letterSpacing: "-0.01em" }}>
-    Next Steps
-  </h2>
+{/* ── Next Steps ───────────────────────────────────────────────────────── */}
 
-  <IntegrationSteps title="After Validation">
-    <Step
-      title="Troubleshooting & QA"
-      description="Resolve common issues such as missing cookies, duplicate conversion tags, or incorrect order values."
-      badge="Reference"
-      badgeColor="#6b7280"
-      href="/docs/woocommerce-troubleshooting"
-    />
-    <Step
-      title="Set Up Concurrent Tracking"
-      description="Add a server-side method (S2S Postback or New Orders API) alongside the plugin for more resilient, cookieless tracking."
-      badge="Recommended"
-      badgeColor="#92400e"
-      href="/docs/concurrent-tracking"
-    />
-    <Step
-      title="Installation Guide"
-      description="Return to the Installation Guide if you need to re-enter credentials or reinstall the plugin."
-      badge="Reference"
-      badgeColor="#6b7280"
-      href="/docs/woocommerce-installation-guide"
-    />
-  </IntegrationSteps>
+<h2 style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "0 0 14px", letterSpacing: "-0.01em" }}>
+  Next Steps
+</h2>
 
-  {/* ── Need Help ────────────────────────────────────────────────────────── */}
-  <div style={{
+<IntegrationSteps title="After Validation">
+  <Step title="Troubleshooting & QA" description="Resolve common issues such as missing cookies, duplicate conversion tags, or incorrect order values." badge="Reference" badgeColor="#6b7280" href="/docs/woocommerce-troubleshooting" />
+
+  <Step title="Set Up Concurrent Tracking" description="Add a server-side method (S2S Postback or New Orders API) alongside the plugin for more resilient, cookieless tracking." badge="Recommended" badgeColor="#92400e" href="/docs/concurrent-tracking" />
+
+  <Step title="Installation Guide" description="Return to the Installation Guide if you need to re-enter credentials or reinstall the plugin." badge="Reference" badgeColor="#6b7280" href="/docs/woocommerce-installation-guide" />
+</IntegrationSteps>
+
+{/* ── Need Help ────────────────────────────────────────────────────────── */}
+
+<div
+  style={{
     background: "linear-gradient(135deg, rgba(52,211,153,0.06) 0%, rgba(56,189,248,0.04) 100%)",
     border: "1px solid rgba(52,211,153,0.25)",
     borderRadius: "10px", padding: "20px 24px",
     display: "flex", gap: "16px", alignItems: "flex-start",
-  }}>
-    <span style={{ fontSize: "22px" }}>🔧</span>
-    <div>
-      <div style={{ fontSize: "14px", fontWeight: 600, color: "#0f172a", marginBottom: "6px" }}>
-        Need Help?
-      </div>
-      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.65, margin: 0 }}>
-        Contact your{" "}
-        <strong style={{ color: "#065f46" }}>CJ Client Integration Engineer</strong>{" "}
-        for assistance with test links, tag validation, or any questions about
-        your results. You can also{" "}
-        <a href="/docs/submitting-a-support-request" style={{ color: "#0369a1", textDecoration: "none" }}>
-          submit a support request
-        </a>{" "}
-        via the developer portal.
-      </p>
-    </div>
-  </div>
+  }}
+>
+  <span style={{ fontSize: "22px" }}>🔧</span>
 
+  <div>
+    <div style={{ fontSize: "14px", fontWeight: 600, color: "#0f172a", marginBottom: "6px" }}>
+      Need Help?
+    </div>
+
+    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.65, margin: 0 }}>
+      Contact your{" "}
+      <strong style={{ color: "#065f46" }}>CJ Client Integration Engineer</strong>{" "}
+      for assistance with test links, tag validation, or any questions about
+      your results. You can also{" "}
+
+      <a href="/docs/submitting-a-support-request" style={{ color: "#0369a1", textDecoration: "none" }}>
+        submit a support request
+      </a>
+
+      {" "}
+
+      via the developer portal.
+    </p>
+  </div>
+</div>
 
 <br />
 
