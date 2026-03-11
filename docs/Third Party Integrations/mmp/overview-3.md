@@ -27,21 +27,32 @@ metadata:
 
 ## Supported Mobile Measurement Partners
 
-<FeatureWhite icon="📡" title="Kochava" description="Industry-leading attribution with advanced fraud detection and flexible event tracking." />
-<FeatureWhite icon="🌿" title="Branch" description="Deep linking and attribution specializing in user journey optimization and cross-platform tracking." />
-<FeatureWhite icon="🎛️" title="Adjust" description="Mobile measurement with comprehensive fraud prevention and audience segmentation tools." />
-<FeatureWhite icon="🚀" title="AppsFlyer" description="Enterprise-grade attribution with extensive partner integrations and analytics capabilities." />
-<FeatureWhite icon="🛒" title="Button" description="Mobile commerce platform focused on optimizing the purchase journey and driving incremental revenue." />
+
+
+<a href="#kochava" style={{ textDecoration: "none" }}>
+  <FeatureWhite icon="📡" title="Kochava" description="Industry-leading attribution with advanced fraud detection and flexible event tracking." />
+</a>
+<a href="#branch" style={{ textDecoration: "none" }}>
+  <FeatureWhite icon="🌿" title="Branch" description="Deep linking and attribution specializing in user journey optimization and cross-platform tracking." />
+</a>
+<a href="#adjust" style={{ textDecoration: "none" }}>
+  <FeatureWhite icon="🎛️" title="Adjust" description="Mobile measurement with comprehensive fraud prevention and audience segmentation tools." />
+</a>
+<a href="#appsflyer" style={{ textDecoration: "none" }}>
+  <FeatureWhite icon="🚀" title="AppsFlyer" description="Enterprise-grade attribution with extensive partner integrations and analytics capabilities." />
+</a>
+<a href="#button" style={{ textDecoration: "none" }}>
+  <FeatureWhite icon="🛒" title="Button" description="Mobile commerce platform focused on optimizing the purchase journey and driving incremental revenue." />
+</a>
 
 <SectionWhite anchor="supported MMP">
   CJ has established partnerships with the following MMPs, each offering robust attribution and tracking capabilities. Select a partner below to view their full integration guide.
 
-  ### [Kochava](kochava-integration)
+  ### <span id="kochava">[Kochava](kochava-integration)</span>
 
   **Best for:** Advertisers who need granular fraud detection and highly customizable event tracking across a large app portfolio.
 
   **Key features:**
-
   * Advanced fraud detection with real-time blocking
   * Flexible custom event and postback configuration
   * Robust audience segmentation and retargeting tools
@@ -51,14 +62,13 @@ metadata:
 
   📄 [Kochava Official Documentation](https://placeholder-kochava-docs-url.com)
 
-  ***
+  ---
 
-  ### [Branch](branch-integration)
+  ### <span id="branch">[Branch](branch-integration)</span>
 
   **Best for:** Advertisers focused on seamless deep linking and optimizing the full user journey from click to conversion.
 
   **Key features:**
-
   * Industry-leading deep linking across all platforms
   * Cross-platform attribution (web, app, email, ads)
   * User journey visualization and funnel analytics
@@ -68,14 +78,13 @@ metadata:
 
   📄 [Branch Official Documentation](https://placeholder-branch-docs-url.com)
 
-  ***
+  ---
 
-  ### [Adjust](adjust-integration)
+  ### <span id="adjust">[Adjust](adjust-integration)</span>
 
   **Best for:** Advertisers looking for a balance of strong fraud prevention, clean reporting, and audience management.
 
   **Key features:**
-
   * Comprehensive fraud prevention suite
   * Audience builder for retargeting and suppression
   * Real-time reporting and customizable dashboards
@@ -85,14 +94,13 @@ metadata:
 
   📄 [Adjust Official Documentation](https://placeholder-adjust-docs-url.com)
 
-  ***
+  ---
 
-  ### [AppsFlyer](appsflyer-integration)
+  ### <span id="appsflyer">[AppsFlyer](appsflyer-integration)</span>
 
   **Best for:** Enterprise advertisers with complex multi-channel programs who need deep analytics and a wide partner ecosystem.
 
   **Key features:**
-
   * One of the largest partner integration networks available
   * Advanced ROI analytics and LTV measurement
   * Protect360 fraud protection suite
@@ -102,14 +110,13 @@ metadata:
 
   📄 [AppsFlyer Official Documentation](https://placeholder-appsflyer-docs-url.com)
 
-  ***
+  ---
 
-  ### [Button](button-integration)
+  ### <span id="button">[Button](button-integration)</span>
 
   **Best for:** Retail and commerce advertisers focused on driving high-intent mobile purchases and maximizing cart conversions.
 
   **Key features:**
-
   * Optimized mobile commerce and checkout experiences
   * Incremental revenue measurement
   * Publisher-friendly deep linking for affiliate partners
@@ -118,6 +125,7 @@ metadata:
   **Setup complexity:** Low — streamlined setup focused specifically on mobile commerce use cases.
 
   📄 [Button Official Documentation](https://placeholder-button-docs-url.com)
+
 </SectionWhite>
 
 ## Integration Prerequisites
