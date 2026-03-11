@@ -27,13 +27,11 @@ metadata:
 
 ## Supported Mobile Measurement Partners
 
-<FeatureGrid style={{ gridTemplateColumns: "1fr" }}>
-  <FeatureWhite icon="📡" title="Kochava" description="Industry-leading attribution with advanced fraud detection and flexible event tracking." />
-  <FeatureWhite icon="🌿" title="Branch" description="Deep linking and attribution specializing in user journey optimization and cross-platform tracking." />
-  <FeatureWhite icon="🎛️" title="Adjust" description="Mobile measurement with comprehensive fraud prevention and audience segmentation tools." />
-  <FeatureWhite icon="🚀" title="AppsFlyer" description="Enterprise-grade attribution with extensive partner integrations and analytics capabilities." />
-  <FeatureWhite icon="🛒" title="Button" description="Mobile commerce platform focused on optimizing the purchase journey and driving incremental revenue." />
-</FeatureGrid>
+<FeatureWhite icon="📡" title="Kochava" description="Industry-leading attribution with advanced fraud detection and flexible event tracking." />
+<FeatureWhite icon="🌿" title="Branch" description="Deep linking and attribution specializing in user journey optimization and cross-platform tracking." />
+<FeatureWhite icon="🎛️" title="Adjust" description="Mobile measurement with comprehensive fraud prevention and audience segmentation tools." />
+<FeatureWhite icon="🚀" title="AppsFlyer" description="Enterprise-grade attribution with extensive partner integrations and analytics capabilities." />
+<FeatureWhite icon="🛒" title="Button" description="Mobile commerce platform focused on optimizing the purchase journey and driving incremental revenue." />
 
 <SectionWhite anchor="supported MMP">
   CJ has established partnerships with the following MMPs, each offering robust attribution and tracking capabilities. Select a partner below to view their full integration guide.
