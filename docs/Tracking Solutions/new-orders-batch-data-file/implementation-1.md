@@ -313,12 +313,6 @@ Choose the method that fits your workflow. Both methods accept the same CSV form
 
 ### Method 2: SFTP Upload
 
-<PreflightNote
-  items={[
-    "1. If you don't have your CJ SFTP credentials, contact your CJ Client Integration Engineer before continuing."
-  ]}
-/>
-
 1. Connect to CJ's SFTP server using your credentials.
 2. Upload your CSV file to the root folder.
 3. The file will be processed automatically — no further action required.
