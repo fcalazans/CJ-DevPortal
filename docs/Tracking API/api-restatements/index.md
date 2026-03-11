@@ -57,7 +57,7 @@ When you submit a restatement through the `restateOrders` mutation, here is what
 
 ***
 
-## API Endpoints
+## Endpoints
 
 ### Test Mode
 
@@ -83,7 +83,7 @@ All valid requests will be run through order processing and posted into producti
 
 ***
 
-## API Implementation
+## Implementation
 
 ### GraphQL Mutation
 
@@ -159,7 +159,7 @@ For orders with open-ended locking, include the `status` field as shown below.
     { key: "enterpriseId",    fallback: "YOUR_ENTERPRISE_ID" },
     { key: "actionTrackerId", fallback: "YOUR_ACTION_TRACKER_ID" }
   ]}
-  />
+/>
 
 ***
 
@@ -282,7 +282,7 @@ The following changes **cannot** be made via restatement:
 
 * Whether an order is commissionable or non-commissionable
 * Which publisher receives commission
-*  `enterpriseId`, `orderId`, `actionTrackerId`
+* `enterpriseId`, `orderId`, `actionTrackerId`
 * cjEvent values that differ from the original order
 * `updateTime` timestamps in the future
 * Any attributes would make a commissionable order non-commissionable (e.g., an excluded or exclusive coupon code)
