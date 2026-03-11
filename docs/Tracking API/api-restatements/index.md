@@ -91,55 +91,43 @@ Use the `restateOrders` mutation to submit order restatements. Send the full cur
 
 ```graphql
 mutation {
-  restateOrders(
-    restatedOrders: {
-      enterpriseId:     {{enterpriseId}}
-      actionTrackerId:  {{actionTrackerId}}
-      orderId:          "myorderId"
-      updateTime:       "2025-05-01T01:01:01.0-07:00"
-      amount:           200.75
-      discount:         50.50
-      items: [
-        { unitPrice: 100.75, quantity: 1, sku: "sku1", discount: 50.50 }
-        { unitPrice: 100,    quantity: 1, sku: "sku2", discount: 0.00  }
-      ]
-      verticalParameters: {
-        advertiserVertical:  Travel
-        confirmationNumber:  "YN25890C"
-        originCity:          "Los Angeles"
-        originState:         "California"
-        destinationCity:     "Seattle"
-        destinationState:    "Washington"
-        noCancellation:      "true"
-      }
-    }
-  ) {
+  restateOrders(restatedOrders:{
+    enterpriseId: 1234567,
+    actionTrackerId: 123456,
+    orderId: 123456789,
+    updateTime: "2025-10T01:01:01.0-07:00",
+    verticalParameters: {
+        advertiserVertical: Travel,
+        confirmationNumber: "YN25890C",
+        originCity: "Los Angeles",
+        originState: "California",
+        destinationCity: "Seattle",
+        destinationState: "Washington",
+        noCancellation: "true",
+    },
+    items: [
+       { unitPrice: 100.75, quantity: 1, sku: "sku1", discount: 50.50 },
+       { unitPrice: 100, quantity: 1, sku: "sku2", discount: 0.00 }
+    ],
+    amount: 200.75,
+    discount: 50.50,
+		status: "Accepted"
+  }) {
     orders {
-      submissionId
-      orderId
-      orderReceivedTime
-      updateTime
-      amount
-      discount
-      status
-      items { unitPrice quantity sku discount }
-      verticalParameters {
-        advertiserVertical confirmationNumber
-        originCity originState destinationCity destinationState noCancellation
-      }
-      advertiser    { enterpriseId }
+      submissionId,
+      orderReceivedTime,
+      updateTime,
+      verticalParameters { advertiserVertical, confirmationNumber, originCity, originState, destinationCity, destinationState, noCancellation}
+      advertiser { enterpriseId }
       actionTracker { id }
+      orderId
+      discount
+      items { unitPrice, quantity, sku, discount }
+			status
     }
-    errors {
-      message
-      fields
-    }
+    errors { message, fields }
   }
-}`}
-  params={[
-    { key: "enterpriseId",    fallback: "YOUR_ENTERPRISE_ID" },
-    { key: "actionTrackerId", fallback: "YOUR_ACTION_TRACKER_ID" }
-  ]}
+}
 ```
 
 ### cURL Example
@@ -284,9 +272,7 @@ The following changes **cannot** be made via restatement:
 ## Sample Response
 
 ```json
-  label="JSON — Sample Response"
-  language="json"
-  snippet={`{
+ {
   "data": {
     "restateOrders": {
       "orders": [
