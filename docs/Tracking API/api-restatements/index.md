@@ -111,7 +111,7 @@ mutation {
     ],
     amount: 200.75,
     discount: 50.50,
-		status: "Accepted"
+    status: "Accepted"
   }) {
     orders {
       submissionId,
