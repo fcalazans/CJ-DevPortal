@@ -15,7 +15,7 @@ metadata:
     "Use Google Chrome and ensure pop-ups and redirects are allowed for Shopify Admin.",
     "Neither the plugin nor CJ Network stores personal customer data (address, phone, etc.). Only order count is used to determine new vs. returning customer status."
   ]}
-  />
+/>
 
 ***
 
@@ -79,7 +79,9 @@ If you are a Shopify Partner or Collaborator, the store admin can grant the requ
 
 ### Browser Configuration
 
-> 📘 Update your browser settings to **allow pop-ups and redirects** from the Shopify Admin page. We recommend using **Google Chrome**. If the plugin fails to load, look for a pop-up blocker indicator in the address/URL bar and select _Always allow pop-ups and redirects_.
+<Callout icon="📘" theme="info">
+  #### Update your browser settings to **allow pop-ups and redirects** from the Shopify Admin page. We recommend using **Google Chrome**. If the plugin fails to load, look for a pop-up blocker indicator in the address/URL bar and select _Always allow pop-ups and redirects_.
+</Callout>
 
 ***
 
@@ -99,7 +101,11 @@ Click the installation link provided by your CJ CIE team, or find the **CJ Netwo
 
 On the app page, click **Install**. On the following _"Install app"_ confirmation screen, click **Install** again to confirm.
 
-> 📘 If the plugin is not loading, look for a pop-up blocker in the address bar. Click it and choose **Always allow pop-ups and redirects** from Shopify.
+<Image align="center" border={true} width="500px" src="https://files.readme.io/37524eac0aa828d978de32c0b469637b89938bca8e2b6b57467a3bda72a521d1-sc-3.png" className="border" />
+
+<Callout icon="📘" theme="info">
+  #### If the plugin is not loading, look for a pop-up blocker in the address bar. Click it and choose **Always allow pop-ups and redirects** from Shopify.
+</Callout>
 
 ***
 
@@ -117,11 +123,17 @@ Enter the **Enterprise ID**, **Action ID**, and **Tag ID** provided by your CJ C
 
 Scroll to the bottom of the screen and click **Save**.
 
+<Image align="center" border={true} width="600px" src="https://files.readme.io/3e6956d8d467cafe2a4b73b07368f5f3480383cdb9ebbce208c100242ee8ad07-sc-4.png" className="border" />
+
 **Step 7: Copy the CJ Tracking Code Snippet**
 
 Click **Copy To Clipboard** on the CJ Tracking code snippet shown on screen.
 
-> ⚠️ If your integration requires customizations, use the script provided directly by your CJ CIE team instead of the auto-generated snippet.
+<Image align="center" border={true} width="700px" src="https://files.readme.io/ab111ba198082c1c546a0d823e287b69757847f3463b80744665b4f85ba217cf-sc-5.png" className="border" />
+
+<Callout icon="⚠️" theme="warn">
+  #### If your integration requires customizations, use the script provided directly by your CJ CIE team instead of the auto-generated snippet.
+</Callout>
 
 ***
 
@@ -131,9 +143,13 @@ Click **Copy To Clipboard** on the CJ Tracking code snippet shown on screen.
 
 Go to **Settings › Customer events › Add custom pixel**, or click the link provided in the _Next Steps_ section within the plugin.
 
+<Image align="center" border={true} width="600px" src="https://files.readme.io/da7da73c97fa9a7d5dbd18195d3226075eb029e2e85db7c93ab63ecb966b1d3c-sc-6.png" className="border" />
+
 **Step 9: Click "Add custom pixel"**
 
 Select **Add custom pixel** on the Customer events screen.
+
+<Image align="center" border={true} width="600px" src="https://files.readme.io/1866a43ac1f6c1b3eff80d1295b7cc7d794fc25db7fe7a10f9e4e7b424acce04-sc-7.png" className="border" />
 
 **Step 10: Name the Pixel**
 
@@ -157,11 +173,31 @@ Shopify will prompt you to make three selections regarding customer privacy:
 
 Delete the pre-populated placeholder instructions in the **Code** input field. Then paste the tracking script you copied in Step 7.
 
+<Image align="center" border={true} width="500px" src="https://files.readme.io/6c13ca70eb0e717ffdd2e5c76298e07e0dbaf9f6d2763b81079c9e979c873e72-sc-9.png" className="border" />
+
+<Callout icon="❗️" theme="error">
+  #### Important
+
+  The above screenshot is for visual reference only; DO NOT copy the example code, as your unique tracking script must be copied directly from the CJ Tracking section in the CJ Network App within your Shopify Admin.
+</Callout>
+
 **Step 13: Save and Connect**
 
-Click **Save** in the top-right corner. Once saved, click **Connect** to initialize and activate the Custom Pixel.
+Click **Save** in the top-right corner. 
 
-***
+<Image align="center" border={true} width="700px" src="https://files.readme.io/36bc092e73683f3dbdf88b09046584d4a28b81002ebdb7ee2468b6d65e336069-sc-10.png" className="border" />
+
+Once saved, click **Connect** to initialize and activate the Custom Pixel.
+
+<Image align="center" border={true} width="700px" src="https://files.readme.io/715f6e18d8845595885706909924a0071d4df64b8f0de4c45a2d8baa4baaf23f-sc-11.png" className="border" />
+
+Click **"Connect"** again
+
+<Image align="center" border={true} width="600px" src="https://files.readme.io/632d14be7a2fc3df1fc9a1e05fdc518fa62a8d42c39b3f71f924aa23edafcb66-sc-12.png" className="border" />
+
+Your integration is now active.
+
+<Image align="center" border={true} width="600px" src="https://files.readme.io/7b97282035feae0c066cd9ecafd9df18397dbbab8e6e4a679d5eee918d23cfc8-sc-13.png" className="border" />
 
 ## Privacy & Data
 
@@ -177,6 +213,10 @@ For full details, review CJ's Services Privacy Policies:
 
 * [Global Privacy Policy](https://www.cj.com/legal/privacy)
 * [Europe & UK-Specific Privacy Policy](https://www.cj.com/legal/privacy-eu)
+
+<Image align="center" border={true} width="600px" src="https://files.readme.io/82498d36fe4cd8323910d9649ac73179559b0a7e155776ef3a734f68d3fdb944-sc-8.png" className="border" />
+
+> **Important:** CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements.
 
 ***
 
