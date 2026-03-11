@@ -8,13 +8,11 @@ metadata:
 ---
 # Order Restatements
 
-Programmatically modify existing order attributes — commissions, item quantities, discounts, and more — using the `restateOrders` GraphQL mutation.
+Use the `restateOrders` GraphQL mutation to programmatically modify existing order attributes — commissions, item quantities, discounts, and more. Restatements can be sent for any commissionable order that is not already locked or closed. Because each restatement is a complete overwrite, you must send the order's full current state; only the information included will be retained.
 
 ***
 
 ## Overview
-
-Order restatements allow for changing or adding attributes to a commissionable order that is not already locked or closed. To update an order using the `restateOrders` mutation, you will send a full restatement of the order in its current state. This completely overwrites the current state of the order and updates it to contain only the information provided in the restatement.
 
 <FeatureGrid>
   <FeatureWhite icon="⚡" title="Real-time Processing" description="Submit restatements that process within 1–2 hours." />
@@ -56,6 +54,34 @@ When you submit a restatement through the `restateOrders` mutation, here is what
 
   <Step number="04" title="Two New Line Items Appear in Commission Detail" description="A zero record is created as a full reversal of the original order, followed by a record representing the new order state. Original data is preserved for audit purposes." badge="Automatic" badgeColor="#60a5fa" />
 </IntegrationSteps>
+
+***
+
+## API Endpoints
+
+### Test Mode
+
+Use the test endpoint during development to validate requests without impacting production data.
+
+**Test endpoint:** `https://tracking.api.cj.com/graphqltest`
+
+<SectionWhite anchor="test-mode-details">
+  Any API requests sent to the test endpoint are subject to the same validation as the production endpoint. CJ will run all requests through order processing, but **will not post results into production reporting** and they will not impact any real data for your affiliate program.
+
+  A CJ team member can provide you with the results of your testing during development.
+
+  > **Note:** Test Mode will **not** validate whether an order is locked, closed, or uses open-ended locking. Something may process correctly in Test Mode and error in production based on the order's status.
+</SectionWhite>
+
+### Production Endpoint
+
+Once testing is complete, switch to the production endpoint.
+
+**Production endpoint:** `https://tracking.api.cj.com/graphql`
+
+All valid requests will be run through order processing and posted into production reporting.
+
+***
 
 ## API Implementation
 
@@ -133,89 +159,7 @@ For orders with open-ended locking, include the `status` field as shown below.
     { key: "enterpriseId",    fallback: "YOUR_ENTERPRISE_ID" },
     { key: "actionTrackerId", fallback: "YOUR_ACTION_TRACKER_ID" }
   ]}
-/>
-
-## Restatement Rules & Requirements
-
-### Basic Requirements
-
-<AdvancedTable
-  data={[
-    {
-      "Requirement": "Order State",
-      "Description": "Orders must be commissionable and not locked or closed."
-    },
-    {
-      "Requirement": "Order Type",
-      "Description": "Can only be sent for commissionable orders. Restatements cannot change a non-commissionable order to commissionable — submit those as new orders."
-    },
-    {
-      "Requirement": "Complete Overwrite",
-      "Description": "Restatements completely overwrite existing order details. CJ's system will not calculate deltas on restatements."
-    },
-    {
-      "Requirement": "Key Fields",
-      "Description": "Cannot change the Enterprise ID, Order ID, or Action Tracker ID."
-    },
-    {
-      "Requirement": "Update Time",
-      "Description": "Cannot be sent with update times in the future."
-    },
-    {
-      "Requirement": "cjEvent Value",
-      "Description": "You can send a cjEvent value, but CJ's system will not use it if it differs from the original order."
-    },
-    {
-      "Requirement": "Commissionability",
-      "Description": "Restatements do not allow for changing whether an order is or is not commissionable, nor changing which publisher receives commission."
-    }
-  ]}
   />
-
-
-### Open-ended Locking (Pending Actions)
-
-For orders with an open-ended locking cycle, you must always pass the `status` field in the `restateOrders` and `cancelOrders` requests.
-
-> **⚠️ Important:** If `status` is not passed for open-ended locking orders, the request **will not fail at receipt** — it will fail during processing. CJ's system identifies the locking cycle only when it attempts to process the change.
-
-* The `restateOrders` mutation supports statuses of `Accepted` and `Pending`.
-* The `cancelOrders` mutation supports a status of `Declined`.
-* Cancellations sent with a status will not process for non-open-ended actions.
-
-### Restatement Restrictions
-
-The following changes **cannot** be made via restatement:
-
-* ❌ Cannot change whether an order is commissionable or non-commissionable
-* ❌ Cannot change which publisher receives commission
-* ❌ Cannot modify key identifying fields: `enterpriseId`, `orderId`, `actionTrackerId`
-* ❌ Cannot send cjEvent values that differ from the original order
-* ❌ Cannot process with future update timestamps
-* ❌ Will fail if any attributes would make a commissionable order non-commissionable (e.g., an excluded or exclusive coupon code)
-
-***
-
-<br />
-
-<br />
-
-
-
-<br />
-
-<DynamicCodeBlock
-  label="Bash"
-  language="bash"
-  snippet={`curl 'https://tracking.api.cj.com/graphql' \\
-  -X POST \\
-  -H 'Authorization: Bearer <your-personal-access-token>' \\
-  -d '{"query":"mutation { restateOrders(restatedOrders:{ enterpriseId: {{enterpriseId}}, actionTrackerId: {{actionTrackerId}}, orderId: \\"myorderId\\", updateTime: \\"2025-05-01T01:01:01.0-07:00\\", status: Pending, amount: 200.75, discount: 50.50, items: [{ unitPrice: 100.75, quantity: 1, sku: \\"sku1\\", discount: \\"50.50\\" }, { unitPrice: 100, quantity: 1, sku: \\"sku2\\", discount: \\"0.00\\" }] }) { orders { submissionId orderId updateTime amount discount items { unitPrice quantity sku discount } } errors { message, fields } } }"}'`}
-  params={[
-    { key: "enterpriseId",    fallback: "YOUR_ENTERPRISE_ID" },
-    { key: "actionTrackerId", fallback: "YOUR_ACTION_TRACKER_ID" }
-  ]}
-/>
 
 ***
 
@@ -324,9 +268,30 @@ The following changes **cannot** be made via restatement:
 
 ***
 
+### Open-ended Locking (Pending Actions)
+
+For orders with an open-ended locking cycle, you must always pass the `status` field in the `restateOrders` ` request.
+
+> **⚠️ Important:** If `status` is not passed for open-ended locking orders, the request **will not fail at receipt** — it will fail during processing. CJ's system identifies the locking cycle only when it attempts to process the change.
+
+* The `restateOrders` mutation supports statuses of `Accepted` and `Pending`.
+
+### Restatement Restrictions
+
+The following changes **cannot** be made via restatement:
+
+* Whether an order is commissionable or non-commissionable
+* Which publisher receives commission
+*  `enterpriseId`, `orderId`, `actionTrackerId`
+* cjEvent values that differ from the original order
+* `updateTime` timestamps in the future
+* Any attributes would make a commissionable order non-commissionable (e.g., an excluded or exclusive coupon code)
+
+***
+
 ## Sample Response
 
-<DynamicCodeBlock
+```json
   label="JSON — Sample Response"
   language="json"
   snippet={`{
@@ -362,33 +327,7 @@ The following changes **cannot** be made via restatement:
   }
 }`}
   params={[]}
-/>
-
-***
-
-## Testing Your Integration
-
-### Test Mode
-
-Use the test endpoint during development to validate requests without impacting production data.
-
-**Test endpoint:** `https://tracking.api.cj.com/graphqltest`
-
-<SectionWhite anchor="test-mode-details">
-  Any API requests sent to the test endpoint are subject to the same validation as the production endpoint. CJ will run all requests through order processing, but **will not post results into production reporting** and they will not impact any real data for your affiliate program.
-
-  A CJ team member can provide you with the results of your testing during development.
-
-  > **Note:** Test Mode will **not** validate whether an order is locked, closed, or uses open-ended locking. Something may process correctly in Test Mode and error in production based on the order's status.
-</SectionWhite>
-
-### Production Endpoint
-
-Once testing is complete, switch to the production endpoint.
-
-**Production endpoint:** `https://tracking.api.cj.com/graphql`
-
-All valid requests will be run through order processing and posted into production reporting.
+```
 
 ***
 
