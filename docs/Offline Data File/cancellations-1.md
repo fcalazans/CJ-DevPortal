@@ -404,6 +404,33 @@ intervention.
 2. Review error logs for any failed cancellations
 3. Implement retry logic for failed transfers
 
+<br />
+
+## After Processing
+
+Once your cancellation file is processed:
+
+* **Commission reversal** — Any publisher commission associated with
+  cancelled orders is reversed automatically
+* **Reporting** — Cancelled orders appear as updated line items in
+  **Commission Detail** reporting, typically within 2 hours of processing
+* **Error rows** — Rows that fail processing are listed in the error
+  report email. Resubmit only the failed rows in a new file
+
+<br />
+
+## Best Practices
+
+* Validate your CSV format locally before uploading — check column
+  names, delimiters, and encoding (UTF-8)
+* Use a consistent file naming convention that includes a timestamp:
+  `cancellations_YYYYMMDD_HHMMSS.csv`
+* Keep backup copies of submitted files until processing is confirmed
+* Always include `correctionReason` — it improves reporting accuracy
+  and supports compliance audits
+* Resubmit only failed rows, not the full file, to avoid duplicate
+  cancellation attempts
+
 ### File Upload Best Practices
 
 * Validate file format before uploading
