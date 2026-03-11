@@ -132,8 +132,6 @@ mutation {
 
 ### cURL Example
 
-For orders with open-ended locking, include the `status` field as shown below.
-
 ```bash bash
 curl 'https://tracking.api.cj.com/graphql' \
   -X POST \
