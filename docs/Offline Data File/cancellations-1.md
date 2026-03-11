@@ -454,6 +454,32 @@ Once your cancellation file is processed:
 * **Solution:** Validate data completeness and format consistency
 * **Solution:** Resubmit failed transactions in a separate file
 
+<br />
+
+## Troubleshooting
+
+### File Rejected
+
+**Possible causes and fixes:**
+
+* Column names do not match exactly — field names are case-sensitive
+* File is not saved as UTF-8 encoded CSV (not XLS or XLSX)
+* A required field is missing or empty in one or more rows
+* `orderId` contains spaces or unsupported special characters
+* File exceeds the 10 MB size limit — split into multiple files
+
+### Partial File Processing
+
+**Possible causes and fixes:**
+
+* One or more rows have invalid `updateTime` formats or future dates
+* An `orderId` does not match any order in the CJ system
+* A `status` of `Declined` is missing for an order with open-ended
+  locking
+
+Review the error report email to identify specific failing rows.
+Correct the data and resubmit only those rows in a new file.
+
 ## Security and Compliance Considerations
 
 ### Data Protection
@@ -485,15 +511,13 @@ Once your cancellation file is processed:
 
 <br />
 
-
-
-**CJ Client Integration team** — Your assigned integration engineer can 
-verify your file configuration, review error reports with you, and 
-confirm your `subscriptionId`. Reach out through your account contact or 
+**CJ Client Integration team** — Your assigned integration engineer can
+verify your file configuration, review error reports with you, and
+confirm your `subscriptionId`. Reach out through your account contact or
 the [CJ Developer Portal](/docs/support).
 
-**CJ Account Manager** — Contact your account manager for guidance on 
-reconciliation processes, locking cycle questions, or commission 
+**CJ Account Manager** — Contact your account manager for guidance on
+reconciliation processes, locking cycle questions, or commission
 reversal timing.
 
 <br />
