@@ -317,17 +317,4 @@ Choose the method that fits your workflow. Both methods accept the same CSV form
 2. Upload your CSV file to the root folder.
 3. The file will be processed automatically — no further action required.
 
-***
-
-## Step 5: Upload Schedule
-
-<Callout icon="⏱️" theme="default">
-  ### **Upload frequency recommendation**
-
-  To ensure timely tracking and reduce the risk of missing or delayed commissions, upload new order files on a **daily or weekly** basis.
-
-  * **Daily** — Best for high order volume or time-sensitive commission reporting.
-  * **Weekly** — Suitable for moderate volume or batch processing workflows.
-</Callout>
-
 <br />
