@@ -94,7 +94,7 @@ mutation {
   restateOrders(restatedOrders:{
     enterpriseId: 1234567,
     actionTrackerId: 123456,
-    orderId: 123456789,
+    orderId: "abc12345",
     updateTime: "2025-10T01:01:01.0-07:00",
     verticalParameters: {
         advertiserVertical: Travel,
