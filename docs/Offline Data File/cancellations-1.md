@@ -362,7 +362,22 @@ Processing begins immediately upon upload. You will receive a
 confirmation email when the file has been received and again when
 processing is complete.
 
-### SFTP File Upload Process
+## SFTP File Upload Process
+
+<br />
+
+Use SFTP to automate file delivery on a schedule without manual
+intervention.
+
+<IntegrationSteps title="SFTP Upload Process">
+  <Step title="Request SFTP Access" description="Contact CJ support to request SFTP credentials. You will receive a hostname, username, password, and port number." href="/docs/contact-support" />
+
+  <Step title="Configure Your SFTP Client" description="Connect using any secure FTP client. Test your connection and verify you can write to the root directory before scheduling transfers." />
+
+  <Step title="Generate and Transfer Your File" description="Place your formatted CSV in the root SFTP directory. Use a consistent naming convention that includes a date-time stamp, for example: cancellations_20250618_140000.csv" />
+
+  <Step title="Confirm Processing" description="CJ sends a status email upon file receipt and again after processing completes. Review any error reports for failed rows and resubmit them in a separate file." badge="Automated" badgeColor="#38bdf8" />
+</IntegrationSteps>
 
 #### Prerequisites for SFTP Access
 
