@@ -9,19 +9,6 @@ metadata:
 
 <br />
 
-// ─────────────────────────────────────────────────────────────────────────────
-// WooCommerce — Troubleshooting & QA
-//
-// Paste into: readme.io → WooCommerce → Troubleshooting & QA page
-//             → Edit → React/JSX block
-//
-// Components used on this page (all defined in your Custom Components editor):
-//   FeatureGrid, FeatureWhite, SectionWhite, PreflightNote,
-//   IntegrationSteps, Step
-//
-// No imports or exports — page content only.
-// ─────────────────────────────────────────────────────────────────────────────
-
 <div style={{ fontFamily: "'IBM Plex Sans', sans-serif", maxWidth: "820px" }}>
   {/* ── Lead paragraph ───────────────────────────────────────────────────── */}
 
@@ -36,19 +23,19 @@ metadata:
 
   <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
     {[
-          { label: "Plugin Active",        color: "#047857" },
-          { label: "Admin Access",         color: "#0369a1" },
-          { label: "3 Common Issues",      color: "#92400e" },
-        ].map(({ label, color }) => (
-          <span key={label} style={{
-            fontFamily: "'IBM Plex Mono', monospace",
-            fontSize: "11px", fontWeight: 500,
-            color, background: `${color}18`, border: `1px solid ${color}30`,
-            padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
-          }}>
-            {label}
-          </span>
-        ))}
+              { label: "Plugin Active",        color: "#047857" },
+              { label: "Admin Access",         color: "#0369a1" },
+              { label: "3 Common Issues",      color: "#92400e" },
+            ].map(({ label, color }) => (
+              <span key={label} style={{
+                fontFamily: "'IBM Plex Mono', monospace",
+                fontSize: "11px", fontWeight: 500,
+                color, background: `${color}18`, border: `1px solid ${color}30`,
+                padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
+              }}>
+                {label}
+              </span>
+            ))}
   </div>
 
   {/* ── Issue categories overview ────────────────────────────────────────── */}
@@ -62,7 +49,7 @@ metadata:
   </p>
 
   {/* 📷 Visual Aid: Annotated screenshot of the WordPress admin plugin list showing the
-        plugin status column — Active vs Inactive — would help readers confirm state instantly */}
+          plugin status column — Active vs Inactive — would help readers confirm state instantly */}
 
   <FeatureGrid>
     <FeatureWhite icon="🔍" title="Plugin Not in Search Results" description="The CJ Affiliate plugin does not appear when searching the WordPress plugin directory." />
@@ -96,8 +83,8 @@ metadata:
   />
 
   {/* ══════════════════════════════════════════════════════════════════════════
-        ISSUE 1 — PLUGIN NOT IN SEARCH
-    ══════════════════════════════════════════════════════════════════════════ */}
+          ISSUE 1 — PLUGIN NOT IN SEARCH
+      ══════════════════════════════════════════════════════════════════════════ */}
 
   <SectionWhite anchor="issue-plugin-search">
     <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "14px" }}>
@@ -186,8 +173,8 @@ metadata:
   </SectionWhite>
 
   {/* ══════════════════════════════════════════════════════════════════════════
-        ISSUE 2 — TRACKING NOT WORKING
-    ══════════════════════════════════════════════════════════════════════════ */}
+          ISSUE 2 — TRACKING NOT WORKING
+      ══════════════════════════════════════════════════════════════════════════ */}
 
   <SectionWhite anchor="issue-tracking">
     <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "14px" }}>
@@ -297,17 +284,17 @@ metadata:
           </div>
 
           {["mczbf.com", "cj.dotomi.com", "emjcd.com", "*.cj.com"].map((domain, i, arr) => (
-                      <div key={domain} style={{
-                        padding: "8px 16px",
-                        borderBottom: i < arr.length - 1 ? "1px solid #f1f5f9" : "none",
-                        display: "flex", alignItems: "center", gap: "10px",
-                      }}>
-                        <span style={{ color: "#6b7280", fontSize: "10px", flexShrink: 0 }}>›</span>
-                        <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#047857" }}>
-                          {domain}
-                        </code>
-                      </div>
-                    ))}
+                                <div key={domain} style={{
+                                  padding: "8px 16px",
+                                  borderBottom: i < arr.length - 1 ? "1px solid #f1f5f9" : "none",
+                                  display: "flex", alignItems: "center", gap: "10px",
+                                }}>
+                                  <span style={{ color: "#6b7280", fontSize: "10px", flexShrink: 0 }}>›</span>
+                                  <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#047857" }}>
+                                    {domain}
+                                  </code>
+                                </div>
+                              ))}
         </div>
 
         <div
@@ -396,8 +383,8 @@ metadata:
   </SectionWhite>
 
   {/* ══════════════════════════════════════════════════════════════════════════
-        ISSUE 3 — TEST LINKS NOT WORKING
-    ══════════════════════════════════════════════════════════════════════════ */}
+          ISSUE 3 — TEST LINKS NOT WORKING
+      ══════════════════════════════════════════════════════════════════════════ */}
 
   <SectionWhite anchor="issue-test-links">
     <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "14px" }}>
@@ -440,7 +427,7 @@ metadata:
     </div>
 
     {/* 📷 Visual Aid: Animated GIF or screenshot sequence showing the correct test flow:
-            test link → landing page with cjdata param → product → cart → confirmation */}
+                test link → landing page with cjdata param → product → cart → confirmation */}
 
     {/* Fix steps */}
 
