@@ -21,20 +21,20 @@ metadata:
 
   <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
     {[
-          { label: "~30 min",               color: "#047857" },
-          { label: "Incognito / Private",   color: "#0369a1" },
-          { label: "CJ Credentials",        color: "#92400e" },
-          { label: "Test Orders Required",  color: "#5b21b6" },
-        ].map(({ label, color }) => (
-          <span key={label} style={{
-            fontFamily: "'IBM Plex Mono', monospace",
-            fontSize: "11px", fontWeight: 500,
-            color, background: `${color}18`, border: `1px solid ${color}30`,
-            padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
-          }}>
-            {label}
-          </span>
-        ))}
+              { label: "~30 min",               color: "#047857" },
+              { label: "Incognito / Private",   color: "#0369a1" },
+              { label: "CJ Credentials",        color: "#92400e" },
+              { label: "Test Orders Required",  color: "#5b21b6" },
+            ].map(({ label, color }) => (
+              <span key={label} style={{
+                fontFamily: "'IBM Plex Mono', monospace",
+                fontSize: "11px", fontWeight: 500,
+                color, background: `${color}18`, border: `1px solid ${color}30`,
+                padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
+              }}>
+                {label}
+              </span>
+            ))}
   </div>
 
   {/* ── Validation at a Glance ───────────────────────────────────────────── */}
@@ -210,10 +210,7 @@ metadata:
         </div>
 
         <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-          It is OK if your site does not support whole order discounts or
-          item-level discounts. Please complete the test orders that most
-          closely align with what your site offers — for example, a standard
-          checkout with no coupon if discounts are not applicable.
+         It’s fine if your site does not support whole-order or item-level discounts. Please proceed with the test orders that best match the functionality your site provides. For example, if discounts are not available, you may complete a standard checkout without applying a coupon.
         </p>
       </div>
     </div>
@@ -393,22 +390,22 @@ metadata:
       </div>
 
       {[
-              { icon: "🖼️", label: "Order summary screenshot", detail: "Must clearly show all line items, individual prices, taxes, shipping costs, any discounts applied, and the final order total." },
-              { icon: "🔢", label: "Order ID", detail: "The unique order identifier shown on your WooCommerce order confirmation page. CJ uses this to locate the transaction in the platform." },
-              { icon: "📦", label: "One submission per test", detail: "Submit a separate screenshot and Order ID for each test order (Test 1 and Test 2)." },
-            ].map(({ icon, label, detail }, i, arr) => (
-              <div key={label} style={{
-                padding: "12px 16px",
-                borderBottom: i < arr.length - 1 ? "1px solid #f1f5f9" : "none",
-                display: "flex", gap: "12px", alignItems: "flex-start",
-              }}>
-                <span style={{ fontSize: "16px", flexShrink: 0, marginTop: "1px" }}>{icon}</span>
-                <div>
-                  <div style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", marginBottom: "3px" }}>{label}</div>
-                  <div style={{ fontSize: "12px", color: "#374151", lineHeight: 1.55 }}>{detail}</div>
-                </div>
-              </div>
-            ))}
+                    { icon: "🖼️", label: "Order summary screenshot", detail: "Must clearly show all line items, individual prices, taxes, shipping costs, any discounts applied, and the final order total." },
+                    { icon: "🔢", label: "Order ID", detail: "The unique order identifier shown on your WooCommerce order confirmation page. CJ uses this to locate the transaction in the platform." },
+                    { icon: "📦", label: "One submission per test", detail: "Submit a separate screenshot and Order ID for each test order (Test 1 and Test 2)." },
+                  ].map(({ icon, label, detail }, i, arr) => (
+                    <div key={label} style={{
+                      padding: "12px 16px",
+                      borderBottom: i < arr.length - 1 ? "1px solid #f1f5f9" : "none",
+                      display: "flex", gap: "12px", alignItems: "flex-start",
+                    }}>
+                      <span style={{ fontSize: "16px", flexShrink: 0, marginTop: "1px" }}>{icon}</span>
+                      <div>
+                        <div style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", marginBottom: "3px" }}>{label}</div>
+                        <div style={{ fontSize: "12px", color: "#374151", lineHeight: 1.55 }}>{detail}</div>
+                      </div>
+                    </div>
+                  ))}
     </div>
 
     {/* 📷 Visual Aid: Annotated example of a WooCommerce order confirmation page showing which values to include in the screenshot (Order ID, items, taxes, shipping, discount, total) */}
