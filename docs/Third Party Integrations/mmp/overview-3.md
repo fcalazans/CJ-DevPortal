@@ -27,7 +27,7 @@ metadata:
 
 ## Supported Mobile Measurement Partners
 
-<FeatureGrid>
+<FeatureGrid style={{ gridTemplateColumns: "1fr" }}>
   <FeatureWhite icon="📡" title="Kochava" description="Industry-leading attribution with advanced fraud detection and flexible event tracking." />
   <FeatureWhite icon="🌿" title="Branch" description="Deep linking and attribution specializing in user journey optimization and cross-platform tracking." />
   <FeatureWhite icon="🎛️" title="Adjust" description="Mobile measurement with comprehensive fraud prevention and audience segmentation tools." />
@@ -43,6 +43,7 @@ metadata:
   **Best for:** Advertisers who need granular fraud detection and highly customizable event tracking across a large app portfolio.
 
   **Key features:**
+
   * Advanced fraud detection with real-time blocking
   * Flexible custom event and postback configuration
   * Robust audience segmentation and retargeting tools
@@ -52,13 +53,14 @@ metadata:
 
   📄 [Kochava Official Documentation](https://placeholder-kochava-docs-url.com)
 
-  ---
+  ***
 
   ### [Branch](branch-integration)
 
   **Best for:** Advertisers focused on seamless deep linking and optimizing the full user journey from click to conversion.
 
   **Key features:**
+
   * Industry-leading deep linking across all platforms
   * Cross-platform attribution (web, app, email, ads)
   * User journey visualization and funnel analytics
@@ -68,13 +70,14 @@ metadata:
 
   📄 [Branch Official Documentation](https://placeholder-branch-docs-url.com)
 
-  ---
+  ***
 
   ### [Adjust](adjust-integration)
 
   **Best for:** Advertisers looking for a balance of strong fraud prevention, clean reporting, and audience management.
 
   **Key features:**
+
   * Comprehensive fraud prevention suite
   * Audience builder for retargeting and suppression
   * Real-time reporting and customizable dashboards
@@ -84,13 +87,14 @@ metadata:
 
   📄 [Adjust Official Documentation](https://placeholder-adjust-docs-url.com)
 
-  ---
+  ***
 
   ### [AppsFlyer](appsflyer-integration)
 
   **Best for:** Enterprise advertisers with complex multi-channel programs who need deep analytics and a wide partner ecosystem.
 
   **Key features:**
+
   * One of the largest partner integration networks available
   * Advanced ROI analytics and LTV measurement
   * Protect360 fraud protection suite
@@ -100,13 +104,14 @@ metadata:
 
   📄 [AppsFlyer Official Documentation](https://placeholder-appsflyer-docs-url.com)
 
-  ---
+  ***
 
   ### [Button](button-integration)
 
   **Best for:** Retail and commerce advertisers focused on driving high-intent mobile purchases and maximizing cart conversions.
 
   **Key features:**
+
   * Optimized mobile commerce and checkout experiences
   * Incremental revenue measurement
   * Publisher-friendly deep linking for affiliate partners
@@ -115,7 +120,6 @@ metadata:
   **Setup complexity:** Low — streamlined setup focused specifically on mobile commerce use cases.
 
   📄 [Button Official Documentation](https://placeholder-button-docs-url.com)
-
 </SectionWhite>
 
 ## Integration Prerequisites
