@@ -17,7 +17,7 @@ Use the `restateOrders` GraphQL mutation to programmatically modify existing ord
 <FeatureGrid>
   <FeatureWhite icon="⚡" title="Real-time Processing" description="Submit restatements that process within 1–2 hours." />
 
-  <FeatureWhite icon="🔄" title="Complete Overwrite" description="Sends the full order state — CJ's system will not calculate deltas." />
+  <FeatureWhite icon="🔄" title="Complete Overwrite" description="Submit the full order  — CJ's system will not calculate deltas." />
 
   <FeatureWhite icon="📊" title="Commission Optimization" description="Publisher commissions and CJ fees are automatically recalculated based on new values." />
 
