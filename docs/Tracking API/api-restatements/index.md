@@ -256,7 +256,7 @@ For orders with an open-ended locking cycle, you must always pass the `status` f
 
 ### Restatement Restrictions
 
-The following changes **cannot** be made via restatement:
+The following **cannot** be changed via restatement:
 
 * Whether an order is commissionable or non-commissionable
 * Which publisher receives commission
