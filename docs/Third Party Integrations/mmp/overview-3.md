@@ -27,7 +27,7 @@ metadata:
 
 ## Supported Mobile Measurement Partners
 
-## Supported Mobile Measurement Partners
+
 
 <IntegrationSteps title="CJ Supported MMPs">
   <Step
