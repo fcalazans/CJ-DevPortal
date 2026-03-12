@@ -50,9 +50,7 @@ Bulk file upload is the right choice when you:
 CJ accepts cancellation files in **CSV format only**. Each file must
 follow the column structure below.
 
-**Required Columns:**
-
-<br />
+### Field Reference
 
 <ExpandableParamTable
   params={[
@@ -158,174 +156,6 @@ follow the column structure below.
   ]}
 />
 
-<Table align={["left","left","left","left"]}>
-  <thead>
-    <tr>
-      <th>
-        Field
-      </th>
-
-      <th>
-        Descriptions & Requirements
-      </th>
-
-      <th>
-        Example
-      </th>
-
-      <th>
-        Required
-      </th>
-    </tr>
-  </thead>
-
-  <tbody>
-    <tr>
-      <td>
-        companyId
-      </td>
-
-      <td>
-        Advertiser Company ID (CID) provided by CJ.
-      </td>
-
-      <td>
-        123456
-      </td>
-
-      <td>
-        Yes
-      </td>
-    </tr>
-
-    <tr>
-      <td>
-        subscriptionId
-      </td>
-
-      <td>
-        The Subscription ID for the Cancellations data file. This ID is provided by CJ. Only one Subscription ID and Enterprise ID combination is accepted per file.
-      </td>
-
-      <td>
-        224468
-      </td>
-
-      <td>
-        Yes
-      </td>
-    </tr>
-
-    <tr>
-      <td>
-        orderId
-      </td>
-
-      <td>
-        Advertiser-supplied Order ID (OID) identifying the transaction. Limit 96 alphanumeric characters.
-      </td>
-
-      <td>
-        Order1234
-      </td>
-
-      <td>
-        Yes
-      </td>
-    </tr>
-
-    <tr>
-      <td>
-        actionTrackerId
-      </td>
-
-      <td>
-        The CJ-assigned Action ID for the commissionable sale or lead.
-      </td>
-
-      <td>
-        56346
-      </td>
-
-      <td>
-        Yes
-      </td>
-    </tr>
-
-    <tr>
-      <td>
-        updateTime
-      </td>
-
-      <td>
-        **Update time format requirements:** Use ISO 8601 format: yyyy-mm-dd Thh:mm:ss±hh:mm or with Z for UTC. **Note: Future dates are not accepted.**
-      </td>
-
-      <td>
-        Examples: • 1970-03-27T12:13:14-05:00 • 1970-03-27T12:18:14Z • 1970-03-27
-      </td>
-
-      <td>
-        Yes
-      </td>
-    </tr>
-
-    <tr>
-      <td>
-        enterpriseId
-      </td>
-
-      <td>
-        Advertiser account number provided by CJ.
-      </td>
-
-      <td>
-        2532539
-      </td>
-
-      <td>
-        No
-      </td>
-    </tr>
-
-    <tr>
-      <td>
-        status
-      </td>
-
-      <td>
-        Cancellations for orders with open-ended locking must contain a Status field value Declined
-      </td>
-
-      <td>
-        Declined
-      </td>
-
-      <td>
-        No
-      </td>
-    </tr>
-
-    <tr>
-      <td>
-        correctionReason
-      </td>
-
-      <td>
-        This value states the reason for cancelling the order
-      </td>
-
-      <td>
-        * InvalidCreditCard - UnqualifiedLead - CannotShipSoldOut - DuplicateOrder - ReturnedMerchandise - Other
-      </td>
-
-      <td>
-        No
-      </td>
-    </tr>
-  </tbody>
-</Table>
-
 <br />
 
 ### Sample CSV File
@@ -344,11 +174,6 @@ follow the column structure below.
 > **Note:** `orderId` values must not contain spaces. The field supports
 > alphanumeric characters only, up to 96 characters.
 
-| companyId | subscriptionId | orderId   | actionTrackerId | updateTime           |
-| --------- | -------------- | --------- | --------------- | -------------------- |
-| 123456    | 34526          | Order123  | 765432          | 2025-06-18T14:00:00Z |
-| 123456    | 34526          | Order 124 | 765432          | 2025-06-18T14:00:00Z |
-
 <br />
 
 ## Manual Upload
@@ -365,8 +190,6 @@ confirmation email when the file has been received and again when
 processing is complete.
 
 ## SFTP File Upload Process
-
-<br />
 
 Use SFTP to automate file delivery on a schedule without manual
 intervention.
