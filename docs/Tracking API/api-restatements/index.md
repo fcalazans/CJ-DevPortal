@@ -95,7 +95,7 @@ mutation {
     enterpriseId: 1234567,
     actionTrackerId: 123456,
     orderId: "abc12345",
-    updateTime: "2025-10T01:01:01.0-07:00",
+    updateTime: "2026-10T01:01:01.0-07:00",
     verticalParameters: {
         advertiserVertical: Travel,
         confirmationNumber: "YN25890C",
@@ -111,6 +111,7 @@ mutation {
     ],
     amount: 200.75,
     discount: 50.50,
+    endDateTime: "",
     status: "Accepted"
   }) {
     orders {
@@ -135,20 +136,22 @@ mutation {
     enterpriseId: 1234567,
     actionTrackerId: 123456,
     orderId: "abc12345",
-    updateTime: "2025-10T01:01:01.0-07:00",
+    updateTime: "2026-10T01:01:01.0-07:00",
     verticalParameters: {
         advertiserVertical: Retail,
         customerStatus: "return",
         customerCountry: "US",
-        category: "Outerwear"
+        category: "Outerwear",
+        campaignName: "FALL2026",
+        paymentMethod: "Apple Pay"
     },
     items: [
-       { unitPrice: 100.75, quantity: 1, sku: "sku1", discount: 50.50 },
+       { unitPrice: 100, quantity: 1, sku: "sku1", discount: 20 },
        { unitPrice: 100, quantity: 1, sku: "sku2", discount: 0.00 }
     ],
-    amount: 200.75,
-    coupon: "50OFF",
-    discount: 50.50
+    amount: 200,
+    coupon: "25OFF",
+    discount: 50
   }) {
     orders {
       submissionId,
