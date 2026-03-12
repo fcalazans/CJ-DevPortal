@@ -30,7 +30,7 @@ The first row of your file must contain the field names you intend to submit. On
   params={[
     {
       name: "companyId",
-      description: "Your CJ Advertiser Company ID (CID). Provided by CJ and unique to your account.",
+      description: "Return either companyId or enterpriseId — at least one account identifier must be present in each record.",
       required: "Required",
       expandable: false,
       details: {
@@ -41,8 +41,8 @@ The first row of your file must contain the field names you intend to submit. On
     },
     {
       name: "enterpriseId",
-      description: "Your CJ Advertiser account number. Provided by CJ.",
-      required: "Optional",
+      description: "Return either companyId or enterpriseId — at least one account identifier must be present in each record.",
+      required: "Required",
       expandable: false,
       details: {
         type: "Integer",
