@@ -65,10 +65,6 @@ metadata:
 
 > ❗️ **Important: Impact on Publisher Campaigns**
 >
-> Keeping your feed accurate is critical for Comparison Shopping Service (CSS) and paid search publishers. Their advertising platforms (such as Google Shopping) automatically validate that your feed prices and availability match your landing pages. Frequent mismatches can cause product ads to be disapproved and publisher campaigns to be suspended, directly harming your program's performance.
-
-> ❗️ **Important: Impact on Publisher Campaigns**
->
 > Keeping your feed data accurate is critical for your partners, especially Comparison Shopping Services (CSS) and other paid search publishers. These partners' advertising platforms (like Google Shopping) automatically check that the price and availability in your feed match the data on your landing page.
 >
 > If there are frequent mismatches, a publisher's product ads can be disapproved and their campaigns suspended, which directly harms your program's performance and damages partner relationships.
@@ -79,117 +75,116 @@ metadata:
 >
 > _[Link to the Product API documentation here]_
 
-## Building Your Product Feed File
+<br />
 
-### Choose Your Starting Point
+# Building Your Product Feed File
 
-**Option 1: Existing Google Shopping Feed**
-If you already have a Google Shopping feed for other channels, you can use it directly with CJ. The platform supports Google Shopping feed format natively.
+<SectionWhite anchor="starting-point">
+  ### Choose Your Starting Point
 
-**Option 2: Convert Existing Feed**
-Convert feeds from other providers (like Shopify) to Google Shopping feed format using available conversion tools or custom development.
+  <FeatureGrid>
+    <FeatureWhite icon="🛒" title="Option 1: Use an Existing Google Shopping Feed" description="CJ natively supports Google Shopping feed format. If you already have one, you can use it directly." />
 
-**Option 3: Build from Scratch**
-Create a new feed using CJ's required field specifications and example templates.
+    <FeatureWhite icon="🔄" title="Option 2: Convert an Existing Feed" description="Convert feeds from platforms like Shopify to Google Shopping format using available conversion tools." />
 
-### Select the Correct Feed Format
+    <FeatureWhite icon="🔧" title="Option 3: Build from Scratch" description="Create a new feed using CJ's required field specifications and example templates from the CJ Developer Portal." />
+  </FeatureGrid>
+</SectionWhite>
 
-**Retail Products: Shopping Feed**
+<SectionWhite anchor="feed-format">
+  ### Select the Correct Feed Format
 
-* Standard e-commerce products
-* Physical and digital goods
-* Subscription services
+  Choose the format that matches your product vertical:
+  Vertical	Feed Type	Includes
+  Retail	Shopping Feed	Standard e-commerce, physical/digital goods, subscriptions
+  Travel & Hospitality	Travel and Experiences Feed	Hotels, tours, transportation, event tickets
 
-**Travel & Hospitality: Travel and Experiences Feed**
+  > 📘 **Best Practice**
+  >
+  > Download example files from the CJ Developer Portal to understand the exact format requirements before building your feed.
+</SectionWhite>
 
-* Hotels and accommodations
-* Tours and activities
-* Transportation services
-* Event tickets
+<br />
 
-<Callout icon="📋" theme="default">
-  ### **Best Practice:** Download example files from the CJ Developer Portal to understand the exact format requirements before building your feed.
-</Callout>
+# Required, Recommended, and Category-Specific Fields
 
-## Required, Recommended and Category Specific Fields Overview
+<SectionWhite anchor="required-fields">
+  ### Level 1: Fields Required for a Successful Import
 
-### Level 1: Fields Required for a Successful Import
+  These fields are the minimum required for a product to be accepted by the CJ system. If any are missing or invalid, the product will be rejected.
+  Field	Notes
+  `id`	Unique product identifier
+  `price`	Current product price
+  `link`	URL to the product page
+  `title`	Product name
+  `description`	Product description
+  `availability`	Current stock status
+  `condition`	New, used, or refurbished
+  `identifier_exists`	Set to `no` or `false` if the product lacks both a brand and a `gtin` or `mpn`. Default is `yes`.
+</SectionWhite>
 
-These fields are the absolute minimum required for a product to be successfully imported into the CJ system. If any of these are missing or invalid, the product will be rejected.
+<SectionWhite anchor="recommended-fields">
+  ### Level 2: Fields Recommended for Effective Promotion
 
-* `id`
-* `price`
-* `link`
-* `title`
-* `description`
-* `availability`
-* `condition`
-* `identifier_exists` - This must be set to "no" or "false" if the product does not have both a brand and either a gtin or mpn. The default value is "yes".
+  While optional for import, these fields are critical for publishers to discover, categorize, and promote your products. Feeds missing these fields are significantly less valuable to partners.
+  `item_group_id`
+  Groups product variants (e.g., the same shirt in different sizes and colors).
+  `google_product_category`
+  Uses Google's standardized taxonomy. You can provide either the category ID or the full category path. CJ provides both the ID and name to publishers.
+  `product_type`
+  Your internal store category (e.g., `Home > Kitchen > Cookware`).
+  `gtin`
+  The product's Global Trade Item Number (EAN in Europe, UPC in the US, ISBN for books). Include whenever it exists.
 
-### Level 2: Fields Recommended for Effective Promotion
+  > ❗️ **Important: GTIN and CSS Partners**
+  >
+  > Providing an accurate `gtin` is critical for Comparison Shopping Service (CSS) partners. They rely on this universal identifier to match your products across their platforms. Omitting it can significantly limit their ability to promote your items.
+  > `brand`
+  > The manufacturer or brand name.
+  > `sale_price`
+  > The discounted price. When a product is on sale, `sale_price` must hold the new lower price and `price` must hold the original price.
+  > 📘 **Best Practice: Sale Pricing**
+  >
+  > Always provide both `price` and `sale_price` for sale items. If you only update the `price` field, publishers have no way of knowing the item is discounted. Correctly using both fields allows partners to display promotions like "$100 → $75", which is critical for deal-focused placements.
+  > `image_link`
+  > Direct URL to the main product image.
+  > `shipping`
+  > Cost of shipping.
+</SectionWhite>
 
-While technically optional for import, these fields are critical for publishers to effectively discover, categorize, and promote your products. A feed without these fields is significantly less valuable to partners.
+<SectionWhite anchor="category-fields">
+  ### Key Fields by Product Category
 
-**`item_group_id`**
-Essential for grouping product variants (e.g., the same shirt in different sizes and colors).
+  Certain fields carry extra weight for specific verticals.
+  Furniture
+  Field	Notes
+  `color`	Product color
+  `size`	Represents dimensions. Use slashes to separate values, e.g. `<g:size>15/50/190</g:size>` for 15×50×190 cm
+  `material`	Material composition
+  `min_handling_time` / `max_handling_time`	Required if items are not shipped immediately. Critical for furniture where availability may be weeks out despite showing "in stock".
+  Fashion
+  Field	Notes
+  `gender`	Target gender
+  `color`	Product color
+  `material`	Fabric or material
+  `size`	Product size
+  `size_system`	Sizing standard used (e.g., US, EU)
+  `size_type`	Regular, petite, plus, etc.
+  `age_group`	Target age group
+</SectionWhite>
 
-**`google_product_category`**
-Uses Google's standardized taxonomy. You can provide either the category ID or the full category name path. Using the numerical ID is often easier for advertisers managing multiple languages, as the ID is universal. CJ provides both the ID and the name to publishers.
+<SectionWhite anchor="nice-to-have-fields">
+  ### Additional "Nice-to-Have" Fields
 
-**`product_type`**
-Your own internal store category for the product (e.g., "Home > Kitchen > Cookware").
-
-**`gtin`**
-The product's Global Trade Item Number (EAN in Europe, UPC in the US, ISBN for books). This should always be included if it exists.
-
-> **Note:** Providing an accurate gtin is critical for enabling Comparison Shopping Service (CSS) partners. They rely on this universal identifier to match your products across their platform, and omitting it can significantly limit their ability to promote your items effectively, which can negatively impact your program's performance.
-
-**`brand`**
-The manufacturer or brand name of the product.
-
-**`sale_price`**
-The discounted price. When a product is on sale, sale_price must contain the new lower price, and price must contain the original, pre-discount price.
-
-> **Best Practice:** To ensure publishers can effectively promote your sale items, always provide both the original price and the new sale_price. If you only lower the value in the price field, publishers' systems have no way of knowing the item is on sale. Correctly using both fields allows partners to highlight your discounts (e.g., by showing "$100 ~~$75~~"), which is critical for getting your products featured in their deal-focused promotions.
-
-**`image_link`**
-A direct URL to the main product image.
-
-**`shipping`**
-The cost of shipping.
-
-### Key Fields by Product Category
-
-Certain fields are especially important for specific product verticals.
-
-#### Furniture
-
-* **`color`**
-* **`size`** - For furniture, this typically represents dimensions. Use slashes to separate values, for example: `<g:size>15/50/190</g:size>` for a product measuring 15x50x190 cm.
-* **`material`**
-* **`min_handling_time` / `max_handling_time`** - If you do not ship items immediately, you must indicate the handling time in days. For products like furniture, where availability might be in weeks despite being "in stock", this is critical information for customers and partners. It makes a significant difference if a store ships the next day versus in a week.
-
-#### Fashion
-
-* `gender`
-* `color`
-* `material`
-* `size`
-* `size_system`
-* `size_type`
-* `age_group`
-
-### Very Useful "Nice-to-Have" Fields
-
-These fields are not required but can significantly enhance your product listings.
-
-* **`pattern`** - Useful for apparel, furniture, and other items with a distinct pattern.
-* **`additional_image_link`** - Allows you to provide multiple product images from different angles.
-* **`shipping_weight`** - Especially useful for large or heavy items like furniture, as weight often affects the shipping price.
-* **`shipping_length`, `shipping_width`, `shipping_height`** - Important for furniture, as it helps clarify if the item is shipped assembled or flat-packed.
-* **`sale_price_effective_date`** - Specifies the date range during which a sale_price is valid.
-* **`mpn`** - The Manufacturer Part Number assigned by the manufacturer.
-* **`availability_date`** - Required if availability is set to "preorder". This indicates when the product will be available to ship.
+  These fields are not required but can meaningfully improve product listings and publisher performance.
+  `pattern` — Useful for apparel, furniture, and patterned items
+  `additional_image_link` — Provide multiple product images from different angles
+  `shipping_weight` — Important for large/heavy items where weight affects shipping cost
+  `shipping_length`, `shipping_width`, `shipping_height` — Clarifies whether furniture ships assembled or flat-packed
+  `sale_price_effective_date` — Specifies the date range during which a `sale_price` applies
+  `mpn` — Manufacturer Part Number
+  `availability_date` — Required when `availability` is set to `preorder`
+</SectionWhite>
 
 ## Setting Up Feed Subscriptions
 
