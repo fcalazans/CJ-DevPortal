@@ -30,20 +30,106 @@ metadata:
 <SectionWhite anchor="supported MMP">
   CJ has established partnerships with the following MMPs, each offering robust attribution and tracking capabilities.
 
-  ### [Kochava](kochava-integration)
-  Industry-leading attribution platform with advanced fraud detection and flexible event tracking.
-
-  ### [Branch](branch-integration)
-  Deep linking and attribution platform specializing in user journey optimization and cross-platform tracking.
-
-  ### [Adjust](adjust-integration)
-  Mobile measurement solution with comprehensive fraud prevention and audience segmentation tools.
-
-  ### [AppsFlyer](appsflyer-integration)
-  Enterprise-grade attribution platform with extensive partner integrations and analytics capabilities.
-
-  ### [Button](button-integration)
-  Mobile commerce platform focused on optimizing the purchase journey and driving incremental revenue.
+  <a href="#kochava" style={{ textDecoration: "none" }}>
+    <FeatureWhite
+      icon="📡"
+      title="Kochava"
+      description={
+        <div>
+          <p><strong>Best for:</strong> Advertisers who need granular fraud detection and highly customizable event tracking across a large app portfolio.</p>
+          <p><strong>Key features:</strong></p>
+          <ul>
+            <li>Advanced fraud detection with real-time blocking</li>
+            <li>Flexible custom event and postback configuration</li>
+            <li>Robust audience segmentation and retargeting tools</li>
+            <li>Cross-device and cross-channel attribution</li>
+          </ul>
+          <p><strong>Setup complexity:</strong> Moderate — requires SDK implementation and postback configuration within the Kochava dashboard.</p>
+          <p>📄 <a href="https://placeholder-kochava-docs-url.com">Kochava Official Documentation</a></p>
+        </div>
+      }
+    />
+  </a>
+  <a href="#branch" style={{ textDecoration: "none" }}>
+    <FeatureWhite
+      icon="🌿"
+      title="Branch"
+      description={
+        <div>
+          <p><strong>Best for:</strong> Advertisers focused on seamless deep linking and optimizing the full user journey from click to conversion.</p>
+          <p><strong>Key features:</strong></p>
+          <ul>
+            <li>Industry-leading deep linking across all platforms</li>
+            <li>Cross-platform attribution (web, app, email, ads)</li>
+            <li>User journey visualization and funnel analytics</li>
+            <li>Universal Ads support for broad channel coverage</li>
+          </ul>
+          <p><strong>Setup complexity:</strong> Moderate — SDK implementation is straightforward; deep link configuration requires additional setup.</p>
+          <p>📄 <a href="https://placeholder-branch-docs-url.com">Branch Official Documentation</a></p>
+        </div>
+      }
+    />
+  </a>
+  <a href="#adjust" style={{ textDecoration: "none" }}>
+    <FeatureWhite
+      icon="🎛️"
+      title="Adjust"
+      description={
+        <div>
+          <p><strong>Best for:</strong> Advertisers looking for a balance of strong fraud prevention, clean reporting, and audience management.</p>
+          <p><strong>Key features:</strong></p>
+          <ul>
+            <li>Comprehensive fraud prevention suite</li>
+            <li>Audience builder for retargeting and suppression</li>
+            <li>Real-time reporting and customizable dashboards</li>
+            <li>GDPR and privacy-compliant data handling</li>
+          </ul>
+          <p><strong>Setup complexity:</strong> Low to moderate — well-documented SDK with a streamlined postback setup.</p>
+          <p>📄 <a href="https://placeholder-adjust-docs-url.com">Adjust Official Documentation</a></p>
+        </div>
+      }
+    />
+  </a>
+  <a href="#appsflyer" style={{ textDecoration: "none" }}>
+    <FeatureWhite
+      icon="🚀"
+      title="AppsFlyer"
+      description={
+        <div>
+          <p><strong>Best for:</strong> Enterprise advertisers with complex multi-channel programs who need deep analytics and a wide partner ecosystem.</p>
+          <p><strong>Key features:</strong></p>
+          <ul>
+            <li>One of the largest partner integration networks available</li>
+            <li>Advanced ROI analytics and LTV measurement</li>
+            <li>Protect360 fraud protection suite</li>
+            <li>Data clean room and privacy-preserving measurement tools</li>
+          </ul>
+          <p><strong>Setup complexity:</strong> Moderate to high — feature-rich platform with extensive configuration options.</p>
+          <p>📄 <a href="https://placeholder-appsflyer-docs-url.com">AppsFlyer Official Documentation</a></p>
+        </div>
+      }
+    />
+  </a>
+  <a href="#button" style={{ textDecoration: "none" }}>
+    <FeatureWhite
+      icon="🛒"
+      title="Button"
+      description={
+        <div>
+          <p><strong>Best for:</strong> Retail and commerce advertisers focused on driving high-intent mobile purchases and maximizing cart conversions.</p>
+          <p><strong>Key features:</strong></p>
+          <ul>
+            <li>Optimized mobile commerce and checkout experiences</li>
+            <li>Incremental revenue measurement</li>
+            <li>Publisher-friendly deep linking for affiliate partners</li>
+            <li>Real-time performance insights</li>
+          </ul>
+          <p><strong>Setup complexity:</strong> Low — streamlined setup focused specifically on mobile commerce use cases.</p>
+          <p>📄 <a href="https://placeholder-button-docs-url.com">Button Official Documentation</a></p>
+        </div>
+      }
+    />
+  </a>
 </SectionWhite>
 
 ## Integration Prerequisites
