@@ -186,88 +186,82 @@ metadata:
   `availability_date` — Required when `availability` is set to `preorder`
 </SectionWhite>
 
-## Setting Up Feed Subscriptions
+<br />
+
+# Setting Up Feed Subscriptions
 
 > ❗️ **Warning: Some Feed Settings Are Permanent**
 >
-> Before you begin, please be aware that several settings for your feed subscription are permanent and cannot be changed after you save it for the first time.
+> Several settings cannot be changed after you save a feed subscription for the first time. If you make a mistake in any of these fields, you must delete the feed and create a new one — a highly disruptive action for live programs with active publishers.
 >
-> Please double-check the following fields for accuracy before saving:
+> Double-check these fields before saving:
 >
 > * Product Feed Name
 > * Product Search Results and API
-> * Format (e.g., Shopping vs. Travel)
+> * Format (Shopping vs. Travel)
 > * Target Country
 > * Currency
 > * Content Language
->
-> If you make a mistake in any of these permanent fields, the only solution is to delete the entire feed subscription and create a new one.
->
-> For a live program with active publishers, this is a highly disruptive action. Publishers who have already integrated your old feed will need to manually update their tools to use the new feed, which can lead to a temporary loss of promotion and sales. For example, if you initially disable the 'Product Search Results and API' option, enabling it later requires creating an entirely new feed.
 
-### Step 1: Register Your Product Feed
+<SectionWhite anchor="step1">
+  ### Step 1: Register Your Product Feed
 
-1. Log into CJ Account Manager
-2. Navigate: **Campaigns → Product Feeds**
-   [INSERT IMAGE HERE]
-3. Click "Register Product Feed"
-   [INSERT IMAGE HERE]
+  Log into CJ Account Manager
+  Navigate to Campaigns → Product Feeds `[INSERT IMAGE HERE]`
+  Click Register Product Feed `[INSERT IMAGE HERE]`
+</SectionWhite>
 
-### Step 2: Configure Feed Details
+<SectionWhite anchor="step2">
+  ### Step 2: Configure Feed Details
 
-**Feed Information:**
+  Field	Guidance
+  Product Feed Name	Use a descriptive naming convention, e.g. `BrandNameCZ_google_all`
+  Email(s) for Notifications	Address for import status updates
+  Send Notifications When Imports Not Received	Recommended: After 1 day for new setups
+  Archive URL	Your website URL `[INSERT IMAGE HERE]`
+</SectionWhite>
 
-* **Product Feed Name:** Use descriptive naming (We recommend the following convention: `{Brand}{COUNTRY}_{feed-type}_{if-all-or-just-some-items}` e.g. "NotinoCZ_google_all")
-* **Email(s) For Notifications – Registered Users:** Address for import status updates
-* **Send Notifications When Imports Not Received:** Alert frequency recommended "After 1 day" for new setups
-* **Archive URL:** Input your website URL
-  [INSERT IMAGE HERE]
+<SectionWhite anchor="step3">
+  ### Step 3: Set Search and Export Options
 
-### Step 3: Set Search and Export Options
+  Setting	Description
+  Product Search Results and API	Enables affiliate discovery of your products manually in the CJ UI and via the Product Feed API
+  Publisher Group with Access to Feed Export	Configures which publisher groups can export your full feed contents `[INSERT IMAGE HERE]`
+</SectionWhite>
 
-**Publisher Access Controls:**
+<SectionWhite anchor="step4">
+  ### Step 4: Configure File Transfer Settings
 
-* **Product Search Results and API:** Enable product discovery by affiliates both manually in CJ's UI and via the Product Feed API
-* **Publisher Group with Access to Feed Export:** Configure which publisher groups should be able to export the full product feed contents.
-  [INSERT IMAGE HERE]
+  Select SFTP as your delivery method
+  Enter your file name, including the correct extension (`.csv`, `.txt`, `.xml`, etc.)
 
-### Step 4: Configure File Transfer Settings
+  > 📘 **Tip: Use Compression for Large Files**
+  >
+  > For large feeds, compress your file to reduce size and improve upload times. CJ SFTP supports `.zip` and `.gz` formats. When registering your filename, include the compression extension. For example: `example.xml.zip`. `[INSERT IMAGE HERE]`
+</SectionWhite>
 
-**Delivery Methods:** Select SFTP
-**File Name:** Input the name of your file (including the correct extension .csv, .txt, .xml, etc)
+<SectionWhite anchor="step5">
+  ### Step 5: Define Feed Content Parameters
 
-> 👍 **Tip: Use Compression for Large Files**
->
-> For large product feeds, we strongly recommend compressing your file to reduce its size and improve upload times. When using the SFTP transfer method, we support files compressed in both .zip and .gz formats.
->
-> When you register the filename in this step, be sure to include the compression extension. For example, if your feed file is example.xml and you compress it using zip, the filename might look like example.xml.zip.
-> [INSERT IMAGE HERE]
+  Field	Options / Notes
+  Format	Shopping Feed (retail) or Travel and Experiences Feed (travel)
+  Field to Use for Item Level Commissioning	Select the feed field used for commissioning; see the Item-Level Commissioning section for details
+  Target Country	Geographic market focus
+  Currency	USD, EUR, GBP, etc.
+  Content Language	Language for the product feed
+  Data Format	CSV, XML, or tab-delimited
+  Do you use quoted fields?	Yes or No — applicable to CSV, TAB, and Pipe delimited formats only
+  Price Field Currency Format	Specify your digit separator format `[INSERT IMAGE HERE]`
+</SectionWhite>
 
-### Step 5: Define Feed Content Parameters
+<SectionWhite anchor="step6">
+  ### Step 6: Receive Access Credentials
 
-* **Format:** Shopping Feed (retail products) or Travel and Experiences Feed (travel vertical)
-* **Field to Use for Item Level Commissioning:** If using Item Level Commissioning, select the field you wish to use. Please see the _Using Product Lists for Commissioning_ section for details.
-* **Target Country:** Geographic market focus
-* **Currency:** Pricing currency (USD, EUR, GBP, etc.)
-* **Content Language:** Language for the Product Feed
-* **Data Format:** CSV, XML, or tab-delimited
-* **Do you use quoted fields?:** select "Yes" or "No". Applicable to CSV, TAB and Pipe delimited formats only.
-* **Price Field Currency Format:** What kind of digit separators you use
-  [INSERT IMAGE HERE]
-
-### Step 6: Receive Access Credentials
-
-**First-Time Setup:**
-
-* SFTP credentials emailed to specified recipients
-* Credentials apply to all future feed subscriptions
-* Store credentials securely for automated processes
-
-**Additional Subscriptions:**
-
-* Reuse existing credentials
-* Reset available anytime (affects all subscriptions). SFTP password reset can be done by navigating to the Account > Subscriptions section of your CJ account and clicking on the "Reset SFTP Password button in the top right corner.
-  [INSERT IMAGE HERE]
+  First-Time Setup:
+  SFTP credentials are emailed to the specified recipients after your first setup. These credentials apply to all future feed subscriptions — store them securely for use in automated processes.
+  Additional Subscriptions:
+  Reuse your existing credentials. If needed, reset your SFTP password at any time by navigating to Account → Subscriptions and clicking Reset SFTP Password in the top right corner. Note that a password reset affects all feed subscriptions. `[INSERT IMAGE HERE]`
+</SectionWhite>
 
 ## Understanding Import Results and Errors
 
