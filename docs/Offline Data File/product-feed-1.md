@@ -37,26 +37,35 @@ metadata:
   </FeatureGrid>
 </SectionWhite>
 
-## File Transfer Methods
+<br />
 
-CJ offers multiple secure methods for uploading your product feeds. You can find the full list of available methods in the _Product Feeds Overview_ section. The following guide assumes use of feed import via SFTP.
+# File Transfer Methods
 
-### Using SFTP to set up your file transfer
+<SectionWhite anchor="transfer-methods">
+  CJ supports multiple secure methods for uploading your product feeds. You can review all available options in the Product Feeds Overview section of Account Manager. This guide covers setup using **SFTP**, the most common method.
+  Using SFTP
+  Select CJ SFTP as your delivery method during feed registration
+  Receive SFTP credentials via email after your first setup
+  Upload feed files to the root directory (`/`)
+  Maintain a consistent file name across all uploads
+</SectionWhite>
 
-**Setup Process:**
+<SectionWhite anchor="automation">
+  ### Automation and Import Frequency
 
-1. Select "CJ SFTP" during feed registration
-2. Receive credentials via email after first setup
-3. Upload files to root directory ("/")
-4. Maintain consistent file naming
+  To keep your product data accurate for publishers, follow these practices:
+  Automate your process. Generate and upload your feed automatically to avoid delays and errors from manual uploads.
+  Match frequency to catalog change rate. If prices or inventory update multiple times per day, schedule imports accordingly.
+  Use the Product API for real-time changes. For individual product updates such as flash sales or low-stock alerts, the API is more efficient than re-uploading a full feed.
 
-### Automation and Import Frequency
+  > 📘 **Note**
+  >
+  > \[Link to the Product API documentation here]
+</SectionWhite>
 
-To keep your product data accurate for publishers, we recommend these best practices:
-
-* **Automate your process.** The generation and SFTP upload of your product feed should be fully automated to avoid the errors and delays associated with manual uploads.
-* **Match frequency to your business needs.** Your import schedule should reflect how often your product catalog changes.
-* **Increase frequency for dynamic catalogs.** For example, if you update prices or inventory multiple times a day, your automated imports should be scheduled more frequently to keep partners in sync.
+> ❗️ **Important: Impact on Publisher Campaigns**
+>
+> Keeping your feed accurate is critical for Comparison Shopping Service (CSS) and paid search publishers. Their advertising platforms (such as Google Shopping) automatically validate that your feed prices and availability match your landing pages. Frequent mismatches can cause product ads to be disapproved and publisher campaigns to be suspended, directly harming your program's performance.
 
 > ❗️ **Important: Impact on Publisher Campaigns**
 >
