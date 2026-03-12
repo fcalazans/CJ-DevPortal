@@ -204,30 +204,7 @@ intervention.
   <Step title="Confirm Processing" description="CJ sends a status email upon file receipt and again after processing completes. Review any error reports for failed rows and resubmit them in a separate file." badge="Automated" badgeColor="#38bdf8" />
 </IntegrationSteps>
 
-#### Prerequisites for SFTP Access
-
-* SFTP credentials provided by CJ support team
-* Secure FTP client software
-* Regular file transfer schedule coordination
-
-#### Step 1: SFTP Setup
-
-1. Contact CJ support to request SFTP access
-2. Receive credentials and server connection details
-3. Test connection and file transfer capabilities
-
-#### Step 2: Automated File Transfer
-
-1. Generate cancellation files in the required CSV format
-2. Place files in the root of the SFTP directory
-3. Use secure file naming conventions (include date/time stamps)
-4. Transfer files to CJ's SFTP server at scheduled times
-
-#### Step 3: File Processing Confirmation
-
-1. Processing status emails are sent upon file receipt and after processing completion.
-2. Review error logs for any failed cancellations
-3. Implement retry logic for failed transfers
+<br />
 
 <br />
 
