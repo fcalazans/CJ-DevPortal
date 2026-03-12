@@ -8,7 +8,7 @@ metadata:
 ---
 # Order Restatements
 
-Use the `restateOrders` GraphQL mutation to programmatically modify existing order attributes — commissions, item quantities, discounts, and more. Restatements can be sent for any commissionable order that is not already locked or closed. 
+Use the `restateOrders` GraphQL mutation to programmatically modify existing order attributes — commissions, item quantities, discounts, and more. Restatements can be sent for any commissionable order that is not already locked or closed.
 
 ***
 
@@ -332,42 +332,7 @@ Successful restatements create **two new records** in Commission Detail reportin
 
 ## Processing Requests
 
-When your Tracking API request is sent successfully, CJ's order processing system validates the following:
-
-<FilterableParamTable
-  columns={[
-    { key: "check",  label: "Validation Check" },
-    { key: "detail", label: "What CJ Verifies" }
-  ]}
-  filters={[]}
-  searchKeys={["check", "detail"]}
-  rows={[
-    {
-      check:  "Order exists",
-      detail: "For restatements and cancellations, the order must be found in CJ's system and must be a commissionable order."
-    },
-    {
-      check:  "Order is not locked or closed",
-      detail: "The order must be in a state that allows changes."
-    },
-    {
-      check:  "Action ID ownership",
-      detail: "The Action Tracker ID must belong to the same account as the Enterprise ID provided in the request."
-    },
-    {
-      check:  "Commissionability unchanged",
-      detail: "Restatements cannot change a commissionable order to non-commissionable."
-    },
-    {
-      check:  "Publisher commission unchanged",
-      detail: "Restatements cannot change which publisher earns commission on the order."
-    },
-    {
-      check:  "Status field present (open-ended locking)",
-      detail: "For orders with an open-ended locking cycle, the Status field must be included in the restatement or cancellation request."
-    }
-  ]}
-/>
+<br />
 
 ***
 
@@ -388,59 +353,5 @@ When your Tracking API request is sent successfully, CJ's order processing syste
 * Always include the `status` field for orders with open-ended locking cycles
 * Monitor processing results through Commission Detail reports
 * Test thoroughly in Test Mode before deploying to production
-
-***
-
-## Troubleshooting
-
-<AdvancedTable
-  data={[
-    {
-      "Issue": "Request accepted but order not restated",
-      "Possible Cause": "Order is locked or closed",
-      "Solution": "Verify order status before restating. Test Mode does not validate lock/close status."
-    },
-    {
-      "Issue": "Order not found",
-      "Possible Cause": "Incorrect orderId or enterpriseId",
-      "Solution": "Verify the order exists in CJ's system and belongs to your account."
-    },
-    {
-      "Issue": "Restatement makes order non-commissionable",
-      "Possible Cause": "Invalid coupon code or excluded attribute submitted",
-      "Solution": "Review order attributes for exclusions before submission. The restatement will fail and the order will not be changed."
-    },
-    {
-      "Issue": "Processing delays",
-      "Possible Cause": "High volume period",
-      "Solution": "Allow up to 2 hours for processing to complete."
-    },
-    {
-      "Issue": "Open-ended locking error",
-      "Possible Cause": "Missing status field",
-      "Solution": "Include the status field with a value of Pending or Accepted."
-    },
-    {
-      "Issue": "cjEvent not updated",
-      "Possible Cause": "cjEvent value differs from original order",
-      "Solution": "CJ's system will not use a cjEvent value that differs from the original order. This is expected behavior."
-    }
-  ]}
-/>
-
-### Getting Help
-
-If restatements fail to process after successful submission:
-
-1. Check Commission Detail reports for error indicators
-2. Verify all required fields were included and the order is in a valid state
-3. Contact CJ by logging into the **Support Center** to update an existing case or create a new one
-
-Include the following when contacting support:
-
-* `submissionId`
-* API mutation details used
-* Time of request
-* Original order details
 
 <br />
