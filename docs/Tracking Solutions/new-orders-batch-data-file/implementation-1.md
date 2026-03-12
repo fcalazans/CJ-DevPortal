@@ -196,7 +196,7 @@ Item-level data is required for Advanced Sale Actions (item-based commissions). 
     {
       name: "items",
       description: "Combined field for passing all item-level data in a single column. Includes SKU, unit price, quantity, and optional item discount per line item. Separate multiple items with double semicolons (;;).",
-      required: "Conditionally Required for Advanced Actions",
+      required: "Required",
       expandable: true,
       details: {
         type: "String",
@@ -213,7 +213,7 @@ Item-level data is required for Advanced Sale Actions (item-based commissions). 
     {
       name: "itemSku",
       description: "Item SKU for each product in the cart. Use as an alternative to the combined items field. Multiple values separated by a semicolon.",
-      required: "Conditionally Required for Advanced Actions",
+      required: "Required",
       expandable: true,
       details: {
         type: "String",
@@ -225,7 +225,7 @@ Item-level data is required for Advanced Sale Actions (item-based commissions). 
     {
       name: "itemUnitPrice",
       description: "Unit price for each item in the cart. Corresponds positionally to itemSku values. Multiple values separated by a semicolon.",
-      required: "Conditionally Required for Advanced Actions",
+      required: "Required",
       expandable: true,
       details: {
         type: "Decimal",
@@ -237,7 +237,7 @@ Item-level data is required for Advanced Sale Actions (item-based commissions). 
     {
       name: "itemQuantity",
       description: "Quantity of each item purchased. Corresponds positionally to itemSku values. Multiple values separated by a semicolon.",
-      required: "Conditionally Required for Advanced Actions",
+      required: "Required",
       expandable: true,
       details: {
         type: "Integer",
@@ -249,7 +249,7 @@ Item-level data is required for Advanced Sale Actions (item-based commissions). 
     {
       name: "itemDiscount",
       description: "Item-level discount for each SKU. Applies to the total for that SKU across all units. Multiple values separated by a semicolon. Use 0 for items with no discount.",
-      required: "Optional",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "Decimal",
