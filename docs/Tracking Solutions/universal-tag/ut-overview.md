@@ -19,7 +19,7 @@ next:
 <SectionWhite anchor="what">
   The Universal Tag is a lightweight JavaScript tag placed on your website pages. It serves two functions:
 
-  **Page Visit Tracking** — Placed on all pages from the homepage through the shopping cart, the page visit tag captures browsing activity and enables CJ to understand how affiliate-referred customers navigate your site.
+  **Page Visit Tracking** — Placed on all pages from the homepage through to the shopping cart, the page visit tag captures browsing activity and enables CJ to understand how affiliate-referred customers navigate your site.
 
   **Conversion Tracking** — Placed on your order confirmation page, the conversion tag reports completed transactions back to CJ so that affiliate partners are accurately commissioned.
 </SectionWhite>
@@ -41,33 +41,15 @@ next:
 # Integration Steps
 
 <IntegrationSteps>
-  <Step
-    title="Server-Side Cookie"
-    description="Capture CJ's click ID (cjevent) from affiliate link URLs and store it in a server-side cje cookie with a 13-month duration."
-    href="/docs/server-side-cookie"
-  />
-  <Step
-    title="Page Visit Tags"
-    description="Add the CJ page visit tag to all site pages (homepage, category, product, cart, etc.) to track browsing activity."
-    href="/docs/page-visit-tags"
-  />
-  <Step
-    title="Conversion Tag"
-    description="Add the CJ conversion tag to your order confirmation page to report completed transactions."
-    href="/docs/conversion-tag"
-  />
-  <Step
-    title="Concurrent Tracking"
-    description="Set up a server-side tracking method (GraphQL API, Data File Import, or S2S Postback) to run alongside the Universal Tag."
-    badge="Recommended"
-    badgeColor="#fbbf24"
-    href="/docs/concurrent-tracking"
-  />
-  <Step
-    title="Testing & QA"
-    description="Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate."
-    href="/docs/testing-qa"
-  />
+  <Step title="Server-Side Cookie" description="Capture CJ's click ID (cjevent) from affiliate link URLs and store it in a server-side cje cookie with a 13-month duration." href="/docs/server-side-cookie" />
+
+  <Step title="Page Visit Tags" description="Add the CJ page visit tag to all site pages (homepage, category, product, cart, etc.) to track browsing activity." href="/docs/page-visit-tags" />
+
+  <Step title="Conversion Tag" description="Add the CJ conversion tag to your order confirmation page to report completed transactions." href="/docs/conversion-tag" />
+
+  <Step title="Concurrent Tracking" description="Set up a server-side tracking method (GraphQL API, Data File Import, or S2S Postback) to run alongside the Universal Tag." badge="Recommended" badgeColor="#fbbf24" href="/docs/concurrent-tracking" />
+
+  <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate." href="/docs/testing-qa" />
 </IntegrationSteps>
 
 # Concurrent Tracking
