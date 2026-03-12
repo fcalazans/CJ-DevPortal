@@ -89,7 +89,7 @@ All valid requests will be run through order processing and posted into producti
 
 Use the `restateOrders` mutation to submit order restatements. Send the full current state of the order — not a partial update.
 
-```graphql
+```graphql Travel
 mutation {
   restateOrders(restatedOrders:{
     enterpriseId: 1234567,
@@ -128,6 +128,45 @@ mutation {
     errors { message, fields }
   }
 }
+```
+```graphql Retail
+mutation {
+  restateOrders(restatedOrders:{
+    enterpriseId: 1234567,
+    actionTrackerId: 123456,
+    orderId: "abc12345",
+    updateTime: "2025-10T01:01:01.0-07:00",
+    verticalParameters: {
+        advertiserVertical: Retail,
+        customerStatus: "return",
+        customerCountry: "US",
+        category: "Outerwear"
+    },
+    items: [
+       { unitPrice: 100.75, quantity: 1, sku: "sku1", discount: 50.50 },
+       { unitPrice: 100, quantity: 1, sku: "sku2", discount: 0.00 }
+    ],
+    amount: 200.75,
+    coupon: "50OFF",
+    discount: 50.50
+  }) {
+    orders {
+      submissionId,
+      orderReceivedTime,
+      updateTime,
+      verticalParameters { advertiserVertical, customerStatus, customerCountry, category}
+      advertiser { enterpriseId }
+      actionTracker { id }
+      orderId
+      discount
+      items { unitPrice, quantity, sku, discount }
+			coupon
+    }
+    errors { message, fields }
+  }
+}
+```
+```graphql Finance
 ```
 
 ### cURL Example
