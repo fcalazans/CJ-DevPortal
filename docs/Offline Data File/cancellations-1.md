@@ -233,13 +233,6 @@ Once your cancellation file is processed:
 * Resubmit only failed rows, not the full file, to avoid duplicate
   cancellation attempts
 
-### File Upload Best Practices
-
-* Validate file format before uploading
-* Use consistent naming conventions
-* Monitor processing status
-* Maintain backup copies of uploaded files
-
 ## Troubleshooting Common Issues
 
 ### File Upload Issues
