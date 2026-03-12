@@ -95,9 +95,10 @@ mutation {
     enterpriseId: 1234567,
     actionTrackerId: 123456,
     orderId: "abc12345",
-    updateTime: "2026-10T01:01:01.0-07:00",
+    updateTime: "2026-10-10T01:01:01.0-07:00",
     verticalParameters: {
         advertiserVertical: Travel,
+        endDateTime: "2026-11-20T00:00:00.0-7:00",
         confirmationNumber: "YN25890C",
         originCity: "Los Angeles",
         originState: "California",
@@ -111,7 +112,6 @@ mutation {
     ],
     amount: 200.75,
     discount: 50.50,
-    endDateTime: "",
     status: "Accepted"
   }) {
     orders {
