@@ -30,13 +30,13 @@ The first row of your file must contain the field names you intend to submit. On
   params={[
     {
       name: "companyId",
-      description: "Return either companyId or enterpriseId — at least one account identifier must be present in each record.",
+      description: "Return either `companyId` or `enterpriseId` — at least one account identifier must be present in each record.",
       required: "Required",
       expandable: false,
       details: {
-        type: "Integer",
-        examples: [{ value: "123456" }],
-        note: "Locate this in your CJ Account Manager dashboard under Account > Settings.",
+        type: "",
+        examples: [{ value: "" }],
+        note: "",
       },
     },
     {
@@ -45,8 +45,8 @@ The first row of your file must contain the field names you intend to submit. On
       required: "Required",
       expandable: false,
       details: {
-        type: "Integer",
-        examples: [{ value: "2532539845" }],
+        type: "",
+        examples: [{ }],
       },
     },
     {
