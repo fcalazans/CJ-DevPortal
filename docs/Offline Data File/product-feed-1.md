@@ -4,6 +4,23 @@ deprecated: false
 hidden: true
 icon: far fa-box
 metadata:
+  title: Product Feed
+  description: >-
+
+    Meta Description: Complete step-by-step guide for setting up CJ product
+    feeds. Learn file formats, upload methods, troubleshooting, and best
+    practices for affiliate marketing success.
+  keywords:
+    - CJ product feed
+    - Commission Junction product feed
+    - CJ feed setup
+    - affiliate product feed
+    - CJ SFTP upload
+    - product feed troubleshooting
+    - Google Shopping feed format
+    - product feed errors
+    - feed subscription setup
+    - CJ Developer Portal
   robots: index
 ---
 <br />
