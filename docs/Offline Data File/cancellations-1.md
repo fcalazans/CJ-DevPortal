@@ -34,7 +34,7 @@ is best suited for high-volume, scheduled, or batch cancellation workflows.
   ]}
 />
 
-Managing affiliate program transactions includes handling order cancellations for various reasons such as returns or refunds. CJ Affiliate provides three distinct methods for processing order cancellations, each designed to meet different operational needs and technical capabilities.
+<br />
 
 ## When to Use Bulk File Upload
 
@@ -45,7 +45,7 @@ Bulk file upload is the right choice when you:
 * Run scheduled reconciliation processes (daily, weekly, or monthly)
 * Prefer batch processing over real-time API calls
 
-### File Format Requirements
+## File Format Requirements
 
 CJ accepts cancellation files in **CSV format only**. Each file must
 follow the column structure below.
