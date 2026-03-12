@@ -27,10 +27,12 @@ metadata:
 
 ## Supported Mobile Measurement Partners
 
+## Supported Mobile Measurement Partners
+
 <SectionWhite anchor="supported MMP">
   CJ has established partnerships with the following MMPs, each offering robust attribution and tracking capabilities.
 
-  <a href="#kochava" style={{ textDecoration: "none" }}>
+  <a href="/docs/mmp/kochava" style={{ textDecoration: "none" }}>
     <FeatureWhite
       icon="📡"
       title="Kochava"
@@ -45,12 +47,12 @@ metadata:
             <li>Cross-device and cross-channel attribution</li>
           </ul>
           <p><strong>Setup complexity:</strong> Moderate — requires SDK implementation and postback configuration within the Kochava dashboard.</p>
-          <p>📄 <a href="https://placeholder-kochava-docs-url.com">Kochava Official Documentation</a></p>
+          <p>📄 <a href="https://placeholder-kochava-docs-url.com" onClick={(e) => e.stopPropagation()}>Kochava Official Documentation</a></p>
         </div>
       }
     />
   </a>
-  <a href="#branch" style={{ textDecoration: "none" }}>
+  <a href="/docs/mmp/branch" style={{ textDecoration: "none" }}>
     <FeatureWhite
       icon="🌿"
       title="Branch"
@@ -65,12 +67,12 @@ metadata:
             <li>Universal Ads support for broad channel coverage</li>
           </ul>
           <p><strong>Setup complexity:</strong> Moderate — SDK implementation is straightforward; deep link configuration requires additional setup.</p>
-          <p>📄 <a href="https://placeholder-branch-docs-url.com">Branch Official Documentation</a></p>
+          <p>📄 <a href="https://placeholder-branch-docs-url.com" onClick={(e) => e.stopPropagation()}>Branch Official Documentation</a></p>
         </div>
       }
     />
   </a>
-  <a href="#adjust" style={{ textDecoration: "none" }}>
+  <a href="/docs/mmp/adjust" style={{ textDecoration: "none" }}>
     <FeatureWhite
       icon="🎛️"
       title="Adjust"
@@ -85,12 +87,12 @@ metadata:
             <li>GDPR and privacy-compliant data handling</li>
           </ul>
           <p><strong>Setup complexity:</strong> Low to moderate — well-documented SDK with a streamlined postback setup.</p>
-          <p>📄 <a href="https://placeholder-adjust-docs-url.com">Adjust Official Documentation</a></p>
+          <p>📄 <a href="https://placeholder-adjust-docs-url.com" onClick={(e) => e.stopPropagation()}>Adjust Official Documentation</a></p>
         </div>
       }
     />
   </a>
-  <a href="#appsflyer" style={{ textDecoration: "none" }}>
+  <a href="/docs/mmp/appsflyer" style={{ textDecoration: "none" }}>
     <FeatureWhite
       icon="🚀"
       title="AppsFlyer"
@@ -105,12 +107,12 @@ metadata:
             <li>Data clean room and privacy-preserving measurement tools</li>
           </ul>
           <p><strong>Setup complexity:</strong> Moderate to high — feature-rich platform with extensive configuration options.</p>
-          <p>📄 <a href="https://placeholder-appsflyer-docs-url.com">AppsFlyer Official Documentation</a></p>
+          <p>📄 <a href="https://placeholder-appsflyer-docs-url.com" onClick={(e) => e.stopPropagation()}>AppsFlyer Official Documentation</a></p>
         </div>
       }
     />
   </a>
-  <a href="#button" style={{ textDecoration: "none" }}>
+  <a href="/docs/mmp/button" style={{ textDecoration: "none" }}>
     <FeatureWhite
       icon="🛒"
       title="Button"
@@ -125,7 +127,7 @@ metadata:
             <li>Real-time performance insights</li>
           </ul>
           <p><strong>Setup complexity:</strong> Low — streamlined setup focused specifically on mobile commerce use cases.</p>
-          <p>📄 <a href="https://placeholder-button-docs-url.com">Button Official Documentation</a></p>
+          <p>📄 <a href="https://placeholder-button-docs-url.com" onClick={(e) => e.stopPropagation()}>Button Official Documentation</a></p>
         </div>
       }
     />
