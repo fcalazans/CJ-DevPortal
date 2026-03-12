@@ -30,21 +30,32 @@ The first row of your file must contain the field names you intend to submit. On
   params={[
     {
       name: "companyId",
-      description: "<>Return either <code>companyId</code> or <code>enterpriseId</code> — at least one account identifier must be present.</>,",
+      description: "Return either companyId or enterpriseId — at least one account identifier must be present.",
       required: "Required",
       expandable: false,
     },
     {
       name: "enterpriseId",
-      description: "Return either `companyId` or `enterpriseId` — at least one account identifier must be present in each record.",
+      description: "Return either companyId or enterpriseId — at least one account identifier must be present in each record.",
       required: "Required",
       expandable: false,
     },
     {
       name: "subscriptionId",
-      description: "The Subscription ID for this new order data file - only one `subcriptionId` is accepted per file.",
+      description: "The Subscription ID for this new order data file - only one subcriptionId is accepted per file.",
       required: "Required",
       expandable: false,
+    },
+    {
+      name: "actionTrackerId",
+      description: "This is a static value provided by CJ. Each account may have multiple actions and each will be referenced by a different actionTrackerId value.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "Integer",
+        examples: [{ value: "5634" }],
+        note: "The Action ID must belong to the same account as the Enterprise ID in the request.",
+      },
     },
     {
       name: "orderId",
@@ -58,18 +69,7 @@ The first row of your file must contain the field names you intend to submit. On
           { value: "Order145683" },
           { value: "ORD-2024-001234" },
         ],
-        note: "Do not include PII such as full or partial email addresses. URL-encode any special characters or extra spaces. A unique order is defined by Order ID + Action ID + Enterprise ID.",
-      },
-    },
-    {
-      name: "actionTrackerId",
-      description: "The CJ-assigned Action Tracker ID for the commissionable sale or lead.",
-      required: "Required",
-      expandable: false,
-      details: {
-        type: "Integer",
-        examples: [{ value: "5634" }],
-        note: "The Action ID must belong to the same account as the Enterprise ID in the request.",
+        note: "Do not include PII such as full or partial email addresses.",
       },
     },
     {
