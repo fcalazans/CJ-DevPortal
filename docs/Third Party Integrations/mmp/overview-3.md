@@ -27,73 +27,87 @@ metadata:
 
 ## Supported Mobile Measurement Partners
 
+<SectionWhite anchor="supported MMP">
+  CJ has established partnerships with the following MMPs, each offering robust attribution and tracking capabilities.
 
+  ### [Kochava](kochava-integration)
+  Industry-leading attribution platform with advanced fraud detection and flexible event tracking.
 
-<a href="#kochava" style={{ textDecoration: "none" }}>
-  <FeatureWhite
-    icon="📡"
-    title="Kochava"
-    description="Best for: Advertisers who need granular fraud detection and highly customizable event tracking across a large app portfolio.
+  ### [Branch](branch-integration)
+  Deep linking and attribution platform specializing in user journey optimization and cross-platform tracking.
 
-Key features: Advanced fraud detection with real-time blocking · Flexible custom event and postback configuration · Robust audience segmentation and retargeting tools · Cross-device and cross-channel attribution
+  ### [Adjust](adjust-integration)
+  Mobile measurement solution with comprehensive fraud prevention and audience segmentation tools.
 
-Setup complexity: Moderate — requires SDK implementation and postback configuration within the Kochava dashboard.
+  ### [AppsFlyer](appsflyer-integration)
+  Enterprise-grade attribution platform with extensive partner integrations and analytics capabilities.
 
-📄 Kochava Official Documentation"
-  />
-</a>
-<a href="#branch" style={{ textDecoration: "none" }}>
-  <FeatureWhite
-    icon="🌿"
-    title="Branch"
-    description="Best for: Advertisers focused on seamless deep linking and optimizing the full user journey from click to conversion.
+  ### [Button](button-integration)
+  Mobile commerce platform focused on optimizing the purchase journey and driving incremental revenue.
+</SectionWhite>
 
-Key features: Industry-leading deep linking across all platforms · Cross-platform attribution (web, app, email, ads) · User journey visualization and funnel analytics · Universal Ads support for broad channel coverage
+## Integration Prerequisites
 
-Setup complexity: Moderate — SDK implementation is straightforward; deep link configuration requires additional setup.
+<IntegrationSteps title="Before You Begin">
+  <Step title="A mobile app published or in development" description="iOS and/or Android app required." />
+  <Step title="An account with your chosen MMP" description="Must be one of CJ's supported partners: Kochava, Branch, Adjust, AppsFlyer, or Button." />
+  <Step title="Access to your app's development environment" description="You or your dev team will need to implement the MMP SDK." />
+  <Step title="Defined business objectives for mobile tracking" description="Know which events you want to track and what actions should trigger affiliate commission." />
+</IntegrationSteps>
 
-📄 Branch Official Documentation"
-  />
-</a>
-<a href="#adjust" style={{ textDecoration: "none" }}>
-  <FeatureWhite
-    icon="🎛️"
-    title="Adjust"
-    description="Best for: Advertisers looking for a balance of strong fraud prevention, clean reporting, and audience management.
+## Common Client Questions
 
-Key features: Comprehensive fraud prevention suite · Audience builder for retargeting and suppression · Real-time reporting and customizable dashboards · GDPR and privacy-compliant data handling
+<SectionWhite anchor="MMP FAQ">
 
-Setup complexity: Low to moderate — well-documented SDK with a streamlined postback setup.
+  ### Why do I need an MMP instead of direct tracking?
 
-📄 Adjust Official Documentation"
-  />
-</a>
-<a href="#appsflyer" style={{ textDecoration: "none" }}>
-  <FeatureWhite
-    icon="🚀"
-    title="AppsFlyer"
-    description="Best for: Enterprise advertisers with complex multi-channel programs who need deep analytics and a wide partner ecosystem.
+  MMPs provide a single integration that handles attribution across all your marketing channels, with built-in fraud protection and detailed analytics — saving you the complexity of building and maintaining direct tracking.
 
-Key features: One of the largest partner integration networks available · Advanced ROI analytics and LTV measurement · Protect360 fraud protection suite · Data clean room and privacy-preserving measurement tools
+  **Key benefits:**
+  * Universal attribution across all marketing channels
+  * Advanced fraud protection
+  * Simplified integration through one SDK
+  * Detailed analytics and reporting
+  * Cross-device user journey tracking
 
-Setup complexity: Moderate to high — feature-rich platform with extensive configuration options.
+  ---
 
-📄 AppsFlyer Official Documentation"
-  />
-</a>
-<a href="#button" style={{ textDecoration: "none" }}>
-  <FeatureWhite
-    icon="🛒"
-    title="Button"
-    description="Best for: Retail and commerce advertisers focused on driving high-intent mobile purchases and maximizing cart conversions.
+  ### Which events can I track?
 
-Key features: Optimized mobile commerce and checkout experiences · Incremental revenue measurement · Publisher-friendly deep linking for affiliate partners · Real-time performance insights
+  You can track any in-app event your MMP supports, including app installs, user registrations, purchases, add-to-cart actions, content views, subscription activations, and custom events specific to your app.
 
-Setup complexity: Low — streamlined setup focused specifically on mobile commerce use cases.
+  ---
 
-📄 Button Official Documentation"
-  />
-</a>
+  ### Do I need separate integrations for iOS and Android?
+
+  No. While you'll implement the MMP SDK in both your iOS and Android apps, you typically configure one integration in CJ that handles both platforms. Each platform may require specific setup steps within your MMP account.
+
+  ---
+
+  ### Will this affect my existing web tracking?
+
+  No. Mobile app tracking through an MMP is completely separate from web-based tracking. Your existing web affiliate tracking will continue to function independently. All mobile app tracking will be through a separate Action/Type ID.
+
+  ---
+
+  ### What data is shared with CJ?
+
+  Your MMP sends only the specific conversion data you configure — such as anonymous device identifiers, event names and timestamps, order values and item details, and any custom parameters you define. Personal identifying information (PII) should never be passed to CJ.
+
+</SectionWhite>
+
+## Getting Started
+
+<SectionWhite anchor="next-steps">
+
+  ### Your Next Steps
+
+  1. **Select your MMP** from the supported partners listed above
+  2. **Complete the App Tracking Questionnaire** (see below)
+  3. **Implement the integration** following your MMP's specific guide
+  4. **Test thoroughly** before launching to production
+
+</SectionWhite>
 
 ## Integration Prerequisites
 
