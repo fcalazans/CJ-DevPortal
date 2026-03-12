@@ -263,268 +263,210 @@ metadata:
   Reuse your existing credentials. If needed, reset your SFTP password at any time by navigating to Account → Subscriptions and clicking Reset SFTP Password in the top right corner. Note that a password reset affects all feed subscriptions. `[INSERT IMAGE HERE]`
 </SectionWhite>
 
-## Understanding Import Results and Errors
-
-### Import Notification Emails
-
-After each feed upload, you'll receive email notifications about the import status:
-
-**Receipt Email:**
-
-* Confirms file was received
-* Includes basic file information
-* Sent immediately after upload
-
-**Results Email:**
-
-* Detailed import statistics
-* Error reports and warnings
-* Processing completion status
-* Sent after feed processing (typically within 24 hours)
-  [INSERT IMAGE HERE]
-
-> ⚠️ **Troubleshooting:** No receipt email within 24 hours usually indicates a transfer problem. Check file naming and upload method.
-
-### Import Results Report Structure
-
-**Success Metrics:**
-
-* Total products processed
-* Successfully imported items
-* Updated existing products
-* New products added
-
-**Error Summary:**
-
-* Critical errors preventing import
-* Warnings about data quality
-* Field-specific issues
-* Validation failures
-
-**Detailed Error Breakdown:**
-
-* Line numbers with issues
-* Specific field problems
-* Recommended corrections
-* Impact on product visibility
-  [INSERT IMAGE HERE]
-
-## Troubleshooting Common Issues
-
-### File Transfer Problems
-
-**Symptom:** File sent but not received
-
-**Diagnostic Steps:**
-
-* **Verify File Name:** Must exactly match registered name including file extension
-* **Check Email Address:** Confirm notification email is correct
-* **SFTP Directory:** Ensure file uploaded to root directory ("/")
-* **Upload Timing:** Compare upload date with last import date
-* **Method Verification:** Confirm selected transfer method matches actual upload
-
-**Resolution Actions:**
-
-* Correct file naming inconsistencies
-* Update notification email in subscription settings
-* Verify SFTP connection and directory path
-* Contact CJ support if discrepancies persist
-
-### Feed Processing Errors
-
-#### Missing Required Field Error
-
-**Cause:** Required fields are empty or incorrectly formatted
-
-**Solution:**
-
-* Review CJ's required field list [INSERT LINK HERE TO FIELD LIST]
-* Validate data completeness in source system
-* Check field mapping in feed generation process
-* Test with minimal required fields template
-
-#### Expected X but got Y fields Error
-
-**Cause:** Column count mismatch in CSV format
-
-**Common Issues:**
-
-* Missing or extra commas in data
-* Incorrect use of quoted fields
-* Header row mismatch with data rows
-
-**Solution:**
-
-* Verify CSV formatting consistency
-* Check quoted field usage
-* Validate header row structure
-* Test with small sample file
-
-#### Identifier_exists Validation Errors
-
-**New Product Requirements:**
-
-* `brand` + `gtin` + `identifier_exists` = 'yes' (or blank)
-* OR `brand` + `mpn` + `identifier_exists` = 'yes' (or blank)
-* OR `brand` + `identifier_exists` = 'no'
-
-**Used/Refurbished Product Requirements:**
-
-* `identifier_exists` = 'no' (required)
-
-**Resolution Process:**
-
-* Review product condition settings
-* Verify brand information accuracy
-* Check GTIN/MPN data quality
-* Update identifier_exists values appropriately
-
-### XML Feed Specific Issues
-
-#### "Head of Empty List" Error
-
-**Cause:** Incorrect XML header structure
-
-**Correct Format:**
-
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<feed>
-<item>
-```
-
-**Solution:**
-
-* Validate XML header syntax
-* Ensure proper feed and item element structure
-* Check encoding specification
-* Test XML validation before upload
-
-### Missing Results Email
-
-**Troubleshooting Steps:**
-
-* Wait full 24 hours for processing completion
-* Check spam/junk folders
-* Verify email address in subscription settings
-* Contact support with receipt email copy and feed file
-
-## Best Practices and Optimization
-
-### Feed Quality Guidelines
-
-**Data Accuracy:**
-
-* Maintain current pricing and availability
-* Use high-quality product descriptions
-* Include accurate product categorization
-* Validate URLs and links regularly
-
-**Update Frequency:**
-
-* Daily updates recommended for dynamic inventory
-* Weekly minimum for stable catalogs
-* Real-time updates for flash sales and promotions
-* Consistent scheduling for automated feeds
-
-**Performance Optimization:**
-
-* Keep file sizes manageable (under 1GB when possible)
-* Use efficient data formats (CSV for large feeds)
-* Implement incremental updates when available
-* Monitor import processing times
-
-## Using Product Lists for Commissioning
-
-Item-Level Commissioning is a powerful feature that allows you to set different commission rates for specific groups of products. By creating Product Lists, you can incentivize publishers to promote items with higher margins or strategic importance, such as private label brands or specific product categories.
-
-This guide will walk you through the setup process and provide key best practices to ensure your commissioning strategy is successful.
-
-### How It Works: A Conceptual Overview
-
-The feature works by mapping products from your feed to designated Product Lists that you create in your CJ Account Manager. You then assign unique commission rates to these lists in your program terms. When a conversion occurs, our system checks if the purchased item belongs to a commissioned Product List and applies the specific rate you've set.
-
-### Step-by-Step Setup Guide
-
-Follow these steps to set up Item-Level Commissioning:
-
-1. **Define Your Commissioning Categories:** First, decide which groups of products you want to commission differently. Common strategies include grouping by:
-   * Specific brands
-   * Product types (e.g., "Footwear", "Electronics")
-   * High-margin categories
-
-2. **Populate Your Product Feed:** Choose one of the supported fields (see Best Practices below) and populate it with the exact category names you defined in Step 1. For example, for all products of your private brand "Evergreen," you would place the value `Evergreen` into the `custom_label_0` field for each of those products.
-
-3. **Create Product Lists in Your CJ Account:** In the CJ Account Manager, navigate to the **Products > Product Lists** section and create new lists. The names of these lists must exactly match the values you used in your feed file (e.g., create a list named `Evergreen`).
-
-   > **Note:** Steps 2 and 3 can be done in any order, as long as the names match perfectly before the feed is processed.
-
-4. **Assign Commissions in Program Terms:** Add the Product Lists you created to your program terms and assign the desired commission rate to each one.
-
-5. **Configure Your Feed Subscription:** During the feed subscription setup, select the specific feed field you populated in Step 2 from the "Field to Use for Item Level Commissioning" dropdown menu.
-
-6. **Verify the Import:** After your next feed import, the system will use the values in your chosen field to automatically assign the corresponding product IDs to the correct Product Lists. When a transaction is reported for one of those product IDs, the special commission rate will be applied.
-
-### Best Practices for Success
-
-Following these best practices from the start will prevent common issues and future rework.
-
-#### Choosing the Right Field (Especially for Google Shopping Feeds)
-
-The field you use to define your commissioning categories is critical. Supported fields vary by feed type.
-
-> ❗️ **Important: The brand Field Workaround for Google Shopping Feeds**
->
-> The standard `brand` field is not supported for Item-Level Commissioning in Google Shopping feeds. If you want to set commissions by brand, you must copy the brand names into a supported field, such as `custom_label_0`.
-
-**For Shopping (Google Format) Feeds, you can use:**
-
-* `google_product_category`
-* `product_type`
-* `custom_label_0`, `custom_label_1`, `custom_label_2`, `custom_label_3`, `custom_label_4` (Recommended for flexibility)
-
-**For Travel and Experiences Feeds, you can use:**
-
-* `brand` and `brand_id`
-* `category_name`
-* `city`, `country`, `province_state`
-* `travel_type`
-* `custom_identifier_1`, `custom_identifier_2`
-* `custom_label_0-4`
-
-#### Future-Proof Your Feed: Populate for All Products
-
-Even if you only plan to set special commissions for a few categories today, we recommend populating your chosen commissioning field (e.g., `custom_label_0`) for all products in your feed.
-
-This approach makes your feed future-proof. If you later decide to offer a special commission for a new brand or category, the data will already be in place. You will only need to create the corresponding Product List in the CJ UI and update your program terms, with no changes required to your feed generation process.
-
-> **Note:** You do not need to create Product Lists for every value immediately. If a value appears in your feed that does not match an existing Product List, the system will generate a non-critical warning during the import, but the products will still be processed successfully.
-
-#### Naming Your Product Lists
-
-* **Use Descriptive Names:** Always use clear, human-readable names for your product lists (e.g., `High_Margin_Products`, `Private_Brand_Apparel`).
-* **Avoid Using Only Numbers:** Naming a list "9" can be highly misleading for publishers, who might confuse it with a 9% commission rate. If you must use internal codes, be prepared to provide a clear mapping for your publishers so they understand what they are promoting.
-
-#### Maintain Consistency
-
-Your feed subscription can only use a single field to populate all of your product lists. You choose this field in the "Field to Use for Item Level Commissioning" setting. Therefore, you must be consistent and place all of your commissioning category values within that one chosen column in your feed.
-
-***
-
-## Meta Description
-
-Complete step-by-step guide for setting up CJ product feeds. Learn file formats, upload methods, troubleshooting, and best practices for affiliate marketing success.
-
-## Keywords
-
-* CJ product feed
-* Commission Junction product feed
-* CJ feed setup
-* Product feed guide
-* Affiliate product feed
-* CJ SFTP upload
-* Product feed troubleshooting
-* Google Shopping feed format
-* Product feed errors
-* Feed subscription setup
-* CJ Developer Portal
+<br />
+
+# Understanding Import Results and Errors
+
+<SectionWhite anchor="notifications">
+  ### Import Notification Emails
+
+  After each upload, you will receive two emails:
+  Email	When Sent	Contents
+  Receipt Email	Immediately after upload	Confirms file was received; includes basic file info
+  Results Email	After processing (typically within 24 hours)	Import statistics, error reports, processing status `[INSERT IMAGE HERE]`
+
+  > ⚠️ **Troubleshooting**
+  >
+  > No receipt email within 24 hours usually indicates a transfer problem. Check file naming and upload method.
+</SectionWhite>
+
+<SectionWhite anchor="results-report">
+  ### Import Results Report Structure
+
+  Success Metrics:
+  Total products processed
+  Successfully imported items
+  Updated existing products
+  New products added
+  Error Summary:
+  Critical errors preventing import
+  Warnings about data quality
+  Field-specific issues
+  Validation failures
+  Detailed Error Breakdown:
+  Line numbers with issues
+  Specific field problems
+  Recommended corrections
+  Impact on product visibility
+  `[INSERT IMAGE HERE]`
+</SectionWhite>
+
+<br />
+
+# Troubleshooting Common Issues
+
+<SectionWhite anchor="transfer-problems">
+  ### File Transfer Problems
+
+  Symptom: File sent but not received
+  Diagnostic Steps:
+  Verify file name — Must exactly match the registered name, including the file extension
+  Check notification email — Confirm the address in your subscription settings is correct
+  Confirm SFTP directory — File must be uploaded to the root directory (`/`)
+  Compare upload timing — Check your upload date against the last recorded import date
+  Verify transfer method — Confirm the method selected during registration matches how you're actually uploading
+  Resolution Actions:
+  Correct any file naming inconsistencies
+  Update the notification email in subscription settings
+  Verify your SFTP connection and directory path
+  Contact CJ support if discrepancies persist
+</SectionWhite>
+
+<SectionWhite anchor="feed-errors">
+  ### Feed Processing Errors
+
+  Missing Required Field Error
+  Cause: Required fields are empty or incorrectly formatted.
+  Solution:
+  Review CJ's required field list `[INSERT LINK HERE TO FIELD LIST]`
+  Validate data completeness in your source system
+  Check field mapping in your feed generation process
+  Test using a minimal required-fields template
+  ---------------------------------------------
+
+  "Expected X but got Y fields" Error
+  Cause: Column count mismatch in CSV format.
+  Common causes:
+  Missing or extra commas in data
+  Incorrect use of quoted fields
+  Header row mismatch with data rows
+  Solution:
+  Verify CSV formatting consistency
+  Check quoted field usage
+  Validate header row structure
+  Test with a small sample file
+  -----------------------------
+
+  `identifier_exists` Validation Errors
+  Product Type	Valid Combinations
+  New products	`brand` + `gtin` + `identifier_exists = yes` (or blank)
+  New products	`brand` + `mpn` + `identifier_exists = yes` (or blank)
+  New products (no identifiers)	`brand` + `identifier_exists = no`
+  Used / Refurbished	`identifier_exists = no` (required)
+  Resolution:
+  Review product condition settings
+  Verify brand information accuracy
+  Check GTIN/MPN data quality
+  Update `identifier_exists` values accordingly
+  ---------------------------------------------
+
+  XML "Head of Empty List" Error
+  Cause: Incorrect XML header structure.
+  Correct format:
+
+  ```xml
+    <?xml version="1.0" encoding="utf-8"?>
+    <feed>
+      <item>
+  ```
+
+  Solution:
+  Validate XML header syntax
+  Ensure proper `<feed>` and `<item>` element structure
+  Check the encoding specification
+  Test XML validation before upload
+  ---------------------------------
+
+  Missing Results Email
+  Wait the full 24 hours for processing to complete
+  Check spam/junk folders
+  Verify the email address in subscription settings
+  Contact CJ support with your receipt email and feed file
+</SectionWhite>
+
+##
+
+# Best Practices and Feed Optimization
+
+<SectionWhite anchor="feed-quality">
+  ### Feed Quality Guidelines
+
+  Data Accuracy:
+  Maintain current pricing and availability at all times
+  Use high-quality, descriptive product content
+  Validate all product URLs and links regularly
+  Ensure product categorization is accurate
+  Update Frequency:
+  Daily updates recommended for dynamic inventory
+  Weekly minimum for stable catalogs
+  Real-time API updates for flash sales and promotions
+  Consistent scheduling for automated feed uploads
+  Performance:
+  Keep file sizes under 1GB where possible
+  Use CSV format for large feeds
+  Monitor import processing times
+</SectionWhite>
+
+<br />
+
+# Using Product Lists for Item-Level Commissioning
+
+<SectionWhite anchor="ilc-overview">
+  Item-Level Commissioning lets you assign different commission rates to specific groups of products. By creating **Product Lists**, you can incentivize publishers to promote high-margin items, private label brands, or strategic product categories.
+  How It Works
+  The feature maps products from your feed to Product Lists you create in Account Manager. You then assign commission rates to those lists in your program terms. When a conversion occurs, the system checks whether the purchased product belongs to a commissioned list and applies the appropriate rate.
+</SectionWhite>
+
+<SectionWhite anchor="ilc-setup">
+  ### Step-by-Step Setup
+
+  Step 1: Define Your Commissioning Categories
+  Decide which product groups should have unique commission rates. Common strategies include grouping by specific brands, product types (e.g., "Footwear"), or high-margin categories.
+  Step 2: Populate Your Product Feed
+  Choose one supported field (see Best Practices below) and populate it with your category names from Step 1. For example, for all products of a private brand "Evergreen," add the value `Evergreen` to the `custom_label_0` field for each of those products.
+  Step 3: Create Product Lists in CJ Account Manager
+  Navigate to Products → Product Lists and create lists whose names exactly match the values in your feed (e.g., a list named `Evergreen`).
+
+  > 📘 **Note**
+  >
+  > Steps 2 and 3 can be completed in any order, as long as the names match before the feed is processed.
+  > Step 4: Assign Commissions in Program Terms
+  > Add your Product Lists to your program terms and assign the desired commission rate to each one.
+  > Step 5: Configure Your Feed Subscription
+  > During feed subscription setup, select your chosen field from the "Field to Use for Item Level Commissioning" dropdown.
+  > Step 6: Verify the Import
+  > After your next feed import, the system assigns the correct product IDs to their Product Lists automatically. From that point, transactions for those products trigger the associated commission rate.
+</SectionWhite>
+
+<SectionWhite anchor="ilc-best-practices">
+  ### Best Practices for Item-Level Commissioning
+
+  Choosing the Right Field
+  The field you use to define commissioning categories is a one-time, subscription-level choice — all category values must live in a single field.
+
+  > ❗️ **Important: The`brand` Field Workaround for Google Shopping Feeds**
+  >
+  > The standard `brand` field is not supported for Item-Level Commissioning in Google Shopping feeds. To commission by brand, copy brand names into a supported field such as `custom_label_0`.
+  > Feed Type	Supported Fields
+  > Shopping (Google Format)	`google_product_category`, `product_type`, `custom_label_0–4` (recommended)
+  > Travel and Experiences	`brand`, `brand_id`, `category_name`, `city`, `country`, `province_state`, `travel_type`, `custom_identifier_1–2`, `custom_label_0–4`
+
+  ***
+
+  Future-Proof Your Feed
+  Even if you only plan to commission a few categories today, populate your chosen commissioning field for all products. If you later add new categories, the data will already be in place — you'll only need to create the Product List and update program terms, with no changes to your feed generation.
+
+  > 📘 **Note**
+  >
+  > If a value in your feed has no matching Product List, the system generates a non-critical warning during import. Products are still processed successfully.
+
+  ***
+
+  Naming Your Product Lists
+  Use clear, human-readable names (e.g., `High_Margin_Products`, `Private_Brand_Apparel`)
+  Avoid using numbers-only names (e.g., `9`) — publishers may confuse this with a commission percentage
+  -----------------------------------------------------------------------------------------------------
+
+  Maintain Field Consistency
+  Your feed subscription can only use a single field for all commissioning values. All category labels must be placed within that one chosen column across your entire feed.
+</SectionWhite>
