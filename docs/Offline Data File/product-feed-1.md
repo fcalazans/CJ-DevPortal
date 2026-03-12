@@ -13,13 +13,14 @@ metadata:
 <SectionWhite anchor="overview">Product feeds are essential data files that contain information about your products, enabling CJ's affiliate partners to promote your inventory effectively. This guide walks you through creating, submitting, and managing product feeds in the CJ platform.</SectionWhite>
 
 ## What You'll Accomplish
+
 <SectionWhite anchor="what">
   After completing this guide, you will:
-Build a compliant product feed file in the correct format for your vertical
-Upload your feed to CJ using SFTP or another supported transfer method
-Configure automated feed subscriptions with the correct permanent settings
-Set up Item-Level Commissioning to drive publisher performance
-Diagnose and resolve common feed errors
+  Build a compliant product feed file in the correct format for your vertical
+  Upload your feed to CJ using SFTP or another supported transfer method
+  Configure automated feed subscriptions with the correct permanent settings
+  Set up Item-Level Commissioning to drive publisher performance
+  Diagnose and resolve common feed errors
 </SectionWhite>
 
 # Prerequisites
@@ -323,8 +324,7 @@ Diagnose and resolve common feed errors
 
 <SectionWhite anchor="feed-errors">
   ### Feed Processing Errors
-
-  Missing Required Field Error
+Missing Required Field Error
   Cause: Required fields are empty or incorrectly formatted.
   Solution:
   Review CJ's required field list `[INSERT LINK HERE TO FIELD LIST]`
@@ -381,6 +381,7 @@ Diagnose and resolve common feed errors
   Check spam/junk folders
   Verify the email address in subscription settings
   Contact CJ support with your receipt email and feed file
+  
 </SectionWhite>
 
 ##
