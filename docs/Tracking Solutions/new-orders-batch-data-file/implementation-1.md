@@ -30,7 +30,7 @@ The first row of your file must contain the field names you intend to submit. On
   params={[
     {
       name: "companyId",
-      description: "Return either `companyId` or `enterpriseId` — at least one account identifier must be present in each record.",
+      description: "<>Return either <code>companyId</code> or <code>enterpriseId</code> — at least one account identifier must be present.</>,",
       required: "Required",
       expandable: false,
     },
