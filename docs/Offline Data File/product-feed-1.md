@@ -12,21 +12,30 @@ metadata:
 
 <SectionWhite anchor="overview">Product feeds are essential data files that contain information about your products, enabling CJ's affiliate partners to promote your inventory effectively. This guide walks you through creating, submitting, and managing product feeds in the CJ platform.</SectionWhite>
 
-### What you'll learn:
+## What You'll Accomplish:
 
-* How to build compliant product feed files
-* Multiple methods for securely uploading feeds
-* Setting up automated feed subscriptions
-* Troubleshooting common feed errors
-* Best practices for feed optimization
+<SectionWhite anchor="what">
+  After completing this guide, you will:
+  Build a compliant product feed file in the correct format for your vertical
+  Upload your feed to CJ using SFTP or another supported transfer method
+  Configure automated feed subscriptions with the correct permanent settings
+  Set up Item-Level Commissioning to drive publisher performance
+  Diagnose and resolve common feed errors
+</SectionWhite>
 
-## Quick Start Checklist
+# Prerequisites
 
-Before you begin, ensure you have:
+<SectionWhite anchor="prerequisites">
+  <FeatureGrid>
+    <FeatureWhite icon="✅" title="CJ Account Manager Access" description="Administrator login to your CJ account" />
 
-* CJ Account Manager access
-* Product catalog data ready
-* Understanding of your product vertical (retail or travel)
+    <FeatureWhite icon="✅" title="Product Catalog Data" description="Your product data ready for export" />
+
+    <FeatureWhite icon="✅" title="Vertical Identified" description="Know whether you're a retail or travel advertiser" />
+
+    <FeatureWhite icon="✅" title="SFTP Client" description="Required for the file transfer method covered in this guide" />
+  </FeatureGrid>
+</SectionWhite>
 
 ## File Transfer Methods
 
