@@ -6,6 +6,8 @@ icon: far fa-eraser
 metadata:
   robots: index
 ---
+<NewOrdersDataFile />
+
 # Cancellation Guide - Bulk File Upload
 
 Use bulk file upload to cancel orders in CJ by submitting a formatted
