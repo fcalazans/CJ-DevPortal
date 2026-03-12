@@ -6,11 +6,11 @@ icon: far fa-box
 metadata:
   robots: index
 ---
-# CJ Product Feed Setup and Management Guide
+<br />
 
-## Overview
+# Overview
 
-Product feeds are essential data files that contain information about your products, enabling CJ's affiliate partners to promote your inventory effectively. This guide walks you through creating, submitting, and managing product feeds in the CJ platform.
+<SectionWhite anchor="overview">Product feeds are essential data files that contain information about your products, enabling CJ's affiliate partners to promote your inventory effectively. This guide walks you through creating, submitting, and managing product feeds in the CJ platform.</SectionWhite>
 
 ### What you'll learn:
 
