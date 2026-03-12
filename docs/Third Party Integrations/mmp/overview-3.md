@@ -27,8 +27,6 @@ metadata:
 
 ## Supported Mobile Measurement Partners
 
-## Supported Mobile Measurement Partners
-
 <SectionWhite anchor="supported MMP">
   CJ has established partnerships with the following MMPs, each offering robust attribution and tracking capabilities.
 
@@ -52,6 +50,7 @@ metadata:
       }
     />
   </a>
+
   <a href="/docs/mmp/branch" style={{ textDecoration: "none" }}>
     <FeatureWhite
       icon="🌿"
@@ -72,6 +71,7 @@ metadata:
       }
     />
   </a>
+
   <a href="/docs/mmp/adjust" style={{ textDecoration: "none" }}>
     <FeatureWhite
       icon="🎛️"
@@ -92,6 +92,7 @@ metadata:
       }
     />
   </a>
+
   <a href="/docs/mmp/appsflyer" style={{ textDecoration: "none" }}>
     <FeatureWhite
       icon="🚀"
@@ -112,6 +113,7 @@ metadata:
       }
     />
   </a>
+
   <a href="/docs/mmp/button" style={{ textDecoration: "none" }}>
     <FeatureWhite
       icon="🛒"
