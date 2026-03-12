@@ -51,11 +51,6 @@ The first row of your file must contain the field names you intend to submit. On
       description: "This is a static value provided by CJ. Each account may have multiple actions and each will be referenced by a different actionTrackerId value.",
       required: "Required",
       expandable: false,
-      details: {
-        type: "Integer",
-        examples: [{ value: "5634" }],
-        note: "The Action ID must belong to the same account as the Enterprise ID in the request.",
-      },
     },
     {
       name: "orderId",
@@ -78,7 +73,7 @@ The first row of your file must contain the field names you intend to submit. On
       required: "Required",
       expandable: true,
       details: {
-        type: "String",
+        type: "number",
         format: "ISO 8601 preferred. Multiple formats supported — see note.",
         examples: [
           { value: "1970-03-27T12:13:14-05:00" },
@@ -92,8 +87,8 @@ The first row of your file must contain the field names you intend to submit. On
     },
     {
       name: "cjEvent",
-      description: "The unique CJ-generated token passed to your site on click. Stores referring publisher data and is the primary attribution signal for cookieless tracking.",
-      required: "Conditionally Required",
+      description: "The unique CJ-generated token passed to your site on click. Stores referring publisher data and is the primary attribution signal.",
+      required: "Required",
       expandable: true,
       details: {
         type: "String",
@@ -105,7 +100,7 @@ The first row of your file must contain the field names you intend to submit. On
       name: "adId",
       description: "The CJ Link ID passed in the affiliate click-through URL to your site. Used as a fallback attribution signal when cjEvent is unavailable.",
       required: "Conditionally Required",
-      expandable: false,
+      expandable: true,
       details: {
         type: "Integer",
         examples: [{ value: "9876543" }],
@@ -116,7 +111,7 @@ The first row of your file must contain the field names you intend to submit. On
       name: "promotionalPropertyId",
       description: "The referring publisher's Promotional Property ID passed in the affiliate click-through URL. Used as a fallback attribution signal when cjEvent is unavailable.",
       required: "Conditionally Required",
-      expandable: false,
+      expandable: true,
       details: {
         type: "Integer",
         examples: [{ value: "1122567" }],
@@ -136,8 +131,8 @@ The first row of your file must contain the field names you intend to submit. On
     },
     {
       name: "amount",
-      description: "The order subtotal for Simple Sale or Simple Lead actions. Do not include shipping, tax, or fees. Required for standard (non-item-based) actions.",
-      required: "Required for Simple Sale / Simple Lead Actions",
+      description: "The order subtotal of the transaction. Do not include shipping, tax, or fees. Required for standard (non-item-based) actions.",
+      required: "Required",
       expandable: true,
       details: {
         type: "Decimal",
@@ -152,7 +147,7 @@ The first row of your file must contain the field names you intend to submit. On
     {
       name: "discount",
       description: "Whole order discount applied to the transaction. Supported for both standard and item-based orders.",
-      required: "Optional",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "Decimal",
@@ -180,7 +175,7 @@ The first row of your file must contain the field names you intend to submit. On
     {
       name: "coupon",
       description: "The coupon or promotional code applied to the order.",
-      required: "Optional",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "String",
