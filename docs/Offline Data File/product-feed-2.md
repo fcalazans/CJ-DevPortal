@@ -341,7 +341,8 @@ metadata:
 
 <SectionWhite anchor="feed-errors">
   ### Feed Processing Errors
-Missing Required Field Error
+
+  Missing Required Field Error
   Cause: Required fields are empty or incorrectly formatted.
   Solution:
   Review CJ's required field list `[INSERT LINK HERE TO FIELD LIST]`
@@ -398,10 +399,7 @@ Missing Required Field Error
   Check spam/junk folders
   Verify the email address in subscription settings
   Contact CJ support with your receipt email and feed file
-  
 </SectionWhite>
-
-##
 
 # Best Practices and Feed Optimization
 
