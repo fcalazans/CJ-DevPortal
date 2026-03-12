@@ -33,32 +33,18 @@ The first row of your file must contain the field names you intend to submit. On
       description: "Return either `companyId` or `enterpriseId` — at least one account identifier must be present in each record.",
       required: "Required",
       expandable: false,
-      details: {
-        type: "",
-        examples: [{ value: "" }],
-        note: "",
-      },
     },
     {
       name: "enterpriseId",
-      description: "Return either companyId or enterpriseId — at least one account identifier must be present in each record.",
+      description: "Return either `companyId` or `enterpriseId` — at least one account identifier must be present in each record.",
       required: "Required",
       expandable: false,
-      details: {
-        type: "",
-        examples: [{ }],
-      },
     },
     {
       name: "subscriptionId",
-      description: "The Subscription ID for this new order data file. Provided by CJ. Only one Subscription ID and Enterprise ID combination is accepted per file.",
+      description: "The Subscription ID for this new order data file - only one `subcriptionId` is accepted per file.",
       required: "Required",
       expandable: false,
-      details: {
-        type: "Integer",
-        examples: [{ value: "224468" }],
-        note: "Contact your CJ team if you do not have a Subscription ID.",
-      },
     },
     {
       name: "orderId",
