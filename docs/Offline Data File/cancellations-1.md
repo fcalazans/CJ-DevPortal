@@ -16,7 +16,7 @@ is best suited for high-volume, scheduled, or batch cancellation workflows.
 
 > **Looking for a different cancellation method?**
 >
-> * [Cancellation API](/docs/cancellation-apihttps://docs.cj.com/docs/api-cancellations)  — Cancel orders
+> * [Cancellation API](https://docs.cj.com/docs/api-cancellations)  — Cancel orders
 >   programmatically via GraphQL mutation
 > * [UI Cancellations](/docs/ui-cancellations) — Cancel individual
 >   orders manually in CJ Account Manager
