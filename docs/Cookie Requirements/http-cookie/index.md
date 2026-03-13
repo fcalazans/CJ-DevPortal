@@ -261,6 +261,95 @@ For API-based or Data File-based conversion tracking, pass the cookie
 value in the equivalent `cjeventOrder` field of your request. See
 [Conversion Tracking Methods](/docs/conversion-tracking) for details.
 
+## Cookie Specifications
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "name",
+      description: "The cookie name. Must be cje. Required by Google Tag Manager.",
+      required: "Required",
+      expandable: false
+    },
+    {
+      name: "value",
+      description: "The Click ID captured from the cjevent URL parameter. Typically under 100 characters.",
+      required: "Required",
+      expandable: false
+    },
+    {
+      name: "expires / max_age",
+      description: "How long the cookie persists. Set to 13 months to cover the full CJ attribution window.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Integer",
+        format: "Seconds from now",
+        examples: [
+          { value: "33696000  (13 months in seconds)" }
+        ],
+        note: "A shorter expiry risks losing attribution if the user converts after the cookie expires."
+      }
+    },
+    {
+      name: "domain",
+      description: "Your root domain with a leading dot so the cookie is shared across all subdomains.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        examples: [
+          { value: ".yoursite.com" },
+          { value: ".shop.yoursite.com" }
+        ],
+        note: "Omitting the leading dot restricts the cookie to the exact subdomain only, which breaks attribution on other subdomains."
+      }
+    },
+    {
+      name: "path",
+      description: "Set to / so the cookie is available across your entire site.",
+      required: "Required",
+      expandable: false
+    },
+    {
+      name: "secure",
+      description: "Must be true. The cookie is only sent over HTTPS connections.",
+      required: "Required",
+      expandable: false
+    },
+    {
+      name: "httponly",
+      description: "Must be false. The conversion tag reads this cookie value via JavaScript.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Boolean",
+        allowedValues: [
+          { label: "Required — allows JavaScript to read the cookie", value: "false" }
+        ],
+        note: "Setting this to true will prevent the Universal Tag from reading the cookie and will break conversion tracking."
+      }
+    },
+    {
+      name: "samesite",
+      description: "Controls cross-site cookie behavior. Lax is recommended for affiliate tracking.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        allowedValues: [
+          { label: "Recommended — sent on top-level navigations", value: "Lax" },
+          { label: "Not recommended — may block cookie in redirect flows", value: "Strict" },
+          { label: "Use only if cross-site POSTs are required", value: "None" }
+        ],
+        note: "SameSite=None requires Secure=true and may be blocked in some browser configurations."
+      }
+    }
+  ]}
+/>
+
+***
+
 ***
 
 # Cookie Specifications
