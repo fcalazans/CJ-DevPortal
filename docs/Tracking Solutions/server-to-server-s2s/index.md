@@ -1,5 +1,5 @@
 ---
-title: Server-to-Server (S2S)
+title: Server-to-Server
 deprecated: false
 hidden: true
 icon: far fa-server
