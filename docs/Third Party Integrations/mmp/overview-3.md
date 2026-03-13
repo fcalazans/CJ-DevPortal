@@ -184,6 +184,28 @@ export const kochavaLogo = (
   </svg>
 );
 
+export const adjustLogo = (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="32" height="32">
+    {/* Black circle background */}
+    <circle cx="20" cy="20" r="20" fill="#000000"/>
+    {/* Stylized A - outer triangle shape */}
+    <path
+      d="M20,7 L31,30 L26,30 L23.5,24 L16.5,24 L14,30 L9,30 Z"
+      fill="#ffffff"
+    />
+    {/* Inner cutout of the A */}
+    <path
+      d="M20,13 L22.5,21 L17.5,21 Z"
+      fill="#000000"
+    />
+    {/* Crossbar loop on left side */}
+    <path
+      d="M13,22 C11,22 10,20 11,18 C12,16 14,16 15,18 L16,20 L13,20 Z"
+      fill="#ffffff"
+    />
+  </svg>
+);
+
 ## Supported Mobile Measurement Partners
 
 <SectionWhite anchor="supported MMP">
@@ -211,7 +233,7 @@ export const kochavaLogo = (
       },
       {
         name: "Adjust",
-        icon: "🎛️",
+        icon: adjustLogo,
         content: adjustContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/adjust",
