@@ -1,5 +1,5 @@
 ---
-title: '# HTTP Cookie — Server-Side Implementation'
+title: HTTP Cookie
 deprecated: false
 hidden: true
 icon: far fa-cookie
