@@ -23,7 +23,7 @@ metadata:
 ---
 <br />
 
-## Overview
+# Overview
 
 <SectionWhite anchor="overview">
   <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", margin: 0 }}>
@@ -88,9 +88,9 @@ metadata:
   </div>
 </SectionWhite>
 
-## Cancellation Rules & Requirements
+# Cancellation Rules & Requirements
 
-### Basic Requirements
+## Basic Requirements
 
 <AdvancedTable
   data={[
@@ -100,7 +100,7 @@ metadata:
   ]}
 />
 
-### Programs with Open-ended Locking Cycles
+## Programs with Open-ended Locking Cycles
 
 <SectionWhite anchor="open-ended-locking">
   <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", margin: 0 }}>
@@ -109,9 +109,9 @@ metadata:
   </p>
 </SectionWhite>
 
-## API Implementation
+# API Implementation
 
-### GraphQL Mutation Structure
+## GraphQL Mutation Structure
 
 <DynamicCodeBlock
   label="GraphQL"
@@ -139,7 +139,7 @@ metadata:
   ]}
 />
 
-### cURL Example
+## cURL Example
 
 <DynamicCodeBlock
   label="Bash"
@@ -151,7 +151,7 @@ metadata:
   params={[]}
 />
 
-### Required Parameters
+## Required Parameters
 
 <ExpandableParamTable
   params={[
@@ -210,7 +210,7 @@ metadata:
   ]}
 />
 
-### Sample Response
+## Sample Response
 
 <DynamicCodeBlock
   label="JSON"
@@ -230,7 +230,7 @@ metadata:
   params={[]}
 />
 
-## Testing Your Integration
+# Testing Your Integration
 
 <IntegrationSteps title="Testing Workflow">
   <Step title="Use Test Endpoint" description="Point requests to https://tracking.api.cj.com/graphqltest to avoid any impact on production data." badge="Start Here" badgeColor="#38bdf8" />
@@ -240,9 +240,9 @@ metadata:
   <Step title="Switch to Production" description="Once validated, switch to https://tracking.api.cj.com/graphql for live processing." badge="Final Step" badgeColor="#a78bfa" />
 </IntegrationSteps>
 
-## Verifying Cancellations
+# Verifying Cancellations
 
-### Commission Detail Reporting
+## Commission Detail Reporting
 
 <SectionWhite anchor="verifying">
   <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", marginBottom: "8px" }}>
@@ -258,7 +258,7 @@ metadata:
   </p>
 </SectionWhite>
 
-## Best Practices
+# Best Practices
 
 <FeatureGrid>
   <FeatureWhite icon="📦" title="Submission Limits" description="Maximum 10,000 orders per API request. Each modification creates two new reporting records." />
@@ -268,9 +268,9 @@ metadata:
   <FeatureWhite icon="🧪" title="Test Thoroughly" description="Always test in Test Mode before switching to production deployment." />
 </FeatureGrid>
 
-## Troubleshooting Guide
+# Troubleshooting Guide
 
-### Common Issues and Solutions
+## Common Issues and Solutions
 
 <AdvancedTable
   data={[
@@ -280,7 +280,7 @@ metadata:
   ]}
 />
 
-### Getting Help
+## Getting Help
 
 <SectionWhite anchor="getting-help">
   <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", marginBottom: "8px" }}>
