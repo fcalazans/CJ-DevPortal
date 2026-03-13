@@ -29,6 +29,153 @@ When a user clicks an affiliate link and lands on your site, CJ passes  a Click 
 
   <Step title="Pass to conversion tracking" description="Include the retrieved Click ID as the cjeventOrder value in your Universal Tag, API call, or Data File submission." />
 </IntegrationSteps>
+---
+
+## Step 1 — Capture the cjevent Parameter
+
+When a user arrives from a CJ affiliate link, their URL will contain a 
+`cjevent` query parameter. Extract this value server-side before the 
+page renders.
+
+<DynamicCodeBlock
+  label="PHP"
+  language="php"
+  snippet={`$clickId = $_GET['cjevent'] ?? null;`}
+  params={[]}
+/>
+
+<DynamicCodeBlock
+  label="Node.js"
+  language="javascript"
+  snippet={`const clickId = req.query.cjevent ?? null;`}
+  params={[]}
+/>
+
+<DynamicCodeBlock
+  label="Python"
+  language="python"
+  snippet={`click_id = request.args.get('cjevent', None)`}
+  params={[]}
+/>
+
+> The `cjevent` parameter is only present when the user arrives from a 
+> CJ affiliate link. Always check for `null` or empty before proceeding.
+
+---
+
+## Step 2 — Set the HTTP Cookie
+
+Once you have the Click ID, write it to a cookie named `cje` with the 
+attributes below. Set this cookie as early in the request lifecycle as 
+possible — before any redirects occur.
+
+<DynamicCodeBlock
+  label="PHP"
+  language="php"
+  snippet={`if ($clickId) {
+    setcookie('cje', $clickId, [
+        'expires'  => time() + (13 * 30 * 24 * 60 * 60), // 13 months
+        'path'     => '/',
+        'domain'   => '.{{domain}}',
+        'secure'   => true,
+        'httponly' => false,
+        'samesite' => 'Lax'
+    ]);
+}`}
+  params={[
+    { key: "domain", fallback: "yoursite.com" }
+  ]}
+/>
+
+<DynamicCodeBlock
+  label="Node.js"
+  language="javascript"
+  snippet={`if (clickId) {
+    res.cookie('cje', clickId, {
+        maxAge:   13 * 30 * 24 * 60 * 60 * 1000, // 13 months in ms
+        path:     '/',
+        domain:   '.{{domain}}',
+        secure:   true,
+        httpOnly: false,
+        sameSite: 'Lax'
+    });
+}`}
+  params={[
+    { key: "domain", fallback: "yoursite.com" }
+  ]}
+/>
+
+<DynamicCodeBlock
+  label="Python (Django)"
+  language="python"
+  snippet={`if click_id:
+    response.set_cookie(
+        'cje',
+        click_id,
+        max_age = 13 * 30 * 24 * 60 * 60,  # 13 months in seconds
+        path    = '/',
+        domain  = '.{{domain}}',
+        secure  = True,
+        httponly = False,
+        samesite = 'Lax'
+    )`}
+  params={[
+    { key: "domain", fallback: "yoursite.com" }
+  ]}
+/>
+
+---
+
+## Step 3 — Retrieve the Cookie at Conversion
+
+When a conversion event occurs (purchase confirmation, lead submission, 
+etc.), read the `cje` cookie value server-side so you can pass it into 
+your tracking call.
+
+<DynamicCodeBlock
+  label="PHP"
+  language="php"
+  snippet={`$storedClickId = $_COOKIE['cje'] ?? null;`}
+  params={[]}
+/>
+
+<DynamicCodeBlock
+  label="Node.js"
+  language="javascript"
+  snippet={`const storedClickId = req.cookies['cje'] ?? null;`}
+  params={[]}
+/>
+
+<DynamicCodeBlock
+  label="Python"
+  language="python"
+  snippet={`stored_click_id = request.COOKIES.get('cje', None)`}
+  params={[]}
+/>
+
+---
+
+## Step 4 — Pass to Conversion Tracking
+
+Include the retrieved Click ID as the `cjeventOrder` value in your 
+conversion tracking method.
+
+<DynamicCodeBlock
+  label="Universal Tag (Frontend)"
+  language="javascript"
+  snippet={`<script type="text/javascript">
+    cj.order({
+        enterpriseId:  '{{enterpriseId}}',
+        orderId:       'ORDER_ID',
+        amount:        'ORDER_AMOUNT',
+        cjeventOrder:  '<cjeCookie>'  // Server-rendered cje cookie value
+    });
+</script>`}
+  params={[
+    { key: "enterpriseId", fallback: "YOUR_ENTERPRISE_ID" }
+  ]}
+/>
+
 
 # Implementation Steps
 
