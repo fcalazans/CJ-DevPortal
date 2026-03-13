@@ -14,7 +14,7 @@ metadata:
     "Do not remove or modify any existing CJ tracking while integrating S2S unless explicitly instructed to by your CJ Client Integration Engineer.",
     "Replace all placeholder values with your actual data. Brackets are for illustration only and should not appear in your final code."
   ]}
-  />
+/>
 
 ## S2S Postback Structure
 
@@ -27,7 +27,136 @@ metadata:
   ]}
 />
 
-## Required Parameters
+## S2S Parameters
+
+<br />
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "CID",
+      description: "Your CJ-assigned Company ID. This value is static and can be hard-coded for all calls from your program.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "Integer",
+        examples: [{ value: "CID=2539845" }],
+        note: "Provided by your CJ Client Integration Engineer. Found in the Action table in your integration instructions.",
+      },
+    },
+    {
+      name: "TYPE",
+      description: "The CJ-assigned Action Tracker ID identifying the specific commissionable action being tracked. Also referred to as the Action ID in CJ Account Manager.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Integer",
+        examples: [{ value: "TYPE=123456" }],
+        note: "Your program may have multiple actions (e.g., a sale and a lead), each with a different TYPE value. Pass the TYPE corresponding to the action being tracked in each call.",
+      },
+    },
+    {
+      name: "METHOD",
+      description: "Identifies the tracking method. Must always be set to S2S for server-to-server postback calls.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "String",
+        examples: [{ value: "METHOD=S2S" }],
+        note: "This value is static and should be hard-coded in all calls.",
+      },
+    },
+    {
+      name: "CJEVENT",
+      description: "The unique CJ click ID captured from the affiliate landing page URL and stored in the cje cookie. Required for publisher attribution.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Alphanumeric, up to 64 characters",
+        examples: [{ value: "CJEVENT=XBMn0HYfI5Ky3Yt6AU7I" }],
+        note: "Read from the cje server-side cookie at the time of conversion. Must always reflect the most recent click value — when a new affiliate link is clicked, the cookie value must be overwritten. If CJEVENT is not available at conversion time, the transaction will not be attributed to a publisher.",
+      },
+    },
+    {
+      name: "EVENTTIME",
+      description: "The date and time the conversion occurred. Allows you to specify an event timestamp rather than relying on CJ's receipt time.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "ISO 8601 — must be URL encoded",
+        examples: [
+          { value: "eventTime=2018-09-15T15%3A53%3A00%2D07%3A00" },
+          { value: "eventTime=2020-10-26T17%3A06%3A50%2E000Z" },
+        ],
+        note: "If omitted, CJ uses the time the call is received. If the value is malformed, the transaction errors. If sent as empty, CJ uses receipt time. Timestamps more than 24 hours in the future will cause a transaction error.",
+      },
+    },
+    {
+      name: "OID",
+      description: "Your unique Order ID or confirmation identifier for the transaction. Used to cross-reference your system with CJ's records.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Alphanumeric, dashes, and underscores only. Max 96 characters.",
+        examples: [{ value: "OID=145683" }, { value: "OID=ORD-2024-001234" }],
+        note: "Do not include special characters, spaces, or PII such as email addresses. Values are truncated after 96 characters.",
+      },
+    },
+    {
+      name: "CURRENCY",
+      description: "ISO 4217 three-letter currency code for the transaction. Applies to all AMTx values in the call.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "ISO 4217 three-letter code",
+        examples: [{ value: "CURRENCY=USD" }, { value: "CURRENCY=GBP" }],
+        note: "Do not pass a blank value — CURRENCY= with no value will cause a transaction error. If omitted, CJ records the amount in your program's functional currency. If a currency other than your functional currency is passed, CJ converts the amount using the current exchange rate.",
+      },
+    },
+    {
+      name: "COUPON",
+      description: "The coupon or promo code applied to the order. Enables coupon-level reporting and lets you control which coupons are commissionable.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Letters, numbers, dashes, and underscores only. Multiple codes separated by commas.",
+        examples: [{ value: "COUPON=SAVE20" }, { value: "COUPON=SPRING25,LOYALTY10" }],
+        note: "Omit this parameter if no coupon was applied.",
+      },
+    },
+    {
+      name: "DISCOUNT",
+      description: "Whole order discount amount applied to the transaction.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        examples: [{ value: "DISCOUNT=12.99" }, { value: "DISCOUNT=0" }],
+        note: "If no discount applies, use DISCOUNT=0 or omit the parameter. Do not pass DISCOUNT= with an empty value — this will cause a transaction error. For item-level discounts, use DCNTx instead.",
+      },
+    },
+    {
+      name: "CUST_STATUS",
+      description: "Indicates the customer's purchase history status. Enables segmentation-based commissioning and reporting.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "String",
+        allowedValues: [
+          { label: "No purchase in 2+ years", value: "New" },
+          { label: "Purchased within 1 year", value: "Return" },
+          { label: "No purchase in 1 year", value: "Lapsed" },
+        ],
+        examples: [{ value: "CUST_STATUS=Return" }],
+      },
+    },
+  ]}
+/>
 
 export const ParamTable = ({ params }) => (
   <div className="param-table">
