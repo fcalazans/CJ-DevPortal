@@ -4,6 +4,11 @@ deprecated: false
 hidden: true
 metadata:
   robots: index
+next:
+  pages:
+    - slug: deposit
+      title: Deposit
+      type: basic
 ---
 <SectionWhite>
   The Network Profile serves as your brand's comprehensive  within the CJ affiliate network, functioning as a critical tool for attracting and engaging potential publishing partners. This profile provides publishers with essential information about your product or service, helping them understand your brand's value proposition and motivating them to apply to join your affiliate program.
