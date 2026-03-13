@@ -5,7 +5,7 @@ hidden: true
 metadata:
   robots: index
 ---
-# Implementing S2S Postback
+# Implementing Server-to-Server (S2S) Postback
 
 <PreflightNote
   items={[
@@ -13,6 +13,17 @@ metadata:
     "Parameter order doesn't matter — you can arrange query string parameters in any order.",
     "Do not remove or modify any existing CJ tracking while integrating S2S unless explicitly instructed to by your CJ Client Integration Engineer.",
     "Replace all placeholder values with your actual data. Brackets are for illustration only and should not appear in your final code."
+  ]}
+  />
+
+## S2S Postback Structure
+
+<DynamicCodeBlock
+  label="Server-to-Server"
+  snippet={`https://www.emjcd.com/u?CID={{cid}}&TYPE={{type}}&METHOD=S2S&CJEVENT=[cje_cookie_value]&eventTime=[ISO8601_timestamp]&OID=[order_id]&CURRENCY=USD&COUPON=[coupon_code]&ITEM1=[sku_1]&AMT1=[unit_price_1]&QTY1=[quantity_1]&DCNT1=[item_discount_1]&DISCOUNT=[order_discount]&CUST_STATUS=[New|Return|Lapsed]`}
+  params={[
+    { key: "cid",  fallback: "{cid}" },
+    { key: "type", fallback: "{type}" },
   ]}
 />
 
