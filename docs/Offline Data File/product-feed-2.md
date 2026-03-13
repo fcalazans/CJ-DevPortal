@@ -319,8 +319,11 @@ metadata:
   * Successfully imported items
   * Updated existing products
   * New products added
-***
+
+  ***
+
   <b>Error Summary:</b>
+
   * Critical errors preventing import
   * Warnings about data quality
   * Field-specific issues
@@ -347,6 +350,7 @@ metadata:
   * Confirm SFTP directory — File must be uploaded to the root directory (`/`)
   * Compare upload timing — Check your upload date against the last recorded import date
   * Verify transfer method — Confirm the method selected during registration matches how you're actually uploading
+***
     **Resolution Actions:**
   * Correct any file naming inconsistencies
   * Update the notification email in subscription settings
