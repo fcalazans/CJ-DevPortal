@@ -25,8 +25,6 @@ metadata:
 
 <br />
 
-<br />
-
 export const kochavaContent = (
   <div>
     <p><strong>Best for:</strong> Advertisers who need granular fraud detection and highly customizable event tracking across a large app portfolio.</p>
@@ -96,6 +94,8 @@ export const buttonContent = (
     <p><strong>Setup complexity:</strong> Low — streamlined setup focused specifically on mobile commerce use cases.</p>
   </div>
 );
+
+
 
 ## Supported Mobile Measurement Partners
 
