@@ -155,7 +155,7 @@ export const singularContent = (
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/adjust",
         secondaryLabel: "📄 MMP Site",
-        secondaryUrl: "https://placeholder-adjust-docs-url.com",
+        secondaryUrl: "https://dev.adjust.com/en/",
       },
       {
         name: "AppsFlyer",
@@ -164,7 +164,7 @@ export const singularContent = (
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/appsflyer",
         secondaryLabel: "📄 MMP Site",
-        secondaryUrl: "https://placeholder-appsflyer-docs-url.com",
+        secondaryUrl: "https://dev.appsflyer.com/hc",
       },
       {
         name: "Button",
@@ -173,7 +173,7 @@ export const singularContent = (
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/button",
         secondaryLabel: "📄 MMP Site",
-        secondaryUrl: "https://placeholder-button-docs-url.com",
+        secondaryUrl: "https://www.usebutton.com/product-listing-ads",
       },
 			{
         name: "Tune",
@@ -182,7 +182,7 @@ export const singularContent = (
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/tune",
         secondaryLabel: "📄 MMP Site",
-        secondaryUrl: "https://placeholder-tune-docs-url.com",
+        secondaryUrl: "https://support.tune.com/hc/en-us/sections/1500001481882-Mobile-Measurement-Partners",
       },
       {
         name: "Singular",
@@ -191,7 +191,7 @@ export const singularContent = (
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/singular",
         secondaryLabel: "📄 MMP Site",
-        secondaryUrl: "https://placeholder-singular-docs-url.com",
+        secondaryUrl: "https://support.singular.net/hc/en-us",
       },
     ]}
   />
