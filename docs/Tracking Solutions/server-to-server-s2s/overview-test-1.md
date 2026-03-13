@@ -43,21 +43,9 @@ metadata:
   </div>
 </SectionWhite>
 
-# Integration Steps
-
-<IntegrationSteps title="Getting Started with S2S Postback">
-  <Step title="Get Your CID and Action IDs from CJ" description="Obtain your Company ID (CID) and Action Tracker ID (TYPE) from your CJ Client Integration Engineer. These are static values unique to your program." href="/docs/s2s-postback/implementation" />
-
-  <Step title="Implement Server-Side Cookie Capture" description="Add server-side logic to all landing pages that detects the cjevent URL parameter and stores it in an HTTP cookie named cje with a 13-month duration." href="/docs/s2s-postback/implementation#cookie" />
-
-  <Step title="Build the Postback URL" description="Construct the S2S tracking URL with your CID, TYPE, CJEVENT, and order detail parameters. Dynamically populate OID, AMTx, ITEMx, and QTYx at the time of conversion." href="/docs/s2s-postback/implementation#postback-url" />
-
-  <Step title="Fire the Call on Conversion" description="On your order confirmation server logic, read the cje cookie and fire the completed postback URL as an HTTP GET request to CJ's tracking endpoint." href="/docs/s2s-postback/implementation#firing" />
-
   <Step title="Validate with Your CJ Engineer" description="Work with your CJ Client Integration Engineer to verify that calls are reaching CJ's servers, parameters are populated correctly, and conversions appear in reporting." href="/docs/s2s-postback/implementation#verification" />
 
   <Step title="Add Concurrent Tracking" description="Pair S2S with the Universal Tag or Data File Import for redundant coverage across browser and server channels." badge="Recommended" badgeColor="#fbbf24" href="/docs/universal-tag/overview" />
-</IntegrationSteps>
 
 # Tracking Endpoint
 
