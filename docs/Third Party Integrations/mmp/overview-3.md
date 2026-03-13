@@ -165,6 +165,25 @@ export const buttonLogo = (
   </svg>
 );
 
+export const kochavaLogo = (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 40" width="100" height="28">
+    {/* K */}
+    <path d="M4,6 L4,34 L10,34 L10,22 L20,34 L28,34 L16,20 L27,6 L19,6 L10,18 L10,6 Z" fill="#000000"/>
+    {/* O */}
+    <path d="M36,6 C28,6 28,34 36,34 L44,34 C52,34 52,6 44,6 Z M36,12 L44,12 C47,12 47,28 44,28 L36,28 C33,28 33,12 36,12 Z" fill="#000000"/>
+    {/* C */}
+    <path d="M72,6 L64,6 C56,6 56,34 64,34 L72,34 L72,28 L64,28 C61,28 61,12 64,12 L72,12 Z" fill="#000000"/>
+    {/* H */}
+    <path d="M76,6 L76,34 L82,34 L82,22 L92,22 L92,34 L98,34 L98,6 L92,6 L92,16 L82,16 L82,6 Z" fill="#000000"/>
+    {/* A */}
+    <path d="M108,6 L100,34 L106,34 L108,26 L116,26 L118,34 L124,34 L116,6 Z M109,20 L112,10 L115,20 Z" fill="#000000"/>
+    {/* V */}
+    <path d="M126,6 L132,28 L138,6 L144,6 L136,34 L128,34 L120,6 Z" fill="#000000"/>
+    {/* A */}
+    <path d="M150,6 L142,34 L148,34 L150,26 L158,26 L160,34 L166,34 L158,6 Z M151,20 L154,10 L157,20 Z" fill="#000000"/>
+  </svg>
+);
+
 ## Supported Mobile Measurement Partners
 
 <SectionWhite anchor="supported MMP">
@@ -174,7 +193,7 @@ export const buttonLogo = (
     items={[
       {
         name: "Kochava",
-        icon: "📡",
+        icon: kochavaLogo,
         content: kochavaContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/kochava",
