@@ -154,21 +154,22 @@ metadata:
   ### Level 2: Fields Recommended for Effective Promotion
 
   While optional for import, these fields are critical for publishers to discover, categorize, and promote your products. Feeds missing these fields are significantly less valuable to partners.
--  `item_group_id` - Groups product variants (e.g., the same shirt in different sizes and colors).
-- `google_product_category` - Uses Google's standardized taxonomy. You can provide either the category ID or the full category path. CJ provides both the ID and name to publishers.
-  - `product_type` - Your internal store category (e.g., `Home > Kitchen > Cookware`).
-- `gtin` - The product's Global Trade Item Number (EAN in Europe, UPC in the US, ISBN for books). Include whenever it exists.
 
-  > ❗️ **Important: GTIN and CSS Partners**
-  >
-  > Providing an accurate `gtin` is critical for Comparison Shopping Service (CSS) partners. They rely on this universal identifier to match your products across their platforms. Omitting it can significantly limit their ability to promote your items.
-  > `brand`
-  > The manufacturer or brand name.
-  > `sale_price`
-  > The discounted price. When a product is on sale, `sale_price` must hold the new lower price and `price` must hold the original price.
-  > 📘 **Best Practice: Sale Pricing**
-  >
-  > Always provide both `price` and `sale_price` for sale items. If you only update the `price` field, publishers have no way of knowing the item is discounted. Correctly using both fields allows partners to display promotions like "$100 → $75", which is critical for deal-focused placements.
+  * `item_group_id` - Groups product variants (e.g., the same shirt in different sizes and colors).
+  * `google_product_category` - Uses Google's standardized taxonomy. You can provide either the category ID or the full category path. CJ provides both the ID and name to publishers.
+* `product_type` - Your internal store category (e.g., `Home > Kitchen > Cookware`).
+  * `gtin` - The product's Global Trade Item Number (EAN in Europe, UPC in the US, ISBN for books). Include whenever it exists.
+
+    > ❗️ **Important: GTIN and CSS Partners**
+    >
+    > Providing an accurate `gtin` is critical for Comparison Shopping Service (CSS) partners. They rely on this universal identifier to match your products across their platforms. Omitting it can significantly limit their ability to promote your items.
+    > `brand`
+    > The manufacturer or brand name.
+    > `sale_price`
+    > The discounted price. When a product is on sale, `sale_price` must hold the new lower price and `price` must hold the original price.
+    > 📘 **Best Practice: Sale Pricing**
+    >
+    > Always provide both `price` and `sale_price` for sale items. If you only update the `price` field, publishers have no way of knowing the item is discounted. Correctly using both fields allows partners to display promotions like "$100 → $75", which is critical for deal-focused placements.
 </SectionWhite>
 
 <SectionWhite anchor="category-fields">
