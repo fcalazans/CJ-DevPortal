@@ -169,7 +169,7 @@ export const appsflyerLogo = (
       },
       {
         name: "Branch",
-        icon: "🌿",
+        icon: branchLogo,
         content: branchContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/branch",
@@ -187,7 +187,7 @@ export const appsflyerLogo = (
       },
       {
         name: "AppsFlyer",
-        icon: "🚀",
+        icon: appsflyerLogo,
         content: appsflyerContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/appsflyer",
