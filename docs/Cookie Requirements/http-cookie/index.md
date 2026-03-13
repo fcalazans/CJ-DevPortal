@@ -1,14 +1,21 @@
 ---
-title: ' HTTP Cookie — Server-Side Implementation'
+title: HTTP Cookie — Server-Side Implementation
+excerpt: >-
+  When a user clicks an affiliate link and lands on your site, CJ passes  a
+  Click ID in the URL as the `cjevent` parameter. Capturing that value  in a
+  server-side HTTP cookie ensures accurate attribution — even when  JavaScript
+  hasn't executed yet or the user moves through a multi-step  purchase flow
+  before converting.  > **Why server-side?** Client-side cookies set via
+  JavaScript can be  > blocked by browsers, ad blockers, or ITP (Intelligent
+  Tracking  > Prevention). A server-set HTTP cookie is more durable and is the 
+  > recommended approach for reliable conversion attribution.
 deprecated: false
 hidden: true
 icon: far fa-cookie
 metadata:
   robots: index
 ---
-<SectionWhite anchor="plugin">
-  This guide explains how to implement an HTTP cookie to capture CJ's Click ID during redirects, which ensures accurate tracking and conversion reporting.
-</SectionWhite>
+
 
 # Overview
 
