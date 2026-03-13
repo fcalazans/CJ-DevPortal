@@ -367,8 +367,8 @@ The following **cannot** be changed via restatement:
             "destinationState":   "Washington",
             "noCancellation":     "true"
           },
-          "advertiser":    { "enterpriseId": "15058" },
-          "actionTracker": { "id": "22" }
+          "advertiser":    { "enterpriseId": "1234567" },
+          "actionTracker": { "id": "123456" }
         }
       ],
       "errors": null
