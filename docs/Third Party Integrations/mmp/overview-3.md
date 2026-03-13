@@ -95,7 +95,33 @@ export const buttonContent = (
   </div>
 );
 
+export const tuneContent = (
+  <div>
+    <p><strong>Best for:</strong> Advertisers looking for a flexible, partner-agnostic platform with strong campaign management and payout automation across mobile and web.</p>
+    <p><strong>Key features:</strong></p>
+    <ul>
+      <li>Cross-channel attribution across mobile and web</li>
+      <li>Automated partner payouts and commission management</li>
+      <li>Customizable reporting and performance dashboards</li>
+      <li>Fraud detection and traffic quality controls</li>
+    </ul>
+    <p><strong>Setup complexity:</strong> Low to moderate — straightforward SDK integration with flexible postback configuration.</p>
+  </div>
+);
 
+export const singularContent = (
+  <div>
+    <p><strong>Best for:</strong> Advertisers who need a unified view of marketing ROI by combining attribution data with cost aggregation across all channels.</p>
+    <p><strong>Key features:</strong></p>
+    <ul>
+      <li>Unified marketing analytics combining attribution and cost data</li>
+      <li>Cross-channel ROI and ROAS measurement</li>
+      <li>SKAdNetwork and privacy-first attribution support</li>
+      <li>Granular fraud prevention and anomaly detection</li>
+    </ul>
+    <p><strong>Setup complexity:</strong> Moderate — SDK implementation is well-documented; cost aggregation setup requires additional configuration.</p>
+  </div>
+);
 
 ## Supported Mobile Measurement Partners
 
@@ -148,6 +174,24 @@ export const buttonContent = (
         primaryUrl: "/docs/mmp/button",
         secondaryLabel: "📄 Official Documentation",
         secondaryUrl: "https://placeholder-button-docs-url.com",
+      },
+			{
+        name: "Tune",
+        icon: <img src="https://placeholder-tune-logo-url.com/tune_logo.png" alt="Tune" height="28" />,
+        content: tuneContent,
+        primaryLabel: "View Integration Guide →",
+        primaryUrl: "/docs/mmp/tune",
+        secondaryLabel: "📄 Official Documentation",
+        secondaryUrl: "https://placeholder-tune-docs-url.com",
+      },
+      {
+        name: "Singular",
+        icon: <img src="https://placeholder-singular-logo-url.com/singular_logo.png" alt="Singular" height="28" />,
+        content: singularContent,
+        primaryLabel: "View Integration Guide →",
+        primaryUrl: "/docs/mmp/singular",
+        secondaryLabel: "📄 Official Documentation",
+        secondaryUrl: "https://placeholder-singular-docs-url.com",
       },
     ]}
   />
