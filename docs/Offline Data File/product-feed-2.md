@@ -172,21 +172,23 @@ metadata:
   ### Key Fields by Product Category
 
   Certain fields carry extra weight for specific verticals.
-  Furniture
-  Field	Notes
-  `color`	Product color
-  `size`	Represents dimensions. Use slashes to separate values, e.g. `<g:size>15/50/190</g:size>` for 15×50×190 cm
-  `material`	Material composition
-  `min_handling_time` / `max_handling_time`	Required if items are not shipped immediately. Critical for furniture where availability may be weeks out despite showing "in stock".
-  Fashion
-  Field	Notes
-  `gender`	Target gender
-  `color`	Product color
-  `material`	Fabric or material
-  `size`	Product size
-  `size_system`	Sizing standard used (e.g., US, EU)
-  `size_type`	Regular, petite, plus, etc.
-  `age_group`	Target age group
+  **Furniture**
+  | Field	| Notes |
+|---------|-------|
+  |`color` |	Product color |
+  | `size`	| Represents dimensions. Use slashes to separate values, e.g. `<g:size>15/50/190</g:size>` for 15×50×190 cm
+  `material`	Material composition |
+  |`min_handling_time` / `max_handling_time`	| Required if items are not shipped immediately. Critical for furniture where availability may be weeks out despite showing "in stock". |
+
+  |Fashion | Field	Notes |
+|----------|--------------|
+  | `gender`	| Target gender |
+  |`color`	| Product color |
+  |`material`	| Fabric or material |
+  |`size`	| Product size |
+  |`size_system`	| Sizing standard used (e.g., US, EU) |
+  |`size_type`	| Regular, petite, plus, etc. |
+  |`age_group`	| Target age group |
 </SectionWhite>
 
 <SectionWhite anchor="nice-to-have-fields">
@@ -278,8 +280,8 @@ metadata:
 
   <b>First-Time Setup:</b>
   SFTP credentials are emailed to the specified recipients after your first setup. These credentials apply to all future feed subscriptions — store them securely for use in automated processes.
-  
-<b>Additional Subscriptions:</b>
+
+  <b>Additional Subscriptions:</b>
   Reuse your existing credentials. If needed, reset your SFTP password at any time by navigating to Account → Subscriptions and clicking Reset SFTP Password in the top right corner. Note that a password reset affects all feed subscriptions.
 </SectionWhite>
 
@@ -291,10 +293,11 @@ metadata:
   ### Import Notification Emails
 
   After each upload, you will receive two emails:
-  | Email	| When Sent	| Contents |
-|---------|-----------|----------|
-  |Receipt Email | Immediately after upload	| Confirms file was received; includes basic file info
-  | Results Email	| After processing (typically within 24 hours)	| Import statistics, error reports, processing status 
+
+  | Email         | When Sent                                    | Contents                                             |
+  | ------------- | -------------------------------------------- | ---------------------------------------------------- |
+  | Receipt Email | Immediately after upload                     | Confirms file was received; includes basic file info |
+  | Results Email | After processing (typically within 24 hours) | Import statistics, error reports, processing status  |
 
   > ⚠️ **Troubleshooting**
   >
@@ -305,21 +308,23 @@ metadata:
   ### Import Results Report Structure
 
   <b>Success Metrics:</b>
-  - Total products processed
-  - Successfully imported items
-  - Updated existing products
-  - New products added
+
+  * Total products processed
+  * Successfully imported items
+  * Updated existing products
+  * New products added
 
   <b>Error Summary:</b>
-  - Critical errors preventing import
-  - Warnings about data quality
-  - Field-specific issues
-  - Validation failures
-  - Detailed Error Breakdown:
-  - Line numbers with issues
-  - Specific field problems
-  - Recommended corrections
-  - Impact on product visibility
+
+  * Critical errors preventing import
+  * Warnings about data quality
+  * Field-specific issues
+  * Validation failures
+  * Detailed Error Breakdown:
+  * Line numbers with issues
+  * Specific field problems
+  * Recommended corrections
+  * Impact on product visibility
 </SectionWhite>
 
 <br />
@@ -331,16 +336,17 @@ metadata:
 
   **Symptom:** File sent but not received
   Diagnostic Steps:
-  - Verify file name — Must exactly match the registered name, including the file extension
-  - Check notification email — Confirm the address in your subscription settings is correct
-  - Confirm SFTP directory — File must be uploaded to the root directory (`/`)
-  - Compare upload timing — Check your upload date against the last recorded import date
-  - Verify transfer method — Confirm the method selected during registration matches how you're actually uploading
-  **Resolution Actions:**
-  - Correct any file naming inconsistencies
-  - Update the notification email in subscription settings
-  - Verify your SFTP connection and directory path
-  - Contact CJ support if discrepancies persist
+
+  * Verify file name — Must exactly match the registered name, including the file extension
+  * Check notification email — Confirm the address in your subscription settings is correct
+  * Confirm SFTP directory — File must be uploaded to the root directory (`/`)
+  * Compare upload timing — Check your upload date against the last recorded import date
+  * Verify transfer method — Confirm the method selected during registration matches how you're actually uploading
+    **Resolution Actions:**
+  * Correct any file naming inconsistencies
+  * Update the notification email in subscription settings
+  * Verify your SFTP connection and directory path
+  * Contact CJ support if discrepancies persist
 </SectionWhite>
 
 <SectionWhite anchor="feed-errors">
@@ -349,38 +355,45 @@ metadata:
   **Missing Required Field Error**
   *Cause: Required fields are empty or incorrectly formatted.*
   Solution:
-  - Review CJ's required field list `[INSERT LINK HERE TO FIELD LIST]`
-  - Validate data completeness in your source system
-  - Check field mapping in your feed generation process
-  - Test using a minimal required-fields template
-  ---------------------------------------------
+
+  * Review CJ's required field list `[INSERT LINK HERE TO FIELD LIST]`
+  * Validate data completeness in your source system
+  * Check field mapping in your feed generation process
+  * Test using a minimal required-fields template
+
+  ***
 
   "Expected X but got Y fields" Error
   *Cause: Column count mismatch in CSV format.*
   **Common causes:**
-  - Missing or extra commas in data
-  - Incorrect use of quoted fields
-  - Header row mismatch with data rows
-  **Solution:**
-  - Verify CSV formatting consistency
-  - Check quoted field usage
-  - Validate header row structure
-  - Test with a small sample file
-  -----------------------------
 
- ** `identifier_exists` Validation Errors**
-  | Product Type	| Valid Combinations |
-|-----------------|--------------------|
-  | New products	| `brand` + `gtin` + `identifier_exists = yes` (or blank) |
-  | New products	| `brand` + `mpn` + `identifier_exists = yes` (or blank) |
-  | New products (no identifiers) |	`brand` + `identifier_exists = no` |
-  | Used / Refurbished	| `identifier_exists = no` (required) |
-  **Resolution:**
-  - Review product condition settings
-  - Verify brand information accuracy
-  - Check GTIN/MPN data quality
-  - Update `identifier_exists` values accordingly
-  ---------------------------------------------
+  * Missing or extra commas in data
+  * Incorrect use of quoted fields
+  * Header row mismatch with data rows
+    **Solution:**
+  * Verify CSV formatting consistency
+  * Check quoted field usage
+  * Validate header row structure
+  * Test with a small sample file
+
+  ***
+
+  \*\* `identifier_exists` Validation Errors\*\*
+
+  | Product Type                  | Valid Combinations                                      |
+  | ----------------------------- | ------------------------------------------------------- |
+  | New products                  | `brand` + `gtin` + `identifier_exists = yes` (or blank) |
+  | New products                  | `brand` + `mpn` + `identifier_exists = yes` (or blank)  |
+  | New products (no identifiers) | `brand` + `identifier_exists = no`                      |
+  | Used / Refurbished            | `identifier_exists = no` (required)                     |
+  | **Resolution:**               |                                                         |
+
+  * Review product condition settings
+  * Verify brand information accuracy
+  * Check GTIN/MPN data quality
+  * Update `identifier_exists` values accordingly
+
+  ***
 
   **XML "Head of Empty List" Error**
   *Cause: Incorrect XML header structure.*
@@ -393,13 +406,16 @@ metadata:
   ```
 
   **Solution:**
-  - Validate XML header syntax
-  - Ensure proper `<feed>` and `<item>` element structure
-  - Check the encoding specification
-  - Test XML validation before upload
-  ---------------------------------
+
+  * Validate XML header syntax
+  * Ensure proper `<feed>` and `<item>` element structure
+  * Check the encoding specification
+  * Test XML validation before upload
+
+  ***
 
   **Missing Results Email**
+
   1. Wait the full 24 hours for processing to complete
   2. Check spam/junk folders
   3. Verify the email address in subscription settings
@@ -412,21 +428,24 @@ metadata:
   ### Feed Quality Guidelines
 
   **Data Accuracy:**
-  - Maintain current pricing and availability at all times
-  - Use high-quality, descriptive product content
-  - Validate all product URLs and links regularly
-  - Ensure product categorization is accurate
+
+  * Maintain current pricing and availability at all times
+  * Use high-quality, descriptive product content
+  * Validate all product URLs and links regularly
+  * Ensure product categorization is accurate
 
   **Update Frequency:**
-  - Daily updates recommended for dynamic inventory
-  - Weekly minimum for stable catalogs
-  - Real-time API updates for flash sales and promotions
-  - Consistent scheduling for automated feed uploads
+
+  * Daily updates recommended for dynamic inventory
+  * Weekly minimum for stable catalogs
+  * Real-time API updates for flash sales and promotions
+  * Consistent scheduling for automated feed uploads
 
   **Performance:**
-  - Keep file sizes under 1GB where possible
-  - Use CSV format for large feeds
-  - Monitor import processing times
+
+  * Keep file sizes under 1GB where possible
+  * Use CSV format for large feeds
+  * Monitor import processing times
 </SectionWhite>
 
 <br />
@@ -470,14 +489,14 @@ metadata:
   > ❗️ **Important: The`brand` Field Workaround for Google Shopping Feeds**
   >
   > The standard `brand` field is not supported for Item-Level Commissioning in Google Shopping feeds. To commission by brand, copy brand names into a supported field such as `custom_label_0`.
-  > | Feed Type	| Supported Fields |
-|---------------|------------------|
-| Shopping (Google Format) |	`google_product_category`, `product_type`, `custom_label_0–4` (recommended) |
-| Travel and Experiences |	`brand`, `brand_id`, `category_name`, `city`, `country`, `province_state`, `travel_type`, `custom_identifier_1–2`, `custom_label_0–4` |
+  > \| Feed Type	| Supported Fields |
+  > \|---------------|------------------|
+  > \| Shopping (Google Format) |	`google_product_category`, `product_type`, `custom_label_0–4` (recommended) |
+  > \| Travel and Experiences |	`brand`, `brand_id`, `category_name`, `city`, `country`, `province_state`, `travel_type`, `custom_identifier_1–2`, `custom_label_0–4` |
 
   ***
 
- **Future-Proof Your Feed**
+  **Future-Proof Your Feed**
   Even if you only plan to commission a few categories today, populate your chosen commissioning field for all products. If you later add new categories, the data will already be in place — you'll only need to create the Product List and update program terms, with no changes to your feed generation.
 
   > 📘 **Note**
@@ -487,9 +506,11 @@ metadata:
   ***
 
   **Naming Your Product Lists**
-  - Use clear, human-readable names (e.g., `High_Margin_Products`, `Private_Brand_Apparel`)
-  - Avoid using numbers-only names (e.g., `9`) — publishers may confuse this with a commission percentage
-  -----------------------------------------------------------------------------------------------------
+
+  * Use clear, human-readable names (e.g., `High_Margin_Products`, `Private_Brand_Apparel`)
+  * Avoid using numbers-only names (e.g., `9`) — publishers may confuse this with a commission percentage
+
+  ***
 
   **Maintain Field Consistency**
   Your feed subscription can only use a single field for all commissioning values. All category labels must be placed within that one chosen column across your entire feed.
