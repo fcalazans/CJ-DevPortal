@@ -184,7 +184,7 @@ Delete the pre-populated placeholder instructions in the **Code** input field. T
 <Callout icon="❗️" theme="error">
   #### Important
 
-  The above screenshot is for visual reference only; DO NOT copy the example code, as your unique tracking script must be copied directly from the CJ Tracking section in the CJ Network App within your Shopify Admin.
+  The above screenshot is for visual reference only. **DO NOT** copy the example code, as your unique tracking script must be copied directly from the CJ Tracking section in the CJ Network App within your Shopify Admin.
 </Callout>
 
 ### Step 13: Save and Connect
