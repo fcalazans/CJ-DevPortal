@@ -136,7 +136,7 @@ export const singularContent = (
         content: kochavaContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/kochava",
-        secondaryLabel: "📄 Official Documentation",
+        secondaryLabel: "📄 MMP Site",
         secondaryUrl: "https://support.kochava.com/",
       },
       {
@@ -145,7 +145,7 @@ export const singularContent = (
         content: branchContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/branch",
-        secondaryLabel: "📄 Official Documentation",
+        secondaryLabel: "📄 MMP Site",
         secondaryUrl: "https://help.branch.io/developer-hub/docs",
       },
       {
@@ -154,7 +154,7 @@ export const singularContent = (
         content: adjustContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/adjust",
-        secondaryLabel: "📄 Official Documentation",
+        secondaryLabel: "📄 MMP Site",
         secondaryUrl: "https://placeholder-adjust-docs-url.com",
       },
       {
@@ -163,7 +163,7 @@ export const singularContent = (
         content: appsflyerContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/appsflyer",
-        secondaryLabel: "📄 Official Documentation",
+        secondaryLabel: "📄 MMP Site",
         secondaryUrl: "https://placeholder-appsflyer-docs-url.com",
       },
       {
@@ -172,7 +172,7 @@ export const singularContent = (
         content: buttonContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/button",
-        secondaryLabel: "📄 Official Documentation",
+        secondaryLabel: "📄 MMP Site",
         secondaryUrl: "https://placeholder-button-docs-url.com",
       },
 			{
@@ -181,7 +181,7 @@ export const singularContent = (
         content: tuneContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/tune",
-        secondaryLabel: "📄 Official Documentation",
+        secondaryLabel: "📄 MMP Site",
         secondaryUrl: "https://placeholder-tune-docs-url.com",
       },
       {
@@ -190,7 +190,7 @@ export const singularContent = (
         content: singularContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/singular",
-        secondaryLabel: "📄 Official Documentation",
+        secondaryLabel: "📄 MMP Site",
         secondaryUrl: "https://placeholder-singular-docs-url.com",
       },
     ]}
