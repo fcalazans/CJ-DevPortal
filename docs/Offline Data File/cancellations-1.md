@@ -300,8 +300,6 @@ Correct the data and resubmit only those rows in a new file.
 
 ## Support
 
-<br />
-
 **CJ Client Integration team** — Your assigned integration engineer can
 verify your file configuration, review error reports with you, and
 confirm your `subscriptionId`. Reach out through your account contact or
