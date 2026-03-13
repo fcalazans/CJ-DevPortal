@@ -304,7 +304,8 @@ metadata:
   | Results Email | After processing (typically within 24 hours) | Import statistics, error reports, processing status  |
 
   ***
-> ⚠️ **Troubleshooting**
+
+  > ⚠️ **Troubleshooting**
   >
   > No receipt email within 24 hours usually indicates a transfer problem. Check file naming and upload method.
 </SectionWhite>
@@ -318,9 +319,8 @@ metadata:
   * Successfully imported items
   * Updated existing products
   * New products added
-
+***
   <b>Error Summary:</b>
-
   * Critical errors preventing import
   * Warnings about data quality
   * Field-specific issues
