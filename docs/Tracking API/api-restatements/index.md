@@ -89,13 +89,13 @@ All valid requests will be run through order processing and posted into producti
 
 Use the `restateOrders` mutation to submit order restatements. Send the full current state of the order — not a partial update.
 
-```graphql Travel
+```graphql Travel GraphQL
 mutation {
   restateOrders(restatedOrders:{
     enterpriseId: 1234567,
     actionTrackerId: 123456,
     orderId: "abc12345",
-    updateTime: "2026-10-10T01:01:01.0-07:00",
+    updateTime: "2026-10-10T08:01:01.000Z",
     verticalParameters: {
         advertiserVertical: Travel,
         endDateTime: "2026-11-20T00:00:00.0-7:00",
@@ -107,8 +107,8 @@ mutation {
         noCancellation: "true"
     },
     items: [
-       { unitPrice: 100.75, quantity: 1, sku: "sku1", discount: 50.50 },
-       { unitPrice: 100, quantity: 1, sku: "sku2", discount: 0.00 }
+       { unitPrice: 100.75, quantity: 1, sku: "flight", discount: 50.50 },
+       { unitPrice: 100, quantity: 1, sku: "car_rental", discount: 0.00 }
     ],
     amount: 200.75,
     discount: 50.50,
@@ -130,34 +130,34 @@ mutation {
   }
 }
 ```
-```graphql Retail
+```graphql Retail GraphQL
 mutation {
   restateOrders(restatedOrders:{
     enterpriseId: 1234567,
     actionTrackerId: 123456,
     orderId: "abc12345",
-    updateTime: "2026-10T01:01:01.0-07:00",
+    updateTime: "2026-10-10T08:01:01.000Z",
     verticalParameters: {
         advertiserVertical: Retail,
         customerStatus: "return",
         customerCountry: "US",
-        category: "Outerwear",
+        category: "Shirts",
         campaignName: "FALL2026",
         paymentMethod: "Apple Pay"
     },
     items: [
-       { unitPrice: 100, quantity: 1, sku: "sku1", discount: 20 },
-       { unitPrice: 100, quantity: 1, sku: "sku2", discount: 0.00 }
+       { unitPrice: 100, quantity: 2, sku: "band_tshirt_med", discount: 20 },
+       { unitPrice: 150, quantity: 1, sku: "denim_button_up_large", discount: 0 }
     ],
-    amount: 200,
-    coupon: "25OFF",
+    amount: 250,
+    coupon: "20OFF",
     discount: 50
   }) {
     orders {
       submissionId,
       orderReceivedTime,
       updateTime,
-      verticalParameters { advertiserVertical, customerStatus, customerCountry, category}
+      verticalParameters { advertiserVertical, customerStatus, customerCountry, category, campaignName, paymentMethod }
       advertiser { enterpriseId }
       actionTracker { id }
       orderId
@@ -169,7 +169,7 @@ mutation {
   }
 }
 ```
-```graphql Finance
+```graphql Finance GraphQL
 mutation {
   restateOrders(restatedOrders:{
     enterpriseId: 1234567,
@@ -342,21 +342,22 @@ The following **cannot** be changed via restatement:
 
 ## Sample Response
 
-```json
+```json JSON Travel
  {
   "data": {
     "restateOrders": {
       "orders": [
         {
           "submissionId":      "bcae1c94-0ace-11eb-80b3-00000a00001c",
-          "orderReceivedTime": "2021-05-13T15:49:34.002Z",
-          "orderId":           "myorderId",
-          "updateTime":        "2025-05-01T08:01:01Z",
+          "orderReceivedTime": "2026-10-10T08:01:03.000Z",
+          "orderId":           "abc12345",
+          "updateTime":        "2026-10-10T08:01:01.000Z",
           "amount":            200.75,
           "discount":          50.5,
+          "status":            "Accepted",
           "items": [
-            { "unitPrice": 100.75, "quantity": 1, "sku": "sku1", "discount": 50.5 },
-            { "unitPrice": 100,    "quantity": 1, "sku": "sku2", "discount": 0    }
+            { "unitPrice": 100.75, "quantity": 1, "sku": "flight", "discount": 50.5 },
+            { "unitPrice": 100,    "quantity": 1, "sku": "car_rental", "discount": 0 }
           ],
           "verticalParameters": {
             "advertiserVertical": "Travel",
@@ -374,8 +375,71 @@ The following **cannot** be changed via restatement:
       "errors": null
     }
   }
-}`}
-  params={[]}
+}
+```
+```json JSON Retail
+ {
+  "data": {
+    "restateOrders": {
+      "orders": [
+        {
+          "submissionId":      "bcae1c94-0ace-11eb-80b3-00000a00001c",
+          "orderReceivedTime": "2026-10-10T08:01:03.000Z",
+          "orderId":           "abc12345",
+          "updateTime":        "2026-10-10T08:01:01.000Z",
+          "amount":            250,
+          "discount":          50,
+          "coupon":            "FALL2026",
+          "items": [
+            { "unitPrice": 100, "quantity": 2, "sku": "band_tshirt_med", "discount": 20 },
+            { "unitPrice": 150,    "quantity": 1, "sku": "denim_button_up_large", "discount": 0 }
+          ],
+          "verticalParameters": {
+            "advertiserVertical": "Retail",
+            "customerStatus":     "return",
+            "customerCountry":    "US",
+            "category":           "Shirts",
+            "campaignName":       "FALL2026",
+            "paymentMethod":      "Apple Pay"
+          },
+          "advertiser":    { "enterpriseId": "1234567" },
+          "actionTracker": { "id": "123456" }
+        }
+      ],
+      "errors": null
+    }
+  }
+}
+```
+```json JSON Finance
+ {
+  "data": {
+    "restateOrders": {
+      "orders": [
+        {
+          "submissionId":      "bcae1c94-0ace-11eb-80b3-00000a00001c",
+          "orderReceivedTime": "2026-10-10T08:01:03.000Z",
+          "orderId":           "abc12345",
+          "updateTime":        "2026-10-10T08:01:01.000Z",
+          "amount":            500,
+          "items": [
+            { "unitPrice": 500, "quantity": 1, "sku": "checking_account", "discount": 0 }
+          ],
+          "verticalParameters": {
+            "advertiserVertical": "Finance",
+            "applicationStatus":  "instant_approved",
+            "fundedAmount":       500,
+            "contractLength":     36,
+            "introductoryApr":    0
+          },
+          "advertiser":    { "enterpriseId": "1234567" },
+          "actionTracker": { "id": "123456" }
+        }
+      ],
+      "errors": null
+    }
+  }
+}
 ```
 
 ***
