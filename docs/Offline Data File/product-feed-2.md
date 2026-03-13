@@ -181,7 +181,7 @@ metadata:
   | `material`	Material composition           |                                                                                                                                       |
   | `min_handling_time` / `max_handling_time` | Required if items are not shipped immediately. Critical for furniture where availability may be weeks out despite showing "in stock". |
 
-***
+  ***
 
   | Fashion       | Field	Notes                         |
   | ------------- | ----------------------------------- |
@@ -303,7 +303,8 @@ metadata:
   | Receipt Email | Immediately after upload                     | Confirms file was received; includes basic file info |
   | Results Email | After processing (typically within 24 hours) | Import statistics, error reports, processing status  |
 
-  > ⚠️ **Troubleshooting**
+  ***
+> ⚠️ **Troubleshooting**
   >
   > No receipt email within 24 hours usually indicates a transfer problem. Check file naming and upload method.
 </SectionWhite>
