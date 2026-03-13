@@ -190,7 +190,7 @@ export const singularLogo = (
       },
 			{
         name: "Tune",
-        icon: <img src="https://placeholder-tune-logo-url.com/tune_logo.png" alt="Tune" height="28" />,
+        icon: tuneLogo,
         content: tuneContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/tune",
@@ -199,7 +199,7 @@ export const singularLogo = (
       },
       {
         name: "Singular",
-        icon: <img src="https://placeholder-singular-logo-url.com/singular_logo.png" alt="Singular" height="28" />,
+        icon: singularLogo,
         content: singularContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/singular",
