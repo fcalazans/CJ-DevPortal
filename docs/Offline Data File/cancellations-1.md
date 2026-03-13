@@ -309,7 +309,7 @@ Correct the data and resubmit only those rows in a new file.
 **CJ Client Integration team** — Your assigned integration engineer can
 verify your file configuration, review error reports with you, and
 confirm your `subscriptionId`. Reach out through your account contact or
-the [CJ Developer Portal](/docs/support).
+the [CJ Developer Portal](https://developers.cj.com/).
 
 **CJ Account Manager** — Contact your account manager for guidance on
 reconciliation processes, locking cycle questions, or commission
