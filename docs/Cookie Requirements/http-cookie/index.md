@@ -18,17 +18,17 @@ When a user clicks an affiliate link and lands on your site, CJ passes  a Click 
   ]}
 />
 
-# Overview
+## How It Works
 
-<SectionWhite anchor="plugin">
-  HTTP cookies provide a reliable mechanism for capturing and storing the Click ID when users are redirected from affiliate links to your website. This method is especially valuable for:
+<IntegrationSteps title="Implementation Overview">
+  <Step title="Capture the cjevent parameter" description="When a user lands on your site from a CJ affiliate link, extract the cjevent value from the URL query string on the server side." />
 
-  ✅   Maintaining tracking across redirects
+  <Step title="Set the HTTP cookie" description="Write the cjevent value into a cookie named cje with the required attributes: 13-month expiry, domain with leading dot, Secure true, HttpOnly false." />
 
-  ✅   Handling scenarios where client-side JavaScript might not execute reliably
+  <Step title="Retrieve the cookie at conversion" description="When a purchase or lead conversion occurs, read the cje cookie value server-side and pass it into your conversion tracking call." />
 
-  ✅   Supporting conversion attribution in multi-step purchase flows
-</SectionWhite>
+  <Step title="Pass to conversion tracking" description="Include the retrieved Click ID as the cjeventOrder value in your Universal Tag, API call, or Data File submission." />
+</IntegrationSteps>
 
 # Implementation Steps
 
