@@ -33,11 +33,11 @@ metadata:
 
 <SectionWhite anchor="what">
   After completing this guide, you will:
-  Build a compliant product feed file in the correct format for your vertical
-  Upload your feed to CJ using SFTP or another supported transfer method
-  Configure automated feed subscriptions with the correct permanent settings
-  Set up Item-Level Commissioning to drive publisher performance
-  Diagnose and resolve common feed errors
+  - Build a compliant product feed file in the correct format for your vertical
+  - Upload your feed to CJ using SFTP or another supported transfer method
+  - Configure automated feed subscriptions with the correct permanent settings
+  - Set up Item-Level Commissioning to drive publisher performance
+  - Diagnose and resolve common feed errors
 </SectionWhite>
 
 # Prerequisites
