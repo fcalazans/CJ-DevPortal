@@ -210,7 +210,7 @@ export const buttonLogo = (
       },
       {
         name: "Button",
-        icon: "🛒",
+        icon: buttonLogo,
         content: buttonContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/button",
