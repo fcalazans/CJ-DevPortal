@@ -181,6 +181,8 @@ metadata:
   | `material`	Material composition           |                                                                                                                                       |
   | `min_handling_time` / `max_handling_time` | Required if items are not shipped immediately. Critical for furniture where availability may be weeks out despite showing "in stock". |
 
+***
+
   | Fashion       | Field	Notes                         |
   | ------------- | ----------------------------------- |
   | `gender`      | Target gender                       |
@@ -196,13 +198,14 @@ metadata:
   ### Additional "Nice-to-Have" Fields
 
   These fields are not required but can meaningfully improve product listings and publisher performance.
-  - `pattern` — Useful for apparel, furniture, and patterned items
-  - `additional_image_link` — Provide multiple product images from different angles
-  - `shipping_weight` — Important for large/heavy items where weight affects shipping cost
-  - `shipping_length`, `shipping_width`, `shipping_height` — Clarifies whether furniture ships assembled or flat-packed
-  - `sale_price_effective_date` — Specifies the date range during which a `sale_price` applies
-  - `mpn` — Manufacturer Part Number
-  - `availability_date` — Required when `availability` is set to `preorder`
+
+  * `pattern` — Useful for apparel, furniture, and patterned items
+  * `additional_image_link` — Provide multiple product images from different angles
+  * `shipping_weight` — Important for large/heavy items where weight affects shipping cost
+  * `shipping_length`, `shipping_width`, `shipping_height` — Clarifies whether furniture ships assembled or flat-packed
+  * `sale_price_effective_date` — Specifies the date range during which a `sale_price` applies
+  * `mpn` — Manufacturer Part Number
+  * `availability_date` — Required when `availability` is set to `preorder`
 </SectionWhite>
 
 <br />
