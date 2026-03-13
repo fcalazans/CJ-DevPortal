@@ -154,8 +154,6 @@ follow the column structure below.
   ]}
 />
 
-<br />
-
 ### Sample CSV File
 
 <DynamicCodeBlock
