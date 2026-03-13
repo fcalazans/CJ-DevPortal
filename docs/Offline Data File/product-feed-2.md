@@ -135,31 +135,29 @@ metadata:
 
 <SectionWhite anchor="required-fields">
   ### Level 1: Fields Required for a Successful Import
-These fields are the minimum required for a product to be accepted by the CJ system. If any are missing or invalid, the product will be rejected.
- | Field	| Notes |
-|---------|-------|
- | `id`	| Unique product identifier |
-  | `price`	| Current product price |
-  | `link`	| URL to the product page |
- | `title`	| Product name |
- | `description`	| Product description |
- | `availability`	| Current stock status |
- | `condition`	| New, used, or refurbished |
- | `identifier_exists`	| Set to `no` or `false` if the product lacks both a brand and a `gtin` or `mpn`. Default is `yes`. |
+
+  These fields are the minimum required for a product to be accepted by the CJ system. If any are missing or invalid, the product will be rejected.
+
+  | Field               | Notes                                                                                             |
+  | ------------------- | ------------------------------------------------------------------------------------------------- |
+  | `id`                | Unique product identifier                                                                         |
+  | `price`             | Current product price                                                                             |
+  | `link`              | URL to the product page                                                                           |
+  | `title`             | Product name                                                                                      |
+  | `description`       | Product description                                                                               |
+  | `availability`      | Current stock status                                                                              |
+  | `condition`         | New, used, or refurbished                                                                         |
+  | `identifier_exists` | Set to `no` or `false` if the product lacks both a brand and a `gtin` or `mpn`. Default is `yes`. |
 </SectionWhite>
 
 <SectionWhite anchor="recommended-fields">
   ### Level 2: Fields Recommended for Effective Promotion
 
   While optional for import, these fields are critical for publishers to discover, categorize, and promote your products. Feeds missing these fields are significantly less valuable to partners.
-  `item_group_id`
-  Groups product variants (e.g., the same shirt in different sizes and colors).
-  `google_product_category`
-  Uses Google's standardized taxonomy. You can provide either the category ID or the full category path. CJ provides both the ID and name to publishers.
-  `product_type`
-  Your internal store category (e.g., `Home > Kitchen > Cookware`).
-  `gtin`
-  The product's Global Trade Item Number (EAN in Europe, UPC in the US, ISBN for books). Include whenever it exists.
+-  `item_group_id` - Groups product variants (e.g., the same shirt in different sizes and colors).
+- `google_product_category` - Uses Google's standardized taxonomy. You can provide either the category ID or the full category path. CJ provides both the ID and name to publishers.
+  - `product_type` - Your internal store category (e.g., `Home > Kitchen > Cookware`).
+- `gtin` - The product's Global Trade Item Number (EAN in Europe, UPC in the US, ISBN for books). Include whenever it exists.
 
   > ❗️ **Important: GTIN and CSS Partners**
   >
