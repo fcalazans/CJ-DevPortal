@@ -85,19 +85,19 @@ If you are a Shopify Partner or Collaborator, the store admin can grant the requ
 
 ***
 
-## Installation Steps
+# Installation Steps
 
-### Part 1 — Install the App
+## Part 1 — Install the App
 
-**Step 1: Log into Shopify Admin**
+### Step 1: Log into Shopify Admin
 
 Navigate to your [Shopify Admin panel](https://admin.shopify.com) and ensure you are signed in with an account that has app installation permissions.
 
-**Step 2: Open the CJ Plugin Link**
+### Step 2: Open the CJ Plugin Link
 
 Click the installation link provided by your CJ CIE team, or find the **CJ Network Integration** app in the Shopify App Store.
 
-**Step 3: Select "Install"**
+### Step 3: Select "Install"
 
 On the app page, click **Install**. On the following _"Install app"_ confirmation screen, click **Install** again to confirm.
 
@@ -109,23 +109,23 @@ On the app page, click **Install**. On the following _"Install app"_ confirmatio
 
 ***
 
-### Part 2 — Configure the Plugin
+## Part 2 — Configure the Plugin
 
-**Step 4: Open the Configuration Screen**
+### Step 4: Open the Configuration Screen
 
 On the next screen after installation, scroll to the bottom of the page and click **Edit**.
 
-**Step 5: Enter Your CJ Credentials**
+### Step 5: Enter Your CJ Credentials
 
 Enter the **Enterprise ID**, **Action ID**, and **Tag ID** provided by your CJ CIE team into the corresponding fields.
 
-**Step 6: Save Your Configuration**
+### Step 6: Save Your Configuration
 
 Scroll to the bottom of the screen and click **Save**.
 
 <Image align="center" border={true} width="600px" src="https://files.readme.io/3e6956d8d467cafe2a4b73b07368f5f3480383cdb9ebbce208c100242ee8ad07-sc-4.png" className="border" />
 
-**Step 7: Copy the CJ Tracking Code Snippet**
+### Step 7: Copy the CJ Tracking Code Snippet
 
 Click **Copy To Clipboard** on the CJ Tracking code snippet shown on screen.
 
@@ -137,21 +137,21 @@ Click **Copy To Clipboard** on the CJ Tracking code snippet shown on screen.
 
 ***
 
-### Part 3 — Add the Custom Pixel
+## Part 3 — Add the Custom Pixel
 
-**Step 8: Navigate to Customer Events**
+### Step 8: Navigate to Customer Events
 
 Go to **Settings › Customer events › Add custom pixel**, or click the link provided in the _Next Steps_ section within the plugin.
 
 <Image align="center" border={true} width="600px" src="https://files.readme.io/da7da73c97fa9a7d5dbd18195d3226075eb029e2e85db7c93ab63ecb966b1d3c-sc-6.png" className="border" />
 
-**Step 9: Click "Add custom pixel"**
+### Step 9: Click "Add custom pixel"
 
 Select **Add custom pixel** on the Customer events screen.
 
 <Image align="center" border={true} width="600px" src="https://files.readme.io/1866a43ac1f6c1b3eff80d1295b7cc7d794fc25db7fe7a10f9e4e7b424acce04-sc-7.png" className="border" />
 
-**Step 10: Name the Pixel**
+### Step 10: Name the Pixel
 
 Create a pixel using the exact name below, then click **Add Pixel**:
 
@@ -159,7 +159,7 @@ Create a pixel using the exact name below, then click **Add Pixel**:
 cj-network-integration-pixel
 ```
 
-**Step 11: Configure Privacy Settings**
+### Step 11: Configure Privacy Settings
 
 Shopify will prompt you to make three selections regarding customer privacy:
 
@@ -167,9 +167,11 @@ Shopify will prompt you to make three selections regarding customer privacy:
 * **Data Purpose** — The purpose of the information collected (e.g., analytics, marketing attribution).
 * **Data Sale** — Whether the collected information constitutes a "sale" of data under applicable law.
 
-> 📘 CJ cannot provide legal guidance on privacy compliance. Consult your legal team or privacy officer when making these selections. See the [Privacy & Data](#privacy--data) section below for relevant information about CJ's data practices.
+<Callout icon="📘" theme="info">
+  #### CJ cannot provide legal guidance on privacy compliance. Consult your legal team or privacy officer when making these selections. See the [Privacy & Data](#privacy--data) section below for relevant information about CJ's data practices.
+</Callout>
 
-**Step 12: Paste the Tracking Script**
+### Step 12: Paste the Tracking Script
 
 Delete the pre-populated placeholder instructions in the **Code** input field. Then paste the tracking script you copied in Step 7.
 
@@ -181,9 +183,9 @@ Delete the pre-populated placeholder instructions in the **Code** input field. T
   The above screenshot is for visual reference only; DO NOT copy the example code, as your unique tracking script must be copied directly from the CJ Tracking section in the CJ Network App within your Shopify Admin.
 </Callout>
 
-**Step 13: Save and Connect**
+### Step 13: Save and Connect
 
-Click **Save** in the top-right corner. 
+Click **Save** in the top-right corner.
 
 <Image align="center" border={true} width="700px" src="https://files.readme.io/36bc092e73683f3dbdf88b09046584d4a28b81002ebdb7ee2468b6d65e336069-sc-10.png" className="border" />
 
@@ -215,10 +217,6 @@ For full details, review CJ's Services Privacy Policies:
 * [Europe & UK-Specific Privacy Policy](https://www.cj.com/legal/privacy-eu)
 
 <Image align="center" border={true} width="600px" src="https://files.readme.io/82498d36fe4cd8323910d9649ac73179559b0a7e155776ef3a734f68d3fdb944-sc-8.png" className="border" />
-
-> **Important:** CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements.
-
-***
 
 ## Testing & Verification
 
