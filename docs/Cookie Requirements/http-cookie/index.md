@@ -29,44 +29,30 @@ When a user clicks an affiliate link and lands on your site, CJ passes  a Click 
 
   <Step title="Pass to conversion tracking" description="Include the retrieved Click ID as the cjeventOrder value in your Universal Tag, API call, or Data File submission." />
 </IntegrationSteps>
----
+
+***
 
 ## Step 1 — Capture the cjevent Parameter
 
-When a user arrives from a CJ affiliate link, their URL will contain a 
-`cjevent` query parameter. Extract this value server-side before the 
+When a user arrives from a CJ affiliate link, their URL will contain a
+`cjevent` query parameter. Extract this value server-side before the
 page renders.
 
-<DynamicCodeBlock
-  label="PHP"
-  language="php"
-  snippet={`$clickId = $_GET['cjevent'] ?? null;`}
-  params={[]}
-/>
+<DynamicCodeBlock label="PHP" language="php" snippet={`$clickId = $_GET['cjevent'] ?? null;`} params={[]} />
 
-<DynamicCodeBlock
-  label="Node.js"
-  language="javascript"
-  snippet={`const clickId = req.query.cjevent ?? null;`}
-  params={[]}
-/>
+<DynamicCodeBlock label="Node.js" language="javascript" snippet={`const clickId = req.query.cjevent ?? null;`} params={[]} />
 
-<DynamicCodeBlock
-  label="Python"
-  language="python"
-  snippet={`click_id = request.args.get('cjevent', None)`}
-  params={[]}
-/>
+<DynamicCodeBlock label="Python" language="python" snippet={`click_id = request.args.get('cjevent', None)`} params={[]} />
 
-> The `cjevent` parameter is only present when the user arrives from a 
+> The `cjevent` parameter is only present when the user arrives from a
 > CJ affiliate link. Always check for `null` or empty before proceeding.
 
----
+***
 
 ## Step 2 — Set the HTTP Cookie
 
-Once you have the Click ID, write it to a cookie named `cje` with the 
-attributes below. Set this cookie as early in the request lifecycle as 
+Once you have the Click ID, write it to a cookie named `cje` with the
+attributes below. Set this cookie as early in the request lifecycle as
 possible — before any redirects occur.
 
 <DynamicCodeBlock
@@ -124,40 +110,25 @@ possible — before any redirects occur.
   ]}
 />
 
----
+***
 
 ## Step 3 — Retrieve the Cookie at Conversion
 
-When a conversion event occurs (purchase confirmation, lead submission, 
-etc.), read the `cje` cookie value server-side so you can pass it into 
+When a conversion event occurs (purchase confirmation, lead submission,
+etc.), read the `cje` cookie value server-side so you can pass it into
 your tracking call.
 
-<DynamicCodeBlock
-  label="PHP"
-  language="php"
-  snippet={`$storedClickId = $_COOKIE['cje'] ?? null;`}
-  params={[]}
-/>
+<DynamicCodeBlock label="PHP" language="php" snippet={`$storedClickId = $_COOKIE['cje'] ?? null;`} params={[]} />
 
-<DynamicCodeBlock
-  label="Node.js"
-  language="javascript"
-  snippet={`const storedClickId = req.cookies['cje'] ?? null;`}
-  params={[]}
-/>
+<DynamicCodeBlock label="Node.js" language="javascript" snippet={`const storedClickId = req.cookies['cje'] ?? null;`} params={[]} />
 
-<DynamicCodeBlock
-  label="Python"
-  language="python"
-  snippet={`stored_click_id = request.COOKIES.get('cje', None)`}
-  params={[]}
-/>
+<DynamicCodeBlock label="Python" language="python" snippet={`stored_click_id = request.COOKIES.get('cje', None)`} params={[]} />
 
----
+***
 
 ## Step 4 — Pass to Conversion Tracking
 
-Include the retrieved Click ID as the `cjeventOrder` value in your 
+Include the retrieved Click ID as the `cjeventOrder` value in your
 conversion tracking method.
 
 <DynamicCodeBlock
@@ -175,7 +146,6 @@ conversion tracking method.
     { key: "enterpriseId", fallback: "YOUR_ENTERPRISE_ID" }
   ]}
 />
-
 
 # Implementation Steps
 
@@ -280,6 +250,18 @@ conversion tracking method.
   ```Text Data File (backend)
   ```
 </SectionWhite>
+
+<br />
+
+> **`<cjeCookie>`** is a placeholder. Your server must render the actual
+> cookie value dynamically into the script before the page is sent to
+> the browser. Do not pass the literal string `<cjeCookie>`.
+
+For API-based or Data File-based conversion tracking, pass the cookie
+value in the equivalent `cjeventOrder` field of your request. See
+[Conversion Tracking Methods](/docs/conversion-tracking) for details.
+
+***
 
 # Cookie Specifications
 
