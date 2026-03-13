@@ -350,8 +350,11 @@ metadata:
   * Confirm SFTP directory — File must be uploaded to the root directory (`/`)
   * Compare upload timing — Check your upload date against the last recorded import date
   * Verify transfer method — Confirm the method selected during registration matches how you're actually uploading
-***
-    **Resolution Actions:**
+
+  ***
+
+  **Resolution Actions:**
+
   * Correct any file naming inconsistencies
   * Update the notification email in subscription settings
   * Verify your SFTP connection and directory path
@@ -362,10 +365,10 @@ metadata:
   ### Feed Processing Errors
 
   **Missing Required Field Error**
-  *Cause: Required fields are empty or incorrectly formatted.*
+*Cause: Required fields are empty or incorrectly formatted.*
   Solution:
 
-  * Review CJ's required field list `[INSERT LINK HERE TO FIELD LIST]`
+  * Review CJ's required field list
   * Validate data completeness in your source system
   * Check field mapping in your feed generation process
   * Test using a minimal required-fields template
@@ -374,8 +377,8 @@ metadata:
 
   "Expected X but got Y fields" Error
   *Cause: Column count mismatch in CSV format.*
-  **Common causes:**
 
+**Common causes:**
   * Missing or extra commas in data
   * Incorrect use of quoted fields
   * Header row mismatch with data rows
@@ -387,7 +390,7 @@ metadata:
 
   ***
 
-  \*\* `identifier_exists` Validation Errors\*\*
+  \*\* `identifier_exists \*\* **Validation Errors**
 
   | Product Type                  | Valid Combinations                                      |
   | ----------------------------- | ------------------------------------------------------- |
@@ -395,8 +398,8 @@ metadata:
   | New products                  | `brand` + `mpn` + `identifier_exists = yes` (or blank)  |
   | New products (no identifiers) | `brand` + `identifier_exists = no`                      |
   | Used / Refurbished            | `identifier_exists = no` (required)                     |
-  | **Resolution:**               |                                                         |
-
+  
+**Resolution:**                                                                        
   * Review product condition settings
   * Verify brand information accuracy
   * Check GTIN/MPN data quality
@@ -464,7 +467,7 @@ metadata:
 <SectionWhite anchor="ilc-overview">
   Item-Level Commissioning lets you assign different commission rates to specific groups of products. By creating **Product Lists**, you can incentivize publishers to promote high-margin items, private label brands, or strategic product categories.
 
-  **How It Works**
+  **How It Works** :
   The feature maps products from your feed to Product Lists you create in Account Manager. You then assign commission rates to those lists in your program terms. When a conversion occurs, the system checks whether the purchased product belongs to a commissioned list and applies the appropriate rate.
 </SectionWhite>
 
@@ -473,9 +476,11 @@ metadata:
 
   **Step 1:** Define Your Commissioning Categories
   Decide which product groups should have unique commission rates. Common strategies include grouping by specific brands, product types (e.g., "Footwear"), or high-margin categories.
-  **Step 2:** Populate Your Product Feed
+
+**Step 2:** Populate Your Product Feed
   Choose one supported field (see Best Practices below) and populate it with your category names from Step 1. For example, for all products of a private brand "Evergreen," add the value `Evergreen` to the `custom_label_0` field for each of those products.
-  **Step 3:** Create Product Lists in CJ Account Manager
+
+**Step 3:** Create Product Lists in CJ Account Manager
   Navigate to Products → Product Lists and create lists whose names exactly match the values in your feed (e.g., a list named `Evergreen`).
 
   > 📘 **Note**
@@ -506,7 +511,7 @@ metadata:
   ***
 
   **Future-Proof Your Feed**
-  Even if you only plan to commission a few categories today, populate your chosen commissioning field for all products. If you later add new categories, the data will already be in place — you'll only need to create the Product List and update program terms, with no changes to your feed generation.
+Even if you only plan to commission a few categories today, populate your chosen commissioning field for all products. If you later add new categories, the data will already be in place — you'll only need to create the Product List and update program terms, with no changes to your feed generation.
 
   > 📘 **Note**
   >
@@ -522,5 +527,5 @@ metadata:
   ***
 
   **Maintain Field Consistency**
-  Your feed subscription can only use a single field for all commissioning values. All category labels must be placed within that one chosen column across your entire feed.
+Your feed subscription can only use a single field for all commissioning values. All category labels must be placed within that one chosen column across your entire feed.
 </SectionWhite>
