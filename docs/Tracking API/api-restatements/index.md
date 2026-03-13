@@ -104,7 +104,7 @@ mutation {
         originState: "California",
         destinationCity: "Seattle",
         destinationState: "Washington",
-        noCancellation: "true",
+        noCancellation: "true"
     },
     items: [
        { unitPrice: 100.75, quantity: 1, sku: "sku1", discount: 50.50 },
@@ -170,6 +170,37 @@ mutation {
 }
 ```
 ```graphql Finance
+mutation {
+  restateOrders(restatedOrders:{
+    enterpriseId: 1234567,
+    actionTrackerId: 123456,
+    orderId: "abc12345",
+    updateTime: "2026-10-10T01:01:01.0-07:00",
+    verticalParameters: {
+        advertiserVertical: Finance,
+        applicationStatus: "instant_approved",
+        fundedAmount: 500,
+        contractLength: 36,
+        introductoryApr: 0,
+    },
+    items: [
+       { unitPrice: 500, quantity: 1, sku: "checking_account", discount: 0 },
+    ],
+    amount: 500,
+  }) {
+    orders {
+      submissionId,
+      orderReceivedTime,
+      updateTime,
+      verticalParameters { advertiserVertical, applicationStatus, fundedAmount, contractlength, introductoryApr }
+      advertiser { enterpriseId }
+      actionTracker { id }
+      orderId
+      items { unitPrice, quantity, sku, discount }
+    }
+    errors { message, fields }
+  }
+}
 ```
 
 ### cURL Example
