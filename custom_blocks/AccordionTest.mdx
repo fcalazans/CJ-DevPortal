@@ -1,0 +1,140 @@
+---
+name: AccordionTest
+---
+import { useState } from "react";
+
+export const Accordion = ({ items }) => {
+  const [openItem, setOpenItem] = useState(null);
+
+  const toggle = (name) =>
+    setOpenItem((prev) => (prev === name ? null : name));
+
+  const styles = {
+    wrapper: {
+      fontFamily: "'IBM Plex Sans', sans-serif",
+      display: "flex",
+      flexDirection: "column",
+      gap: "8px",
+    },
+    item: (isOpen) => ({
+      border: "1px solid",
+      borderColor: isOpen ? "#cbd5e1" : "#e2e8f0",
+      borderRadius: "12px",
+      overflow: "hidden",
+      background: "#f8fafc",
+      boxShadow: isOpen ? "0 4px 12px rgba(0,0,0,0.05)" : "none",
+      transition: "all 0.2s ease",
+    }),
+    header: (isOpen) => ({
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "space-between",
+      padding: "16px 20px",
+      cursor: "pointer",
+      background: isOpen ? "#ffffff" : "#f8fafc",
+      transition: "background 0.2s ease",
+    }),
+    headerLeft: {
+      display: "flex",
+      alignItems: "center",
+      gap: "12px",
+    },
+    icon: {
+      fontSize: "22px",
+    },
+    name: {
+      fontSize: "15px",
+      fontWeight: 600,
+      color: "#0f172a",
+    },
+    chevron: (isOpen) => ({
+      color: isOpen ? "#025450" : "#94a3b8",
+      transform: isOpen ? "rotate(180deg)" : "rotate(0deg)",
+      transition: "transform 0.22s ease, color 0.15s ease",
+      display: "inline-block",
+    }),
+    panel: (isOpen) => ({
+      maxHeight: isOpen ? "600px" : "0px",
+      opacity: isOpen ? 1 : 0,
+      overflow: "hidden",
+      transition: "max-height 0.3s ease, opacity 0.25s ease",
+    }),
+    panelInner: {
+      padding: "0px 20px 20px 20px",
+      borderTop: "1px solid #e2e8f0",
+      background: "#ffffff",
+    },
+    content: {
+      marginTop: "16px",
+    },
+    buttons: {
+      display: "flex",
+      gap: "12px",
+      flexWrap: "wrap",
+      marginTop: "16px",
+    },
+    primaryButton: {
+      fontSize: "13px",
+      fontWeight: 600,
+      color: "#ffffff",
+      background: "#025450",
+      padding: "8px 16px",
+      borderRadius: "8px",
+      textDecoration: "none",
+    },
+    secondaryButton: {
+      fontSize: "13px",
+      fontWeight: 600,
+      color: "#025450",
+      background: "#e8f4f3",
+      padding: "8px 16px",
+      borderRadius: "8px",
+      textDecoration: "none",
+      border: "1px solid #b2d8d6",
+    },
+  };
+
+  return (
+    <div style={styles.wrapper}>
+      {items.map(({ name, icon, content, primaryLabel, primaryUrl, secondaryLabel, secondaryUrl }) => {
+        const isOpen = openItem === name;
+        return (
+          <div key={name} style={styles.item(isOpen)}>
+            <div onClick={() => toggle(name)} style={styles.header(isOpen)}>
+              <div style={styles.headerLeft}>
+                {icon && <span style={styles.icon}>{icon}</span>}
+                <span style={styles.name}>{name}</span>
+              </div>
+              <span style={styles.chevron(isOpen)}>
+                <svg width="16" height="16" viewBox="0 0 14 14" fill="none">
+                  <path d="M3 5L7 9L11 5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </span>
+            </div>
+            <div style={styles.panel(isOpen)}>
+              <div style={styles.panelInner}>
+                <div style={styles.content}>
+                  {content}
+                </div>
+                {(primaryUrl || secondaryUrl) && (
+                  <div style={styles.buttons}>
+                    {primaryUrl && (
+                      <a href={primaryUrl} style={styles.primaryButton}>
+                        {primaryLabel || "Learn More →"}
+                      </a>
+                    )}
+                    {secondaryUrl && (
+                      <a href={secondaryUrl} style={styles.secondaryButton}>
+                        {secondaryLabel || "Documentation"}
+                      </a>
+                    )}
+                  </div>
+                )}
+              </div>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
