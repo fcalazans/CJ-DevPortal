@@ -122,7 +122,7 @@ metadata:
   | Retail               | Shopping Feed               | Standard e-commerce, physical/digital goods, subscriptions |
   | Travel & Hospitality | Travel and Experiences Feed | Hotels, tours, transportation, event tickets               |
 
-***
+  ***
 
   > 📘 **Best Practice**
   >
@@ -135,17 +135,17 @@ metadata:
 
 <SectionWhite anchor="required-fields">
   ### Level 1: Fields Required for a Successful Import
-
-  These fields are the minimum required for a product to be accepted by the CJ system. If any are missing or invalid, the product will be rejected.
-  Field	Notes
-  `id`	Unique product identifier
-  `price`	Current product price
-  `link`	URL to the product page
-  `title`	Product name
-  `description`	Product description
-  `availability`	Current stock status
-  `condition`	New, used, or refurbished
-  `identifier_exists`	Set to `no` or `false` if the product lacks both a brand and a `gtin` or `mpn`. Default is `yes`.
+These fields are the minimum required for a product to be accepted by the CJ system. If any are missing or invalid, the product will be rejected.
+ | Field	| Notes |
+|---------|-------|
+ | `id`	| Unique product identifier |
+  | `price`	| Current product price |
+  | `link`	| URL to the product page |
+ | `title`	| Product name |
+ | `description`	| Product description |
+ | `availability`	| Current stock status |
+ | `condition`	| New, used, or refurbished |
+ | `identifier_exists`	| Set to `no` or `false` if the product lacks both a brand and a `gtin` or `mpn`. Default is `yes`. |
 </SectionWhite>
 
 <SectionWhite anchor="recommended-fields">
