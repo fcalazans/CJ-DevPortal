@@ -325,6 +325,6 @@ It stores only the CJ Click ID — no personally identifiable information.
 * [Cancellation API](/docs/cancellation-api)
 * [Contact CJ Support](/docs/support)
 
-\
+<br />
 
 <br />
