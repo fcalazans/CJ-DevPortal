@@ -257,23 +257,7 @@ value in the equivalent `cjeventOrder` field of your request. See
   ]}
 />
 
-***
-
-## Privacy and Compliance
-
-The `cje` cookie is a first-party cookie set on your own domain.
-It stores only the CJ Click ID — no personally identifiable information.
-
-**Your responsibilities:**
-
-* Disclose affiliate tracking cookies in your cookie policy and
-  consent banner as required by GDPR, CCPA, or other applicable
-  regulations in your markets
-* If you use a consent management platform (CMP), ensure the `cje`
-  cookie is categorized appropriately (typically "Analytics" or
-  "Marketing") and is only set after consent is obtained where required
-* CJ does not prescribe a specific consent implementation — consult
-  your legal team for guidance specific to your audience and markets
+<br />
 
 ***
 
