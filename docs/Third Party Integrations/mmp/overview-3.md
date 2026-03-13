@@ -151,6 +151,20 @@ export const appsflyerLogo = (
   </svg>
 );
 
+export const buttonLogo = (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120" width="32" height="38">
+    {/* Outer circle */}
+    <circle cx="50" cy="47" r="38" fill="none" stroke="#1A73E8" strokeWidth="7"/>
+    {/* Bottom pointer */}
+    <polygon points="38,80 50,100 62,80" fill="#1A73E8"/>
+    {/* Four rounded squares */}
+    <rect x="25" y="28" width="18" height="18" rx="4" ry="4" fill="#1A73E8"/>
+    <rect x="57" y="28" width="18" height="18" rx="4" ry="4" fill="#1A73E8"/>
+    <rect x="25" y="50" width="18" height="18" rx="4" ry="4" fill="#1A73E8"/>
+    <rect x="57" y="50" width="18" height="18" rx="4" ry="4" fill="#1A73E8"/>
+  </svg>
+);
+
 ## Supported Mobile Measurement Partners
 
 <SectionWhite anchor="supported MMP">
