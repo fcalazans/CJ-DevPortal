@@ -173,22 +173,25 @@ metadata:
 
   Certain fields carry extra weight for specific verticals.
   **Furniture**
-  | Field	| Notes |
-|---------|-------|
-  |`color` |	Product color |
-  | `size`	| Represents dimensions. Use slashes to separate values, e.g. `<g:size>15/50/190</g:size>` for 15×50×190 cm
-  `material`	Material composition |
-  |`min_handling_time` / `max_handling_time`	| Required if items are not shipped immediately. Critical for furniture where availability may be weeks out despite showing "in stock". |
 
-  |Fashion | Field	Notes |
-|----------|--------------|
-  | `gender`	| Target gender |
-  |`color`	| Product color |
-  |`material`	| Fabric or material |
-  |`size`	| Product size |
-  |`size_system`	| Sizing standard used (e.g., US, EU) |
-  |`size_type`	| Regular, petite, plus, etc. |
-  |`age_group`	| Target age group |
+  | Field                                     | Notes                                                                                                                                 |
+  | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+  | `color`                                   | Product color                                                                                                                         |
+  | `size`                                    | Represents dimensions. Use slashes to separate values, e.g. `<g:size>15/50/190</g:size>` for 15×50×190 cm                             |
+  | `material`	Material composition           |                                                                                                                                       |
+  | `min_handling_time` / `max_handling_time` | Required if items are not shipped immediately. Critical for furniture where availability may be weeks out despite showing "in stock". |
+
+
+
+  | Fashion       | Field	Notes                         |
+  | ------------- | ----------------------------------- |
+  | `gender`      | Target gender                       |
+  | `color`       | Product color                       |
+  | `material`    | Fabric or material                  |
+  | `size`        | Product size                        |
+  | `size_system` | Sizing standard used (e.g., US, EU) |
+  | `size_type`   | Regular, petite, plus, etc.         |
+  | `age_group`   | Target age group                    |
 </SectionWhite>
 
 <SectionWhite anchor="nice-to-have-fields">
