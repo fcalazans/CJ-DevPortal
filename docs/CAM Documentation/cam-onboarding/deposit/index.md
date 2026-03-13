@@ -4,6 +4,11 @@ deprecated: false
 hidden: true
 metadata:
   robots: index
+next:
+  pages:
+    - slug: global-deposits
+      title: Global Deposits
+      type: basic
 ---
 ## Deposit Funds - US
 
