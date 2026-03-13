@@ -35,7 +35,6 @@ export const kochavaContent = (
       <li>Robust audience segmentation and retargeting tools</li>
       <li>Cross-device and cross-channel attribution</li>
     </ul>
-    <p><strong>Setup complexity:</strong> Moderate — requires SDK implementation and postback configuration within the Kochava dashboard.</p>
   </div>
 );
 
@@ -49,7 +48,7 @@ export const branchContent = (
       <li>User journey visualization and funnel analytics</li>
       <li>Universal Ads support for broad channel coverage</li>
     </ul>
-    <p><strong>Setup complexity:</strong> Moderate — SDK implementation is straightforward; deep link configuration requires additional setup.</p>
+    
   </div>
 );
 
@@ -63,7 +62,7 @@ export const adjustContent = (
       <li>Real-time reporting and customizable dashboards</li>
       <li>GDPR and privacy-compliant data handling</li>
     </ul>
-    <p><strong>Setup complexity:</strong> Low to moderate — well-documented SDK with a streamlined postback setup.</p>
+    
   </div>
 );
 
@@ -77,7 +76,7 @@ export const appsflyerContent = (
       <li>Protect360 fraud protection suite</li>
       <li>Data clean room and privacy-preserving measurement tools</li>
     </ul>
-    <p><strong>Setup complexity:</strong> Moderate to high — feature-rich platform with extensive configuration options.</p>
+    
   </div>
 );
 
@@ -91,7 +90,7 @@ export const buttonContent = (
       <li>Publisher-friendly deep linking for affiliate partners</li>
       <li>Real-time performance insights</li>
     </ul>
-    <p><strong>Setup complexity:</strong> Low — streamlined setup focused specifically on mobile commerce use cases.</p>
+    
   </div>
 );
 
@@ -105,7 +104,7 @@ export const tuneContent = (
       <li>Customizable reporting and performance dashboards</li>
       <li>Fraud detection and traffic quality controls</li>
     </ul>
-    <p><strong>Setup complexity:</strong> Low to moderate — straightforward SDK integration with flexible postback configuration.</p>
+    
   </div>
 );
 
@@ -119,7 +118,7 @@ export const singularContent = (
       <li>SKAdNetwork and privacy-first attribution support</li>
       <li>Granular fraud prevention and anomaly detection</li>
     </ul>
-    <p><strong>Setup complexity:</strong> Moderate — SDK implementation is well-documented; cost aggregation setup requires additional configuration.</p>
+    
   </div>
 );
 
