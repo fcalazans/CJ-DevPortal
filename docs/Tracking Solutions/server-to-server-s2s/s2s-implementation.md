@@ -29,8 +29,6 @@ metadata:
 
 ## S2S Parameters
 
-<br />
-
 <ExpandableParamTable
   params={[
     {
@@ -185,40 +183,88 @@ export const ParamTable = ({ params }) => (
   </div>
 );
 
-## Item-Level Parameters (Recommended)
+## Item-Level Parameters 
 
-For granular product tracking and enhanced reporting, include item-level parameters:
+Item-level parameters use an indexed naming pattern — `ITEM1`, `AMT1`, `QTY1` for the first item, `ITEM2`, `AMT2`, `QTY2` for the second, and so on. The sequence must be unbroken (no gaps in the numbering). A maximum of 100 item sets is supported per order.
 
-<ParamTable
+<ExpandableParamTable
   params={[
     {
-      name: "ITEMX",
-      description: "Product SKU or identifier",
-      required: "Required"
+      name: "ITEMx",
+      description: "The SKU or product identifier for the line item. Must have a corresponding AMTx and QTYx with the same index number.",
+      required: "Required per item",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Alphanumeric, dashes, and underscores only. Max 100 characters. No spaces or special characters.",
+        examples: [
+          { value: "ITEM1=sku-3214" },
+          { value: "ITEM2=productB_v2" },
+        ],
+        note: "SKU values must match the format and values in your CJ product catalog exactly for item-based commissions to function correctly. Do not include 'x' literally — replace it with the item index number (1, 2, 3...).",
+      },
     },
     {
-      name: "AMTX",
-      description: "Individual item price (pre-tax, pre-shipping)",
-      required: "Required"
+      name: "AMTx",
+      description: "The pre-tax, pre-shipping unit price for the corresponding ITEMx. CJ multiplies this value by QTYx to calculate the total for that line item.",
+      required: "Required per item",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        format: "Numbers and decimal point only. No dollar signs, commas, or negative values.",
+        examples: [
+          { value: "AMT1=13.49" },
+          { value: "AMT2=29.99" },
+        ],
+        note: "Pass the unit price of a single item — not the line total. CJ handles the multiplication. If a discount is applied and you are not using the DISCOUNT parameter, pass the post-discount unit price here. If a particular action always has a zero unit price, you may hard-code AMTx=0.",
+      },
     },
     {
-      name: "QTYX",
-      description: "Quantity purchased",
-      required: "Required"
-}
+      name: "QTYx",
+      description: "The quantity purchased for the corresponding ITEMx. Must be a positive whole number.",
+      required: "Required per item",
+      expandable: true,
+      details: {
+        type: "Integer",
+        format: "Positive integers ≥ 1 only. No decimals or commas.",
+        examples: [
+          { value: "QTY1=3" },
+          { value: "QTY2=1" },
+        ],
+        note: "Maximum of 100 ITEMx/AMTx/QTYx sets per order.",
+      },
+    },
+    {
+      name: "DCNTx",
+      description: "Item-level discount applied to the corresponding ITEMx line. Applies to the total for that line item across all units.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        examples: [
+          { value: "DCNT1=4.99" },
+          { value: "DCNT2=0" },
+        ],
+        note: "If no item discount applies, use DCNTx=0 or omit the parameter for that item. The discount index must correspond to the ITEMx it applies to. Can be used in combination with the DISCOUNT (whole order) parameter.",
+      },
+    },
   ]}
-/>
+  />
 
-<PreflightNote
-  items={[
-    "Replace `x` with sequential numbers starting with index 1 when looping through your items array (ITEM1, ITEM2, etc.). For example, if you have 3 items in your order, you would use ITEM1/AMT1/QTY1 for the first item, ITEM2/AMT2/QTY2 for the second item, and ITEM3/AMT3/QTY3 for the third item"
-  ]}
-/>
 
-## Postback URL Structure
 
-```html
-https://www.emjcd.com/u?CID=[CID]&TYPE=[TYPE]&METHOD=S2S&CJEVENT=[INBOUNDVALUE]&OID=[OID]&CURRENCY=[CURRENCY]&ITEM1=[itemId]&AMT1=[unitPrice]&QTY1=[quantity]
+# S2S Examples
+
+```text Simple Action / Single Order
+https://www.emjcd.com/u?CID={{cid}}&TYPE={{type}}&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-03-15T14%3A30%3A00Z&OID=Order-145683&CURRENCY=USD&COUPON=SAVE20&ITEM1=productA&AMT1=49.99&QTY1=1&DISCOUNT=0&CUST_STATUS=New
 ```
+```text Multi-Item Order w/ discounts
+https://www.emjcd.com/u?CID={{cid}}&TYPE={{type}}&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-03-15T14%3A30%3A00Z&OID=Order-145684&CURRENCY=USD&COUPON=SPRING25&ITEM1=sku-001&AMT1=29.99&QTY1=2&DCNT1=5.00&ITEM2=sku-002&AMT2=14.99&QTY2=1&DCNT2=0&DISCOUNT=10.00&CUST_STATUS=Return
+```
+```Text Lead Action (No Item Data)
+https://www.emjcd.com/u?CID={{cid}}&TYPE={{type}}&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-03-15T14%3A30%3A00Z&OID=Lead-78901&CURRENCY=USD&ITEM1=lead&AMT1=0&QTY1=1
+```
+
+<br />
 
 <br />
