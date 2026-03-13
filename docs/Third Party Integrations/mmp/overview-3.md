@@ -27,113 +27,130 @@ metadata:
 
 ## Supported Mobile Measurement Partners
 
+export const kochavaContent = (
+  <div>
+    <p><strong>Best for:</strong> Advertisers who need granular fraud detection and highly customizable event tracking across a large app portfolio.</p>
+    <p><strong>Key features:</strong></p>
+    <ul>
+      <li>Advanced fraud detection with real-time blocking</li>
+      <li>Flexible custom event and postback configuration</li>
+      <li>Robust audience segmentation and retargeting tools</li>
+      <li>Cross-device and cross-channel attribution</li>
+    </ul>
+    <p><strong>Setup complexity:</strong> Moderate — requires SDK implementation and postback configuration within the Kochava dashboard.</p>
+  </div>
+);
+
+export const branchContent = (
+  <div>
+    <p><strong>Best for:</strong> Advertisers focused on seamless deep linking and optimizing the full user journey from click to conversion.</p>
+    <p><strong>Key features:</strong></p>
+    <ul>
+      <li>Industry-leading deep linking across all platforms</li>
+      <li>Cross-platform attribution (web, app, email, ads)</li>
+      <li>User journey visualization and funnel analytics</li>
+      <li>Universal Ads support for broad channel coverage</li>
+    </ul>
+    <p><strong>Setup complexity:</strong> Moderate — SDK implementation is straightforward; deep link configuration requires additional setup.</p>
+  </div>
+);
+
+export const adjustContent = (
+  <div>
+    <p><strong>Best for:</strong> Advertisers looking for a balance of strong fraud prevention, clean reporting, and audience management.</p>
+    <p><strong>Key features:</strong></p>
+    <ul>
+      <li>Comprehensive fraud prevention suite</li>
+      <li>Audience builder for retargeting and suppression</li>
+      <li>Real-time reporting and customizable dashboards</li>
+      <li>GDPR and privacy-compliant data handling</li>
+    </ul>
+    <p><strong>Setup complexity:</strong> Low to moderate — well-documented SDK with a streamlined postback setup.</p>
+  </div>
+);
+
+export const appsflyerContent = (
+  <div>
+    <p><strong>Best for:</strong> Enterprise advertisers with complex multi-channel programs who need deep analytics and a wide partner ecosystem.</p>
+    <p><strong>Key features:</strong></p>
+    <ul>
+      <li>One of the largest partner integration networks available</li>
+      <li>Advanced ROI analytics and LTV measurement</li>
+      <li>Protect360 fraud protection suite</li>
+      <li>Data clean room and privacy-preserving measurement tools</li>
+    </ul>
+    <p><strong>Setup complexity:</strong> Moderate to high — feature-rich platform with extensive configuration options.</p>
+  </div>
+);
+
+export const buttonContent = (
+  <div>
+    <p><strong>Best for:</strong> Retail and commerce advertisers focused on driving high-intent mobile purchases and maximizing cart conversions.</p>
+    <p><strong>Key features:</strong></p>
+    <ul>
+      <li>Optimized mobile commerce and checkout experiences</li>
+      <li>Incremental revenue measurement</li>
+      <li>Publisher-friendly deep linking for affiliate partners</li>
+      <li>Real-time performance insights</li>
+    </ul>
+    <p><strong>Setup complexity:</strong> Low — streamlined setup focused specifically on mobile commerce use cases.</p>
+  </div>
+);
+
+## Supported Mobile Measurement Partners
+
 <SectionWhite anchor="supported MMP">
-  CJ has established partnerships with the following MMPs, each offering robust attribution and tracking capabilities.
+  CJ has established partnerships with the following MMPs, each offering robust attribution and tracking capabilities. Click a partner to view details.
 
-  <a href="/docs/mmp/kochava" style={{ textDecoration: "none" }}>
-    <FeatureWhite
-      icon="📡"
-      title="Kochava"
-      description={
-        <div>
-          <p><strong>Best for:</strong> Advertisers who need granular fraud detection and highly customizable event tracking across a large app portfolio.</p>
-          <p><strong>Key features:</strong></p>
-          <ul>
-            <li>Advanced fraud detection with real-time blocking</li>
-            <li>Flexible custom event and postback configuration</li>
-            <li>Robust audience segmentation and retargeting tools</li>
-            <li>Cross-device and cross-channel attribution</li>
-          </ul>
-          <p><strong>Setup complexity:</strong> Moderate — requires SDK implementation and postback configuration within the Kochava dashboard.</p>
-          <p>📄 <a href="https://placeholder-kochava-docs-url.com" onClick={(e) => e.stopPropagation()}>Kochava Official Documentation</a></p>
-        </div>
-      }
-    />
-  </a>
-
-  <a href="/docs/mmp/branch" style={{ textDecoration: "none" }}>
-    <FeatureWhite
-      icon="🌿"
-      title="Branch"
-      description={
-        <div>
-          <p><strong>Best for:</strong> Advertisers focused on seamless deep linking and optimizing the full user journey from click to conversion.</p>
-          <p><strong>Key features:</strong></p>
-          <ul>
-            <li>Industry-leading deep linking across all platforms</li>
-            <li>Cross-platform attribution (web, app, email, ads)</li>
-            <li>User journey visualization and funnel analytics</li>
-            <li>Universal Ads support for broad channel coverage</li>
-          </ul>
-          <p><strong>Setup complexity:</strong> Moderate — SDK implementation is straightforward; deep link configuration requires additional setup.</p>
-          <p>📄 <a href="https://placeholder-branch-docs-url.com" onClick={(e) => e.stopPropagation()}>Branch Official Documentation</a></p>
-        </div>
-      }
-    />
-  </a>
-
-  <a href="/docs/mmp/adjust" style={{ textDecoration: "none" }}>
-    <FeatureWhite
-      icon="🎛️"
-      title="Adjust"
-      description={
-        <div>
-          <p><strong>Best for:</strong> Advertisers looking for a balance of strong fraud prevention, clean reporting, and audience management.</p>
-          <p><strong>Key features:</strong></p>
-          <ul>
-            <li>Comprehensive fraud prevention suite</li>
-            <li>Audience builder for retargeting and suppression</li>
-            <li>Real-time reporting and customizable dashboards</li>
-            <li>GDPR and privacy-compliant data handling</li>
-          </ul>
-          <p><strong>Setup complexity:</strong> Low to moderate — well-documented SDK with a streamlined postback setup.</p>
-          <p>📄 <a href="https://placeholder-adjust-docs-url.com" onClick={(e) => e.stopPropagation()}>Adjust Official Documentation</a></p>
-        </div>
-      }
-    />
-  </a>
-
-  <a href="/docs/mmp/appsflyer" style={{ textDecoration: "none" }}>
-    <FeatureWhite
-      icon="🚀"
-      title="AppsFlyer"
-      description={
-        <div>
-          <p><strong>Best for:</strong> Enterprise advertisers with complex multi-channel programs who need deep analytics and a wide partner ecosystem.</p>
-          <p><strong>Key features:</strong></p>
-          <ul>
-            <li>One of the largest partner integration networks available</li>
-            <li>Advanced ROI analytics and LTV measurement</li>
-            <li>Protect360 fraud protection suite</li>
-            <li>Data clean room and privacy-preserving measurement tools</li>
-          </ul>
-          <p><strong>Setup complexity:</strong> Moderate to high — feature-rich platform with extensive configuration options.</p>
-          <p>📄 <a href="https://placeholder-appsflyer-docs-url.com" onClick={(e) => e.stopPropagation()}>AppsFlyer Official Documentation</a></p>
-        </div>
-      }
-    />
-  </a>
-
-  <a href="/docs/mmp/button" style={{ textDecoration: "none" }}>
-    <FeatureWhite
-      icon="🛒"
-      title="Button"
-      description={
-        <div>
-          <p><strong>Best for:</strong> Retail and commerce advertisers focused on driving high-intent mobile purchases and maximizing cart conversions.</p>
-          <p><strong>Key features:</strong></p>
-          <ul>
-            <li>Optimized mobile commerce and checkout experiences</li>
-            <li>Incremental revenue measurement</li>
-            <li>Publisher-friendly deep linking for affiliate partners</li>
-            <li>Real-time performance insights</li>
-          </ul>
-          <p><strong>Setup complexity:</strong> Low — streamlined setup focused specifically on mobile commerce use cases.</p>
-          <p>📄 <a href="https://placeholder-button-docs-url.com" onClick={(e) => e.stopPropagation()}>Button Official Documentation</a></p>
-        </div>
-      }
-    />
-  </a>
+  <AccordionTest
+    items={[
+      {
+        name: "Kochava",
+        icon: "📡",
+        content: kochavaContent,
+        primaryLabel: "View Integration Guide →",
+        primaryUrl: "/docs/mmp/kochava",
+        secondaryLabel: "📄 Official Documentation",
+        secondaryUrl: "https://placeholder-kochava-docs-url.com",
+      },
+      {
+        name: "Branch",
+        icon: "🌿",
+        content: branchContent,
+        primaryLabel: "View Integration Guide →",
+        primaryUrl: "/docs/mmp/branch",
+        secondaryLabel: "📄 Official Documentation",
+        secondaryUrl: "https://placeholder-branch-docs-url.com",
+      },
+      {
+        name: "Adjust",
+        icon: "🎛️",
+        content: adjustContent,
+        primaryLabel: "View Integration Guide →",
+        primaryUrl: "/docs/mmp/adjust",
+        secondaryLabel: "📄 Official Documentation",
+        secondaryUrl: "https://placeholder-adjust-docs-url.com",
+      },
+      {
+        name: "AppsFlyer",
+        icon: "🚀",
+        content: appsflyerContent,
+        primaryLabel: "View Integration Guide →",
+        primaryUrl: "/docs/mmp/appsflyer",
+        secondaryLabel: "📄 Official Documentation",
+        secondaryUrl: "https://placeholder-appsflyer-docs-url.com",
+      },
+      {
+        name: "Button",
+        icon: "🛒",
+        content: buttonContent,
+        primaryLabel: "View Integration Guide →",
+        primaryUrl: "/docs/mmp/button",
+        secondaryLabel: "📄 Official Documentation",
+        secondaryUrl: "https://placeholder-button-docs-url.com",
+      },
+    ]}
+  />
 </SectionWhite>
 
 ## Integration Prerequisites
