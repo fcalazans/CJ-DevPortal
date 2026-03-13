@@ -34,8 +34,6 @@ is best suited for high-volume, scheduled, or batch cancellation workflows.
   ]}
 />
 
-<br />
-
 ## When to Use Bulk File Upload
 
 Bulk file upload is the right choice when you:
