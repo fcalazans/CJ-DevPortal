@@ -15,7 +15,17 @@ icon: far fa-cookie
 metadata:
   robots: index
 ---
+<br />
 
+<PreflightNote
+  items={[
+    "The cookie name must be cje. If you use Google Tag Manager for conversion tracking, this name is required — do not use an alternative.",
+    "Set the cookie domain with a leading dot (e.g., .yoursite.com) so it is accessible across all subdomains.",
+    "HttpOnly must be set to false. The conversion tag needs to read this cookie value from JavaScript.",
+    "The cjevent parameter is only present in the URL when the user arrives from a CJ affiliate link. Always check for its presence before attempting to set the cookie.",
+    "For multi-domain setups, additional configuration is required. Contact your CJ integration engineer before implementing."
+  ]}
+/>
 
 # Overview
 
@@ -173,3 +183,5 @@ metadata:
 <SectionWhite anchor="plugin">
   For implementation questions or advanced configurations, please contact CJ support through your account manager.
 </SectionWhite>
+
+<br />
