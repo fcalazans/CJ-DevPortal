@@ -116,10 +116,13 @@ metadata:
   ### Select the Correct Feed Format
 
   Choose the format that matches your product vertical:
-| Vertical	| Feed Type	| Includes |
-|-----------|-----------|----------|
-  | Retail	| Shopping Feed	| Standard e-commerce, physical/digital goods, subscriptions |
-  | Travel & Hospitality	| Travel and Experiences Feed	| Hotels, tours, transportation, event tickets |
+
+  | Vertical             | Feed Type                   | Includes                                                   |
+  | -------------------- | --------------------------- | ---------------------------------------------------------- |
+  | Retail               | Shopping Feed               | Standard e-commerce, physical/digital goods, subscriptions |
+  | Travel & Hospitality | Travel and Experiences Feed | Hotels, tours, transportation, event tickets               |
+
+***
 
   > 📘 **Best Practice**
   >
