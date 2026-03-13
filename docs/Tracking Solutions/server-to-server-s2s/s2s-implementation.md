@@ -251,8 +251,6 @@ Item-level parameters use an indexed naming pattern — `ITEM1`, `AMT1`, `QTY1` 
   ]}
   />
 
-
-
 # S2S Examples
 
 ```text Simple Action / Single Order
