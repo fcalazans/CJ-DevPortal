@@ -293,7 +293,9 @@ For orders with multiple items, use the individual item fields **or** the combin
 
 ## Sample CSV File
 
-KEVIN!!! REVIEW ↓
+KEVIN!!! 
+
+REVIEW ↓
 
 <NewOrdersDataFile />
 
