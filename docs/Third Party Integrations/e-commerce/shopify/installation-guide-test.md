@@ -41,7 +41,9 @@ CJ's turnkey plugins make it easy for global advertisers with ecommerce stores �
 
 CJ's latest plugin version leverages Shopify Custom Pixels to track orders and unlock conversions and item-level tracking data, providing a robust and privacy-compliant integration path.
 
-> 📘 **Required for all new installations:** Any new installations of the CJ plugin must use Shopify's Custom Pixels. There is no legacy path for new stores.
+<Callout icon="📘" theme="info">
+  #### **Required for all new installations:** Any new installations of the CJ plugin must use Shopify's Custom Pixels. There is no legacy path for new stores.
+</Callout>
 
 [Learn More About Shopify Custom Pixels ↗](https://help.shopify.com/en/manual/promoting-marketing/pixels/custom-pixels)
 
@@ -49,7 +51,9 @@ CJ's latest plugin version leverages Shopify Custom Pixels to track orders and u
 
 ## Recommendation
 
-> ⚠️ **Important:** Do not remove or modify any existing CJ tracking solution while integrating this new plugin unless explicitly instructed to by a CJ team member. Changes to an existing tracking solution in production can negatively impact your affiliate marketing program and require additional effort to restore tracking and recover missed conversion data.
+<Callout icon="⚠️" theme="warn">
+  #### **Important:** Do not remove or modify any existing CJ tracking solution while integrating this new plugin unless explicitly instructed to by a CJ team member. Changes to an existing tracking solution in production can negatively impact your affiliate marketing program and require additional effort to restore tracking and recover missed conversion data.
+</Callout>
 
 Please reach out to a **CJ team member** before beginning your integration. They will guide you through the process, verify your configuration, and confirm successful order tracking once setup is complete.
 
