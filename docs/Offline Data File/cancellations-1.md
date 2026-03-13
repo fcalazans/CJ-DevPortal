@@ -316,7 +316,3 @@ reconciliation processes, locking cycle questions, or commission
 reversal timing.
 
 <br />
-
-### Summary
-
-This documentation provides comprehensive guidance for implementing any of CJ's three cancellation methods. Choose the approach that best fits your operational needs and technical capabilities, and don't hesitate to contact CJ support for additional assistance with implementation.
