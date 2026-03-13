@@ -61,8 +61,8 @@ metadata:
 
 <SectionWhite anchor="transfer-methods">
   CJ supports multiple secure methods for uploading your product feeds. You can review all available options in the Product Feeds Overview section of Account Manager. This guide covers setup using **SFTP**, the most common method.
-  <b>Using SFTP</b>
 
+  <b>Using SFTP</b>
   * Select CJ SFTP as your delivery method during feed registration
   * Receive SFTP credentials via email after your first setup
   * Upload feed files to the root directory (`/`)
@@ -365,7 +365,7 @@ metadata:
   ### Feed Processing Errors
 
   **Missing Required Field Error**
-*Cause: Required fields are empty or incorrectly formatted.*
+  *Cause: Required fields are empty or incorrectly formatted.*
   Solution:
 
   * Review CJ's required field list
@@ -378,7 +378,8 @@ metadata:
   "Expected X but got Y fields" Error
   *Cause: Column count mismatch in CSV format.*
 
-**Common causes:**
+  **Common causes:**
+
   * Missing or extra commas in data
   * Incorrect use of quoted fields
   * Header row mismatch with data rows
@@ -390,7 +391,7 @@ metadata:
 
   ***
 
-  \*\* `identifier_exists \*\* **Validation Errors**
+  \*\* \`identifier\_exists \*\* **Validation Errors**
 
   | Product Type                  | Valid Combinations                                      |
   | ----------------------------- | ------------------------------------------------------- |
@@ -398,8 +399,9 @@ metadata:
   | New products                  | `brand` + `mpn` + `identifier_exists = yes` (or blank)  |
   | New products (no identifiers) | `brand` + `identifier_exists = no`                      |
   | Used / Refurbished            | `identifier_exists = no` (required)                     |
-  
-**Resolution:**                                                                        
+
+  **Resolution:**
+
   * Review product condition settings
   * Verify brand information accuracy
   * Check GTIN/MPN data quality
@@ -477,10 +479,10 @@ metadata:
   **Step 1:** Define Your Commissioning Categories
   Decide which product groups should have unique commission rates. Common strategies include grouping by specific brands, product types (e.g., "Footwear"), or high-margin categories.
 
-**Step 2:** Populate Your Product Feed
+  **Step 2:** Populate Your Product Feed
   Choose one supported field (see Best Practices below) and populate it with your category names from Step 1. For example, for all products of a private brand "Evergreen," add the value `Evergreen` to the `custom_label_0` field for each of those products.
 
-**Step 3:** Create Product Lists in CJ Account Manager
+  **Step 3:** Create Product Lists in CJ Account Manager
   Navigate to Products → Product Lists and create lists whose names exactly match the values in your feed (e.g., a list named `Evergreen`).
 
   > 📘 **Note**
@@ -511,7 +513,7 @@ metadata:
   ***
 
   **Future-Proof Your Feed**
-Even if you only plan to commission a few categories today, populate your chosen commissioning field for all products. If you later add new categories, the data will already be in place — you'll only need to create the Product List and update program terms, with no changes to your feed generation.
+  Even if you only plan to commission a few categories today, populate your chosen commissioning field for all products. If you later add new categories, the data will already be in place — you'll only need to create the Product List and update program terms, with no changes to your feed generation.
 
   > 📘 **Note**
   >
@@ -527,5 +529,5 @@ Even if you only plan to commission a few categories today, populate your chosen
   ***
 
   **Maintain Field Consistency**
-Your feed subscription can only use a single field for all commissioning values. All category labels must be placed within that one chosen column across your entire feed.
+  Your feed subscription can only use a single field for all commissioning values. All category labels must be placed within that one chosen column across your entire feed.
 </SectionWhite>
