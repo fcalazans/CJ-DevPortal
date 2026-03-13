@@ -63,6 +63,7 @@ metadata:
   CJ supports multiple secure methods for uploading your product feeds. You can review all available options in the Product Feeds Overview section of Account Manager. This guide covers setup using **SFTP**, the most common method.
 
   <b>Using SFTP</b>
+
   * Select CJ SFTP as your delivery method during feed registration
   * Receive SFTP credentials via email after your first setup
   * Upload feed files to the root directory (`/`)
@@ -115,9 +116,10 @@ metadata:
   ### Select the Correct Feed Format
 
   Choose the format that matches your product vertical:
-  Vertical	Feed Type	Includes
-  Retail	Shopping Feed	Standard e-commerce, physical/digital goods, subscriptions
-  Travel & Hospitality	Travel and Experiences Feed	Hotels, tours, transportation, event tickets
+| Vertical	| Feed Type	| Includes |
+|-----------|-----------|----------|
+  | Retail	| Shopping Feed	| Standard e-commerce, physical/digital goods, subscriptions |
+  | Travel & Hospitality	| Travel and Experiences Feed	| Hotels, tours, transportation, event tickets |
 
   > 📘 **Best Practice**
   >
