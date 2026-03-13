@@ -62,19 +62,21 @@ metadata:
 <SectionWhite anchor="transfer-methods">
   CJ supports multiple secure methods for uploading your product feeds. You can review all available options in the Product Feeds Overview section of Account Manager. This guide covers setup using **SFTP**, the most common method.
   <b>Using SFTP</b>
-  - Select CJ SFTP as your delivery method during feed registration
-  - Receive SFTP credentials via email after your first setup
-  - Upload feed files to the root directory (`/`)
-  - Maintain a consistent file name across all uploads
+
+  * Select CJ SFTP as your delivery method during feed registration
+  * Receive SFTP credentials via email after your first setup
+  * Upload feed files to the root directory (`/`)
+  * Maintain a consistent file name across all uploads
 </SectionWhite>
 
 <SectionWhite anchor="automation">
   ### Automation and Import Frequency
 
   To keep your product data accurate for publishers, follow these practices:
-  - <b>Automate your process.</b> Generate and upload your feed automatically to avoid delays and errors from manual uploads.
-  - <b>Match frequency to catalog change rate.</b> If prices or inventory update multiple times per day, schedule imports accordingly.
-  - <b>Use the Product API for real-time changes.</b> For individual product updates such as flash sales or low-stock alerts, the API is more efficient than re-uploading a full feed.
+
+  * <b>Automate your process.</b> Generate and upload your feed automatically to avoid delays and errors from manual uploads.
+  * <b>Match frequency to catalog change rate.</b> If prices or inventory update multiple times per day, schedule imports accordingly.
+  * <b>Use the Product API for real-time changes.</b> For individual product updates such as flash sales or low-stock alerts, the API is more efficient than re-uploading a full feed.
 
   > 📘 **Note**
   >
@@ -164,10 +166,6 @@ metadata:
   > 📘 **Best Practice: Sale Pricing**
   >
   > Always provide both `price` and `sale_price` for sale items. If you only update the `price` field, publishers have no way of knowing the item is discounted. Correctly using both fields allows partners to display promotions like "$100 → $75", which is critical for deal-focused placements.
-  > `image_link`
-  > Direct URL to the main product image.
-  > `shipping`
-  > Cost of shipping.
 </SectionWhite>
 
 <SectionWhite anchor="category-fields">
@@ -224,19 +222,20 @@ metadata:
 <SectionWhite anchor="step1">
   ### Step 1: Register Your Product Feed
 
-  Log into CJ Account Manager
-  Navigate to Campaigns → Product Feeds `[INSERT IMAGE HERE]`
-  Click Register Product Feed `[INSERT IMAGE HERE]`
+  - Log into CJ Account Manager
+  - Navigate to Campaigns → Product Feeds
+  - Click <b>Register Product Feed</b>
 </SectionWhite>
 
 <SectionWhite anchor="step2">
   ### Step 2: Configure Feed Details
 
-  Field	Guidance
-  Product Feed Name	Use a descriptive naming convention, e.g. `BrandNameCZ_google_all`
-  Email(s) for Notifications	Address for import status updates
-  Send Notifications When Imports Not Received	Recommended: After 1 day for new setups
-  Archive URL	Your website URL `[INSERT IMAGE HERE]`
+| Field       | Guidance    |
+| ----------- | ----------- |
+| Product Feed Name      | Use a descriptive naming convention, e.g. `BrandNameCZ_google_all`       |
+| Email(s) for Notifications   | Address for import status updates        |
+| Send Notifications When Imports Not Received   | Recommended: After 1 day for new setups        |
+| Archive URL   | Your website URL        |
 </SectionWhite>
 
 <SectionWhite anchor="step3">
