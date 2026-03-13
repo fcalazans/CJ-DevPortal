@@ -144,7 +144,7 @@ export const singularContent = (
         icon: "🌿",
         content: branchContent,
         primaryLabel: "View Integration Guide →",
-        primaryUrl: "/docs/mmp/branch",
+        primaryUrl: "https://docs.cj.com/docs/branch",
         secondaryLabel: "📄 Official Documentation",
         secondaryUrl: "https://placeholder-branch-docs-url.com",
       },
