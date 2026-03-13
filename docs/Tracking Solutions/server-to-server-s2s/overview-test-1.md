@@ -27,26 +27,6 @@ metadata:
   </FeatureGrid>
 </SectionWhite>
 
-# How It Works
-
-<SectionWhite anchor="how">
-  S2S tracking relies on two sequential steps: capturing the CJ click ID when a visitor lands on your site, and sending it back to CJ when a conversion occurs.
-
-  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "12px" }}>
-    <TrackingMethod icon="🔗" title="1. Capture the Click ID" description="When a publisher sends a visitor to your site, CJ appends a unique cjevent value to the landing page URL. Your server captures this value and stores it in a server-side cookie named cje with a 13-month duration." />
-
-    <TrackingMethod icon="💾" title="2. Persist Across Sessions" description="The cje cookie must be set at the server level (HTTP Set-Cookie header) — not via JavaScript — so it survives Apple ITP and other browser restrictions. Update the value each time a new cjevent appears." />
-
-    <TrackingMethod icon="📤" title="3. Fire on Conversion" description="When the customer completes a purchase, your server reads the cje cookie value and fires an HTTP GET request to CJ's tracking endpoint, including the cjevent, order details, and item data." />
-
-    <TrackingMethod icon="✅" title="4. CJ Attributes the Sale" description="CJ's tracking server receives the call, matches the cjevent to the originating publisher click, records the commission, and returns an HTTP 200 response." />
-  </div>
-</SectionWhite>
-
-  <Step title="Validate with Your CJ Engineer" description="Work with your CJ Client Integration Engineer to verify that calls are reaching CJ's servers, parameters are populated correctly, and conversions appear in reporting." href="/docs/s2s-postback/implementation#verification" />
-
-  <Step title="Add Concurrent Tracking" description="Pair S2S with the Universal Tag or Data File Import for redundant coverage across browser and server channels." badge="Recommended" badgeColor="#fbbf24" href="/docs/universal-tag/overview" />
-
 # Tracking Endpoint
 
 <SectionWhite anchor="endpoint">
