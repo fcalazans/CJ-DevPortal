@@ -25,7 +25,7 @@ metadata:
 
 <br />
 
-## Supported Mobile Measurement Partners
+<br />
 
 export const kochavaContent = (
   <div>
