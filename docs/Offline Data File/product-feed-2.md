@@ -33,11 +33,12 @@ metadata:
 
 <SectionWhite anchor="what">
   After completing this guide, you will:
-  - Build a compliant product feed file in the correct format for your vertical
-  - Upload your feed to CJ using SFTP or another supported transfer method
-  - Configure automated feed subscriptions with the correct permanent settings
-  - Set up Item-Level Commissioning to drive publisher performance
-  - Diagnose and resolve common feed errors
+
+  * Build a compliant product feed file in the correct format for your vertical
+  * Upload your feed to CJ using SFTP or another supported transfer method
+  * Configure automated feed subscriptions with the correct permanent settings
+  * Set up Item-Level Commissioning to drive publisher performance
+  * Diagnose and resolve common feed errors
 </SectionWhite>
 
 # Prerequisites
@@ -60,24 +61,24 @@ metadata:
 
 <SectionWhite anchor="transfer-methods">
   CJ supports multiple secure methods for uploading your product feeds. You can review all available options in the Product Feeds Overview section of Account Manager. This guide covers setup using **SFTP**, the most common method.
-  Using SFTP
-  Select CJ SFTP as your delivery method during feed registration
-  Receive SFTP credentials via email after your first setup
-  Upload feed files to the root directory (`/`)
-  Maintain a consistent file name across all uploads
+  <b>Using SFTP</b>
+  - Select CJ SFTP as your delivery method during feed registration
+  - Receive SFTP credentials via email after your first setup
+  - Upload feed files to the root directory (`/`)
+  - Maintain a consistent file name across all uploads
 </SectionWhite>
 
 <SectionWhite anchor="automation">
   ### Automation and Import Frequency
 
   To keep your product data accurate for publishers, follow these practices:
-  Automate your process. Generate and upload your feed automatically to avoid delays and errors from manual uploads.
-  Match frequency to catalog change rate. If prices or inventory update multiple times per day, schedule imports accordingly.
-  Use the Product API for real-time changes. For individual product updates such as flash sales or low-stock alerts, the API is more efficient than re-uploading a full feed.
+  - <b>Automate your process.</b> Generate and upload your feed automatically to avoid delays and errors from manual uploads.
+  - <b>Match frequency to catalog change rate.</b> If prices or inventory update multiple times per day, schedule imports accordingly.
+  - <b>Use the Product API for real-time changes.</b> For individual product updates such as flash sales or low-stock alerts, the API is more efficient than re-uploading a full feed.
 
   > 📘 **Note**
   >
-  > \[Link to the Product API documentation here]
+  > [Product Feed Documentation](https://developers.cj.com/docs/data-imports/product-feeds)
 </SectionWhite>
 
 > ❗️ **Important: Impact on Publisher Campaigns**
@@ -90,7 +91,7 @@ metadata:
 >
 > While scheduled file imports are excellent for batch updates, the Product API is the recommended solution for real-time inventory or price changes. If you need to update individual products instantly (e.g., for flash sales or low-stock alerts), using the API is far more efficient than uploading a full feed file for minor changes.
 >
-> _[Link to the Product API documentation here]_
+> [Product Feed Documentation](https://developers.cj.com/docs/data-imports/product-feeds)
 
 <br />
 
