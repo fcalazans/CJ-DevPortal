@@ -4,6 +4,11 @@ deprecated: false
 hidden: true
 metadata:
   robots: index
+next:
+  pages:
+    - slug: network-profile
+      title: Network Profile
+      type: basic
 ---
 <SectionWhite>
   Please check your legal agreement with CJ to determine your payment terms: If you are on <b>Credit Terms</b>, you do not need to pay in a deposit before launch, CJ will invoice you 30 days post launch.
