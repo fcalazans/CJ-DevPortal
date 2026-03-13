@@ -222,53 +222,55 @@ metadata:
 <SectionWhite anchor="step1">
   ### Step 1: Register Your Product Feed
 
-  - Log into CJ Account Manager
-  - Navigate to Campaigns → Product Feeds
-  - Click <b>Register Product Feed</b>
+  * Log into CJ Account Manager
+  * Navigate to Campaigns → Product Feeds
+  * Click <b>Register Product Feed</b>
 </SectionWhite>
 
 <SectionWhite anchor="step2">
   ### Step 2: Configure Feed Details
 
-| Field       | Guidance    |
-| ----------- | ----------- |
-| Product Feed Name      | Use a descriptive naming convention, e.g. `BrandNameCZ_google_all`       |
-| Email(s) for Notifications   | Address for import status updates        |
-| Send Notifications When Imports Not Received   | Recommended: After 1 day for new setups        |
-| Archive URL   | Your website URL        |
+  | Field                                        | Guidance                                                           |
+  | -------------------------------------------- | ------------------------------------------------------------------ |
+  | Product Feed Name                            | Use a descriptive naming convention, e.g. `BrandNameCZ_google_all` |
+  | Email(s) for Notifications                   | Address for import status updates                                  |
+  | Send Notifications When Imports Not Received | Recommended: After 1 day for new setups                            |
+  | Archive URL                                  | Your website URL                                                   |
 </SectionWhite>
 
 <SectionWhite anchor="step3">
   ### Step 3: Set Search and Export Options
 
-  Setting	Description
-  Product Search Results and API	Enables affiliate discovery of your products manually in the CJ UI and via the Product Feed API
-  Publisher Group with Access to Feed Export	Configures which publisher groups can export your full feed contents `[INSERT IMAGE HERE]`
+  | Setting                                      | Description                                                      |
+  | -------------------------------------------- | ------------------------------------------------------------------ |
+  | Product Search Results | Enables affiliate discovery of your products manually in the CJ UI and via the Product Feed API |
+| Publisher Group with Access to Feed Export | Configures which publisher groups can export your full feed contents
 </SectionWhite>
 
 <SectionWhite anchor="step4">
   ### Step 4: Configure File Transfer Settings
 
-  Select SFTP as your delivery method
-  Enter your file name, including the correct extension (`.csv`, `.txt`, `.xml`, etc.)
+  1. Select SFTP as your delivery method
+  2. Enter your file name, including the correct extension (`.csv`, `.txt`, `.xml`, etc.)
 
   > 📘 **Tip: Use Compression for Large Files**
   >
-  > For large feeds, compress your file to reduce size and improve upload times. CJ SFTP supports `.zip` and `.gz` formats. When registering your filename, include the compression extension. For example: `example.xml.zip`. `[INSERT IMAGE HERE]`
+  > For large feeds, compress your file to reduce size and improve upload times. CJ SFTP supports `.zip` and `.gz` formats. When registering your filename, include the compression extension. For example: `example.xml.zip`.
 </SectionWhite>
 
 <SectionWhite anchor="step5">
   ### Step 5: Define Feed Content Parameters
 
-  Field	Options / Notes
-  Format	Shopping Feed (retail) or Travel and Experiences Feed (travel)
-  Field to Use for Item Level Commissioning	Select the feed field used for commissioning; see the Item-Level Commissioning section for details
-  Target Country	Geographic market focus
-  Currency	USD, EUR, GBP, etc.
-  Content Language	Language for the product feed
-  Data Format	CSV, XML, or tab-delimited
-  Do you use quoted fields?	Yes or No — applicable to CSV, TAB, and Pipe delimited formats only
-  Price Field Currency Format	Specify your digit separator format `[INSERT IMAGE HERE]`
+  | Field	| Options / Notes |
+  | -------------------------------------------- | ----------------------------------------------------------------|
+| Format |	Shopping Feed (retail) or Travel and Experiences Feed (travel) |
+  | Field to Use for Item Level Commissioning	| Select the feed field used for commissioning; see the Item-Level Commissioning section for details |
+  | Target Country | Geographic market focus |
+  | Currency | USD, EUR, GBP, etc.
+  | Content Language | Language for the product feed
+  | Data Format | CSV, XML, or tab-delimited
+  | Do you use quoted fields? | Yes or No — applicable to CSV, TAB, and Pipe delimited formats only
+  | Price Field Currency Format | Specify your digit separator format
 </SectionWhite>
 
 <SectionWhite anchor="step6">
