@@ -5,20 +5,15 @@ hidden: true
 metadata:
   robots: index
 ---
-## Implementation Methods
+# Implementing S2S Postback
 
-<SectionWhite vanchor="methods">
-  <FeatureGrid>
-    <FeatureWhite icon="📡" title="Standalone S2S Tracking" description="Replaces browser-based tracking entirely when client-side tracking is unreliable or infeasible" />
-
-    <FeatureWhite
-      icon="♾️"
-      title="Concurrent S2S Tracking (Recommended)"
-      description="
-Maintains existing frontend tracking and adds server-side backup for missed conversions"
-    />
-  </FeatureGrid>
-</SectionWhite>
+<PreflightNote
+  items={[
+    "Obtain your Company ID (CID) and Action Tracker ID (TYPE) from your CJ Client Integration Engineer before starting. These are static values that can be hard-coded.",
+    "Do not remove or modify any existing CJ tracking while integrating S2S unless explicitly instructed to by your CJ Client Integration Engineer.",
+    "Replace all placeholder values with your actual data. Brackets are for illustration only and should not appear in your final code."
+  ]}
+/>
 
 ## Required Parameters
 
