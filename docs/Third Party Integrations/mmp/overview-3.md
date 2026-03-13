@@ -102,7 +102,7 @@ export const buttonContent = (
 <SectionWhite anchor="supported MMP">
   CJ has established partnerships with the following MMPs, each offering robust attribution and tracking capabilities. Click a partner to view details.
 
-  <AccordionTest
+  <Accordion
     items={[
       {
         name: "Kochava",
