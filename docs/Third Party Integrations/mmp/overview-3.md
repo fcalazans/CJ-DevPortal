@@ -122,6 +122,20 @@ export const singularContent = (
   </div>
 );
 
+export const tuneLogo = (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="32" height="32">
+    <circle cx="20" cy="20" r="20" fill="#FF6B35"/>
+    <text x="50%" y="55%" dominantBaseline="middle" textAnchor="middle" fill="#ffffff" fontSize="14" fontWeight="700" fontFamily="'IBM Plex Sans', sans-serif">T</text>
+  </svg>
+);
+
+export const singularLogo = (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="32" height="32">
+    <circle cx="20" cy="20" r="20" fill="#6C47FF"/>
+    <text x="50%" y="55%" dominantBaseline="middle" textAnchor="middle" fill="#ffffff" fontSize="14" fontWeight="700" fontFamily="'IBM Plex Sans', sans-serif">S</text>
+  </svg>
+);
+
 ## Supported Mobile Measurement Partners
 
 <SectionWhite anchor="supported MMP">
