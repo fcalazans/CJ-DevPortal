@@ -255,6 +255,34 @@ of Page Data.
         note: "You can enter a static currency code or use a dynamic variable that captures the correct value from your site. For a full list of supported currencies visit the CJ Support Center.",
       },
     },
+   {
+      name: "Order Subtotal",
+      description: "Subtotal of the shopping cart. This should only be populated when the user is on a shopping cart page. It should not include taxes or shipping costs.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        examples: [
+          { value: 100 },
+          { value: 1409.00 },
+        ],
+        note: "Recommended to return the subtotal pre-tax and shipping.",
+      },
+   },
+   {
+      name: "Coupon",
+      description: "The coupon or voucher code used in the transaction.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        examples: [
+          { value: "SAVE20" },
+          { value: "WELCOME10" },
+        ],
+        note: "Pass an empty string if no coupon was applied. Omitting this field entirely may cause attribution issues for coupon-based publishers.",
+      },
+    },
     {
       name: "orderId",
       description: "A unique identifier such as an order number or invoice number. Used to reconcile orders in your system with CJ to validate each sale or lead.",
@@ -295,20 +323,6 @@ of Page Data.
           { value: "10.00" },
         ],
         note: "Pass 0.00 if no discount was applied. Do not leave this field empty.",
-      },
-    },
-    {
-      name: "coupon",
-      description: "The coupon or voucher code used in the transaction.",
-      required: "Recommended",
-      expandable: true,
-      details: {
-        type: "String",
-        examples: [
-          { value: "SAVE20" },
-          { value: "WELCOME10" },
-        ],
-        note: "Pass an empty string if no coupon was applied. Omitting this field entirely may cause attribution issues for coupon-based publishers.",
       },
     },
     {
