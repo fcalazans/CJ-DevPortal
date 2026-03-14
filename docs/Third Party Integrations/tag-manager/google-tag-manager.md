@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                                                                          </span>))}
+                                                                            </span>))}
 </div>
 
 # Overview
@@ -229,23 +229,30 @@ of Page Data.
 <ExpandableParamTable
   params={[
     {
-      name: "actionTrackerId",
-      description: "A static value provided by CJ. Each action will have a unique actionTrackerId value.",
-      required: "Mandatory",
-      expandable: true,
-      details: {
-        type: "Numeric",
-        examples: [{ value: "actionTrackerId: '123456'" }],
-        note: "This value is provided by your CJ Client Integration team and is unique per action.",
-      },
-    },
-    {
-      name: "companyId",
+      name: "Company ID",
       description: "Set to your CJ Enterprise ID. This is a static value provided by CJ.",
       required: "Mandatory",
       expandable: false,
+    },    
+    {
+      name: "Action Tracker ID",
+      description: "A static value provided by CJ. Each action will have a unique actionTrackerId value.",
+      required: "Mandatory",
+      expandable: false,
+    },
+    {
+      name: "Currency",
+      description: "Identifies the currency used for the order amount. If no value is provided, product prices default to your functional currency. If the field is defined but contains no value, a transaction error will occur.",
+      required: "Mandatory",
+      expandable: true,
       details: {
-        type: "Numeric",
+        type: "ISO Currency Code",
+        examples: [
+          { value: "USD" },
+          { value: "EUR" },
+          { value: "GBP" },
+        ],
+        note: "You can enter a static currency code or use a dynamic variable that captures the correct value from your site. For a full list of supported currencies visit the CJ Support Center.",
       },
     },
     {
@@ -288,21 +295,6 @@ of Page Data.
           { value: "10.00" },
         ],
         note: "Pass 0.00 if no discount was applied. Do not leave this field empty.",
-      },
-    },
-    {
-      name: "currency",
-      description: "Identifies the currency used for the order amount. If no value is provided, product prices default to your functional currency. If the field is defined but contains no value, a transaction error will occur.",
-      required: "Mandatory",
-      expandable: true,
-      details: {
-        type: "ISO Currency Code",
-        examples: [
-          { value: "USD" },
-          { value: "EUR" },
-          { value: "GBP" },
-        ],
-        note: "You can enter a static currency code or use a dynamic variable that captures the correct value from your site. For a full list of supported currencies visit the CJ Support Center.",
       },
     },
     {
