@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                              </span>))}
+                                </span>))}
 </div>
 
 # Overview
@@ -180,22 +180,22 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
   ]}
   searchKeys={["value", "notes"]}
   rows={[
-    { value: "homepage", verticals: "Retail, Network Services, Finance, Travel", notes: "" },
-    { value: "department", verticals: "Retail, Network Services, Finance", notes: "" },
-    { value: "category", verticals: "Retail, Network Services, Finance", notes: "" },
+    { value: "homepage", verticals: "Retail, Network Services, Finance, Travel", notes: "The main landing page and homepage of your site." },
+    { value: "department", verticals: "Retail, Network Services, Finance", notes: "Department-level pages sitting above category pages in the site hierarchy." },
+    { value: "category", verticals: "Retail, Network Services, Finance", notes: "Category listing pages showing a group of products or services." },
     { value: "subCategory", verticals: "Retail, Network Services, Finance", notes: "" },
-    { value: "productDetail", verticals: "Retail, Network Services, Finance", notes: "" },
+    { value: "productDetail", verticals: "Retail, Network Services, Finance", notes: "Individual product detail pages." },
     { value: "cart", verticals: "Retail, Network Services, Finance, Travel", notes: "Pass all items in the cart, if possible. Follow the format outlined in the Site Tag code example" },
-    { value: "searchResults", verticals: "Retail, Network Services, Finance, Travel", notes: "" },
+    { value: "searchResults", verticals: "Retail, Network Services, Finance, Travel", notes: "Search results pages." },
     { value: "storeLocator", verticals: "Retail, Network Services", notes: "" },
-    { value: "accountSignup", verticals: "Retail, Network Services, Finance, Travel", notes: "" },
+    { value: "accountSignup", verticals: "Retail, Network Services, Finance, Travel", notes: "Account registration and signup pages." },
     { value: "accountCenter", verticals: "Retail, Network Services, Finance, Travel", notes: "Any pages within the account center after the user has logged in" },
-    { value: "conversionConfirmation", verticals: "Retail, Network Services, Finance, Travel", notes: "" },
+    { value: "conversionConfirmation", verticals: "Retail, Network Services, Finance, Travel", notes: "The conversion confirmation page." },
     { value: "information", verticals: "Travel", notes: "" },
     { value: "propertyResults", verticals: "Travel", notes: "" },
     { value: "propertyDetail", verticals: "Travel", notes: "" },
-    { value: "applicationStart", verticals: "Finance", notes: "" },
-    { value: "branchLocator", verticals: "Finance", notes: "" },
+    { value: "applicationStart", verticals: "Finance", notes: "The beginning of an application flow." },
+    { value: "branchLocator", verticals: "Finance", notes: "Pages that help users find a physical branch location." },
   ]}
 />
   </div>
