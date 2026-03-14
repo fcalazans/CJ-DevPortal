@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                                    </span>))}
+                                      </span>))}
 </div>
 
 # Overview
@@ -316,8 +316,8 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
 # Tag #3 — Conversion Tag
 
 This tag fires <strong>only on the order confirmation page</strong> and
-reports completed transactions to CJ. It uses the same CJ Community
-Template as Tag #2, but with <strong>Order Data</strong> enabled instead
+reports completed transactions to CJ. It uses the same CJ Universal Tag
+Template as Site Page Tag, but with <strong>Order Data</strong> enabled instead
 of Page Data.
 
 {/* Steps 1–6 */}
@@ -325,7 +325,7 @@ of Page Data.
 {[
     { n: "1", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Within the <strong>Tags</strong> tab, click <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>New</code>.</p> },
     { n: "2", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Click <strong>Tag Configuration</strong>.</p> },
-    { n: "3", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Select <strong>Discover more tag types in the Community Template Gallery</strong>.</p> },
+    { n: "3", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Select <strong>CJ Affiliate - Universal Tag</strong> in the Custom section.</p> },
     { n: "4", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Search for <strong>CJ Affiliate - Universal Tag</strong> and select the template.</p> },
     { n: "5", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Click <strong>Choose Template</strong>.</p> },
     { n: "6", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Under <strong>Data Type</strong>, enable the toggle for <strong>Order Data</strong>.</p> },
