@@ -196,26 +196,17 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
         ]}
 />
 
-{/* Steps 9–14 */}
-
-{[
-    { n: "9",  body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Click the <strong>Advanced Settings</strong> dropdown to view additional options.</p> },
-    { n: "10", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Select <strong>Tag Sequencing</strong> and set <em>Fire a tag after [your current tag name] fires</em> to <strong>CJ Universal Tag Container</strong>.</p> },
-    { n: "11", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Under <strong>Triggering</strong>, select a trigger that fires the tag on all pages <strong>except</strong> the confirmation page.</p> },
-    { n: "12", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Choose the <strong>Add Exception</strong> option under Triggering.</p> },
-    { n: "13", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Choose or create a trigger exception that prevents this tag from firing on the confirmation page.</p> },
-    { n: "14", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Select <strong>Save</strong>.</p> },
-  ].map(({ n, body }, i, arr) => (
-    <div key={n} style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
-      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-        <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(3,105,161,0.08)", border: "1px solid rgba(3,105,161,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#0369a1" }}>{n}</span>
-        </div>
-        {i < arr.length - 1 && <div style={{ width: "1px", flex: 1, background: "rgba(3,105,161,0.1)", marginTop: "6px" }} />}
-      </div>
-      <div style={{ flex: 1, paddingTop: "5px" }}>{body}</div>
-    </div>
-  ))}
+<StepList
+  color="#025450"
+  steps={[
+    { n: "9", body: <>Click the <strong>Advanced Settings</strong> dropdown to view additional options.</> },
+    { n: "10", body: <>Select <strong>Tag Sequencing</strong> and set <em>Fire a tag after [your current tag name] fires</em> to <strong>CJ Universal Tag Container</strong>.</> },
+    { n: "11", body: <>Under <strong>Triggering</strong>, select a trigger that fires the tag on all pages <strong>except</strong> the confirmation page.</> },
+    { n: "12", body: <>Choose the <strong>Add Exception</strong> option under Triggering.</> },
+    { n: "13", body: <>Choose or create a trigger exception that prevents this tag from firing on the confirmation page.</> },
+    { n: "14", body: <>Select <strong>Save</strong>.</> },
+  ]}
+/>
 
 # Tag #3 — Conversion Tag
 
