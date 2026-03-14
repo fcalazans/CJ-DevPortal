@@ -15,28 +15,11 @@ to map your data layer variables to CJ's tracking parameters — one for all
 site pages, and one for the order confirmation page.
 
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
-  {[
-                                                    { label: "GTM Container Access", color: "#0369a1" },
-                                                    { label: "3 Tags Required",      color: "#047857" },
-                                                    { label: "CJ Credentials",       color: "#92400e" },
-                                                  ].map(({ label, color }) => (
-                                                    <span key={label} style={{
-                                                      fontFamily: "'IBM Plex Mono', monospace",
-                                                      fontSize: "11px", fontWeight: 500,
-                                                      color, background: `${color}18`, border: `1px solid ${color}30`,
-                                                      padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
-                                                    }}>
-                                                      {label}
-                                                    </span>
-                                                  ))}
-</div>
+  {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
+</span>))}</div>
 
-<p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 16px" }}>
-  Three GTM tags work together to give CJ complete visibility from the first
-  page visit through to order confirmation.
-</p>
-
-{/* 📷 Visual Aid: Embed the GTM setup video walkthrough here */}
+Three GTM tags work together to give CJ complete visibility from the first
+page visit through to order confirmation.
 
 For a more detailed walkthrough, please watch the following video:
 
