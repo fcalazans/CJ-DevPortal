@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                          </span>))}
+                            </span>))}
 </div>
 
 # Overview
@@ -163,6 +163,107 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
     </p>
 
     <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>pageType Accepted Values</h3>
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "accountCenter",
+      description: "Any pages within the account center after the user has logged in.",
+      required: "All Verticals",
+      expandable: false,
+    },
+    {
+      name: "accountSignup",
+      description: "Account registration and signup pages.",
+      required: "All Verticals",
+      expandable: false,
+    },
+    {
+      name: "applicationStart",
+      description: "The beginning of an application flow.",
+      required: "Finance Only",
+      expandable: false,
+    },
+    {
+      name: "branchLocator",
+      description: "Pages that help users find a physical branch location.",
+      required: "Finance Only",
+      expandable: false,
+    },
+    {
+      name: "cart",
+      description: "Shopping cart pages. Pass all items in the cart if possible.",
+      required: "Retail, Network Services, Travel Only",
+      expandable: false,
+    },
+    {
+      name: "category",
+      description: "Category listing pages showing a group of products or services.",
+      required: "Retail, Network Services, Finance Only",
+      expandable: false,
+    },
+    {
+      name: "conversionConfirmation",
+      description: "Required on the order or booking confirmation page. This is where the conversion tag must fire.",
+      required: "All Verticals",
+      expandable: false,
+    },
+    {
+      name: "department",
+      description: "Department-level pages sitting above category pages in the site hierarchy.",
+      required: "Retail, Network Services, Finance Only",
+      expandable: false,
+    },
+    {
+      name: "homepage",
+      description: "The main landing page and homepage of your site.",
+      required: "All Verticals",
+      expandable: false,
+    },
+    {
+      name: "interstitial",
+      description: "Intermediate pages shown between steps in a flow or funnel.",
+      required: "All Verticals",
+      expandable: false,
+    },
+    {
+      name: "product",
+      description: "Individual product detail pages.",
+      required: "Retail, Network Services Only",
+      expandable: false,
+    },
+    {
+      name: "search",
+      description: "Search results pages.",
+      required: "All Verticals",
+      expandable: false,
+    },
+    {
+      name: "serviceDetail",
+      description: "Detail pages for a specific financial or network service offering.",
+      required: "Finance, Network Services Only",
+      expandable: false,
+    },
+    {
+      name: "travelDetail",
+      description: "Detail pages for a specific travel product such as a flight, hotel, or car rental.",
+      required: "Travel Only",
+      expandable: false,
+    },
+    {
+      name: "travelSearch",
+      description: "Search results pages specific to travel inventory.",
+      required: "Travel Only",
+      expandable: false,
+    },
+    {
+      name: "other",
+      description: "Use for any page that does not match another accepted value.",
+      required: "All Verticals",
+      expandable: false,
+    },
+  ]}
+/>
 
     <AdvancedTable
       data={[
