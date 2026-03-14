@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                                                                            </span>))}
+                                                                              </span>))}
 </div>
 
 # Overview
@@ -231,19 +231,19 @@ of Page Data.
     {
       name: "Company ID",
       description: "Set to your CJ Enterprise ID. This is a static value provided by CJ.",
-      required: "Mandatory",
+      required: "Required",
       expandable: false,
     },    
     {
       name: "Action Tracker ID",
       description: "A static value provided by CJ. Each action will have a unique actionTrackerId value.",
-      required: "Mandatory",
+      required: "Required",
       expandable: false,
     },
     {
       name: "Currency",
       description: "Identifies the currency used for the order amount. If no value is provided, product prices default to your functional currency. If the field is defined but contains no value, a transaction error will occur.",
-      required: "Mandatory",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "ISO Currency Code",
@@ -286,7 +286,7 @@ of Page Data.
     {
       name: "Order ID",
       description: "A unique identifier such as an order number or invoice number. Used to reconcile orders in your system with CJ to validate each sale or lead. Transactions will be deduped based on the Order ID and Action Tracker ID values.",
-      required: "Mandatory",
+      required: "Required",
       expandable: true,
       details: {
         type: "Alphanumeric",
@@ -300,7 +300,7 @@ of Page Data.
     {
       name: "Whole Order Discount",
       description: "Whole order discount associated with the transaction, in the currency specified in the currency parameter.",
-      required: "Mandatory",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "Decimal",
