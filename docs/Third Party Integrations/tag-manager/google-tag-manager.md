@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                                                                    </span>))}
+                                                                      </span>))}
 </div>
 
 # Overview
@@ -222,135 +222,10 @@ of Page Data.
     { n: "2", body: <>Click <strong>Tag Configuration</strong>.</> },
     { n: "3", body: <>Select <strong>CJ Affiliate - Universal Tag</strong> in the Custom section.</> },
     { n: "4", body: <>Under <strong>Data Type</strong>, enable the toggle for <strong>Order Data</strong>.</> },
-    { n: "5", body: <></> },
-    { n: "6", body: <></> },
+    { n: "5", body: <>Enter your account-specific fields and order parameters. Contact your CJ team member if you do not have these values.</> },
   ]}
 />
 
-{/* Step 7 — credentials */}
-
-<div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
-  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-    <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(146,64,14,0.08)", border: "1px solid rgba(146,64,14,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#92400e" }}>7</span>
-    </div>
-
-    <div style={{ width: "1px", flex: 1, background: "rgba(146,64,14,0.08)", marginTop: "6px" }} />
-  </div>
-
-  <div style={{ flex: 1, paddingTop: "5px" }}>
-    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 10px" }}>
-      Enter your account-specific fields. Contact your CJ team member if you
-      do not have these values.
-    </p>
-
-    <div style={{ background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)", borderLeft: "3px solid #047857", borderRadius: "6px", padding: "10px 14px", marginBottom: "8px" }}>
-      <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-        🏢 <strong>Company ID</strong> — Your CJ Enterprise ID. A static
-        value provided by CJ.
-      </p>
-    </div>
-
-    <div style={{ background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)", borderLeft: "3px solid #047857", borderRadius: "6px", padding: "10px 14px" }}>
-      <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-        🔑 <strong>Action Tracker ID</strong> — A static value provided by
-        CJ. Each action type has a unique Action Tracker ID value.
-      </p>
-    </div>
-  </div>
-</div>
-
-{/* Step 8 — map remaining + conversion param table */}
-
-<div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
-  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-    <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(146,64,14,0.08)", border: "1px solid rgba(146,64,14,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#92400e" }}>8</span>
-    </div>
-
-    <div style={{ width: "1px", flex: 1, background: "rgba(146,64,14,0.08)", marginTop: "6px" }} />
-  </div>
-
-  <div style={{ flex: 1, paddingTop: "5px" }}>
-    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
-      Map the remaining template attributes to your own data layer variables.
-    </p>
-
-    <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>Conversion Tag Parameters</h3>
-
-    <ExpandableParamTable
-      params={[
-          {
-            name: "Action Tracker ID",
-            description: "A static value provided by CJ. Each action type has a unique Action Tracker ID. Example: 123456.",
-            required: "Required",
-            expandable: true,
-            details: { type: "Numeric", note: "Hard-code this value — it does not change per transaction." },
-          },
-          {
-            name: "Company ID",
-            description: "Your CJ Enterprise ID. A static value provided by CJ — the same value used in the Site Page Tag.",
-            required: "Required",
-            expandable: false,
-            details: { type: "Numeric" },
-          },
-          {
-            name: "Order ID",
-            description: "A unique identifier for each transaction, such as an order number or invoice ID. Used to reconcile orders between your system and CJ. Truncated after 96 characters. Alphanumeric characters, dashes, and underscores only. No PII permitted.",
-            required: "Required",
-            expandable: true,
-            details: {
-              type: "Alphanumeric",
-              format: "Max 96 chars — alphanumeric, dashes, underscores only",
-              note: "CJ prohibits personally identifiable information such as email addresses in this field.",
-            },
-          },
-          {
-            name: "Order Subtotal",
-            description: "The order subtotal. Do not include shipping or tax. If a different currency is specified, CJ converts the amount using the current conversion rate.",
-            required: "Required",
-            expandable: true,
-            details: { type: "Decimal", note: "Exclude all taxes and shipping costs from this value." },
-          },
-          {
-            name: "Currency",
-            description: "Three-letter ISO currency code for the order. Can be hard-coded. If omitted, CJ uses your program's functional currency. A blank value causes a transaction error.",
-            required: "Required",
-            expandable: true,
-            details: {
-              type: "String",
-              format: "ISO 4217 — e.g. USD, EUR, GBP",
-              note: "Visit the CJ Support Center for the full list of supported currency codes.",
-            },
-          },
-          {
-            name: "Page Type",
-            description: "Must always be set to conversionConfirmation on all transaction and conversion confirmation pages.",
-            required: "Required",
-            expandable: true,
-            details: {
-              type: "String",
-              allowedValues: [{ value: "conversionConfirmation" }],
-            },
-          },
-          {
-            name: "Whole Order Discount",
-            description: "Total discount applied to the entire order, expressed in the currency specified by the Currency parameter.",
-            required: "Optional",
-            expandable: false,
-            details: { type: "Decimal" },
-          },
-          {
-            name: "Coupon",
-            description: "The coupon or voucher code applied during the transaction.",
-            required: "Recommended",
-            expandable: false,
-            details: { type: "String" },
-          },
-        ]}
-    />
-  </div>
-</div>
 
 {/* Item-level sub-steps */}
 
