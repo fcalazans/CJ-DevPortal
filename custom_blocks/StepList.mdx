@@ -1,0 +1,29 @@
+---
+name: StepList
+---
+export const StepList = ({ steps }) => (
+  <div className="step-list">
+    {steps.map(({ n, body }, i, arr) => (
+      <div key={n} className="step-list__item">
+        <div className="step-list__indicator">
+          <div className="step-list__circle">
+            <span className="step-list__number">{n}</span>
+          </div>
+          {i < arr.length - 1 && <div className="step-list__connector" />}
+        </div>
+        <div className="step-list__body">{body}</div>
+      </div>
+    ))}
+  </div>
+);
+
+<StepList
+  steps={[
+    { n: "1", body: <>Within the <strong>Tags</strong> tab, click <code className="step-list__code">New</code>.</> },
+    { n: "2", body: <>Click <strong>Tag Configuration</strong>.</> },
+    { n: "3", body: <>Select <strong>CJ Affiliate - Universal Tag</strong> in the Custom section.</> },
+    { n: "4", body: <>Search for <strong>CJ Affiliate - Universal Tag</strong> and select the template.</> },
+    { n: "5", body: <>Click <strong>Choose Template</strong>.</> },
+    { n: "6", body: <>Under <strong>Data Type</strong>, enable the toggle for <strong>Order Data</strong>.</> },
+  ]}
+/>
