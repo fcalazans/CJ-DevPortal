@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                                                                        </span>))}
+                                                                          </span>))}
 </div>
 
 # Overview
@@ -224,7 +224,7 @@ of Page Data.
     { n: "4", body: <>Under <strong>Data Type</strong>, enable the toggle for <strong>Order Data</strong>.</> },
     { n: "5", body: <>Enter your account-specific fields and order parameters. Contact your CJ team member if you do not have these values.</> },
   ]}
-  />
+/>
 
 <ExpandableParamTable
   params={[
@@ -356,7 +356,7 @@ of Page Data.
 <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>Item-Level Parameters</h3>
 
 <ExpandableParamTable
-      params={[
+  params={[
           {
             name: "SKU / Product ID",
             description: "Identifier for the item purchased. Maximum 100 characters. Alphanumeric characters, dashes, and underscores only — spaces and other characters are not permitted. Maximum of 100 line items per order.",
@@ -390,7 +390,7 @@ of Page Data.
             details: { type: "Decimal", note: "The discount applies to the total line, not per unit." },
           },
         ]}
-    />
+/>
 
 <StepList
   color="#047857"
@@ -422,40 +422,6 @@ of Page Data.
       Work with your <strong>CJ Client Integration Engineering team</strong>{" "}
       to place test orders and confirm the integration is working correctly
       end-to-end before activating live affiliate traffic.
-    </p>
-  </div>
-</div>
-
-<br />
-
-<div
-  style={{
-    background: "linear-gradient(135deg, rgba(4,120,87,0.06) 0%, rgba(3,105,161,0.04) 100%)",
-    border: "1px solid rgba(4,120,87,0.2)",
-    borderRadius: "10px", padding: "20px 24px",
-    display: "flex", gap: "16px", alignItems: "flex-start",
-  }}
->
-  <span style={{ fontSize: "22px" }}>🔧</span>
-
-  <div>
-    <div style={{ fontSize: "14px", fontWeight: 600, color: "#0f172a", marginBottom: "6px" }}>
-      Need Help?
-    </div>
-
-    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.65, margin: 0 }}>
-      Contact your{" "}
-      <strong style={{ color: "#047857" }}>CJ Client Integration Engineer</strong>{" "}
-      for assistance with your Tag ID, Action Tracker ID, or any
-      configuration questions. You can also{" "}
-
-      <a href="/docs/submitting-a-support-request" style={{ color: "#0369a1", textDecoration: "none" }}>
-        submit a support request
-      </a>
-
-      {" "}
-
-      via the developer portal.
     </p>
   </div>
 </div>
