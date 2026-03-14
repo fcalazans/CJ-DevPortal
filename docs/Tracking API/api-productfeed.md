@@ -30,7 +30,7 @@ The API is organized into three capabilities:
 
 ***
 
-## Authentication
+# Authentication
 
 All requests require a Personal Access Token issued from the <Anchor label="CJ Developer Portal" target="_blank" href="https://developers.cj.com/account/personal-access-tokens">CJ Developer Portal</Anchor>.
 
@@ -42,11 +42,11 @@ Authorization: Bearer <your-personal-access-token>
 
 ***
 
-## Product Import
+# Product Import
 
 Allows advertisers to create, update, and delete products in their CJ product feed without sending full batch files. Available for **Shopping** and **Finance** feeds only.
 
-### Prerequisites
+## Prerequisites
 
 <ExpandableParamTable
   params={[
@@ -65,9 +65,9 @@ Allows advertisers to create, update, and delete products in their CJ product fe
   ]}
 />
 
-### Shopping Products
+## Shopping Products
 
-#### Create
+### Create
 
 ```graphql
 mutation {
@@ -104,7 +104,7 @@ mutation {
 }
 ```
 
-```bash
+```curl
 curl 'https://ads.api.cj.com/query' \
   -X POST \
   -H 'Authorization: Bearer <your-personal-access-token>' \
@@ -126,7 +126,7 @@ curl 'https://ads.api.cj.com/query' \
 }
 ```
 
-#### Update
+### Update
 
 ```graphql
 mutation {
@@ -155,16 +155,16 @@ mutation {
 }
 ```
 
-```bash
+```curl
 curl 'https://ads.api.cj.com/query' \
   -X POST \
   -H 'Authorization: Bearer <your-personal-access-token>' \
   -d '{"query":"mutation {updateShoppingProducts ( adId: \"12345678\", shoppingProducts:[{id: \"P12\", title:\"Green earpods\", description:\"Noise cancellation enabled\" price: { amount:\"100\", currency:\"USD\" }}]) { response { price { amount currency } id description title } errors { id field messages warnings }}}"}'
 ```
 
-### Finance Products (Credit Card)
+## Finance Products (Credit Card)
 
-#### Create
+### Create
 
 ```graphql
 mutation {
@@ -203,7 +203,7 @@ mutation {
 }
 ```
 
-#### Update
+### Update
 
 ```graphql
 mutation {
@@ -235,7 +235,7 @@ mutation {
 }
 ```
 
-### Delete Products
+## Delete Products
 
 Applies to both Shopping and Finance products.
 
@@ -251,7 +251,7 @@ mutation {
 }
 ```
 
-```bash
+```curl
 curl 'https://ads.api.cj.com/query' \
   -X POST \
   -H 'Authorization: Bearer <your-personal-access-token>' \
@@ -274,7 +274,7 @@ curl 'https://ads.api.cj.com/query' \
 }
 ```
 
-### Usage Limits
+## Usage Limits
 
 <ExpandableParamTable
   params={[
@@ -303,11 +303,11 @@ curl 'https://ads.api.cj.com/query' \
 
 ***
 
-## Product Search
+# Product Search
 
 Query product feed summaries and product details. Available to both advertisers and publishers across Shopping, Travel, and Finance verticals.
 
-### Prerequisites
+## Prerequisites
 
 <ExpandableParamTable
   params={[
@@ -332,9 +332,9 @@ Query product feed summaries and product details. Available to both advertisers 
   ]}
 />
 
-### Query Arguments
+## Query Arguments
 
-Use the `FilterableParamTable` below to explore query arguments by query type.
+Use the table below to explore query arguments by query type.
 
 <FilterableParamTable
   columns={[
@@ -384,11 +384,11 @@ Use the `FilterableParamTable` below to explore query arguments by query type.
   ]}
 />
 
-### Product Feed Summary
+## Product Feed Summary
 
 Returns a summary of available product feeds including feed name, product count, and last updated date.
 
-#### Advertiser
+### Advertiser
 
 ```graphql
 {
@@ -411,7 +411,7 @@ Returns a summary of available product feeds including feed name, product count,
 }
 ```
 
-#### Publisher
+### Publisher
 
 ```graphql
 {
@@ -459,9 +459,9 @@ Returns a summary of available product feeds including feed name, product count,
 }
 ```
 
-### Product Detail Search
+## Product Detail Search
 
-#### Shopping & Travel Products
+### Shopping & Travel Products
 
 ```graphql
 {
@@ -479,7 +479,7 @@ Returns a summary of available product feeds including feed name, product count,
 }
 ```
 
-#### Finance Products
+### Finance Products
 
 ```graphql
 query {
@@ -499,7 +499,7 @@ fragment creditCard on CreditCard {
 }
 ```
 
-### Pagination
+## Pagination
 
 <ExpandableParamTable
   params={[
@@ -548,18 +548,18 @@ fragment creditCard on CreditCard {
 | `limit`      | Number of records requested                    |
 | `count`      | Number of records returned in the current page |
 
-### Usage Limits
+## Usage Limits
 
 * **Call limit:** 500 calls per 5 minutes
 * **Max records per query:** 10,000. Use pagination or the Subscription Query for larger datasets.
 
 ***
 
-## Product Feed Subscription
+# Product Feed Subscription
 
 Stream an entire product feed as a single HTTP response. Use this when you need all products from a feed without manually paginating through the API.
 
-### Prerequisites
+## Prerequisites
 
 <ExpandableParamTable
   params={[
@@ -586,7 +586,7 @@ Stream an entire product feed as a single HTTP response. Use this when you need 
 
 > Only one product feed can be extracted at a time.
 
-### Code Sample
+## Code Sample
 
 ```graphql
 subscription {
@@ -598,7 +598,7 @@ subscription {
 }
 ```
 
-```bash
+```curl
 curl 'https://ads.api.cj.com/query' \
   -X POST \
   -H 'Authorization: Bearer <your-personal-access-token>' \
@@ -619,22 +619,22 @@ curl 'https://ads.api.cj.com/query' \
 
 ***
 
-## Errors & Troubleshooting
+# Errors & Troubleshooting
 
-### Authentication Errors
+## Authentication Errors
 
 * Confirm your Personal Access Token is valid and included in the `Authorization` header.
 * For mutations, confirm the `adId` belongs to your advertiser account.
 * For queries, confirm your `companyId` is correct and you have permission to query on its behalf.
 * Publishers searching for `linkCode` must use a valid PID owned by the company in `companyId`. Only one PID is allowed per request.
 
-### Query Parsing Errors
+## Query Parsing Errors
 
 Use the interactive [GraphiQL Explorer](https://ads.api.cj.com) to test and validate queries before integrating. Add your Personal Access Token in the top-left corner of the interface.
 
 ***
 
-## FAQs
+# FAQs
 
 **I've never sent a shopping feed to CJ before. Can I use the API to start?**
 Yes. Register a new feed with an API delivery option in CJ Account Manager under Campaigns > Ad Assets > Product Feeds, then use the newly created Ad ID.
