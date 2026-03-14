@@ -81,10 +81,10 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
   steps={[
     { n: "1", body: <>Within the <strong>Tags</strong> tab, click <strong>New</strong>.</> },
     { n: "2", body: <>Click Tag Configuration.</> },
-    { n: "3", body: <>Select Discover more tag types in the Community Template Gallery.</> },
-    { n: "4", body: <></> },
-    { n: "5", body: <></> },
-    { n: "6", body: <></> },
+    { n: "3", body: <>Select <strong>Discover more tag types in the Community Template Gallery</strong>.</> },
+    { n: "4", body: <>Click the search icon and search for <strong>CJ Affiliate - Universal Tag</strong>.</> },
+    { n: "5", body: <>Click on the tag template and select <strong>Add to workspace</strong>.</> },
+    { n: "6", body: <>Under <strong>Data Type</strong>, enable the toggle for <strong>Page Data</strong>.</> },
   ]}
 />
 
