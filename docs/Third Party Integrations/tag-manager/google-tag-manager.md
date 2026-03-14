@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                                        </span>))}
+                                          </span>))}
 </div>
 
 # Overview
@@ -25,11 +25,11 @@ page visit through to order confirmation.
 # Setup at a Glance
 
 <IntegrationSteps title="Google Tag Manager — 3 Tags">
-  <Step title="Tag #1 — Custom HTML" description="Create a Custom HTML tag with CJ's hardcoded tracking script and your account's Tag ID." badge="Step 1" badgeColor="#6b7280" href="#tag-1" />
+  <Step title="Custom HTML" description="Create a Custom HTML tag with CJ's hardcoded tracking script and your account's Tag ID." badge="Step 1" badgeColor="#6b7280" href="#tag-1" />
 
-  <Step title="Tag #2 — Site Page Tag" description="Install CJ's Community Template tag for all site pages and map your data layer variables." badge="Step 2" badgeColor="#6b7280" href="#tag-2" />
+  <Step title="Site Page Tag" description="Install CJ's Community Template tag for all site pages and map your data layer variables." badge="Step 2" badgeColor="#6b7280" href="#tag-2" />
 
-  <Step title="Tag #3 — Conversion Tag" description="Install CJ's Community Template tag for the confirmation page and map your order data variables." badge="Step 3" badgeColor="#6b7280" href="#tag-3" />
+  <Step title="Conversion Tag" description="Install CJ's Community Template tag for the confirmation page and map your order data variables." badge="Step 3" badgeColor="#6b7280" href="#tag-3" />
 
   <Step title="Test & Validate" description="Place test orders with your CJ Client Integration Engineer to confirm all three tags fire correctly." badge="Complete" badgeColor="#047857" />
 </IntegrationSteps>
