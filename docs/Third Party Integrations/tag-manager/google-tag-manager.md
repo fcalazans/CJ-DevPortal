@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                                </span>))}
+                                  </span>))}
 </div>
 
 # Overview
@@ -164,22 +164,22 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
 
     <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>pageType Accepted Values</h3>
 
-<FilterableParamTable
-  description="All values are supported across verticals. The list below reflects the most common usage per vertical."
-  columns={[
+    <FilterableParamTable
+      description="All values are supported across verticals. The list below reflects the most common usage per vertical."
+      columns={[
     { key: "value", label: "Page Type", isCode: true },
     { key: "verticals", label: "Advertiser Vertical" },
     { key: "notes", label: "Notes" },
   ]}
-  filters={[
+      filters={[
     {
       key: "verticals",
       label: "Vertical",
       options: ["Retail", "Finance", "Travel", "Network Services"],
     },
   ]}
-  searchKeys={["value", "notes"]}
-  rows={[
+      searchKeys={["value", "notes"]}
+      rows={[
     { value: "homepage", verticals: "Retail, Network Services, Finance, Travel", notes: "The main landing page and homepage of your site." },
     { value: "department", verticals: "Retail, Network Services, Finance", notes: "Department-level pages sitting above category pages in the site hierarchy." },
     { value: "category", verticals: "Retail, Network Services, Finance", notes: "Category listing pages showing a group of products or services." },
@@ -197,7 +197,7 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
     { value: "applicationStart", verticals: "Finance", notes: "The beginning of an application flow." },
     { value: "branchLocator", verticals: "Finance", notes: "Pages that help users find a physical branch location." },
   ]}
-/>
+    />
   </div>
 </div>
 
@@ -319,12 +319,10 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
 
 # Tag #3 — Conversion Tag
 
-<p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 20px" }}>
-  This tag fires <strong>only on the order confirmation page</strong> and
-  reports completed transactions to CJ. It uses the same CJ Community
-  Template as Tag #2, but with <strong>Order Data</strong> enabled instead
-  of Page Data.
-</p>
+This tag fires <strong>only on the order confirmation page</strong> and
+reports completed transactions to CJ. It uses the same CJ Community
+Template as Tag #2, but with <strong>Order Data</strong> enabled instead
+of Page Data.
 
 {/* Steps 1–6 */}
 
