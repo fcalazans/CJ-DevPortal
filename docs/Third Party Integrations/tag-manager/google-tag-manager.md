@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                                                    </span>))}
+                                                      </span>))}
 </div>
 
 # Overview
@@ -80,11 +80,11 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
   color="#293990"
   steps={[
     { n: "1", body: <>Within the <strong>Tags</strong> tab, click <strong>New</strong>.</> },
-    { n: "2", body: <> </> },
-    { n: "3", body: <> </> },
-    { n: "4", body: <> </> },
-    { n: "5", body: <> </> },
-    { n: "6", body: <> </> },
+    { n: "2", body: <>Click Tag Configuration.</> },
+    { n: "3", body: <></> },
+    { n: "4", body: <></> },
+    { n: "5", body: <></> },
+    { n: "6", body: <></> },
   ]}
 />
 
