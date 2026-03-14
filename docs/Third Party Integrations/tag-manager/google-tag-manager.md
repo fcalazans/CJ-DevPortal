@@ -15,34 +15,28 @@ to map your data layer variables to CJ's tracking parameters — one for all
 site pages, and one for the order confirmation page.
 
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
-    {[
-                                                  { label: "GTM Container Access", color: "#0369a1" },
-                                                  { label: "3 Tags Required",      color: "#047857" },
-                                                  { label: "CJ Credentials",       color: "#92400e" },
-                                                ].map(({ label, color }) => (
-                                                  <span key={label} style={{
-                                                    fontFamily: "'IBM Plex Mono', monospace",
-                                                    fontSize: "11px", fontWeight: 500,
-                                                    color, background: `${color}18`, border: `1px solid ${color}30`,
-                                                    padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
-                                                  }}>
-                                                    {label}
-                                                  </span>
-                                                ))}
-  </div>
+  {[
+                                                    { label: "GTM Container Access", color: "#0369a1" },
+                                                    { label: "3 Tags Required",      color: "#047857" },
+                                                    { label: "CJ Credentials",       color: "#92400e" },
+                                                  ].map(({ label, color }) => (
+                                                    <span key={label} style={{
+                                                      fontFamily: "'IBM Plex Mono', monospace",
+                                                      fontSize: "11px", fontWeight: 500,
+                                                      color, background: `${color}18`, border: `1px solid ${color}30`,
+                                                      padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",
+                                                    }}>
+                                                      {label}
+                                                    </span>
+                                                  ))}
+</div>
 
-  {/* ── What you are building ────────────────────────────────────────────── */}
+<p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 16px" }}>
+  Three GTM tags work together to give CJ complete visibility from the first
+  page visit through to order confirmation.
+</p>
 
-  <h2 style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "0 0 10px", letterSpacing: "-0.01em" }}>
-    What You're Building
-  </h2>
-
-  <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 16px" }}>
-    Three GTM tags work together to give CJ complete visibility from the first
-    page visit through to order confirmation.
-  </p>
-
-  {/* 📷 Visual Aid: Embed the GTM setup video walkthrough here */}
+{/* 📷 Visual Aid: Embed the GTM setup video walkthrough here */}
 
 For a more detailed walkthrough, please watch the following video:
 
@@ -144,14 +138,14 @@ For a more detailed walkthrough, please watch the following video:
 
       <pre style={{ margin: 0, padding: "14px 16px", background: "#f8fafc", overflowX: "auto", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", lineHeight: 1.7, color: "#0f172a", whiteSpace: "pre" }}>
         {`<script type='text/javascript'>
-                                                                          (function(a,b,c,d){
-                                                                            a='https://www.mczbf.com/tags/<tagId>/tag.js';
-                                                                            b=document;c='script';d=b.createElement(c);d.src=a;
-                                                                            d.type='text/java'+c;d.async=true;
-                                                                            d.id='cjapitag';
-                                                                            a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
-                                                                          })();
-                                                                        </script>`}
+                                                                                  (function(a,b,c,d){
+                                                                                    a='https://www.mczbf.com/tags/<tagId>/tag.js';
+                                                                                    b=document;c='script';d=b.createElement(c);d.src=a;
+                                                                                    d.type='text/java'+c;d.async=true;
+                                                                                    d.id='cjapitag';
+                                                                                    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
+                                                                                  })();
+                                                                                </script>`}
       </pre>
     </div>
 
