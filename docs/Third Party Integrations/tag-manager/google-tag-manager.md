@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                                  </span>))}
+                                    </span>))}
 </div>
 
 # Overview
@@ -238,10 +238,9 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
       params={[
           {
             name: "Company ID",
-            description: "Your CJ Enterprise ID. A static value provided by CJ — hard-code this into the tag.",
+            description: "Your CJ Enterprise ID. A static value provided by CJ.",
             required: "Required",
             expandable: false,
-            details: { type: "Numeric ID", note: "Provided by your CJ Client Integration Engineer. Do not confuse with Action Tracker ID." },
           },
           {
             name: "Page Type",
@@ -255,7 +254,6 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
             description: "A unique identifier you assign to the customer, such as a membership ID or customer ID. Must not contain any Personally Identifiable Information (PII).",
             required: "Optional",
             expandable: false,
-            details: { type: "String" },
           },
           {
             name: "Email Hash",
@@ -314,8 +312,6 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
       <div style={{ flex: 1, paddingTop: "5px" }}>{body}</div>
     </div>
   ))}
-
-<br />
 
 # Tag #3 — Conversion Tag
 
