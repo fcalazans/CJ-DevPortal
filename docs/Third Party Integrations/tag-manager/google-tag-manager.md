@@ -47,7 +47,7 @@ This tag contains the hardcoded script that makes the network call to CJ's track
 <StepList
   color="#025450"
   steps={[
-    { n: "1", body: <>Within the <strong>Tags</strong> tab of your GTM container, click <strong>New</strong></> },
+    { n: "1", body: <>Within the Tags tab, click New.</> },
     { n: "2", body: <>Under <strong>Tag Configuration</strong>, click the pencil icon and
       select <strong>Custom HTML Tag</strong>.</> },
     { n: "3", body: <>Paste the script tag below into the HTML field.</> },
@@ -81,7 +81,7 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
   steps={[
     { n: "1", body: <>Within the <strong>Tags</strong> tab, click <strong>New</strong>.</> },
     { n: "2", body: <>Click Tag Configuration.</> },
-    { n: "3", body: <></> },
+    { n: "3", body: <>Select Discover more tag types in the Community Template Gallery.</> },
     { n: "4", body: <></> },
     { n: "5", body: <></> },
     { n: "6", body: <></> },
