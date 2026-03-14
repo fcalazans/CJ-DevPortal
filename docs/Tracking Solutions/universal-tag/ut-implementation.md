@@ -140,22 +140,22 @@ cj.sitePage = {
   ]}
   searchKeys={["value", "notes"]}
   rows={[
-    { value: "homepage", verticals: "Retail, Network Services, Finance, Travel", notes: "" },
-    { value: "department", verticals: "Retail, Network Services, Finance", notes: "" },
-    { value: "category", verticals: "Retail, Network Services, Finance", notes: "" },
+    { value: "homepage", verticals: "Retail, Network Services, Finance, Travel", notes: "The main landing page and homepage of your site." },
+    { value: "department", verticals: "Retail, Network Services, Finance", notes: "Department-level pages sitting above category pages in the site hierarchy." },
+    { value: "category", verticals: "Retail, Network Services, Finance", notes: "Category listing pages showing a group of products or services." },
     { value: "subCategory", verticals: "Retail, Network Services, Finance", notes: "" },
-    { value: "productDetail", verticals: "Retail, Network Services, Finance", notes: "" },
+    { value: "productDetail", verticals: "Retail, Network Services, Finance", notes: "Individual product detail pages." },
     { value: "cart", verticals: "Retail, Network Services, Finance, Travel", notes: "Pass all items in the cart, if possible. Follow the format outlined in the Site Tag code example" },
-    { value: "searchResults", verticals: "Retail, Network Services, Finance, Travel", notes: "" },
+    { value: "searchResults", verticals: "Retail, Network Services, Finance, Travel", notes: "Search results pages." },
     { value: "storeLocator", verticals: "Retail, Network Services", notes: "" },
-    { value: "accountSignup", verticals: "Retail, Network Services, Finance, Travel", notes: "" },
+    { value: "accountSignup", verticals: "Retail, Network Services, Finance, Travel", notes: "Account registration and signup pages." },
     { value: "accountCenter", verticals: "Retail, Network Services, Finance, Travel", notes: "Any pages within the account center after the user has logged in" },
-    { value: "conversionConfirmation", verticals: "Retail, Network Services, Finance, Travel", notes: "" },
+    { value: "conversionConfirmation", verticals: "Retail, Network Services, Finance, Travel", notes: "The conversion confirmation page." },
     { value: "information", verticals: "Travel", notes: "" },
     { value: "propertyResults", verticals: "Travel", notes: "" },
     { value: "propertyDetail", verticals: "Travel", notes: "" },
-    { value: "applicationStart", verticals: "Finance", notes: "" },
-    { value: "branchLocator", verticals: "Finance", notes: "" },
+    { value: "applicationStart", verticals: "Finance", notes: "The beginning of an application flow." },
+    { value: "branchLocator", verticals: "Finance", notes: "Pages that help users find a physical branch location." },
   ]}
 />
 
