@@ -2,6 +2,7 @@
 title: Tealium
 deprecated: false
 hidden: true
+icon: fad fa-t
 metadata:
   title: CJ Universal Tag Integration with Tealium | Developer Guide
   description: >-
