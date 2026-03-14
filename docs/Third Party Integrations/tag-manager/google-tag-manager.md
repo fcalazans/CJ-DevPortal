@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                                                              </span>))}
+                                                                </span>))}
 </div>
 
 # Overview
@@ -123,58 +123,24 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
     { value: "applicationStart", verticals: "Finance", notes: "The beginning of an application flow." },
     { value: "branchLocator", verticals: "Finance", notes: "Pages that help users find a physical branch location." },
   ]}
-  />
+/>
 
 <div style={{ background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)", borderLeft: "3px solid #047857", borderRadius: "6px", padding: "12px 14px", marginBottom: "8px" }}>
-      <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-        🗺️ To receive <strong>Cross Channel Journey</strong> reporting, map
-        all attributes in the Site Page Tag Parameters table — including{" "}
-        <strong>Referring Channel</strong>.
-      </p>
- </div>
-
+  <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
+    🗺️ To receive <strong>Cross Channel Journey</strong> reporting, map
+    all attributes in the Site Page Tag Parameters table — including{" "}
+    <strong>Referring Channel</strong>.
+  </p>
+</div>
 
 <StepList
   color="#293990"
   steps={[
     { n: "8", body: <>Map the remaining template attributes to your own data layer variables.</> },
   ]}
-/>
+  />
 
-<br />
-
-<div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
-  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-    <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(3,105,161,0.08)", border: "1px solid rgba(3,105,161,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#0369a1" }}>8</span>
-    </div>
-
-    <div style={{ width: "1px", flex: 1, background: "rgba(3,105,161,0.1)", marginTop: "6px" }} />
-  </div>
-
-  <div style={{ flex: 1, paddingTop: "5px" }}>
-    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
-      Map the remaining template attributes to your own data layer variables.
-    </p>
-
-    <div style={{ background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)", borderLeft: "3px solid #047857", borderRadius: "6px", padding: "12px 14px", marginBottom: "8px" }}>
-      <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-        🗺️ To receive <strong>Cross Channel Journey</strong> reporting, map
-        all attributes in the Site Page Tag Parameters table — including{" "}
-        <strong>Referring Channel</strong>.
-      </p>
-    </div>
-
-    <div style={{ background: "rgba(3,105,161,0.06)", border: "1px solid rgba(3,105,161,0.2)", borderLeft: "3px solid #0369a1", borderRadius: "6px", padding: "12px 14px", marginBottom: "14px" }}>
-      <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-        📋 Detailed descriptions for <strong>Advanced Tracking</strong>{" "}
-        (item-level) attributes are in the Tag #3 section below.
-      </p>
-    </div>
-
-    <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>Site Page Tag Parameters</h3>
-
-    <ExpandableParamTable
+<ExpandableParamTable
       params={[
           {
             name: "Company ID",
@@ -229,8 +195,6 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
           },
         ]}
     />
-  </div>
-</div>
 
 {/* Steps 9–14 */}
 
