@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                </span>))}
+                  </span>))}
 </div>
 
 # Overview
@@ -97,32 +97,8 @@ This tag contains the hardcoded script that makes the network call to CJ's track
       <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>\<tagId></code>{" "}
       with the <strong>Tag ID</strong> specific to your account.
     </p>
+      </div></div>
 
-    <div style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e2e8f0", marginBottom: "12px" }}>
-      <div style={{ padding: "8px 14px", background: "#f1f5f9", borderBottom: "1px solid #e2e8f0", fontFamily: "'IBM Plex Mono', monospace", fontSize: "10px", fontWeight: 600, letterSpacing: "0.08em", textTransform: "uppercase", color: "#6b7280" }}>
-        JavaScript
-      </div>
-
-      <pre style={{ margin: 0, padding: "14px 16px", background: "#f8fafc", overflowX: "auto", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", lineHeight: 1.7, color: "#0f172a", whiteSpace: "pre" }}>
-        {`<script type='text/javascript'>
-                                                                                                                                  (function(a,b,c,d){
-                                                                                                                                    a='https://www.mczbf.com/tags/<tagId>/tag.js';
-                                                                                                                                    b=document;c='script';d=b.createElement(c);d.src=a;
-                                                                                                                                    d.type='text/java'+c;d.async=true;
-                                                                                                                                    d.id='cjapitag';
-                                                                                                                                    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
-                                                                                                                                  })();
-                                                                                                                                </script>`}
-      </pre>
-    </div>
-
-    <PreflightNote
-      items={[
-          "The <tagId> value in the script URL is unique to your account and will be provided by your CJ Client Integration Engineer. Do not use a placeholder value in production.",
-        ]}
-    />
-  </div>
-</div>
 
 <br />
 
