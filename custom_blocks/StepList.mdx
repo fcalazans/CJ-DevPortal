@@ -1,15 +1,18 @@
 ---
 name: StepList
 ---
-export const StepList = ({ steps }) => (
+export const StepList = ({ steps, color = "#92400e" }) => (
   <div className="step-list">
     {steps.map(({ n, body }, i, arr) => (
       <div key={n} className="step-list__item">
         <div className="step-list__indicator">
-          <div className="step-list__circle">
-            <span className="step-list__number">{n}</span>
+          <div className="step-list__circle" style={{
+            background: `${color}14`,
+            border: `1px solid ${color}33`
+          }}>
+            <span className="step-list__number" style={{ color: color }}>{n}</span>
           </div>
-          {i < arr.length - 1 && <div className="step-list__connector" />}
+          {i < arr.length - 1 && <div className="step-list__connector" style={{ background: `${color}14` }} />}
         </div>
         <div className="step-list__body">{body}</div>
       </div>
@@ -18,6 +21,7 @@ export const StepList = ({ steps }) => (
 );
 
 <StepList
+  color="#025450"
   steps={[
     { n: "1", body: <>Within the <strong>Tags</strong> tab, click <code className="step-list__code">New</code>.</> },
     { n: "2", body: <>Click <strong>Tag Configuration</strong>.</> },
