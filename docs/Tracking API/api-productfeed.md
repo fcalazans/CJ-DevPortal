@@ -12,51 +12,35 @@ metadata:
 
 CJ's GraphQL Product Feed API gives advertisers and publishers programmatic access to product catalog data. Use it to import and manage products, search for product details, and subscribe to full product feed streams.
 
----
+***
 
 ## API Overview
 
 The API is organized into three capabilities:
 
 <IntegrationSteps title="API Capabilities at a Glance">
-  <Step
-    title="Product Import (Mutation)"
-    description="Advertisers create, update, and delete products in their CJ product feed. Available for Shopping and Finance feeds only."
-    badge="Advertiser Only"
-    badgeColor="#34d399"
-    href="#product-import"
-  />
-  <Step
-    title="Product Search (Query)"
-    description="Advertisers and publishers query product feed summaries and product details across Shopping, Travel, and Finance verticals."
-    badge="All Users"
-    badgeColor="#60a5fa"
-    href="#product-search"
-  />
-  <Step
-    title="Product Feed (Subscription)"
-    description="Publishers stream an entire product feed in a single HTTP response. One feed at a time."
-    badge="Publisher"
-    badgeColor="#fbbf24"
-    href="#product-feed-subscription"
-  />
+  <Step title="Product Import (Mutation)" description="Advertisers create, update, and delete products in their CJ product feed. Available for Shopping and Finance feeds only." badge="Advertiser Only" badgeColor="#34d399" href="#product-import" />
+
+  <Step title="Product Search (Query)" description="Advertisers and publishers query product feed summaries and product details across Shopping, Travel, and Finance verticals." badge="All Users" badgeColor="#60a5fa" href="#product-search" />
+
+  <Step title="Product Feed (Subscription)" description="Publishers stream an entire product feed in a single HTTP response. One feed at a time." badge="Publisher" badgeColor="#fbbf24" href="#product-feed-subscription" />
 </IntegrationSteps>
 
 > **Note:** Product feeds designated as private in CJ Account Manager are not accessible through the Product Search API.
 
----
+***
 
 ## Authentication
 
-All requests require a Personal Access Token issued from the [CJ Developer Portal](https://developers.cj.com).
+All requests require a Personal Access Token issued from the <Anchor label="CJ Developer Portal" target="_blank" href="https://developers.cj.com/account/personal-access-tokens">CJ Developer Portal</Anchor>.
 
 Pass the token in the `Authorization` header on every request:
 
-```bash
+```http API Token
 Authorization: Bearer <your-personal-access-token>
 ```
 
----
+***
 
 ## Product Import
 
@@ -128,6 +112,7 @@ curl 'https://ads.api.cj.com/query' \
 ```
 
 **Sample Response**
+
 ```json
 {
   "data": {
@@ -274,6 +259,7 @@ curl 'https://ads.api.cj.com/query' \
 ```
 
 **Sample Response**
+
 ```json
 {
   "data": {
@@ -315,7 +301,7 @@ curl 'https://ads.api.cj.com/query' \
   ]}
 />
 
----
+***
 
 ## Product Search
 
@@ -449,6 +435,7 @@ Returns a summary of available product feeds including feed name, product count,
 ```
 
 **Sample Response**
+
 ```json
 {
   "data": {
@@ -555,18 +542,18 @@ fragment creditCard on CreditCard {
 
 **Response fields to monitor:**
 
-| Field | Description |
-|---|---|
-| `totalCount` | Total records matching the query |
-| `limit` | Number of records requested |
-| `count` | Number of records returned in the current page |
+| Field        | Description                                    |
+| ------------ | ---------------------------------------------- |
+| `totalCount` | Total records matching the query               |
+| `limit`      | Number of records requested                    |
+| `count`      | Number of records returned in the current page |
 
 ### Usage Limits
 
-- **Call limit:** 500 calls per 5 minutes
-- **Max records per query:** 10,000. Use pagination or the Subscription Query for larger datasets.
+* **Call limit:** 500 calls per 5 minutes
+* **Max records per query:** 10,000. Use pagination or the Subscription Query for larger datasets.
 
----
+***
 
 ## Product Feed Subscription
 
@@ -619,6 +606,7 @@ curl 'https://ads.api.cj.com/query' \
 ```
 
 **Sample Response**
+
 ```json
 {
   "data": {
@@ -629,22 +617,22 @@ curl 'https://ads.api.cj.com/query' \
 }
 ```
 
----
+***
 
 ## Errors & Troubleshooting
 
 ### Authentication Errors
 
-- Confirm your Personal Access Token is valid and included in the `Authorization` header.
-- For mutations, confirm the `adId` belongs to your advertiser account.
-- For queries, confirm your `companyId` is correct and you have permission to query on its behalf.
-- Publishers searching for `linkCode` must use a valid PID owned by the company in `companyId`. Only one PID is allowed per request.
+* Confirm your Personal Access Token is valid and included in the `Authorization` header.
+* For mutations, confirm the `adId` belongs to your advertiser account.
+* For queries, confirm your `companyId` is correct and you have permission to query on its behalf.
+* Publishers searching for `linkCode` must use a valid PID owned by the company in `companyId`. Only one PID is allowed per request.
 
 ### Query Parsing Errors
 
 Use the interactive [GraphiQL Explorer](https://ads.api.cj.com) to test and validate queries before integrating. Add your Personal Access Token in the top-left corner of the interface.
 
----
+***
 
 ## FAQs
 
