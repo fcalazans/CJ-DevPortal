@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                                                          </span>))}
+                                                            </span>))}
 </div>
 
 # Overview
@@ -85,29 +85,11 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
     { n: "4", body: <>Click the search icon and search for <strong>CJ Affiliate - Universal Tag</strong>.</> },
     { n: "5", body: <>Click on the tag template and select <strong>Add to workspace</strong>.</> },
     { n: "6", body: <>Under <strong>Data Type</strong>, enable the toggle for <strong>Page Data</strong>.</> },
+    { n: "7", body: <>Map the <strong>Page Type</strong> field to a variable that identifies
+      the current page. Apply all accepted values below that are relevant to your site.</> },
   ]}
 />
 
-{/* Step 7 — pageType mapping + AdvancedTable */}
-
-<div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
-  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-    <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(3,105,161,0.08)", border: "1px solid rgba(3,105,161,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#293990" }}>7</span>
-    </div>
-
-    <div style={{ width: "1px", flex: 1, background: "rgba(3,105,161,0.1)", marginTop: "6px" }} />
-  </div>
-
-  <div style={{ flex: 1, paddingTop: "5px" }}>
-    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
-      Map the <strong>Page Type</strong> field to a variable that identifies
-      the current page — for example,{" "}
-      <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>homepage</code>{" "}
-      or{" "}
-      <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>cart</code>.
-      Apply all accepted values below that are relevant to your site.
-    </p>
 
     <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>pageType Accepted Values</h3>
 
@@ -145,8 +127,6 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
     { value: "branchLocator", verticals: "Finance", notes: "Pages that help users find a physical branch location." },
   ]}
     />
-  </div>
-</div>
 
 {/* Step 8 — map remaining attributes + param table */}
 
