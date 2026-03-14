@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                      </span>))}
+                        </span>))}
 </div>
 
 # Overview
@@ -93,9 +93,7 @@ This tag contains the hardcoded script that makes the network call to CJ's track
 
   <div style={{ flex: 1, paddingTop: "5px" }}>
     <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
-      Paste the script tag below into the HTML field. Replace{" "}
-      <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>\<tagId></code>{" "}
-      with the <strong>Tag ID</strong> specific to your account.
+      Paste the script tag below into the HTML field.
     </p>
   </div>
 </div>
