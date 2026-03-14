@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                                                      </span>))}
+                                                        </span>))}
 </div>
 
 # Overview
@@ -87,27 +87,6 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
     { n: "6", body: <>Under <strong>Data Type</strong>, enable the toggle for <strong>Page Data</strong>.</> },
   ]}
 />
-
-{/* Steps 1–5 */}
-
-{[
-    { n: "1", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Within the <strong>Tags</strong> tab, click <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>New</code>.</p> },
-    { n: "2", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Click <strong>Tag Configuration</strong>.</p> },
-    { n: "3", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Select <strong>Discover more tag types in the Community Template Gallery</strong>.</p> },
-    { n: "4", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Click the search icon and search for <strong>CJ Affiliate - Universal Tag</strong>.</p> },
-    { n: "5", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Click on the tag template and select <strong>Add to workspace</strong>.</p> },
-    { n: "6", body: <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>Under <strong>Data Type</strong>, enable the toggle for <strong>Page Data</strong>.</p> },
-  ].map(({ n, body }, i, arr) => (
-    <div key={n} style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
-      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-        <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(3,105,161,0.08)", border: "1px solid rgba(3,105,161,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#0369a1" }}>{n}</span>
-        </div>
-        {i < arr.length - 1 && <div style={{ width: "1px", flex: 1, background: "rgba(3,105,161,0.1)", marginTop: "6px" }} />}
-      </div>
-      <div style={{ flex: 1, paddingTop: "5px" }}>{body}</div>
-    </div>
-  ))}
 
 {/* Step 7 — pageType mapping + AdvancedTable */}
 
