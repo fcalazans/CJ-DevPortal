@@ -8,7 +8,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                                            </span>))}
+                                              </span>))}
 </div>
 
 # Overview
@@ -47,69 +47,12 @@ This tag contains the hardcoded script that makes the network call to CJ's track
 <StepList
   color="#025450"
   steps={[
-    { n: "1", body: <>Within the <strong>Tags</strong> tab, click <code className="step-list__code">New</code>.</> },
-    { n: "2", body: <>Click <strong>Tag Configuration</strong>.</> },
-    { n: "3", body: <>Select <strong>CJ Affiliate - Universal Tag</strong> in the Custom section.</> },
-    { n: "4", body: <>Search for <strong>CJ Affiliate - Universal Tag</strong> and select the template.</> },
-    { n: "5", body: <>Click <strong>Choose Template</strong>.</> },
-    { n: "6", body: <>Under <strong>Data Type</strong>, enable the toggle for <strong>Order Data</strong>.</> },
+    { n: "1", body: <>Within the <strong>Tags</strong> tab of your GTM container, click <strong>New</strong></> },
+    { n: "2", body: <>Under <strong>Tag Configuration</strong>, click the pencil icon and
+      select <strong>Custom HTML Tag</strong>.</> },
+    { n: "3", body: <>Paste the script tag below into the HTML field.</> },
   ]}
-/>
-
-{/* Step 1 */}
-
-<div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
-  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-    <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(4,120,87,0.08)", border: "1px solid rgba(52,211,153,0.25)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#047857" }}>1</span>
-    </div>
-
-    <div style={{ width: "1px", flex: 1, background: "rgba(4,120,87,0.08)", marginTop: "6px" }} />
-  </div>
-
-  <div style={{ flex: 1, paddingTop: "5px" }}>
-    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>
-      Within the <strong>Tags</strong> tab of your GTM container, click{" "}
-      <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>New</code>.
-    </p>
-  </div>
-</div>
-
-{/* Step 2 */}
-
-<div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
-  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-    <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(4,120,87,0.08)", border: "1px solid rgba(52,211,153,0.25)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#047857" }}>2</span>
-    </div>
-
-    <div style={{ width: "1px", flex: 1, background: "rgba(4,120,87,0.08)", marginTop: "6px" }} />
-  </div>
-
-  <div style={{ flex: 1, paddingTop: "5px" }}>
-    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: 0 }}>
-      Under <strong>Tag Configuration</strong>, click the pencil icon and
-      select <strong>Custom HTML Tag</strong>.
-    </p>
-  </div>
-</div>
-
-{/* Step 3 — code block */}
-
-<div style={{ display: "flex", gap: "16px", marginBottom: "20px" }}>
-  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-    <div style={{ width: "30px", height: "30px", borderRadius: "50%", background: "rgba(4,120,87,0.08)", border: "1px solid rgba(52,211,153,0.25)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#047857" }}>3</span>
-    </div>
-  </div>
-
-  <div style={{ flex: 1, paddingTop: "5px" }}>
-    <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
-      Paste the script tag below into the HTML field.
-    </p>
-  </div>
-</div>
-
+  />
 <DynamicCodeBlock
   label="JavaScript"
   language="javascript"
