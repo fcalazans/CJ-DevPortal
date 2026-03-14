@@ -284,8 +284,8 @@ of Page Data.
       },
     },
     {
-      name: "orderId",
-      description: "A unique identifier such as an order number or invoice number. Used to reconcile orders in your system with CJ to validate each sale or lead.",
+      name: "Order ID",
+      description: "A unique identifier such as an order number or invoice number. Used to reconcile orders in your system with CJ to validate each sale or lead. Transactions will be deduped based on the Order ID and Action Tracker ID values.",
       required: "Mandatory",
       expandable: true,
       details: {
@@ -298,44 +298,17 @@ of Page Data.
       },
     },
     {
-      name: "amount",
-      description: "The order subtotal. Should not include shipping or tax. If you specify a currency other than your functional currency, the system converts the amount using a current conversion rate.",
-      required: "Mandatory",
-      expandable: true,
-      details: {
-        type: "Decimal",
-        examples: [
-          { value: "49.99" },
-          { value: "199.00" },
-        ],
-        note: "CJ assumes the amount value is in the currency specified in the currency parameter.",
-      },
-    },
-    {
-      name: "discount",
+      name: "Whole Order Discount",
       description: "Whole order discount associated with the transaction, in the currency specified in the currency parameter.",
       required: "Mandatory",
       expandable: true,
       details: {
         type: "Decimal",
         examples: [
-          { value: "0.00" },
-          { value: "10.00" },
+          { value: 50 },
+          { value: 20.49 },
         ],
-        note: "Pass 0.00 if no discount was applied. Do not leave this field empty.",
-      },
-    },
-    {
-      name: "pageType",
-      description: "Identifies the type of page the tag is firing on. Must always be set to conversionConfirmation on transaction and order confirmation pages.",
-      required: "Mandatory",
-      expandable: true,
-      details: {
-        type: "Alphanumeric",
-        allowedValues: [
-          { label: "Confirmation pages", value: "conversionConfirmation" },
-        ],
-        note: "This value must be hardcoded as conversionConfirmation on your order confirmation page. Do not use a dynamic variable for this field.",
+        note: "",
       },
     },
   ]}
