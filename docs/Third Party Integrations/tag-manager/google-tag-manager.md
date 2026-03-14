@@ -10,7 +10,7 @@ metadata:
 
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-      </span>))}
+        </span>))}
 </div>
 
 CJ Affiliate's integration through Google Tag Manager requires three tags
@@ -23,10 +23,6 @@ Three GTM tags work together to give CJ complete visibility from the first
 page visit through to order confirmation.
 
 # Setup at a Glance
-
-<h2 style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "8px 0 14px", letterSpacing: "-0.01em" }}>
-  Setup at a Glance
-</h2>
 
 <IntegrationSteps title="Google Tag Manager — 3 Tags">
   <Step title="Tag #1 — Custom HTML" description="Create a Custom HTML tag with CJ's hardcoded tracking script and your account's Tag ID." badge="Step 1" badgeColor="#6b7280" href="#tag-1" />
@@ -114,14 +110,14 @@ For a more detailed walkthrough, please watch the following video
 
       <pre style={{ margin: 0, padding: "14px 16px", background: "#f8fafc", overflowX: "auto", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", lineHeight: 1.7, color: "#0f172a", whiteSpace: "pre" }}>
         {`<script type='text/javascript'>
-                                                                                                  (function(a,b,c,d){
-                                                                                                    a='https://www.mczbf.com/tags/<tagId>/tag.js';
-                                                                                                    b=document;c='script';d=b.createElement(c);d.src=a;
-                                                                                                    d.type='text/java'+c;d.async=true;
-                                                                                                    d.id='cjapitag';
-                                                                                                    a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
-                                                                                                  })();
-                                                                                                </script>`}
+                                                                                                          (function(a,b,c,d){
+                                                                                                            a='https://www.mczbf.com/tags/<tagId>/tag.js';
+                                                                                                            b=document;c='script';d=b.createElement(c);d.src=a;
+                                                                                                            d.type='text/java'+c;d.async=true;
+                                                                                                            d.id='cjapitag';
+                                                                                                            a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
+                                                                                                          })();
+                                                                                                        </script>`}
       </pre>
     </div>
 
