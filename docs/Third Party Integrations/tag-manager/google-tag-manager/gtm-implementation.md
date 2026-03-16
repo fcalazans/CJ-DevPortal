@@ -340,7 +340,9 @@ of Page Data.
     { n: "10", body: <>Fire this tag on <strong>DOM Ready</strong> to ensure it triggers promptly and prevents tracking loss if a customer leaves the confirmation page before the tag fires.</> },
     { n: "11", body: <>Select <strong>Save</strong>.</> },
   ]}
-/>
+  />
+
+<Image align="center" src="https://files.readme.io/d7679eef8c9394d639951f40cb985ad7756c1e4b224b82bdc2885f3c0e45cb36-GTM-Tag3-step11.png" />
 
 <div
   style={{
