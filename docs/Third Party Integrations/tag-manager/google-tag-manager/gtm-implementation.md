@@ -39,7 +39,7 @@ a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
 })();
 </script>`}
   params={[
-    { key: "tagId", fallback: "{tagId}" },
+    { key: "tagId", fallback: "(tagId)" },
   ]}
 />
 
