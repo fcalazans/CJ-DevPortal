@@ -56,7 +56,8 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
     { n: "2", body: <>Click Tag Configuration.</> },
     { n: "3", body: <>Select <strong>Discover more tag types in the Community Template Gallery</strong>.</> },
     { n: "4", body: <>Click the search icon and search for <strong>CJ Affiliate - Universal Tag</strong>.</> },
-  ]}/>
+  ]}
+/>
 
 <Image align="center" border={true} width="100% " src="https://files.readme.io/6d9826a89e9faa76a9f3192db622eacb0844301b1d9da23d2f46d040cbaae8f4-GTM-Tag2-step4.png" className="border" />
 
@@ -73,10 +74,17 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
   params={[
           {
             name: "Page Type",
-            description: "Identifies the type of page where the tag is firing. Must match one of the accepted values in the pageType table above.",
+            description: "Identifies the type of page where the tag is firing. Must match one of the accepted values in the pageType table below.",
             required: "Recommended",
             expandable: true,
-            details: { type: "String", note: "Mismatched values will skew funnel attribution reporting in CJ." },
+            details: { type: "String",
+                       allowedValues: [
+                { value: "homepage" },
+                { value: "searchResults" },
+                { value: "productDetail" },
+                { value: "searchResults" },
+              ],
+                       note: "Mismatched values will skew funnel attribution reporting in CJ." },
           },
           {
             name: "Company ID",
