@@ -19,7 +19,7 @@ metadata:
 <StepList
   color="#025450"
   steps={[
-    { n: "1", body: <>Within the Tags tab, click New.</> },
+    { n: "1", body: <>Within the Tags tab, click <strong>New</strong>.</> },
     { n: "2", body: <>Under <strong>Tag Configuration</strong>, click the pencil icon and
       select <strong>Custom HTML Tag</strong>.</> },
     { n: "3", body: <>Paste the script tag below into the HTML field. If <strong>(tagId)</strong> is showing in the script, please ensure to replace with your account's Tag ID.</> },
