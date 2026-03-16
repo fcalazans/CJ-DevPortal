@@ -153,7 +153,8 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
     { value: "applicationStart", verticals: "Finance", notes: "The beginning of an application flow." },
     { value: "branchLocator", verticals: "Finance", notes: "Pages that help users find a physical branch location." },
   ]}
-/>
+  />
+
 
 # Tag #3 - Conversion Tag
 
