@@ -58,10 +58,54 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
     { n: "4", body: <>Click the search icon and search for <strong>CJ Affiliate - Universal Tag</strong>.</> },
     { n: "5", body: <>Click on the tag template and select <strong>Add to workspace</strong>.</> },
     { n: "6", body: <>Under <strong>Data Type</strong>, enable the toggle for <strong>Page Data</strong>.</> },
-    { n: "7", body: <>Map the <strong>Page Type</strong> field to a variable that identifies
-      the current page. Apply all accepted values below that are relevant to your site.</> },
+    { n: "7", body: <>Map the Site Page Tag parameters to your own data layer variables. Please reference the below table for additional details.</> },
   ]}
+  />
+
+<ExpandableParamTable
+  params={[
+          {
+            name: "Page Type",
+            description: "Identifies the type of page where the tag is firing. Must match one of the accepted values in the pageType table above.",
+            required: "Recommended",
+            expandable: true,
+            details: { type: "String", note: "Mismatched values will skew funnel attribution reporting in CJ." },
+          },
+          {
+            name: "Company ID",
+            description: "Your CJ Enterprise ID. A static value provided by CJ.",
+            required: "Required",
+            expandable: false,
+          },
+          {
+            name: "Order Subtotal",
+            description: "Subtotal of the shopping cart. Populate only on cart page types. Do not include taxes or shipping costs.",
+            required: "Optional",
+            expandable: true,
+            details: { type: "Decimal", note: "Only send this value when pageType is cart. Exclude taxes, shipping, and discounts." },
+          },
+          {
+            name: "Referring Channel",
+            description: "The marketing channel the user was referred by before arriving at your site. Populate only on the first landing page. Required for CJ Cross Channel Journey insights.",
+            required: "Recommended",
+            expandable: true,
+            details: {
+              type: "String",
+              allowedValues: [
+                { value: "Affiliate" },
+                { value: "Display" },
+                { value: "Social" },
+                { value: "Search" },
+                { value: "Email" },
+                { value: "Direct_Navigation" },
+              ],
+              note: "Only populate on the first landing page of the session. Do not populate on subsequent page views.",
+            },
+          },
+        ]}
 />
+
+
 
 <FilterableParamTable
   description="All values are supported across verticals. The list below reflects the most common usage per vertical."
@@ -95,89 +139,6 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
     { value: "propertyDetail", verticals: "Travel", notes: "" },
     { value: "applicationStart", verticals: "Finance", notes: "The beginning of an application flow." },
     { value: "branchLocator", verticals: "Finance", notes: "Pages that help users find a physical branch location." },
-  ]}
-/>
-
-<div style={{ background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)", borderLeft: "3px solid #047857", borderRadius: "6px", padding: "12px 14px", marginBottom: "8px" }}>
-  <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-    🗺️ To receive <strong>Cross Channel Journey</strong> reporting, map
-    all attributes in the Site Page Tag Parameters table — including{" "}
-    <strong>Referring Channel</strong>.
-  </p>
-</div>
-
-<StepList
-  color="#293990"
-  steps={[
-    { n: "8", body: <>Map the remaining template attributes to your own data layer variables.</> },
-  ]}
-/>
-
-<ExpandableParamTable
-  params={[
-          {
-            name: "Company ID",
-            description: "Your CJ Enterprise ID. A static value provided by CJ.",
-            required: "Required",
-            expandable: false,
-          },
-          {
-            name: "Page Type",
-            description: "Identifies the type of page where the tag is firing. Must match one of the accepted values in the pageType table above.",
-            required: "Recommended",
-            expandable: true,
-            details: { type: "String", note: "Mismatched values will skew funnel attribution reporting in CJ." },
-          },
-          {
-            name: "User ID",
-            description: "A unique identifier you assign to the customer, such as a membership ID or customer ID. Must not contain any Personally Identifiable Information (PII).",
-            required: "Optional",
-            expandable: false,
-          },
-          {
-            name: "Email Hash",
-            description: "A SHA-256 hash of the customer's email address. Remove leading and trailing spaces and convert the email to lowercase before hashing.",
-            required: "Optional",
-            expandable: true,
-            details: { type: "String", format: "SHA-256 hash", note: "Always lowercase and trim the raw email before hashing. Never send the unhashed email address." },
-          },
-          {
-            name: "Referring Channel",
-            description: "The marketing channel the user was referred by before arriving at your site. Populate only on the first landing page. Required for CJ Cross Channel Journey insights.",
-            required: "Recommended",
-            expandable: true,
-            details: {
-              type: "String",
-              allowedValues: [
-                { value: "Affiliate" },
-                { value: "Display" },
-                { value: "Social" },
-                { value: "Search" },
-                { value: "Email" },
-                { value: "Direct_Navigation" },
-              ],
-              note: "Only populate on the first landing page of the session. Do not populate on subsequent page views.",
-            },
-          },
-          {
-            name: "Order Subtotal",
-            description: "Subtotal of the shopping cart. Populate only on cart page types. Do not include taxes or shipping costs.",
-            required: "Optional",
-            expandable: true,
-            details: { type: "Decimal", note: "Only send this value when pageType is cart. Exclude taxes, shipping, and discounts." },
-          },
-        ]}
-/>
-
-<StepList
-  color="#025450"
-  steps={[
-    { n: "9", body: <>Click the <strong>Advanced Settings</strong> dropdown to view additional options.</> },
-    { n: "10", body: <>Select <strong>Tag Sequencing</strong> and set <em>Fire a tag after [your current tag name] fires</em> to <strong>CJ Universal Tag Container</strong>.</> },
-    { n: "11", body: <>Under <strong>Triggering</strong>, select a trigger that fires the tag on all pages <strong>except</strong> the confirmation page.</> },
-    { n: "12", body: <>Choose the <strong>Add Exception</strong> option under Triggering.</> },
-    { n: "13", body: <>Choose or create a trigger exception that prevents this tag from firing on the confirmation page.</> },
-    { n: "14", body: <>Select <strong>Save</strong>.</> },
   ]}
 />
 
