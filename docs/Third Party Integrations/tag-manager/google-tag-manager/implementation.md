@@ -5,7 +5,7 @@ hidden: true
 metadata:
   robots: index
 ---
-# Pre-requisites 
+# Pre-requisites
 
 <PreflightNote
   items={[
@@ -15,3 +15,295 @@ metadata:
     "Code examples are provided for reference only and may not be compatible with all shopping carts or platforms. CJ does not guarantee their accuracy for your specific setup."
   ]}
 />
+
+# Tag #1 - Custom HTML
+
+<StepList
+  color="#025450"
+  steps={[
+    { n: "1", body: <>Within the Tags tab, click New.</> },
+    { n: "2", body: <>Under <strong>Tag Configuration</strong>, click the pencil icon and
+      select <strong>Custom HTML Tag</strong>.</> },
+    { n: "3", body: <>Paste the script tag below into the HTML field.</> },
+  ]}
+/>
+
+<DynamicCodeBlock
+  label="JavaScript"
+  language="javascript"
+  snippet={`<script type="text/javascript">
+(function(a,b,c,d){
+a='https://www.mczbf.com/tags/{{tagId}}/tag.js';
+b=document;c='script';d=b.createElement(c);d.src=a;
+d.type='text/java'+c;d.async=true;
+d.id='cjapitag';
+a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)
+})();
+</script>`}
+  params={[
+    { key: "tagId", fallback: "{tagId}" },
+  ]}
+/>
+
+# Tag #2 - Site Page Tag
+
+This tag fires on all pages of your site <strong>except</strong> the order
+confirmation page. It sends page visit data to CJ's Customer Journey Tool.
+
+<StepList
+  color="#293990"
+  steps={[
+    { n: "1", body: <>Within the <strong>Tags</strong> tab, click <strong>New</strong>.</> },
+    { n: "2", body: <>Click Tag Configuration.</> },
+    { n: "3", body: <>Select <strong>Discover more tag types in the Community Template Gallery</strong>.</> },
+    { n: "4", body: <>Click the search icon and search for <strong>CJ Affiliate - Universal Tag</strong>.</> },
+    { n: "5", body: <>Click on the tag template and select <strong>Add to workspace</strong>.</> },
+    { n: "6", body: <>Under <strong>Data Type</strong>, enable the toggle for <strong>Page Data</strong>.</> },
+    { n: "7", body: <>Map the <strong>Page Type</strong> field to a variable that identifies
+      the current page. Apply all accepted values below that are relevant to your site.</> },
+  ]}
+/>
+
+<FilterableParamTable
+  description="All values are supported across verticals. The list below reflects the most common usage per vertical."
+  columns={[
+    { key: "value", label: "Page Type", isCode: true },
+    { key: "verticals", label: "Advertiser Vertical" },
+    { key: "notes", label: "Notes" },
+  ]}
+  filters={[
+    {
+      key: "verticals",
+      label: "Vertical",
+      options: ["Retail", "Finance", "Travel", "Network Services"],
+    },
+  ]}
+  searchKeys={["value", "notes"]}
+  rows={[
+    { value: "homepage", verticals: "Retail, Network Services, Finance, Travel", notes: "The main landing page and homepage of your site." },
+    { value: "department", verticals: "Retail, Network Services, Finance", notes: "Department-level pages sitting above category pages in the site hierarchy." },
+    { value: "category", verticals: "Retail, Network Services, Finance", notes: "Category listing pages showing a group of products or services." },
+    { value: "subCategory", verticals: "Retail, Network Services, Finance", notes: "" },
+    { value: "productDetail", verticals: "Retail, Network Services, Finance", notes: "Individual product detail pages." },
+    { value: "cart", verticals: "Retail, Network Services, Finance, Travel", notes: "Pass all items in the cart, if possible. Follow the format outlined in the Site Tag code example" },
+    { value: "searchResults", verticals: "Retail, Network Services, Finance, Travel", notes: "Search results pages." },
+    { value: "storeLocator", verticals: "Retail, Network Services", notes: "" },
+    { value: "accountSignup", verticals: "Retail, Network Services, Finance, Travel", notes: "Account registration and signup pages." },
+    { value: "accountCenter", verticals: "Retail, Network Services, Finance, Travel", notes: "Any pages within the account center after the user has logged in" },
+    { value: "conversionConfirmation", verticals: "Retail, Network Services, Finance, Travel", notes: "The conversion confirmation page." },
+    { value: "information", verticals: "Travel", notes: "" },
+    { value: "propertyResults", verticals: "Travel", notes: "" },
+    { value: "propertyDetail", verticals: "Travel", notes: "" },
+    { value: "applicationStart", verticals: "Finance", notes: "The beginning of an application flow." },
+    { value: "branchLocator", verticals: "Finance", notes: "Pages that help users find a physical branch location." },
+  ]}
+/>
+
+<div style={{ background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)", borderLeft: "3px solid #047857", borderRadius: "6px", padding: "12px 14px", marginBottom: "8px" }}>
+  <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
+    🗺️ To receive <strong>Cross Channel Journey</strong> reporting, map
+    all attributes in the Site Page Tag Parameters table — including{" "}
+    <strong>Referring Channel</strong>.
+  </p>
+</div>
+
+<StepList
+  color="#293990"
+  steps={[
+    { n: "8", body: <>Map the remaining template attributes to your own data layer variables.</> },
+  ]}
+/>
+
+<ExpandableParamTable
+  params={[
+          {
+            name: "Company ID",
+            description: "Your CJ Enterprise ID. A static value provided by CJ.",
+            required: "Required",
+            expandable: false,
+          },
+          {
+            name: "Page Type",
+            description: "Identifies the type of page where the tag is firing. Must match one of the accepted values in the pageType table above.",
+            required: "Recommended",
+            expandable: true,
+            details: { type: "String", note: "Mismatched values will skew funnel attribution reporting in CJ." },
+          },
+          {
+            name: "User ID",
+            description: "A unique identifier you assign to the customer, such as a membership ID or customer ID. Must not contain any Personally Identifiable Information (PII).",
+            required: "Optional",
+            expandable: false,
+          },
+          {
+            name: "Email Hash",
+            description: "A SHA-256 hash of the customer's email address. Remove leading and trailing spaces and convert the email to lowercase before hashing.",
+            required: "Optional",
+            expandable: true,
+            details: { type: "String", format: "SHA-256 hash", note: "Always lowercase and trim the raw email before hashing. Never send the unhashed email address." },
+          },
+          {
+            name: "Referring Channel",
+            description: "The marketing channel the user was referred by before arriving at your site. Populate only on the first landing page. Required for CJ Cross Channel Journey insights.",
+            required: "Recommended",
+            expandable: true,
+            details: {
+              type: "String",
+              allowedValues: [
+                { value: "Affiliate" },
+                { value: "Display" },
+                { value: "Social" },
+                { value: "Search" },
+                { value: "Email" },
+                { value: "Direct_Navigation" },
+              ],
+              note: "Only populate on the first landing page of the session. Do not populate on subsequent page views.",
+            },
+          },
+          {
+            name: "Order Subtotal",
+            description: "Subtotal of the shopping cart. Populate only on cart page types. Do not include taxes or shipping costs.",
+            required: "Optional",
+            expandable: true,
+            details: { type: "Decimal", note: "Only send this value when pageType is cart. Exclude taxes, shipping, and discounts." },
+          },
+        ]}
+/>
+
+<StepList
+  color="#025450"
+  steps={[
+    { n: "9", body: <>Click the <strong>Advanced Settings</strong> dropdown to view additional options.</> },
+    { n: "10", body: <>Select <strong>Tag Sequencing</strong> and set <em>Fire a tag after [your current tag name] fires</em> to <strong>CJ Universal Tag Container</strong>.</> },
+    { n: "11", body: <>Under <strong>Triggering</strong>, select a trigger that fires the tag on all pages <strong>except</strong> the confirmation page.</> },
+    { n: "12", body: <>Choose the <strong>Add Exception</strong> option under Triggering.</> },
+    { n: "13", body: <>Choose or create a trigger exception that prevents this tag from firing on the confirmation page.</> },
+    { n: "14", body: <>Select <strong>Save</strong>.</> },
+  ]}
+/>
+
+# Tag #3 - Conversion Tag
+
+This tag fires <strong>only on the order confirmation page</strong> and
+reports completed transactions to CJ. It uses the same CJ Universal Tag
+Template as Site Page Tag, but with <strong>Order Data</strong> enabled instead
+of Page Data.
+
+<StepList
+  color="#047857"
+  steps={[
+    { n: "1", body: <>Within the <strong>Tags</strong> tab, click <strong>New</strong>.</> },
+    { n: "2", body: <>Click <strong>Tag Configuration</strong>.</> },
+    { n: "3", body: <>Select <strong>CJ Affiliate - Universal Tag</strong> in the Custom section.</> },
+    { n: "4", body: <>Under <strong>Data Type</strong>, enable the toggle for <strong>Order Data</strong>.</> },
+    { n: "5", body: <>Enter your account-specific fields and order parameters. Contact your CJ team member if you do not have these values.</> },
+  ]}
+/>
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "Company ID",
+      description: "Set to your CJ Enterprise ID. This is a static value provided by CJ.",
+      required: "Required",
+      expandable: false,
+    },    
+    {
+      name: "Action Tracker ID",
+      description: "A static value provided by CJ. Each action will have a unique actionTrackerId value.",
+      required: "Required",
+      expandable: false,
+    },
+    {
+      name: "Currency",
+      description: "Identifies the currency used for the order amount. If no value is provided, product prices default to your functional currency. If the field is defined but contains no value, a transaction error will occur.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "ISO Currency Code",
+        examples: [
+          { value: "USD" },
+          { value: "EUR" },
+          { value: "GBP" },
+        ],
+        note: "You can enter a static currency code or use a dynamic variable that captures the correct value from your site. For a full list of supported currencies visit the CJ Support Center.",
+      },
+    },
+   {
+      name: "Order Subtotal",
+      description: "Subtotal of the shopping cart. This should only be populated when the user is on a shopping cart page. It should not include taxes or shipping costs.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        examples: [
+          { value: 100 },
+          { value: 1409.00 },
+        ],
+        note: "Recommended to return the subtotal pre-tax and shipping.",
+      },
+   },
+   {
+      name: "Coupon",
+      description: "The coupon or voucher code used in the transaction.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        examples: [
+          { value: "SAVE20" },
+          { value: "WELCOME10" },
+        ],
+        note: "Pass an empty string if no coupon was applied. Omitting this field entirely may cause attribution issues for coupon-based publishers.",
+      },
+    },
+    {
+      name: "Order ID",
+      description: "A unique identifier such as an order number or invoice number. Used to reconcile orders in your system with CJ to validate each sale or lead. Transactions will be deduped based on the Order ID and Action Tracker ID values.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Alphanumeric",
+        examples: [
+          { value: "Order-145683" },
+          { value: "INV-2024-001" },
+        ],
+        note: "Value will be truncated after the 96th character. Only alphanumeric characters, dashes, and underscores are allowed. CJ prohibits personally identifiable information such as full or partial email addresses in this field.",
+      },
+    },
+    {
+      name: "Whole Order Discount",
+      description: "Whole order discount associated with the transaction, in the currency specified in the currency parameter.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Decimal",
+        examples: [
+          { value: 50 },
+          { value: 20.49 },
+        ],
+        note: "",
+      },
+    },
+  ]}
+/>
+
+<StepList
+  color="#047857"
+  steps={[
+    { n: "6", body: <><strong>If your action requires item-level parameters,</strong> complete
+      the following sub-steps.</> },
+    { n: "6a", body: <>Create a custom GTM variable that references the product array in
+        your data layer.</> },
+    { n: "6b", body: <>Under <strong>Advanced Tracking</strong>, check{" "}
+        <strong>I would like to track item level data</strong>.</> },
+    { n: "6c", body: <>Set the <strong>Product Array</strong> field to the custom GTM
+        variable you created.</> },
+    { n: "6d", body: <>In the fields — <strong>SKU/Product ID</strong>,{" "}
+        <strong>Product Price</strong>, <strong>Product Quantity</strong>,{" "}
+        <strong>Product Discount</strong> — type the key of the key:value
+        pair for each field. Do not include quote marks around the string.</> },
+  ]}
+/>
+
+<br />
