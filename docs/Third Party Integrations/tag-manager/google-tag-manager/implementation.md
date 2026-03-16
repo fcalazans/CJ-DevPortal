@@ -306,4 +306,77 @@ of Page Data.
   ]}
 />
 
+<h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>Item-Level Parameters</h3>
+
 <br />
+
+<ExpandableParamTable
+  params={[
+          {
+            name: "SKU / Product ID",
+            description: "Identifier for the item purchased. Maximum 100 characters. Alphanumeric characters, dashes, and underscores only — spaces and other characters are not permitted. Maximum of 100 line items per order.",
+            required: "Required",
+            expandable: true,
+            details: {
+              type: "Alphanumeric",
+              format: "Max 100 chars — alphanumeric, dashes, underscores only",
+              note: "A maximum of 100 sets of item-based values is supported per order.",
+            },
+          },
+          {
+            name: "Product Price",
+            description: "Price per individual item. Numeric only — no dollar signs or commas. Do not multiply by quantity (e.g. for two items at $3.00 each, send 3.00 not 6.00). Max 100 line items per order.",
+            required: "Required",
+            expandable: true,
+            details: { type: "Decimal", note: "The system multiplies unitPrice by quantity to calculate the line total. Do not pre-multiply." },
+          },
+          {
+            name: "Product Quantity",
+            description: "Quantity of each item in the order. Multiplied by Product Price to determine the line total. Must be a whole number — decimal amounts are not recognised (e.g. 1.0 is read as 10).",
+            required: "Required",
+            expandable: true,
+            details: { type: "Integer", note: "Must be a whole number. Decimal values will be misread by the system." },
+          },
+          {
+            name: "Product Discount",
+            description: "Discount for the line item. Spread across all units: (unitPrice − (discount ÷ quantity)) × quantity. Example: unitPrice=10, quantity=2, discount=5 → per-item amount = 7.50, subtotal = 15.00.",
+            required: "Recommended",
+            expandable: true,
+            details: { type: "Decimal", note: "The discount applies to the total line, not per unit." },
+          },
+        ]}
+/>
+
+<StepList
+  color="#047857"
+  steps={[
+    { n: "7", body: <>Click the <strong>Advanced Settings</strong> dropdown to view additional options.</> },
+    { n: "8", body: <>Select <strong>Tag Sequencing</strong> and set <em>Fire a tag after [your current tag name] fires</em> to <strong>CJ Universal Tag Container</strong>.</> },
+    { n: "9", body: <>Under <strong>Triggering</strong>, select the trigger that fires on the confirmation page of your site.</> },
+    { n: "10", body: <>Fire this tag on <strong>DOM Ready</strong> to ensure it triggers promptly and prevents tracking loss if a customer leaves the confirmation page before the tag fires.</> },
+    { n: "11", body: <>Select <strong>Save</strong>.</> },
+  ]}
+/>
+
+<div
+  style={{
+    background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)",
+    borderLeft: "3px solid #047857", borderRadius: "6px",
+    padding: "14px 16px", margin: "8px 0 36px",
+    display: "flex", gap: "12px", alignItems: "flex-start",
+  }}
+>
+  <span style={{ fontSize: "20px", flexShrink: 0, marginTop: "1px" }}>🎉</span>
+
+  <div>
+    <div style={{ fontSize: "11px", fontWeight: 700, color: "#047857", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
+      All Three Tags Configured
+    </div>
+
+    <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.65, margin: 0 }}>
+      Work with your <strong>CJ Client Integration Engineering team</strong>{" "}
+      to place test orders and confirm the integration is working correctly
+      end-to-end before activating live affiliate traffic.
+    </p>
+  </div>
+</div>
