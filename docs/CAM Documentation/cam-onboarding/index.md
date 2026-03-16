@@ -74,11 +74,11 @@ next:
 
   # [Deposit](https://docs.cj.com/docs/deposit)
 
-  # [Network Profile](https://developer-portal-example.readme.io/docs/network-profile#/)
+  # [Network Profile](https://docs.cj.com/docs/network-profile)
 
-  # [Creative](https://developer-portal-example.readme.io/docs/creative#/)
+  # [Creative](https://docs.cj.com/docs/creative)
 
-  # [New Publisher Email](https://developer-portal-example.readme.io/update/docs/new-publihser-email#/)
+  # [New Publisher Email](https://docs.cj.com/docs/new-publihser-email)
 
-  # [Program Terms](https://developer-portal-example.readme.io/update/docs/program-terms#/)
+  # [Program Terms](https://docs.cj.com/docs/program-terms)
 </SectionWhite>
