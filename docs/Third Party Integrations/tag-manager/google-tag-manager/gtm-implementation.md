@@ -279,12 +279,12 @@ of Page Data.
   color="#047857"
   steps={[
     { n: "6", body: <><strong>If your action requires item-level parameters,</strong> complete
-      the following sub-steps.</> },
-    { n: "6a", body: <>Before creating a new variable, check whether a product array variable already exists in GTM. If one is available, return that existing variable rather than defining a new one.</> },
-    { n: "6b", body: <>Under <strong>Advanced Tracking</strong>, check{" "}
+       the following sub-steps.</> },
+    { n: "6a", body: <>Click on the drop down for Advanced Settings.</> },
+    { n: "6b", body: <>Under <strong>Advanced Tracking</strong>, select
         <strong>I would like to track item level data</strong>.</> },
     { n: "6c", body: <>Set the <strong>Product Array</strong> field to the custom GTM
-        variable you created.</> },
+        variable that houses your Product Data Layer. If one does not exist, please create and define the GTM variable. </> },
     { n: "6d", body: <>In the fields — <strong>SKU/Product ID</strong>,{" "}
         <strong>Product Price</strong>, <strong>Product Quantity</strong>,{" "}
         <strong>Product Discount</strong> — type the key of the key:value
