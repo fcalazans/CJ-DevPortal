@@ -334,9 +334,9 @@ of Page Data.
 <StepList
   color="#047857"
   steps={[
-    { n: "7", body: <>Click the <strong>Advanced Settings</strong> dropdown to view additional options.</> },
-    { n: "8", body: <>Select <strong>Tag Sequencing</strong> and set <em>Fire a tag after [your current tag name] fires</em> to <strong>CJ Universal Tag Container</strong>.</> },
-    { n: "9", body: <>Under <strong>Triggering</strong>, select the trigger that fires on the confirmation page of your site.</> },
+    { n: "7", body: <>Click on the drop down for Advanced Settings to view additional options.</> },
+    { n: "8", body: <>Click on the drop down for Tag Sequencing. Select the option "Fire a tag after [your current tag name] fires". Select the CJ Universal Tag Container tag (custom HTML) that contains the script.</> },
+    { n: "9", body: <>Under Triggering, select the trigger that fires on the confirmation page of your site.</> },
     { n: "10", body: <>Fire this tag on <strong>DOM Ready</strong> to ensure it triggers promptly and prevents tracking loss if a customer leaves the confirmation page before the tag fires.</> },
     { n: "11", body: <>Select <strong>Save</strong>.</> },
   ]}
