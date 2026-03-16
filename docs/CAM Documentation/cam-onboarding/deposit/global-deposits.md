@@ -9,6 +9,36 @@ next:
     - slug: network-profile
       title: Network Profile
       type: basic
+    - slug: cam-onboarding
+      title: New Advertiser Onboarding Guide
+      type: basic
+    - slug: network-profile
+      title: Network Profile
+      type: basic
+    - slug: test-general-page
+      title: Program Settings
+      type: basic
+    - slug: program-terms
+      title: 'Program Terms '
+      type: basic
+    - slug: branded-sign-up-pages
+      title: Branded Signup Pages
+      type: basic
+    - slug: creative
+      title: 'Creative '
+      type: basic
+    - slug: text-links
+      title: Text Links
+      type: basic
+    - slug: banners
+      title: Banners
+      type: basic
+    - slug: new-publihser-email
+      title: New Publisher Email
+      type: basic
+    - slug: clone-terms
+      title: Clone Terms
+      type: basic
 ---
 <SectionWhite>
   Please check your legal agreement with CJ to determine your payment terms: If you are on <b>Credit Terms</b>, you do not need to pay in a deposit before launch, CJ will invoice you 30 days post launch.
