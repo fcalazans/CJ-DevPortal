@@ -56,6 +56,13 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
     { n: "2", body: <>Click Tag Configuration.</> },
     { n: "3", body: <>Select <strong>Discover more tag types in the Community Template Gallery</strong>.</> },
     { n: "4", body: <>Click the search icon and search for <strong>CJ Affiliate - Universal Tag</strong>.</> },
+  ]}/>
+
+<Image align="center" border={true} width="100% " src="https://files.readme.io/6d9826a89e9faa76a9f3192db622eacb0844301b1d9da23d2f46d040cbaae8f4-GTM-Tag2-step4.png" className="border" />
+
+<StepList
+  color="#293990"
+  steps={[
     { n: "5", body: <>Click on the tag template and select <strong>Add to workspace</strong>.</> },
     { n: "6", body: <>Under <strong>Data Type</strong>, enable the toggle for <strong>Page Data</strong>.</> },
     { n: "7", body: <>Map the Site Page Tag parameters to your own data layer variables. Please reference the below table for additional details.</> },
