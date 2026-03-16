@@ -23,7 +23,7 @@ metadata:
     { n: "2", body: <>Under <strong>Tag Configuration</strong>, click the pencil icon and
       select <strong>Custom HTML Tag</strong>.</> },
     { n: "3", body: <>Paste the script tag below into the HTML field. If <strong>(tagId)</strong> is showing in the script, please ensure to replace with your account's Tag ID.</> },
-    { n: "4", body: <>Do not add any triggers to this Custom HTML container.</> },
+    { n: "4", body: <>Do not add any triggers to this Custom HTML container. Click <strong>Save</strong></> },
   ]}
 />
 
@@ -60,7 +60,7 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
     { n: "6", body: <>Under <strong>Data Type</strong>, enable the toggle for <strong>Page Data</strong>.</> },
     { n: "7", body: <>Map the Site Page Tag parameters to your own data layer variables. Please reference the below table for additional details.</> },
   ]}
-  />
+/>
 
 <ExpandableParamTable
   params={[
@@ -104,8 +104,6 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
           },
         ]}
 />
-
-
 
 <FilterableParamTable
   description="All values are supported across verticals. The list below reflects the most common usage per vertical."
