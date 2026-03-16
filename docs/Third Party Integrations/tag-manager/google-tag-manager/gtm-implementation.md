@@ -159,7 +159,7 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
   color="#293990"
   steps={[
     { n: "8", body: <>Click on the <strong>Additional Tag Settings</strong> drop down.</> },
-    { n: "9", body: <>Select <strong>Cross Journey Tracking</strong> and return a referringChannel parameter. The expected values for referringChannel are listed in the table above. This is required in order to enable the Customer Journey Tool on the CJ Account Manager.</> },
+    { n: "9", body: <>Select <strong>Cross Journey Tracking</strong> and return a referringChannel parameter. The expected values for referringChannel are listed in the table above. <strong>Required for Cross Journey Tracking</strong>.</> },
     { n: "10", body: <>Click on the drop down for Advanced Settings to view additional options.</> },
     { n: "11", body: <>Click on the drop down for Tag Sequencing. Select the option "Fire a tag after [your current tag name] fires". Select the CJ Universal Tag Container tag (custom HTML) that contains the script.</> },
     { n: "12", body: <>Under Triggering, select a trigger that fires the tag on all pages <strong>except</strong> the confirmation page.</> },
