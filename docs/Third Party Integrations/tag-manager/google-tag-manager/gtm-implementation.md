@@ -153,7 +153,7 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
     { value: "applicationStart", verticals: "Finance", notes: "The beginning of an application flow." },
     { value: "branchLocator", verticals: "Finance", notes: "Pages that help users find a physical branch location." },
   ]}
-  />
+/>
 
 <StepList
   color="#293990"
@@ -162,13 +162,12 @@ confirmation page. It sends page visit data to CJ's Customer Journey Tool.
     { n: "9", body: <>Select <strong>Cross Journey Tracking</strong> and return a referringChannel parameter. The expected values for referringChannel are listed in the table above. This is required in order to enable the Customer Journey Tool on the CJ Account Manager.</> },
     { n: "10", body: <>Click on the drop down for Advanced Settings to view additional options.</> },
     { n: "11", body: <>Click on the drop down for Tag Sequencing. Select the option "Fire a tag after [your current tag name] fires". Select the CJ Universal Tag Container tag (custom HTML) that contains the script.</> },
-    { n: "12", body: <>Under Triggering, select a trigger that fires the tag on all pages <strong>except</strong> the confirmation page</> },
+    { n: "12", body: <>Under Triggering, select a trigger that fires the tag on all pages <strong>except</strong> the confirmation page.</> },
     { n: "13", body: <>Click <strong>Add Exception</strong>.</> },
     { n: "14", body: <>Select the same trigger that will be used for the <strong>Conversion Tag</strong>. We do not want the Site Page tag to fire on the same event the Conversion Tag fires on.</> },
-    { n: "15", body: <>Click <strong>Save</strong></> },
+    { n: "15", body: <>Click <strong>Save</strong>.</> },
   ]}
 />
-
 
 # Tag #3 - Conversion Tag
 
