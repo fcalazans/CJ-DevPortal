@@ -23,6 +23,7 @@ metadata:
     { n: "2", body: <>Under <strong>Tag Configuration</strong>, click the pencil icon and
       select <strong>Custom HTML Tag</strong>.</> },
     { n: "3", body: <>Paste the script tag below into the HTML field. If <strong>(tagId)</strong> is showing in the script, please ensure to replace with your account's Tag ID.</> },
+    { n: "4", body: <>Do not add any triggers to this Custom HTML container.</> },
   ]}
 />
 
