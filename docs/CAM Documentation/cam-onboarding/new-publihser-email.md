@@ -18,11 +18,11 @@ metadata:
 ## HTML Example
 
 ```html
-Dear {RECIPIENT_NAME},<p>
+Dear {RECIPIENT_NAME},<p> <b>The "About us" Section can mirror your Program Description "About Us" section</b>
 
 Welcome to the Company Name Affiliate Program! We want to thank you for your interest in promoting our products and we look forward to a long and successful relationship.<p>
 
-<b>About Company Name:</b><br> <-- This should mirror your Program Description "About Us" section --> 
+<b>About Company Name:</b><br>  
 
 Company Name specializes in custom designed furniture solutions for the home, cabin, lodge or cottage. We offer a wide variety of styles including Rustic, Western, Mission, Cottage, Coastal and outdoor furniture not typically sold through furniture outlets. Our web site offers 2,500 different products with an average order size of $359. Orders range from $59 to $4999.<p>
 
