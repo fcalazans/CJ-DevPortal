@@ -308,8 +308,6 @@ of Page Data.
 
 <h3 style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: "0 0 8px" }}>Item-Level Parameters</h3>
 
-<br />
-
 <ExpandableParamTable
   params={[
           {
