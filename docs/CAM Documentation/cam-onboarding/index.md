@@ -72,7 +72,7 @@ next:
 <SectionWhite>
   Don't hesitate to reach out to your Onboarding Team with any questions or concerns during your setup process. They're here to ensure your successful launch on the CJ network.
 
-  # [Deposit](https://https://docs.cj.com/docs/deposit)
+  # [Deposit](https://docs.cj.com/docs/deposit)
 
   # [Network Profile](https://developer-portal-example.readme.io/docs/network-profile#/)
 
