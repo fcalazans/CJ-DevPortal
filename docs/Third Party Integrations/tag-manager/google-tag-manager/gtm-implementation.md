@@ -280,8 +280,7 @@ of Page Data.
   steps={[
     { n: "6", body: <><strong>If your action requires item-level parameters,</strong> complete
       the following sub-steps.</> },
-    { n: "6a", body: <>Create a custom GTM variable that references the product array in
-        your data layer.</> },
+    { n: "6a", body: <>Before creating a new variable, check whether a product array variable already exists in GTM. If one is available, return that existing variable rather than defining a new one.</> },
     { n: "6b", body: <>Under <strong>Advanced Tracking</strong>, check{" "}
         <strong>I would like to track item level data</strong>.</> },
     { n: "6c", body: <>Set the <strong>Product Array</strong> field to the custom GTM
