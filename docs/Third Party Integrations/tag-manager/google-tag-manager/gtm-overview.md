@@ -7,7 +7,7 @@ metadata:
 ---
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                                                                                    </span>))}
+                                                                                      </span>))}
 </div>
 
 ***
@@ -35,7 +35,11 @@ page visit through to order confirmation.
 
 # Video Walkthrough
 
+<br />
+
+<Embed typeOfEmbed="youtube" url="https://www.youtube.com/watch?v=n8DlG1c7YVs" />
+
 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "32px" }}>
   {[{ label: "GTM Container Access", color: "#0369a1" },{ label: "3 Tags Required",      color: "#047857" },{ label: "CJ Credentials",       color: "#92400e" },].map(({ label, color }) => (<span key={label} style={{fontFamily: "'IBM Plex Mono', monospace",fontSize: "11px", fontWeight: 500,color, background: `${color}18`, border: `1px solid ${color}30`,padding: "3px 10px", borderRadius: "4px", letterSpacing: "0.03em",}}>{label}
-                                                                                    </span>))}
+                                                                                      </span>))}
 </div>
