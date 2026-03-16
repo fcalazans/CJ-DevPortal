@@ -15,6 +15,33 @@ next:
     - slug: branded-sign-up-pages
       title: Branded Signup Pages
       type: basic
+    - slug: cam-onboarding
+      title: New Advertiser Onboarding Guide
+      type: basic
+    - slug: test-general-page
+      title: Program Settings
+      type: basic
+    - slug: program-terms
+      title: 'Program Terms '
+      type: basic
+    - slug: branded-sign-up-pages
+      title: Branded Signup Pages
+      type: basic
+    - slug: creative
+      title: 'Creative '
+      type: basic
+    - slug: text-links
+      title: Text Links
+      type: basic
+    - slug: banners
+      title: Banners
+      type: basic
+    - slug: new-publihser-email
+      title: New Publisher Email
+      type: basic
+    - slug: clone-terms
+      title: Clone Terms
+      type: basic
 ---
 <SectionWhite>
   The Network Profile serves as your brand's comprehensive  within the CJ affiliate network, functioning as a critical tool for attracting and engaging potential publishing partners. This profile provides publishers with essential information about your product or service, helping them understand your brand's value proposition and motivating them to apply to join your affiliate program.
