@@ -22,7 +22,7 @@ Dear {RECIPIENT_NAME},<p>
 
 Welcome to the Company Name Affiliate Program! We want to thank you for your interest in promoting our products and we look forward to a long and successful relationship.<p>
 
-<b>About Company Name:</b><br>
+<b>About Company Name:</b><br> <-- This should mirror your Program Description "About Us" section --> 
 
 Company Name specializes in custom designed furniture solutions for the home, cabin, lodge or cottage. We offer a wide variety of styles including Rustic, Western, Mission, Cottage, Coastal and outdoor furniture not typically sold through furniture outlets. Our web site offers 2,500 different products with an average order size of $359. Orders range from $59 to $4999.<p>
 
@@ -68,9 +68,9 @@ Company Phone<br> <a href=www.Company.com>www.Company.com</a><p>
 ## Text Example:
 
 <SectionWhite>
-**Note:** Do not include any Links or HTML in the Text version
+  **Note:** Do not include any Links or HTML in the Text version
 
-Depending on the email client or particular settings your recipients are using, an HTML message may or may not be able to be displayed. If HTML is recognized, your recipient will see the email with images, text, and designs all displayed. If the HTML is not recognized (which may happen if the recipient is opening the email on a mobile phone, for example), it is important to have a plain text version of your email as a default.
+  Depending on the email client or particular settings your recipients are using, an HTML message may or may not be able to be displayed. If HTML is recognized, your recipient will see the email with images, text, and designs all displayed. If the HTML is not recognized (which may happen if the recipient is opening the email on a mobile phone, for example), it is important to have a plain text version of your email as a default.
 </SectionWhite>
 
 ```
