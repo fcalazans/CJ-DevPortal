@@ -70,7 +70,9 @@ next:
 **Getting Started**
 
 <SectionWhite>
-  Don't hesitate to reach out to your Onboarding Team with any questions or concerns during your setup process. They're here to ensure your successful launch on the CJ network.
+You may begin working on, and uploading, materials to your CJ account. Follow the links below for details, examples, and best practices.
+  
+Don't hesitate to reach out to your Onboarding Team with any questions or concerns during your setup process. They're here to ensure your successful launch on the CJ network.
 
   # [Deposit](https://docs.cj.com/docs/deposit)
 
