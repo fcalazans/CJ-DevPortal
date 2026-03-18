@@ -10,7 +10,9 @@ metadata:
 
 An alternative to storing the `cjevent` in the browser as a cookie is storing it on the advertiser's server at the time of click.
 
-> 📘 **Important distinction:** This is different from CJ's offline conversion reporting methods (GraphQL API, S2S webhook, SFTP offline data file). Those determine how conversion data is sent to CJ. Server-side click ID storage determines where the click ID is kept between click and conversion.
+<Callout icon="📘" theme="info">
+   **Important distinction:** This is different from CJ's offline conversion reporting methods (GraphQL API, S2S webhook, SFTP offline data file). Those determine how conversion data is sent to CJ. Server-side click ID storage determines where the click ID is kept between click and conversion.
+</Callout>
 
 ## How It Works
 
