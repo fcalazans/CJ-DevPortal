@@ -2,10 +2,10 @@
 title: Troubleshooting / FAQ
 deprecated: false
 hidden: true
-icon: fad fa-hand-wave
+icon: far fa-circle-question
 metadata:
   robots: index
 ---
 # Common Errors
 
-# Actions Advertisers Can Take 
+# Actions Advertisers Can Take
