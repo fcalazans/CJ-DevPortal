@@ -1,5 +1,5 @@
 ---
-title: Troubleshooting / FAQ
+title: Troubleshooting
 deprecated: false
 hidden: true
 icon: far fa-circle-question
