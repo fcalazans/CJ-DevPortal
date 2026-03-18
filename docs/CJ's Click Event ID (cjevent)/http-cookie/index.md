@@ -1,5 +1,5 @@
 ---
-title: HTTP Cookie
+title: HTTP Cookie Method
 deprecated: false
 hidden: true
 icon: far fa-cookie
