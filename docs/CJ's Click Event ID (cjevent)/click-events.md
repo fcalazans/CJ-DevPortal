@@ -6,7 +6,7 @@ icon: far fa-circle-info
 metadata:
   robots: index
 ---
-## What is CJ's Click ID (CJEVENT)
+# What is CJ's Click ID (CJEVENT)
 
 `cjevent` is CJ's proprietary **Click ID** — a unique identifier that CJ automatically appends to every affiliate link at the moment a consumer clicks through from a publisher's site to yours. Capturing it, storing it, and returning it at conversion is what allows CJ to attribute a sale or lead back to the publisher who drove it. Without it, conversions go uncredited.
 
