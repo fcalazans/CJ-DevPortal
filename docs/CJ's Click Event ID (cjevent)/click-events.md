@@ -2,7 +2,7 @@
 title: Click Events
 deprecated: false
 hidden: true
-icon: fad fa-hand-wave
+icon: far fa-circle-info
 metadata:
   robots: index
 ---
