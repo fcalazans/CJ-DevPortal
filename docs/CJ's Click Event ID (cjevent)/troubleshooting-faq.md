@@ -2,7 +2,7 @@
 title: Troubleshooting / FAQ
 deprecated: false
 hidden: true
-icon: far fa-circle-question
+icon: far fa-seal-exclamation
 metadata:
   robots: index
 ---
