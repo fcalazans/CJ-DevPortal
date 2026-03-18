@@ -2,7 +2,7 @@
 title: Troubleshooting & FAQ
 deprecated: false
 hidden: true
-icon: far fa-seal-exclamation
+icon: far fa-circle-question
 metadata:
   title: Validating the CJ Conversion Tag | CJ Universal Tag
   description: >-
