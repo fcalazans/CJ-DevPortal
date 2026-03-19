@@ -1,8 +1,7 @@
 ---
-title: All Edits
+title: Edits by 3/31
 deprecated: false
 hidden: true
-icon: fad fa-hand-wave
 metadata:
   robots: index
 ---
