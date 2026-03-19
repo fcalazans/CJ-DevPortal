@@ -1,5 +1,5 @@
 ---
-title: Installation
+title: Installation Steps
 deprecated: false
 hidden: true
 metadata:
