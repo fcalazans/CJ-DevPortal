@@ -175,7 +175,7 @@ metadata:
   | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
   | `color`                                   | Product color                                                                                                                         |
   | `size`                                    | Represents dimensions. Use slashes to separate values, e.g. `<g:size>15/50/190</g:size>` for 15×50×190 cm                             |
-  | `material`           |                      Material composition                                                    |
+  | `material`                                | Material composition                                                                                                                  |
   | `min_handling_time` / `max_handling_time` | Required if items are not shipped immediately. Critical for furniture where availability may be weeks out despite showing "in stock". |
 
   ***
@@ -325,7 +325,7 @@ metadata:
   * Warnings about data quality
   * Field-specific issues
   * Validation failures
-  * Detailed Error Breakdown:
+  <b>Detailed Error Breakdown:</b>
   * Line numbers with issues
   * Specific field problems
   * Recommended corrections
@@ -339,9 +339,9 @@ metadata:
 <SectionWhite anchor="transfer-problems">
   ### File Transfer Problems
 
-  **Symptom:** File sent but not received
-  Diagnostic Steps:
-
+  icon="💥" **Issue** File sent but not received
+  
+Diagnostic Steps:
   * Verify file name — Must exactly match the registered name, including the file extension
   * Check notification email — Confirm the address in your subscription settings is correct
   * Confirm SFTP directory — File must be uploaded to the root directory (`/`)
@@ -351,7 +351,6 @@ metadata:
   ***
 
   **Resolution Actions:**
-
   * Correct any file naming inconsistencies
   * Update the notification email in subscription settings
   * Verify your SFTP connection and directory path
@@ -361,10 +360,10 @@ metadata:
 <SectionWhite anchor="feed-errors">
   ### Feed Processing Errors
 
-  **Missing Required Field Error**
-  *Cause: Required fields are empty or incorrectly formatted.*
-  Solution:
-
+  icon="💥" **Issue: Missing Required Field Error**
+  *Required fields are empty or incorrectly formatted.*
+  
+<b>Solution:</b>
   * Review CJ's required field list
   * Validate data completeness in your source system
   * Check field mapping in your feed generation process
@@ -372,14 +371,14 @@ metadata:
 
   ***
 
-  "Expected X but got Y fields" Error
-  *Cause: Column count mismatch in CSV format.*
+  icon="💥" <b>Issue: "Expected X but got Y fields" Error</b>
+  *Column count mismatch in CSV format.*
 
   **Common causes:**
-
   * Missing or extra commas in data
   * Incorrect use of quoted fields
   * Header row mismatch with data rows
+
     **Solution:**
   * Verify CSV formatting consistency
   * Check quoted field usage
@@ -388,7 +387,7 @@ metadata:
 
   ***
 
-  \*\* \`identifier\_exists \*\* **Validation Errors**
+  icon="💥" **Issue: Validation Errors**
 
   | Product Type                  | Valid Combinations                                      |
   | ----------------------------- | ------------------------------------------------------- |
@@ -397,8 +396,8 @@ metadata:
   | New products (no identifiers) | `brand` + `identifier_exists = no`                      |
   | Used / Refurbished            | `identifier_exists = no` (required)                     |
 
-  **Resolution:**
-
+  
+**Resolution:**
   * Review product condition settings
   * Verify brand information accuracy
   * Check GTIN/MPN data quality
@@ -406,10 +405,10 @@ metadata:
 
   ***
 
-  **XML "Head of Empty List" Error**
+  icon="💥" **Issue: XML "Head of Empty List" Error**
   *Cause: Incorrect XML header structure.*
-  **Correct format:**
-
+  
+**Correct format:**
   ```xml
     <?xml version="1.0" encoding="utf-8"?>
     <feed>
@@ -417,7 +416,6 @@ metadata:
   ```
 
   **Solution:**
-
   * Validate XML header syntax
   * Ensure proper `<feed>` and `<item>` element structure
   * Check the encoding specification
@@ -425,7 +423,7 @@ metadata:
 
   ***
 
-  **Missing Results Email**
+  icon="💥" **Issue: Missing Results Email**
 
   1. Wait the full 24 hours for processing to complete
   2. Check spam/junk folders
@@ -439,21 +437,18 @@ metadata:
   ### Feed Quality Guidelines
 
   **Data Accuracy:**
-
   * Maintain current pricing and availability at all times
   * Use high-quality, descriptive product content
   * Validate all product URLs and links regularly
   * Ensure product categorization is accurate
 
   **Update Frequency:**
-
   * Daily updates recommended for dynamic inventory
   * Weekly minimum for stable catalogs
   * Real-time API updates for flash sales and promotions
   * Consistent scheduling for automated feed uploads
 
   **Performance:**
-
   * Keep file sizes under 1GB where possible
   * Use CSV format for large feeds
   * Monitor import processing times
@@ -466,7 +461,7 @@ metadata:
 <SectionWhite anchor="ilc-overview">
   Item-Level Commissioning lets you assign different commission rates to specific groups of products. By creating **Product Lists**, you can incentivize publishers to promote high-margin items, private label brands, or strategic product categories.
 
-  **How It Works** :
+  **How It Works**:
   The feature maps products from your feed to Product Lists you create in Account Manager. You then assign commission rates to those lists in your program terms. When a conversion occurs, the system checks whether the purchased product belongs to a commissioned list and applies the appropriate rate.
 </SectionWhite>
 
@@ -496,7 +491,7 @@ metadata:
 <SectionWhite anchor="ilc-best-practices">
   ### Best Practices for Item-Level Commissioning
 
-  **Choosing the Right Field**
+  **Choosing the Right Field**:
   The field you use to define commissioning categories is a one-time, subscription-level choice — all category values must live in a single field.
 
   > ❗️ **Important: The`brand` Field Workaround for Google Shopping Feeds**
@@ -509,7 +504,7 @@ metadata:
 
   ***
 
-  **Future-Proof Your Feed**
+  **Future-Proof Your Feed**:
   Even if you only plan to commission a few categories today, populate your chosen commissioning field for all products. If you later add new categories, the data will already be in place — you'll only need to create the Product List and update program terms, with no changes to your feed generation.
 
   > 📘 **Note**
@@ -518,13 +513,13 @@ metadata:
 
   ***
 
-  **Naming Your Product Lists**
+  **Naming Your Product Lists**:
 
   * Use clear, human-readable names (e.g., `High_Margin_Products`, `Private_Brand_Apparel`)
   * Avoid using numbers-only names (e.g., `9`) — publishers may confuse this with a commission percentage
 
   ***
 
-  **Maintain Field Consistency**
+  **Maintain Field Consistency**:
   Your feed subscription can only use a single field for all commissioning values. All category labels must be placed within that one chosen column across your entire feed.
 </SectionWhite>
