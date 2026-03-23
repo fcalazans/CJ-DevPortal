@@ -78,7 +78,7 @@ All parameters listed below can be utilized regardless of your account's vertica
       options: ["Alphanumeric", "Numeric", "Enum", "Integer", "ISO 8601 Timestamp", "ISO 3166-1 alpha-2"],
     },
 		{
-      key: "ValueType",
+      key: "Vertical",
       label: "Vertical",
       options: ["Travel"],
     },
