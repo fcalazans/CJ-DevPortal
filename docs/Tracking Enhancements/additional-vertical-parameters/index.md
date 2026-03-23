@@ -59,6 +59,7 @@ All parameters listed below can be utilized regardless of your account's vertica
     { key: "ValueType",             label: "Value Type" },
     { key: "SituationalCommissioning", label: "Situational Commissioning" },
     { key: "CommonlyIntegrated",    label: "Commonly Integrated" },
+		{ key: "Vertical",                    label: "Vertical" },
   ]}
   filters={[
     {
@@ -75,6 +76,11 @@ All parameters listed below can be utilized regardless of your account's vertica
       key: "ValueType",
       label: "Value Type",
       options: ["Alphanumeric", "Numeric", "Enum", "Integer", "ISO 8601 Timestamp", "ISO 3166-1 alpha-2"],
+    },
+		{
+      key: "ValueType",
+      label: "Vertical",
+      options: ["Travel"],
     },
   ]}
   searchKeys={["Parameter", "Description"]}
