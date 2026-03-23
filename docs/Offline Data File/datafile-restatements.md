@@ -40,9 +40,7 @@ Order restatements allow you to update or correct commission-eligible transactio
 * Use future dates in the `updateTime` field.
 * Include attributes that would make a commissionable order non-commissionable (e.g. excluded coupon codes). The entire restatement will fail if such attributes are present.
 
-***
-
-## Before You Implement
+<br />
 
 <PreflightNote
   items={[
