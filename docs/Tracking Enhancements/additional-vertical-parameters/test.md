@@ -1,5 +1,5 @@
 ---
-title: Test
+title: Test - Table Graveyard
 deprecated: false
 hidden: true
 metadata:
