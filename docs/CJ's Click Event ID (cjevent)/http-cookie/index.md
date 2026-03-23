@@ -269,8 +269,6 @@ value in the equivalent `cjeventOrder` field of your request. See
     it will not exist if the user did not arrive from a CJ link
   * Confirm the cookie-setting code runs before any redirects on your
     server
-  * Check that your server is not filtering or stripping query parameters
-    during redirects
 
   ### Cookie set but not read at conversion
 
@@ -289,12 +287,7 @@ value in the equivalent `cjeventOrder` field of your request. See
   * Confirm the 13-month duration is being applied:
     `13 * 30 * 24 * 60 * 60 = 33,696,000` seconds
 
-  ### Click ID not appearing in conversion reports
-
-  * Confirm the retrieved cookie value is being rendered server-side into
-    the `cjeventOrder` field before the page is sent to the browser
-  * Verify you are not passing the literal placeholder string
-    `<cjeCookie>` — this must be replaced with the actual cookie value
+ 
 </SectionWhite>
 
 ***
