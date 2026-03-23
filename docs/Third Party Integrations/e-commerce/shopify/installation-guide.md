@@ -7,22 +7,7 @@ metadata:
 ---
 <br />
 
----
-title: "Shopify Installation Guide"
-excerpt: "Install and configure the CJ Network App on Shopify to enable affiliate tracking via a custom pixel — no code required."
-category: "E-Commerce Platforms"
-slug: "shopify-installation-guide"
-hidden: false
----
-
-<PreflightNote
-  items={[
-    "Have your CJ-specific IDs ready before you begin: Enterprise ID, Action ID, and Tag ID. These are provided by your CJ Client Integration Engineering (CIE) team.",
-    "Ensure you have admin access to your Shopify store before starting installation.",
-    "Code examples and screenshots are provided for reference only. Your unique tracking script must be copied directly from the CJ Network App within your Shopify Admin.",
-    "CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements before configuring privacy settings.",
-  ]}
-/>
+***
 
 ***
 
@@ -91,7 +76,7 @@ hidden: false
   />
 
   <Callout icon="📷" theme="default">
-    ### &#xNAN;**\[Screenshot: CJ Network App credentials form]** — *Recommended: Insert screenshot of the Edit screen showing the Enterprise ID, Action ID, and Tag ID fields.*
+    ### \&#xNAN;**\[Screenshot: CJ Network App credentials form]** — *Recommended: Insert screenshot of the Edit screen showing the Enterprise ID, Action ID, and Tag ID fields.*
   </Callout>
 
   ## 2.2 — Configure Tax Settings
@@ -134,7 +119,7 @@ hidden: false
   />
 
   <Callout icon="📷" theme="default">
-    ### &#xNAN;**\[Screenshot: Save button and completed configuration screen]** — *Recommended: Insert screenshot confirming the Save action.*
+    ### \&#xNAN;**\[Screenshot: Save button and completed configuration screen]** — *Recommended: Insert screenshot confirming the Save action.*
   </Callout>
 
   ## 2.4 — Copy Tracking Code
@@ -158,7 +143,7 @@ hidden: false
   />
 
   <Callout icon="📷" theme="default">
-    ### &#xNAN;**\[Screenshot: Copy To Clipboard button in tracking code section]** — *Recommended: Insert screenshot highlighting the Copy To Clipboard action.*
+    ### \&#xNAN;**\[Screenshot: Copy To Clipboard button in tracking code section]** — *Recommended: Insert screenshot highlighting the Copy To Clipboard action.*
   </Callout>
 
   <Callout icon="🔔" theme="default">
@@ -200,7 +185,7 @@ hidden: false
   />
 
   <Callout icon="📷" theme="default">
-    ### &#xNAN;**\[Screenshot: Customer events → Add custom pixel flow]** — *Recommended: Insert two screenshots — the Customer events page and the naming screen.*
+    ### \&#xNAN;**\[Screenshot: Customer events → Add custom pixel flow]** — *Recommended: Insert two screenshots — the Customer events page and the naming screen.*
   </Callout>
 </SectionWhite>
 
@@ -222,7 +207,7 @@ hidden: false
   > ⚠️ **Important:** CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements before selecting your privacy settings.
 
   <Callout icon="📷" theme="default">
-    ### &#xNAN;**\[Screenshot: Privacy settings selection screen for Custom Pixel]** — *Recommended: Insert screenshot of the privacy settings options within the custom pixel configuration.*
+    ### \&#xNAN;**\[Screenshot: Privacy settings selection screen for Custom Pixel]** — *Recommended: Insert screenshot of the privacy settings options within the custom pixel configuration.*
   </Callout>
 </SectionWhite>
 
@@ -256,7 +241,7 @@ hidden: false
   />
 
   <Callout icon="📷" theme="default">
-    ### &#xNAN;**\[Screenshot: Code input field with pasted tracking script]** — *Recommended: Insert screenshot of the code field after the script has been pasted, prior to saving.*
+    ### \&#xNAN;**\[Screenshot: Code input field with pasted tracking script]** — *Recommended: Insert screenshot of the code field after the script has been pasted, prior to saving.*
   </Callout>
 
   > ❗ **Do NOT copy the example code shown in any screenshots.** Your unique tracking script must be copied directly from the **CJ Tracking** section in the CJ Network App within your Shopify Admin. Using a generic or example script will result in failed tracking.
@@ -288,7 +273,7 @@ hidden: false
   />
 
   <Callout icon="📷" theme="default">
-    ### &#xNAN;**\[Screenshot: Active pixel status confirmation]** — *Recommended: Insert two screenshots — the Connect dialog and the resulting Active status.*
+    ### \&#xNAN;**\[Screenshot: Active pixel status confirmation]** — *Recommended: Insert two screenshots — the Connect dialog and the resulting Active status.*
   </Callout>
 </SectionWhite>
 
@@ -326,7 +311,7 @@ hidden: false
   />
 
   <Callout icon="📷" theme="default">
-    ### &#xNAN;**\[Screenshot: Pixel Helper showing green "Loaded" status]** — *Recommended: Insert screenshot of the Pixel Helper overlay on a storefront page showing the green Loaded indicator.*
+    ### \&#xNAN;**\[Screenshot: Pixel Helper showing green "Loaded" status]** — *Recommended: Insert screenshot of the Pixel Helper overlay on a storefront page showing the green Loaded indicator.*
   </Callout>
 
   <Callout icon="🔔" theme="default">
