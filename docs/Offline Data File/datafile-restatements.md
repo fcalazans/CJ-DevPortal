@@ -21,16 +21,6 @@ Order restatements allow you to update or correct commission-eligible transactio
 * **Fix data entry errors** — correct mistakes in previously submitted orders, such as wrong amounts, incorrect custom parameters, or missing fields.
 * **Add missing information** — supplement existing transactions with data that wasn't available at the time of the original submission.
 
-<FeatureGrid>
-  <FeatureWhite icon="💱" title="Correct Transaction Amounts" description="Adjust order totals after returns, exchanges, or pricing corrections to keep commission calculations accurate." />
-
-  <FeatureWhite icon="📦" title="Update Item-Level Details" description="Modify SKUs, quantities, or unit prices for multi-item orders when the original submission contained incorrect data." />
-
-  <FeatureWhite icon="✏️" title="Fix Data Entry Errors" description="Correct mistakes in previously submitted orders, such as wrong amounts, incorrect custom parameters, or missing fields." />
-
-  <FeatureWhite icon="➕" title="Add Missing Information" description="Supplement existing transactions with data that wasn't available at the time of the original submission." />
-</FeatureGrid>
-
 ***
 
 ## Restatement Rules and Limitations
