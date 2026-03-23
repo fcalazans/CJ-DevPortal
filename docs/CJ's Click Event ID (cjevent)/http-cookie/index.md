@@ -12,7 +12,7 @@ in a server-side HTTP cookie ensures accurate attribution — even when
 JavaScript hasn't executed yet or the user moves through a multi-step
 purchase flow before converting.
 
-> **Why server-side?** Server-side cookies are recommended for reliability (avoid browser blocking/ITP)
+> Server-side cookies are recommended for reliability (avoid browser blocking/ITP)
 
 ***
 
