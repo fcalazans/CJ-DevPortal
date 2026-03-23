@@ -345,37 +345,5 @@ After submitting your restatement file, you will receive two automated email not
 
 ***
 
-## Troubleshooting
+<br />
 
-### File Upload Failures
-
-| Issue                      | Resolution                                                                        |
-| -------------------------- | --------------------------------------------------------------------------------- |
-| Special characters in data | Remove commas and unescaped semicolons from data values                           |
-| Incorrect date format      | Ensure all timestamps follow ISO 8601: `yyyy-mm-ddThh:mm:ss+/-hh:mm`              |
-| Missing required fields    | Verify all mandatory fields are present and correctly formatted in the header row |
-
-### Processing Errors
-
-| Error                         | Resolution                                                              |
-| ----------------------------- | ----------------------------------------------------------------------- |
-| Locked or closed order        | Orders that are locked or closed cannot be restated                     |
-| Invalid Action ID             | Verify `actionTrackerId` matches an existing commissionable transaction |
-| Future-dated `updateTime`     | Update times cannot be set in the future                                |
-| Non-commissionable attributes | Remove any coupon codes or parameters that would disqualify the order   |
-
-***
-
-## Best Practices
-
-<FeatureGrid>
-  <FeatureWhite icon="🧪" title="Test With Small Batches" description="Submit a small test file before sending large restatement batches to catch formatting issues early." />
-
-  <FeatureWhite icon="🗂️" title="Keep Backup Copies" description="Retain copies of your original order data before submitting restatements, in case you need to reference or restore previous values." />
-
-  <FeatureWhite icon="📝" title="Document Correction Reasons" description="Use the correctionReason field consistently. This improves audit trails and makes it easier to investigate discrepancies later." />
-
-  <FeatureWhite icon="✔️" title="Validate Before Submitting" description="Check all data formats — especially timestamps, numeric fields, and SKU values — before submission to avoid unnecessary processing errors." />
-
-  <FeatureWhite icon="📬" title="Monitor Processing Results" description="Review every processing notification and address failed records promptly to keep commission data accurate and up to date." />
-</FeatureGrid>
