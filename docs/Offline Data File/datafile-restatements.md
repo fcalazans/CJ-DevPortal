@@ -37,6 +37,36 @@ Order restatements allow you to update or correct commission-eligible transactio
     "❌  You cannot use future dates in the updateTime field.",
     "❌  You cannot include attributes that would make a commissionable order non-commissionable (e.g. excluded coupon codes). The entire restatement will fail if such attributes are present.",
   ]}
+  />
+
+<br />
+
+**What you can do:**
+
+* Update any order that is not locked or closed.
+* Modify orders originally submitted through any tracking method — Universal Tag, batch file, or server-to-server.
+* Change order amounts, item details, and custom parameters.
+* Update orders with a status of Pending or Accepted.
+
+**What you cannot do:**
+
+* Change key identifying fields: Enterprise ID, Order ID, or Action ID.
+* Modify which publisher receives commission.
+* Convert a non-commissionable order to commissionable — submit it as a new order instead.
+* Use future dates in the `updateTime` field.
+* Include attributes that would make a commissionable order non-commissionable (e.g. excluded coupon codes). The entire restatement will fail if such attributes are present.
+
+***
+
+## Before You Implement
+
+<PreflightNote
+  items={[
+    "Verify that the orders you intend to restate are commissionable and not locked or closed.",
+    "Restatements overwrite all existing order data — always submit the complete, current state of the order, not just the fields you want to change.",
+    "Do not include PII (such as email addresses) in the orderId field, and avoid special characters that may break your file format.",
+    "Contact your Client Integration Engineer if you are unsure about your subscriptionId, actionTrackerId, or file submission method.",
+  ]}
 />
 
 ***
