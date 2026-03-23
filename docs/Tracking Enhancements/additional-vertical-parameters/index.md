@@ -59,6 +59,7 @@ All parameters listed below can be utilized regardless of your account's vertica
     { key: "ValueType",             label: "Value Type" },
     { key: "SituationalCommissioning", label: "Situational Commissioning" },
     { key: "CommonlyIntegrated",    label: "Commonly Integrated" },
+ 		{ key: "Vertical",                    label: "Vertical" },
   ]}
   filters={[
     {
@@ -70,6 +71,11 @@ All parameters listed below can be utilized regardless of your account's vertica
       key: "CommonlyIntegrated",
       label: "Commonly Integrated",
       options: ["Yes", "No"],
+    },
+		{
+      key: "Vertical",
+      label: "Vertical",
+      options: ["Travel","Finance","Network Service"],
     },
     {
       key: "ValueType",
