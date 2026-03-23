@@ -339,7 +339,7 @@ metadata:
 <SectionWhite anchor="transfer-problems">
   ### File Transfer Problems
 
-  💥 <b>Issue** File sent but not received</b>
+  💥 <b>Issue: File sent but not received</b>
 
   Diagnostic Steps:
 
