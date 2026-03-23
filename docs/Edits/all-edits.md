@@ -43,7 +43,7 @@ metadata:
 
 | Page                           | Updates Required                                                         | Owner | Status | Date Completed | Reviewed By | Review Date |
 | ------------------------------ | ------------------------------------------------------------------------ | ----- | ------ | -------------- | ----------- | ----------- |
-| Additional Vertical Parameters | Rework opening section; implement FilterableParamTable. See notes below. |       | 🔴     |                |             |             |
+| Additional Vertical Parameters | Rework opening section; implement FilterableParamTable. See notes below. | Nick  | 🔴     |                |             |             |
 
 ### Additional Vertical Parameters: Detailed Notes
 
@@ -153,7 +153,7 @@ metadata:
 | Page          | Updates Required                                                                                                                   | Owner | Status | Date Completed | Reviewed By | Review Date |
 | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ----- | ------ | -------------- | ----------- | ----------- |
 | Product Feed  | Update to reference all data from original dev portal section; implement searchable/filterable table component to reduce scrolling |       | 🔴     |                |             |             |
-| Restatements  | Multiple changes. See notes below.                                                                                                 | Nick  | 🔴     |                |             |             |
+| Restatements  | Multiple changes. See notes below.                                                                                                 |       | 🔴     |                |             |             |
 | Cancellations | Multiple changes. See notes below.                                                                                                 |       | 🔴     |                |             |             |
 
 ### Restatements: Detailed Notes
