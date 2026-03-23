@@ -25,22 +25,6 @@ Order restatements allow you to update or correct commission-eligible transactio
 
 ## Restatement Rules and Limitations
 
-<PreflightNote
-  items={[
-    "✅  You can update any order that is not locked or closed.",
-    "✅  You can modify orders originally submitted through any tracking method — Universal Tag, batch file, or server-to-server.",
-    "✅  You can change order amounts, item details, and custom parameters.",
-    "✅  You can update orders with a status of Pending or Accepted.",
-    "❌  You cannot change key identifying fields: Enterprise ID, Order ID, or Action ID.",
-    "❌  You cannot modify which publisher receives commission.",
-    "❌  You cannot convert a non-commissionable order to commissionable — submit it as a new order instead.",
-    "❌  You cannot use future dates in the updateTime field.",
-    "❌  You cannot include attributes that would make a commissionable order non-commissionable (e.g. excluded coupon codes). The entire restatement will fail if such attributes are present.",
-  ]}
-  />
-
-<br />
-
 **What you can do:**
 
 * Update any order that is not locked or closed.
