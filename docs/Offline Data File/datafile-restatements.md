@@ -16,6 +16,11 @@ Order restatements allow you to update or correct commission-eligible transactio
 
 ## When to Use Order Restatements
 
+* **Correct transaction amounts** — adjust order totals after returns, exchanges, or pricing corrections to keep commission calculations accurate.
+* **Update item-level details** — modify SKUs, quantities, or unit prices for multi-item orders when the original submission contained incorrect data.
+* **Fix data entry errors** — correct mistakes in previously submitted orders, such as wrong amounts, incorrect custom parameters, or missing fields.
+* **Add missing information** — supplement existing transactions with data that wasn't available at the time of the original submission.
+
 <FeatureGrid>
   <FeatureWhite icon="💱" title="Correct Transaction Amounts" description="Adjust order totals after returns, exchanges, or pricing corrections to keep commission calculations accurate." />
 
@@ -293,7 +298,7 @@ For orders with multiple items, use the individual item fields **or** the combin
 
 ## Sample CSV File
 
-KEVIN!!! 
+KEVIN!!!
 
 REVIEW ↓
 
