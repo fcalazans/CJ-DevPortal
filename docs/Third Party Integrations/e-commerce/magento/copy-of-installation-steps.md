@@ -1,5 +1,5 @@
 ---
-title: Copy of Installation Steps
+title: Installation Steps (2)
 deprecated: false
 hidden: true
 metadata:
@@ -15,20 +15,26 @@ metadata:
 ---
 # Step 1: Access Magento Marketplace
 
-<SectionWhite>
-  1. Navigate to [Magento Marketplace](https://marketplace.magento.com/)
-  2. Log in to your Marketplace account
-  3. Search for "CJ Affiliate" in the search bar
-  4. Select the appropriate edition for your store version
-  5. Click **Add to Cart** and complete the purchase
-</SectionWhite>
+<StepList
+  color="#025440"
+  steps={[
+    { n: "1", body: <>Navigate to <a href="https://marketplace.magento.com/" target="_blank" rel="noopener noreferrer"><strong>Magento Marketplace</strong></a>.</> },
+    { n: "2", body: <>Log in to your <strong>Marketplace account</strong>.</> },
+    { n: "3", body: <>Search for <strong>"CJ Affiliate"</strong> in the search bar.</> },
+    { n: "4", body: <>Select the appropriate edition for your store version.</> },
+    { n: "5", body: <>Click <strong>Add to Cart</strong> and complete the purchase.</> },
+  ]}
+/>
 
 # Step 2: Download the Extension
 
-<SectionWhite>
-  1. After purchase confirmation, click **Download**
-  2. Save the extension file to your local machine
-</SectionWhite>
+<StepList
+  color="#025490"
+  steps={[
+    { n: "1", body: <>After purchase confirmation, click <strong>Download</strong>.</> },
+    { n: "2", body: <>Save the extension file to your local machine.</> },
+  ]}
+/>
 
 # Step 3: Create Directory Structure
 
@@ -46,10 +52,13 @@ metadata:
 
 # Step 4: Extract and Install Files
 
-<SectionWhite>
-  1. Extract the downloaded zip file contents
-  2. Copy all files to: `<Magento_Installation_Folder>/app/code/CjPublicis/UniversalTag`
-</SectionWhite>
+<StepList
+  color="#007bff"
+  steps={[
+    { n: "1", body: <>Extract the downloaded zip file contents.</> },
+    { n: "2", body: <>Copy all files to: <code>&lt;Magento_Installation_Folder&gt;/app/code/CjPublicis/UniversalTag</code></> },
+  ]}
+/>
 
 # Step 5: Execute Installation Commands
 
@@ -69,11 +78,14 @@ metadata:
 
 # Step 6: Verify Installation
 
-<SectionWhite>
-  1. Log in to your Magento Admin panel
-  2. Navigate to **System** → **Web Setup Wizard** → **Module Manager**
-  3. Confirm the CJ Affiliate module appears in the list
-</SectionWhite>
+<StepList
+  color="#6f42c1"
+  steps={[
+    { n: "1", body: <>Log in to your <strong>Magento Admin panel</strong>.</> },
+    { n: "2", body: <>Navigate to <strong>System</strong> → <strong>Web Setup Wizard</strong> → <strong>Module Manager</strong>.</> },
+    { n: "3", body: <>Confirm the <strong>CJ Affiliate module</strong> appears in the list.</> },
+  ]}
+/>
 
 <br />
 
