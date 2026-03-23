@@ -138,7 +138,7 @@ All parameters listed below can be utilized regardless of your account's vertica
   ]}
 />
 
-/>
+<br />
 
 <br />
 
