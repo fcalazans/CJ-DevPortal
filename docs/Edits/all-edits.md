@@ -96,9 +96,9 @@ metadata:
 
 ## CJ's Click Event ID (cjevent)
 
-| Page               | Updates Required                                             | Owner    | Status | Date Completed | Reviewed By | Review Date |
-| ------------------ | ------------------------------------------------------------ | -------- | ------ | -------------- | ----------- | ----------- |
-| HTTP Cookie Method | Reduce detail; restructure into 3 sections. See notes below. | Alex K.  | 🔴     |                |             |             |
+| Page               | Updates Required                                             | Owner   | Status | Date Completed | Reviewed By | Review Date |
+| ------------------ | ------------------------------------------------------------ | ------- | ------ | -------------- | ----------- | ----------- |
+| HTTP Cookie Method | Reduce detail; restructure into 3 sections. See notes below. | Alex K. | 🔴     |                |             |             |
 
 ### HTTP Cookie Method: Detailed Notes
 
@@ -153,7 +153,7 @@ metadata:
 | Page          | Updates Required                                                                                                                   | Owner | Status | Date Completed | Reviewed By | Review Date |
 | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ----- | ------ | -------------- | ----------- | ----------- |
 | Product Feed  | Update to reference all data from original dev portal section; implement searchable/filterable table component to reduce scrolling |       | 🔴     |                |             |             |
-| Restatements  | Multiple changes. See notes below.                                                                                                 |       | 🔴     |                |             |             |
+| Restatements  | Multiple changes. See notes below.                                                                                                 | Dasha | 🔴     |                |             |             |
 | Cancellations | Multiple changes. See notes below.                                                                                                 |       | 🔴     |                |             |             |
 
 ### Restatements: Detailed Notes
