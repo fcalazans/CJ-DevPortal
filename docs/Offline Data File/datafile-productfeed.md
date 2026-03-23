@@ -325,7 +325,7 @@ metadata:
   * Warnings about data quality
   * Field-specific issues
   * Validation failures
-  <b>Detailed Error Breakdown:</b>
+    <b>Detailed Error Breakdown:</b>
   * Line numbers with issues
   * Specific field problems
   * Recommended corrections
@@ -339,9 +339,10 @@ metadata:
 <SectionWhite anchor="transfer-problems">
   ### File Transfer Problems
 
-  icon="💥" **Issue** File sent but not received
-  
-Diagnostic Steps:
+  💥 <b>Issue** File sent but not received</b>
+
+  Diagnostic Steps:
+
   * Verify file name — Must exactly match the registered name, including the file extension
   * Check notification email — Confirm the address in your subscription settings is correct
   * Confirm SFTP directory — File must be uploaded to the root directory (`/`)
@@ -351,6 +352,7 @@ Diagnostic Steps:
   ***
 
   **Resolution Actions:**
+
   * Correct any file naming inconsistencies
   * Update the notification email in subscription settings
   * Verify your SFTP connection and directory path
@@ -360,10 +362,11 @@ Diagnostic Steps:
 <SectionWhite anchor="feed-errors">
   ### Feed Processing Errors
 
-  icon="💥" **Issue: Missing Required Field Error**
+  💥 <b>Issue: Missing Required Field Error</b>
   *Required fields are empty or incorrectly formatted.*
-  
-<b>Solution:</b>
+
+  <b>Solution:</b>
+
   * Review CJ's required field list
   * Validate data completeness in your source system
   * Check field mapping in your feed generation process
@@ -371,10 +374,11 @@ Diagnostic Steps:
 
   ***
 
-  icon="💥" <b>Issue: "Expected X but got Y fields" Error</b>
+  💥 <b>Issue: "Expected X but got Y fields" Error</b>
   *Column count mismatch in CSV format.*
 
   **Common causes:**
+
   * Missing or extra commas in data
   * Incorrect use of quoted fields
   * Header row mismatch with data rows
@@ -387,7 +391,7 @@ Diagnostic Steps:
 
   ***
 
-  icon="💥" **Issue: Validation Errors**
+  💥 <b>Issue: Validation Errors</b>
 
   | Product Type                  | Valid Combinations                                      |
   | ----------------------------- | ------------------------------------------------------- |
@@ -396,8 +400,8 @@ Diagnostic Steps:
   | New products (no identifiers) | `brand` + `identifier_exists = no`                      |
   | Used / Refurbished            | `identifier_exists = no` (required)                     |
 
-  
-**Resolution:**
+  **Resolution:**
+
   * Review product condition settings
   * Verify brand information accuracy
   * Check GTIN/MPN data quality
@@ -405,10 +409,11 @@ Diagnostic Steps:
 
   ***
 
-  icon="💥" **Issue: XML "Head of Empty List" Error**
+  💥 <b>Issue: XML "Head of Empty List" Error</b>
   *Cause: Incorrect XML header structure.*
-  
-**Correct format:**
+
+  **Correct format:**
+
   ```xml
     <?xml version="1.0" encoding="utf-8"?>
     <feed>
@@ -416,6 +421,7 @@ Diagnostic Steps:
   ```
 
   **Solution:**
+
   * Validate XML header syntax
   * Ensure proper `<feed>` and `<item>` element structure
   * Check the encoding specification
@@ -437,18 +443,21 @@ Diagnostic Steps:
   ### Feed Quality Guidelines
 
   **Data Accuracy:**
+
   * Maintain current pricing and availability at all times
   * Use high-quality, descriptive product content
   * Validate all product URLs and links regularly
   * Ensure product categorization is accurate
 
   **Update Frequency:**
+
   * Daily updates recommended for dynamic inventory
   * Weekly minimum for stable catalogs
   * Real-time API updates for flash sales and promotions
   * Consistent scheduling for automated feed uploads
 
   **Performance:**
+
   * Keep file sizes under 1GB where possible
   * Use CSV format for large feeds
   * Monitor import processing times
