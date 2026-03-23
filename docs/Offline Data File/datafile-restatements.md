@@ -325,32 +325,6 @@ For orders with multiple items, use the individual item fields **or** the combin
 
 After submitting your restatement file, you will receive two automated email notifications:
 
-<SectionWhite>
-  **1. Import Receipt Confirmation**
-
-  Sent immediately upon submission to confirm that the system has received your file.
-
-  ***
-
-  **2. Order Restatements File Processed — \[Status]**
-
-  Sent once processing is complete, with aggregated results for your file. The `[Status]` value will be one of the following:
-
-  | Status              | Meaning                                                                                               |
-  | ------------------- | ----------------------------------------------------------------------------------------------------- |
-  | **Success**         | All records processed without errors.                                                                 |
-  | **Partial Failure** | Some records succeeded, others failed. Review the details in the email body or attached error report. |
-  | **Failure**         | All records failed to process. Correct your file and resubmit.                                        |
-</SectionWhite>
-
-***
-
-<br />
-
-## Processing Notifications
-
-After submitting your restatement file, you will receive two automated email notifications:
-
 <SectionWhite anchor="notification-1">
   **Email 1 — Import Receipt Confirmation**
 
@@ -368,5 +342,3 @@ After submitting your restatement file, you will receive two automated email not
   | **Partial Failure** | Some records succeeded, others failed. | Review the error details in the email body or attached report, correct the affected records, and resubmit. |
   | **Failure**         | All records failed to process.         | Review the error details, correct your file, and resubmit the full batch.                                  |
 </SectionWhite>
-
-<br />
