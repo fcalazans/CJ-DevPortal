@@ -157,10 +157,6 @@ conversion tracking method.
   ]}
 />
 
-> **`<cjeCookie>`** is a placeholder. Your server must render the actual
-> cookie value dynamically into the script before the page is sent to
-> the browser. Do not pass the literal string `<cjeCookie>`.
-
 For API-based or Data File-based conversion tracking, pass the cookie
 value in the equivalent `cjeventOrder` field of your request. See
 [Conversion Tracking Methods](/docs/conversion-tracking) for details.
@@ -284,10 +280,9 @@ value in the equivalent `cjeventOrder` field of your request. See
 
   * Verify your expiry calculation is in seconds (not milliseconds) for
     PHP and Python, and in milliseconds for Node.js
+
   * Confirm the 13-month duration is being applied:
     `13 * 30 * 24 * 60 * 60 = 33,696,000` seconds
-
- 
 </SectionWhite>
 
 ***
