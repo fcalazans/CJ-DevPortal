@@ -347,3 +347,26 @@ After submitting your restatement file, you will receive two automated email not
 
 <br />
 
+## Processing Notifications
+
+After submitting your restatement file, you will receive two automated email notifications:
+
+<SectionWhite anchor="notification-1">
+  **Email 1 — Import Receipt Confirmation**
+
+  Sent immediately upon submission. This email confirms that CJ's system has received your file and it is queued for processing. No action is required on your end.
+</SectionWhite>
+
+<SectionWhite anchor="notification-2">
+  **Email 2 — Order Restatements File Processed**
+
+  Sent once processing is complete. The subject line will include a status indicator — **Success**, **Partial Failure**, or **Failure** — so you can triage at a glance without opening the email.
+
+  | Status              | What it means                          | Next step                                                                                                  |
+  | ------------------- | -------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+  | **Success**         | All records processed without errors.  | No action needed.                                                                                          |
+  | **Partial Failure** | Some records succeeded, others failed. | Review the error details in the email body or attached report, correct the affected records, and resubmit. |
+  | **Failure**         | All records failed to process.         | Review the error details, correct your file, and resubmit the full batch.                                  |
+</SectionWhite>
+
+<br />
