@@ -5,7 +5,7 @@ hidden: true
 metadata:
   robots: index
 ---
-# RReadme Developer Portal — Content Update Tracker
+# ReadmDeveloper Portal — Content Update Tracker
 
 | **Status Key** |                |
 | -------------- | -------------- |
