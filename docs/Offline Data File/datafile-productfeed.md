@@ -78,10 +78,6 @@ metadata:
   * <b>Automate your process.</b> Generate and upload your feed automatically to avoid delays and errors from manual uploads.
   * <b>Match frequency to catalog change rate.</b> If prices or inventory update multiple times per day, schedule imports accordingly.
   * <b>Use the Product API for real-time changes.</b> For individual product updates such as flash sales or low-stock alerts, the API is more efficient than re-uploading a full feed.
-
-  > 📘 **Note**
-  >
-  > [Product Feed Documentation](https://developers.cj.com/docs/data-imports/product-feeds)
 </SectionWhite>
 
 > ❗️ **Important: Impact on Publisher Campaigns**
@@ -93,8 +89,6 @@ metadata:
 > 👍 **Tip: For Real-Time Updates, Use the API**
 >
 > While scheduled file imports are excellent for batch updates, the Product API is the recommended solution for real-time inventory or price changes. If you need to update individual products instantly (e.g., for flash sales or low-stock alerts), using the API is far more efficient than uploading a full feed file for minor changes.
->
-> [Product Feed Documentation](https://developers.cj.com/docs/data-imports/product-feeds)
 
 <br />
 
@@ -158,31 +152,30 @@ metadata:
   * `item_group_id` - Groups product variants (e.g., the same shirt in different sizes and colors).
   * `google_product_category` - Uses Google's standardized taxonomy. You can provide either the category ID or the full category path. CJ provides both the ID and name to publishers.
   * `product_type` - Your internal store category (e.g., `Home > Kitchen > Cookware`).
-* `gtin` - The product's Global Trade Item Number (EAN in Europe, UPC in the US, ISBN for books). Include whenever it exists.
+  * `gtin` - The product's Global Trade Item Number (EAN in Europe, UPC in the US, ISBN for books). Include whenever it exists.
 
-      > ❗️ **Important: GTIN and CSS Partners**
-      >
-      > Providing an accurate `gtin` is critical for Comparison Shopping Service (CSS) partners. They rely on this universal identifier to match your products across their platforms. Omitting it can significantly limit their ability to promote your items.
-      > `brand`
-      > The manufacturer or brand name.
-      > `sale_price`
-      > The discounted price. When a product is on sale, `sale_price` must hold the new lower price and `price` must hold the original price.
-      > 📘 **Best Practice: Sale Pricing**
-      >
-      > Always provide both `price` and `sale_price` for sale items. If you only update the `price` field, publishers have no way of knowing the item is discounted. Correctly using both fields allows partners to display promotions like "$100 → $75", which is critical for deal-focused placements.
+    > ❗️ **Important: GTIN and CSS Partners**
+    >
+    > Providing an accurate `gtin` is critical for Comparison Shopping Service (CSS) partners. They rely on this universal identifier to match your products across their platforms. Omitting it can significantly limit their ability to promote your items.
+    > `brand`
+    > The manufacturer or brand name.
+    > `sale_price`
+    > The discounted price. When a product is on sale, `sale_price` must hold the new lower price and `price` must hold the original price.
+    > 📘 **Best Practice: Sale Pricing**
+    >
+    > Always provide both `price` and `sale_price` for sale items. If you only update the `price` field, publishers have no way of knowing the item is discounted. Correctly using both fields allows partners to display promotions like "$100 → $75", which is critical for deal-focused placements.
 </SectionWhite>
 
 <SectionWhite anchor="category-fields">
   ### Key Fields by Product Category
 
   Certain fields carry extra weight for specific verticals.
-  **Furniture**
 
   | Field                                     | Notes                                                                                                                                 |
   | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
   | `color`                                   | Product color                                                                                                                         |
   | `size`                                    | Represents dimensions. Use slashes to separate values, e.g. `<g:size>15/50/190</g:size>` for 15×50×190 cm                             |
-  | `material`	Material composition           |                                                                                                                                       |
+  | `material`           |                      Material composition                                                    |
   | `min_handling_time` / `max_handling_time` | Required if items are not shipped immediately. Critical for furniture where availability may be weeks out despite showing "in stock". |
 
   ***
@@ -201,7 +194,7 @@ metadata:
 <SectionWhite anchor="nice-to-have-fields">
   ### Additional "Nice-to-Have" Fields
 
-  These fields are not required but can meaningfully improve product listings and publisher performance.
+  These fields are not required but can meaningfully improve product listings and publisher performance:
 
   * `pattern` — Useful for apparel, furniture, and patterned items
   * `additional_image_link` — Provide multiple product images from different angles
