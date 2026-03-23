@@ -77,7 +77,7 @@ All parameters listed below can be utilized regardless of your account's vertica
       options: ["Alphanumeric", "Numeric", "Enum", "Integer", "ISO 8601 Timestamp", "ISO 3166-1 alpha-2"],
     },
   ]}
-  searchKeys={["Parameter", "Description", "Network Service"]}
+  searchKeys={["Parameter", "Description"]}
   rows={[
     { Parameter: 'ancillarySpend',        Description: 'Ancillary spend at time of transaction, but not commissionable. Example: Insurance fees, extended warranties, shipping costs', ValueType: 'Numeric',              SituationalCommissioning: 'No',  CommonlyIntegrated: ''    },
     { Parameter: 'brand',                 Description: 'Brand of items purchased. If multiple items with different brands, designate one primary brand. Example: "Nike", "Apple", "Samsung"', ValueType: 'Alphanumeric',         SituationalCommissioning: 'Yes', CommonlyIntegrated: 'Yes' },
