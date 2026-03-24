@@ -9,15 +9,15 @@ metadata:
 
 # Concurrent Tracking Overview
 
-### What is Concurrent Tracking?
+## What is Concurrent Tracking?
 
 With the ongoing evolution of default browser privacy settings, deprecation of third-party cookies, and ongoing use of ad blockers, the ability to measure a marketing channel's true impact for an advertiser is at risk. To solve for this, the adoption of concurrent tracking with CJ to ensure the best measurement and insights from the channel.
 
-With concurrent tracking, brands adopt CJ tracking solutions that both run on the frontend and (2) from the backend in parallel for the same action event. Tracking the same event concurrently helps offset the risks of tracking loss without duplicating an action's impact on commissioning or reporting in CJ's platform.
+With concurrent tracking, brands adopt CJ tracking solutions that both run on the frontend and from backend in parallel for the same action event. Tracking the same event mitigates the risks of tracking loss without duplicating an action's impact on commissioning or reporting in CJ's platform.
 
 ***
 
-### Concurrent Tracking Methods
+## Concurrent Tracking Methods
 
 CJ offers three methods for submitting referred action events concurrently with the Universal Tag. Each method offers the same suite of solutions including Clickless Tracking, Situational Commissioning, and Item-Based Commissioning.
 
@@ -29,17 +29,16 @@ CJ offers three methods for submitting referred action events concurrently with 
   <TrackingMethod icon="🔁" title="Server to Server Post Back" description="Send action event data from your server directly to CJ's servers in real time." />
 </FeatureGrid>
 
+
 <Callout icon="💡" theme="default">
   **Third-Party Integrations:** Some third parties — such as Tealium EventStream and server-side Google Tag Manager connectors via Stape.io and Addingwell — can offer brands server-side tracking solutions that address tracking risks.
 </Callout>
 
 ***
 
-### Next Steps
+## Next Steps
 
 Leverage CJ's example documentation to explore the options within your organization. Our teams are ready and able to address questions that arise and help build a path forward. For questions, reach out to your CJ team or submit a case via the CJ Support Center.
-
-***
 
 ### Integration at a Glance
 
@@ -52,3 +51,5 @@ Leverage CJ's example documentation to explore the options within your organizat
 
   <Step number="04" title="Engage Your CJ Team" description="Reach out to your CJ team or submit a case via the CJ Support Center to get support and build a path forward." badge="Required" />
 </IntegrationSteps>
+
+<br />
