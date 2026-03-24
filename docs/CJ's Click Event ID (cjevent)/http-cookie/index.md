@@ -6,27 +6,9 @@ icon: far fa-cookie
 metadata:
   robots: index
 ---
-**Capture CJ's Click ID and store it in a server-side HTTP cookie to ensure accurate conversion attribution across redirects and multi-step purchase flows.**
+<Cjevent />
 
-***
-
-## What is cjevent?
-
-When a user clicks a CJ affiliate link and lands on your site, CJ
-appends a `cjevent` parameter to the URL containing a unique Click ID.
-This value identifies the affiliate click that drove the visit and must
-be captured and stored to attribute any resulting conversion back to
-the correct publisher.
-
-**Example URL:**
-
-```
-https://www.yoursite.com/?cjevent=abc123xyz
-```
-
-Capture this value as soon as the user lands, before any redirects
-occur. Store it in a cookie named `cje` so it persists through the
-user's session and is available when a conversion is recorded.
+<br />
 
 ***
 
