@@ -20,7 +20,7 @@ metadata:
 | ------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ----- | ------ | -------------- | ----------- | ----------- |
 | Universal Tag — Overview              | Add metadata                                                                                               |       | 🔴     |                |             |             |
 | Universal Tag — Implementation        | Add metadata; add link to Tracking Validation → Universal Tag → Testing & Validation at end of page        |       | 🔴     |                |             |             |
-| New Orders API — Overview             | Add metadata                                                                                               |       | 🔴     |                |             |             |
+| New Orders API — Overview             | Add metadata                                                                                               | Dasha | 🟡     |                |             |             |
 | New Orders API — Implementation       | Add metadata; add link to Tracking Validation → New Orders API → Testing & Validation at end of page       |       | 🔴     |                |             |             |
 | New Orders Data File — Overview       | Add metadata                                                                                               |       | 🔴     |                |             |             |
 | New Orders Data File — Implementation | Add metadata; add link to Tracking Validation → New Orders Data File → Testing & Validation at end of page |       | 🔴     |                |             |             |
@@ -48,7 +48,7 @@ metadata:
 ### Additional Vertical Parameters: Detailed Notes
 
 * [ ] Rework opening section — explain benefits of returning additional vertical parameters and why CJ recommends returning as many additional data points as possible on the conversion event
-* [x] Implement `FilterableParamTable` to list all additional vertical parameters with ability to filter by vertical
+* [ ] Implement `FilterableParamTable` to list all additional vertical parameters with ability to filter by vertical
 
 ***
 
@@ -98,7 +98,7 @@ metadata:
 
 | Page               | Updates Required                                             | Owner   | Status | Date Completed | Reviewed By | Review Date |
 | ------------------ | ------------------------------------------------------------ | ------- | ------ | -------------- | ----------- | ----------- |
-| HTTP Cookie Method | Reduce detail; restructure into 3 sections. See notes below. | Alex K. | 🟡     |                |             |             |
+| HTTP Cookie Method | Reduce detail; restructure into 3 sections. See notes below. | Alex K. | 🔴     |                |             |             |
 
 ### HTTP Cookie Method: Detailed Notes
 
@@ -114,21 +114,21 @@ metadata:
 
 | Page                             | Updates Required                                                                                                      | Owner   | Status | Date Completed | Reviewed By | Review Date |
 | -------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------- | ------ | -------------- | ----------- | ----------- |
-| Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🟡     |                |             |             |
-| Magento — Installation Guide     | Combine Installation, Configuration, and Uninstallation onto one page; reformat to follow `StepList` custom component | Razvan  | 🟡     |                |             |             |
-| WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🟡     |                |             |             |
+| Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🔴     |                |             |             |
+| Magento — Installation Guide     | Combine Installation, Configuration, and Uninstallation onto one page; reformat to follow `StepList` custom component | Razvan  | 🔴     |                |             |             |
+| WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🔴     |                |             |             |
 | WooCommerce — How to Validate    | ✅ Use as reference template when setting up other validation pages                                                    |         | 🔵     |                |             |             |
-| Tealium — Implementation         | Reformat and remove sections. See notes below.                                                                        | Kevin   | 🟢     | 3/23/26        |             |             |
+| Tealium — Implementation         | Reformat and remove sections. See notes below.                                                                        | Kevin   | 🔴     |                |             |             |
 
 ### Tealium — Implementation: Detailed Notes
 
-* [x] Reconfigure Five Steps to CJ Integration to use the Dark Grid Box component
-* [x] Remove "Before you Begin" section
-* [x] Remove RP section
-* [x] Reformat remaining content to follow `StepList` format
-* [x] Remove "Set Up Concurrent Tracking" section
-* [x] Remove Test and Publish section
-* [x] Remove Troubleshooting section
+* [ ] Reconfigure Five Steps to CJ Integration to use the Dark Grid Box component
+* [ ] Remove "Before you Begin" section
+* [ ] Remove RP section
+* [ ] Reformat remaining content to follow `StepList` format
+* [ ] Remove "Set Up Concurrent Tracking" section
+* [ ] Remove Test and Publish section
+* [ ] Remove Troubleshooting section
 
 ***
 
@@ -153,7 +153,7 @@ metadata:
 | Page          | Updates Required                                                                                                                   | Owner | Status | Date Completed | Reviewed By | Review Date |
 | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ----- | ------ | -------------- | ----------- | ----------- |
 | Product Feed  | Update to reference all data from original dev portal section; implement searchable/filterable table component to reduce scrolling |       | 🔴     |                |             |             |
-| Restatements  | Multiple changes. See notes below.                                                                                                 | Dasha | 🔴     |                |             |             |
+| Restatements  | Multiple changes. See notes below.                                                                                                 | Dasha | 🟡     |                |             |             |
 | Cancellations | Multiple changes. See notes below.                                                                                                 |       | 🔴     |                |             |             |
 
 ### Restatements: Detailed Notes
