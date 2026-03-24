@@ -8,6 +8,426 @@ metadata:
 ---
 # Troubleshooting & Common Errors: CJ Tracking API
 
+This guide helps troubleshoot CJ Tracking API integrations across three key areas:
+
+<div style={{ display: "flex", gap: "8px", marginBottom: "16px" }}>
+  <span style={{ background: "#e0f2fe", padding: "4px 10px", borderRadius: "6px", fontSize: "12px" }}>New Orders</span>
+  <span style={{ background: "#ecfdf5", padding: "4px 10px", borderRadius: "6px", fontSize: "12px" }}>Restatements</span>
+  <span style={{ background: "#fef3c7", padding: "4px 10px", borderRadius: "6px", fontSize: "12px" }}>Cancellations</span>
+</div>
+
+---
+
+<PreflightNote
+  items={[
+    "Ensure you have a valid Personal Access Token from the CJ Developer Portal.",
+    "Confirm you are using the correct endpoint (test vs production).",
+    "Verify your token is authorized for the advertiser account.",
+    "Ensure attribution data is included (cjEvent preferred, or AID + PID).",
+  ]}
+/>
+
+---
+
+## Error Validation Order
+
+Fix errors in the following order:
+
+1. Authentication  
+2. Schema  
+3. Authorization  
+4. Field validation  
+5. Processing  
+
+**Important:** You will only see the next error after resolving the previous one.
+
+---
+
+# 🔐 Authentication Errors
+
+## Error #1 — Unauthorized (401)
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "Unauthorized / 401",
+      description: "Request rejected before processing begins.",
+      required: "Authentication",
+      expandable: true,
+      details: {
+        type: "HTTP 401",
+        note: "Authentication failure.",
+        additional: [
+          "Missing or expired token",
+          "Incorrect Authorization header",
+          "Token not linked to advertiser account"
+        ],
+        resolution: [
+          "Use Authorization: Bearer YOUR_TOKEN",
+          "Regenerate token",
+          "Verify advertiser permissions"
+        ],
+        example: "HTTP/1.1 401 Unauthorized",
+        code: `curl -H "Authorization: Bearer YOUR_TOKEN_HERE" -XPOST https://tracking.api.cj.com/graphql`,
+        expected: "Returns HTTP 200 with GraphQL response."
+      },
+    },
+  ]}
+/>
+
+---
+
+# 🧩 Schema & Query Errors
+
+## Error #2 — Invalid Field / Schema Error
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "Field does not exist",
+      description: "GraphQL query structure is invalid.",
+      required: "Schema",
+      expandable: true,
+      details: {
+        type: "GraphQL",
+        note: "Query validation failure.",
+        additional: [
+          "Misspelled fields",
+          "Wrong mutation name",
+          "Incorrect casing"
+        ],
+        resolution: [
+          "Use createOrders / restateOrders / cancelOrders",
+          "Verify orderId, cjEvent",
+          "Check latest schema"
+        ],
+        example: "Field 'OrderId' is not defined",
+        code: `orderId: "12345" // correct (not OrderId)`,
+        expected: "Query passes validation."
+      },
+    },
+  ]}
+/>
+
+---
+
+# 🟦 New Orders
+
+## Error #3 — Order Failed in Processing
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "Order accepted but failed in processing",
+      description: "Request succeeds but order does not process.",
+      required: "Processing",
+      expandable: true,
+      details: {
+        type: "Processing",
+        note: "Occurs after 200 OK response.",
+        additional: [
+          "Missing attribution",
+          "Future eventTime",
+          "Invalid data"
+        ],
+        resolution: [
+          "Use cjEvent (preferred)",
+          "Ensure eventTime is not in future",
+          "Validate payload"
+        ],
+        example: `{
+  "errors": [
+    {
+      "message": "Order failed processing",
+      "orderId": "ORDER123"
+    }
+  ]
+}`,
+        code: `eventTime: "2024-11-03T10:30:00Z"`,
+        expected: "Order appears in Commission Detail."
+      },
+    },
+  ]}
+/>
+
+---
+
+## Error #4 — Duplicate Order
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "Order ID already exists",
+      description: "Duplicate order submission.",
+      required: "Validation",
+      expandable: true,
+      details: {
+        type: "Deduplication",
+        note: "Order ID must be unique.",
+        additional: [
+          "Duplicate submission",
+          "Retry logic issue",
+          "Non-unique IDs"
+        ],
+        resolution: [
+          "Ensure unique orderId",
+          "Track submissions",
+          "Use restateOrders for updates"
+        ],
+        example: "Order ID already exists",
+        code: `ORDER123_1699024800`,
+        expected: "Order processed once."
+      },
+    },
+  ]}
+/>
+
+---
+
+# 🟩 Restatements
+
+## Error #5 — Locked Order
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "Cannot restate locked or closed order",
+      description: "Order cannot be modified after locking.",
+      required: "Processing",
+      expandable: true,
+      details: {
+        type: "Business Logic",
+        note: "Occurs after locking period.",
+        additional: [
+          "Order locked",
+          "Publisher paid",
+          "Order closed"
+        ],
+        resolution: [
+          "Check Commission Detail",
+          "Use cancelOrders instead",
+          "Submit earlier"
+        ],
+        example: "Order cannot be restated",
+        expected: "Restatement works only for unlocked orders."
+      },
+    },
+  ]}
+/>
+
+---
+
+## Error #6 — Non-Commissionable Restatement
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "Restatement would make order non-commissionable",
+      description: "Restatement invalidates commission eligibility.",
+      required: "Validation",
+      expandable: true,
+      details: {
+        type: "Business Rule",
+        note: "Commission cannot be removed via restatement.",
+        additional: [
+          "Excluded coupon",
+          "Publisher-specific coupon",
+          "Invalid attribution"
+        ],
+        resolution: [
+          "Remove invalid coupon",
+          "Use cancelOrders instead",
+          "Validate coupon rules"
+        ],
+        example: "Restatement rejected",
+        expected: "Restatement maintains commission eligibility."
+      },
+    },
+  ]}
+/>
+
+---
+
+### Understanding Restatement Records
+
+When successful, restatements create:
+
+1. Negative reversal record  
+2. Updated order record  
+
+---
+
+# 🟨 Cancellations
+
+## Error #7 — Missing Declined Status
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "Order requires 'Declined' status",
+      description: "Required for open-ended locking.",
+      required: "Processing",
+      expandable: true,
+      details: {
+        type: "Cancellation",
+        note: "Applies to open-ended programs.",
+        additional: [
+          "Missing orderStatus",
+          "Incorrect config"
+        ],
+        resolution: [
+          "Add orderStatus: 'Declined'",
+          "Confirm locking setup"
+        ],
+        code: `orderStatus: "Declined"`,
+        expected: "Order cancelled successfully."
+      },
+    },
+  ]}
+/>
+
+---
+
+## Error #8 — Order Not Found
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "Order not found",
+      description: "Order cannot be located.",
+      required: "Validation",
+      expandable: true,
+      details: {
+        type: "Lookup",
+        note: "Order must exist.",
+        additional: [
+          "Wrong ID",
+          "Order not created",
+          "Typo"
+        ],
+        resolution: [
+          "Verify in Commission Detail",
+          "Check createOrders response",
+          "Use exact case-sensitive ID"
+        ],
+        example: "Order not found",
+        expected: "Cancellation succeeds."
+      },
+    },
+  ]}
+/>
+
+---
+
+# ⚙️ Performance & System Errors
+
+## Error #9 — Rate Limiting
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "Too many requests / timeout",
+      description: "System limits exceeded.",
+      required: "Performance",
+      expandable: true,
+      details: {
+        type: "429",
+        note: "High request volume.",
+        additional: [
+          "Too many requests",
+          "Large batches",
+          "High concurrency"
+        ],
+        resolution: [
+          "Batch 1K–5K orders",
+          "Add delays",
+          "Throttle requests"
+        ],
+        example: "429 Too Many Requests",
+        expected: "Requests succeed with pacing."
+      },
+    },
+  ]}
+/>
+
+---
+
+## Error #10 — Internal Server Error
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "Internal Server Error",
+      description: "Unexpected system issue.",
+      required: "Server",
+      expandable: true,
+      details: {
+        type: "500",
+        note: "Temporary system issue.",
+        additional: [
+          "System load",
+          "Service disruption",
+          "Malformed data"
+        ],
+        resolution: [
+          "Retry with backoff",
+          "Test in test mode",
+          "Log request/response"
+        ],
+        example: "500 Internal Server Error",
+        expected: "Retry succeeds."
+      },
+    },
+  ]}
+/>
+
+---
+
+# Test Mode vs Production
+
+<DynamicCodeBlock
+  label="Endpoints"
+  language="text"
+  snippet={`Test: https://tracking-test.api.cj.com/graphql
+Production: https://tracking.api.cj.com/graphql`}
+/>
+
+---
+
+# Validation Checklist
+
+- Token valid  
+- Query correct  
+- Unique orderId  
+- eventTime valid  
+- Attribution included  
+- Batch size < 10,000  
+- Tested in test mode  
+
+---
+
+# Debugging Steps
+
+1. Fix errors in order  
+2. Log request + response  
+3. Test single order  
+4. Compare working vs failing  
+
+```graphql
+errors {
+  message
+  orderId
+  path
+  extensions {
+    code
+  }
+}
+
+
+----------------------
+OLD
+# Troubleshooting & Common Errors: CJ Tracking API
+
 Get quick solutions to common issues when working with CJ's Tracking API for new orders, restatements, and cancellations. This guide helps developers and technical users resolve errors efficiently.
 
 ***
