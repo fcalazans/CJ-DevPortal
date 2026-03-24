@@ -40,13 +40,13 @@ export const DataFileUpload = () => (
         gap: 8px;
       }
       .dfu-num {
-        width: 28px;
-        height: 28px;
+        width: 32px;
+        height: 32px;
         border-radius: 50%;
         background: #025450;
         color: #fff;
         font-family: 'IBM Plex Mono', monospace;
-        font-size: 11px;
+        font-size: 12px;
         font-weight: 600;
         display: flex;
         align-items: center;
@@ -144,6 +144,27 @@ export const DataFileUpload = () => (
         border-radius: 4px;
         width: fit-content;
       }
+      .dfu-sftp-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        margin-top: 8px;
+        font-size: 11px;
+        font-weight: 600;
+        color: #34d399;
+        background: rgba(52,211,153,0.08);
+        border: 1px solid rgba(52,211,153,0.25);
+        padding: 5px 10px;
+        border-radius: 5px;
+        text-decoration: none;
+        width: fit-content;
+        transition: background 0.15s ease, border-color 0.15s ease;
+      }
+      .dfu-sftp-link:hover {
+        background: rgba(52,211,153,0.15);
+        border-color: rgba(52,211,153,0.4);
+        color: #34d399;
+      }
       .dfu-sftp-code {
         font-family: 'IBM Plex Mono', monospace;
         font-size: 11px;
@@ -198,7 +219,7 @@ export const DataFileUpload = () => (
         <div className="dfu-sftp-content">
           <div className="dfu-sftp-title">Connect to CJ's SFTP server</div>
           <p className="dfu-sftp-desc">Use your SFTP credentials to connect. If you need your credentials or need to reset them, submit a support ticket to the CJ team.</p>
-          <span className="dfu-sftp-tag">Need credentials? Submit a support ticket</span>
+          <a className="dfu-sftp-link" href="https://docs.cj.com/docs/submit-a-support-ticket" target="_blank" rel="noopener noreferrer">Need credentials? Submit a support ticket →</a>
         </div>
       </div>
 
