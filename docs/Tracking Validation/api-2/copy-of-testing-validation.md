@@ -59,14 +59,14 @@ CJ's Tracking API processes errors in a specific hierarchy. Fix errors in the fo
 
 **Symptoms**
 
-- Request is rejected immediately
-- Validation does not begin
+* Request is rejected immediately
+* Validation does not begin
 
 **Common Causes**
 
-- Missing or expired Personal Access Token
-- Incorrect `Authorization` header format
-- Token not associated with the advertiser account
+* Missing or expired Personal Access Token
+* Incorrect `Authorization` header format
+* Token not associated with the advertiser account
 
 **Solutions**
 
@@ -78,13 +78,13 @@ curl -H "Authorization: Bearer YOUR_TOKEN_HERE" \
 ```
 
 2. Generate a new token:
-   - Navigate to [Personal Access Tokens](https://developers.cj.com/account/personal-access-tokens)
-   - Log into your account
-   - Create a new token with the appropriate scope
+   * Navigate to [Personal Access Tokens](https://developers.cj.com/account/personal-access-tokens)
+   * Log into your account
+   * Create a new token with the appropriate scope
 
 3. Check token age and status:
-   - Tokens may expire after extended inactivity
-   - Regenerate the token if necessary
+   * Tokens may expire after extended inactivity
+   * Regenerate the token if necessary
 
 **Expected Result**
 
@@ -117,21 +117,21 @@ The API returns a GraphQL response with HTTP 200.
 
 **Symptoms**
 
-- Query validation fails before the request is processed
+* Query validation fails before the request is processed
 
 **Common Causes**
 
-- Misspelled field names
-- Using deprecated fields
-- Incorrect mutation name
-- Incorrect field casing
+* Misspelled field names
+* Using deprecated fields
+* Incorrect mutation name
+* Incorrect field casing
 
 **Solutions**
 
 1. Verify mutation names:
-   - `createOrders`
-   - `restateOrders`
-   - `cancelOrders`
+   * `createOrders`
+   * `restateOrders`
+   * `cancelOrders`
 
 2. Check field capitalization:
 
@@ -158,8 +158,8 @@ mutation {
 ```
 
 3. Reference the current schema:
-   - Review the [Tracking API Reference](https://developers.cj.com/graphql/reference/private/Tracking)
-   - Use GraphQL introspection in test mode if needed
+   * Review the [Tracking API Reference](https://developers.cj.com/graphql/reference/private/Tracking)
+   * Use GraphQL introspection in test mode if needed
 
 **Expected Result**
 
@@ -193,14 +193,14 @@ Use this section to troubleshoot errors related to the `createOrders` mutation.
 
 **Symptoms**
 
-- API returns HTTP 200
-- The order does not appear in Commission Detail
+* API returns HTTP 200
+* The order does not appear in Commission Detail
 
 **Common Causes**
 
-- Missing attribution data such as `cjEvent`, `AID`, or `PID`
-- `eventTime` is in the future
-- Invalid or incomplete order data
+* Missing attribution data such as `cjEvent`, `AID`, or `PID`
+* `eventTime` is in the future
+* Invalid or incomplete order data
 
 **Solutions**
 
@@ -229,20 +229,20 @@ mutation {
 ```
 
 2. Verify `eventTime`:
-   - Use a current or past timestamp
-   - Format must be ISO 8601
-   - Example: `2024-11-03T14:30:00Z`
+   * Use a current or past timestamp
+   * Format must be ISO 8601
+   * Example: `2024-11-03T14:30:00Z`
 
 3. Validate attribution priority:
-   - **Preferred:** `cjEvent`
-   - **Fallback:** `AID` + `PID`
-   - If all values are present, `cjEvent` takes precedence
+   * **Preferred:** `cjEvent`
+   * **Fallback:** `AID` + `PID`
+   * If all values are present, `cjEvent` takes precedence
 
 **Expected Result**
 
 The order processes successfully and appears in Commission Detail within minutes.
 
----
+***
 
 ## Error 4: Order ID already exists
 
@@ -268,19 +268,19 @@ The order processes successfully and appears in Commission Detail within minutes
 
 **Symptoms**
 
-- Duplicate order rejection
+* Duplicate order rejection
 
 **Common Causes**
 
-- Resubmitting the same order
-- Not using unique order IDs
-- Retry logic sending duplicates
+* Resubmitting the same order
+* Not using unique order IDs
+* Retry logic sending duplicates
 
 **Solutions**
 
 1. Use unique order identifiers:
-   - Append a timestamp: `ORDER123_1699024800`
-   - Include an attempt counter: `ORDER123_retry1`
+   * Append a timestamp: `ORDER123_1699024800`
+   * Include an attempt counter: `ORDER123_retry1`
 
 2. Implement idempotency checks:
 
@@ -294,8 +294,8 @@ if (!submittedOrders.has(orderId)) {
 ```
 
 3. Use restatements for updates:
-   - Do not resend the order as a new order
-   - Use `restateOrders` instead
+   * Do not resend the order as a new order
+   * Use `restateOrders` instead
 
 **Expected Result**
 
@@ -329,35 +329,35 @@ Use this section to troubleshoot errors related to the `restateOrders` mutation.
 
 **Symptoms**
 
-- Restatement request is rejected for an existing order
+* Restatement request is rejected for an existing order
 
 **Common Causes**
 
-- Order passed the locking period
-- Publisher already received payment
-- Order is marked as closed
+* Order passed the locking period
+* Publisher already received payment
+* Order is marked as closed
 
 **Solutions**
 
 1. Check the order status in Commission Detail:
-   - Log into CJ Account Manager
-   - View the order's current lock status
-   - Verify the posting date
+   * Log into CJ Account Manager
+   * View the order's current lock status
+   * Verify the posting date
 
 2. Use cancellation instead:
-   - If the order is locked, use `cancelOrders`
-   - Then submit a corrected new order if needed
+   * If the order is locked, use `cancelOrders`
+   * Then submit a corrected new order if needed
 
 3. Plan restatements within the locking window:
-   - Default locking window is often 30 days from posting
-   - Confirm your program's specific locking rules
-   - Submit corrections promptly
+   * Default locking window is often 30 days from posting
+   * Confirm your program's specific locking rules
+   * Submit corrections promptly
 
 **Expected Result**
 
 Restatement is accepted for unlocked orders only.
 
----
+***
 
 ## Error 6: Restatement would make order non-commissionable
 
@@ -381,13 +381,13 @@ Restatement is accepted for unlocked orders only.
 
 **Symptoms**
 
-- Restatement is rejected even though the order exists
+* Restatement is rejected even though the order exists
 
 **Common Causes**
 
-- Adding an excluded coupon code
-- Adding a publisher-exclusive coupon assigned to another publisher
-- Changing attribution to an ineligible source
+* Adding an excluded coupon code
+* Adding a publisher-exclusive coupon assigned to another publisher
+* Changing attribution to an ineligible source
 
 **Solutions**
 
@@ -405,12 +405,12 @@ mutation {
 ```
 
 2. Use cancellation instead:
-   - Do not attempt to restate an order into a non-commissionable state
-   - Use `cancelOrders` if the order should no longer be commissionable
+   * Do not attempt to restate an order into a non-commissionable state
+   * Use `cancelOrders` if the order should no longer be commissionable
 
 3. Validate coupon eligibility:
-   - Check coupon settings in Account Manager
-   - Confirm the coupon is not excluded or publisher-exclusive
+   * Check coupon settings in Account Manager
+   * Confirm the coupon is not excluded or publisher-exclusive
 
 **Expected Result**
 
@@ -453,19 +453,19 @@ Use this section to troubleshoot errors related to the `cancelOrders` mutation.
 
 **Symptoms**
 
-- Cancellation request is rejected for an open-ended locking program
+* Cancellation request is rejected for an open-ended locking program
 
 **Common Causes**
 
-- Order uses open-ended locking
-- Missing required `orderStatus`
-- Incorrect status value
+* Order uses open-ended locking
+* Missing required `orderStatus`
+* Incorrect status value
 
 **Solutions**
 
 1. Check locking configuration:
-   - Verify whether your program uses open-ended locking
-   - Contact CJ support if you are unsure
+   * Verify whether your program uses open-ended locking
+   * Contact CJ support if you are unsure
 
 2. Include the required status for open-ended locking:
 
@@ -502,7 +502,7 @@ mutation {
 
 The order is cancelled successfully and amounts are set to zero where applicable.
 
----
+***
 
 ## Error 8: Order not found
 
@@ -526,24 +526,24 @@ The order is cancelled successfully and amounts are set to zero where applicable
 
 **Symptoms**
 
-- Cancellation fails because the order cannot be found
+* Cancellation fails because the order cannot be found
 
 **Common Causes**
 
-- Incorrect order ID
-- Order never successfully created
-- Typo in the identifier
+* Incorrect order ID
+* Order never successfully created
+* Typo in the identifier
 
 **Solutions**
 
 1. Verify the order ID in Commission Detail:
-   - Search by order ID in reporting
-   - Check for small variations in spelling
-   - Confirm the order was originally accepted
+   * Search by order ID in reporting
+   * Check for small variations in spelling
+   * Confirm the order was originally accepted
 
 2. Check order creation logs:
-   - Review the response from the original `createOrders` call
-   - Verify the order was not rejected initially
+   * Review the response from the original `createOrders` call
+   * Verify the order was not rejected initially
 
 3. Use the exact order ID:
 
@@ -587,22 +587,22 @@ Cancellation succeeds for an existing order with the exact matching ID.
 
 **Symptoms**
 
-- Requests are rejected
-- Responses are slow
-- Timeouts occur during submission
+* Requests are rejected
+* Responses are slow
+* Timeouts occur during submission
 
 **Common Causes**
 
-- Exceeding 120 concurrent connections
-- Submitting more than 10,000 orders at once
-- Excessive load on CJ systems
+* Exceeding 120 concurrent connections
+* Submitting more than 10,000 orders at once
+* Excessive load on CJ systems
 
 **Solutions**
 
 1. Batch orders appropriately:
-   - Maximum: 10,000 orders per request
-   - Recommended: 1,000 to 5,000 orders per batch
-   - Split large submissions into multiple requests
+   * Maximum: 10,000 orders per request
+   * Recommended: 1,000 to 5,000 orders per batch
+   * Split large submissions into multiple requests
 
 2. Implement rate limiting:
 
@@ -622,15 +622,15 @@ async function submitOrderBatches(orders) {
 ```
 
 3. Handle connection limits:
-   - Reduce concurrent connections
-   - Implement exponential backoff on failures
-   - Queue requests during high traffic
+   * Reduce concurrent connections
+   * Implement exponential backoff on failures
+   * Queue requests during high traffic
 
 **Expected Result**
 
 Requests complete consistently with proper pacing and batching.
 
----
+***
 
 ## Error 10: Internal Server Error
 
@@ -654,14 +654,14 @@ Requests complete consistently with proper pacing and batching.
 
 **Symptoms**
 
-- A generic server error is returned
-- The response does not clearly identify the root cause
+* A generic server error is returned
+* The response does not clearly identify the root cause
 
 **Common Causes**
 
-- Excessive system load
-- Temporary service disruption
-- Malformed data causing processing failure
+* Excessive system load
+* Temporary service disruption
+* Malformed data causing processing failure
 
 **Solutions**
 
@@ -688,11 +688,11 @@ async function apiCallWithRetry(mutation, maxRetries = 3) {
 ```
 
 2. Check CJ system status:
-   - Monitor for service alerts
-   - Contact CJ support for extended outages
+   * Monitor for service alerts
+   * Contact CJ support for extended outages
 
 3. Validate in test mode first:
-   - Use the test endpoint before moving to production
+   * Use the test endpoint before moving to production
 
 **Expected Result**
 
@@ -720,10 +720,10 @@ https://tracking.api.cj.com/graphql
 
 **Best Practices**
 
-- Validate all new integrations in test mode first
-- Test error handling scenarios
-- Verify data format before production deployment
-- Use production only after successful testing
+* Validate all new integrations in test mode first
+* Test error handling scenarios
+* Verify data format before production deployment
+* Use production only after successful testing
 
 ***
 
@@ -731,16 +731,16 @@ https://tracking.api.cj.com/graphql
 
 Before submitting to production, verify:
 
-- Personal Access Token is valid and authorized
-- GraphQL query syntax is correct
-- Order IDs are unique
-- eventTime is not in the future
-- Attribution data is included
-- Batch size is under 10,000 orders
-- Currency codes use valid ISO 4217 values
-- Amounts use proper decimal format
-- Requests pass in test mode
-- Error handling is implemented
+* Personal Access Token is valid and authorized
+* GraphQL query syntax is correct
+* Order IDs are unique
+* eventTime is not in the future
+* Attribution data is included
+* Batch size is under 10,000 orders
+* Currency codes use valid ISO 4217 values
+* Amounts use proper decimal format
+* Requests pass in test mode
+* Error handling is implemented
 
 ***
 
@@ -785,29 +785,21 @@ To verify order status:
 
 ## Developer Resources
 
-- [Tracking API Reference](https://developers.cj.com/graphql/reference/private/Tracking)
-- [Personal Access Tokens](https://developers.cj.com/account/personal-access-tokens)
-- [Commission Detail API](https://developers.cj.com/graphql/reference/Commission%20Detail)
+* [Tracking API Reference](https://developers.cj.com/graphql/reference/private/Tracking)
+* [Personal Access Tokens](https://developers.cj.com/account/personal-access-tokens)
+* [Commission Detail API](https://developers.cj.com/graphql/reference/Commission%20Detail)
 
-***
-
-# Related Resources
-
-- [New Orders Implementation Guide](https://developers.cj.com/docs/advertiser-api-tracking/new-orders)
-- [Order Restatements Guide](https://developers.cj.com/docs/advertiser-api-tracking/restatements)
-- [Order Cancellations Guide](https://developers.cj.com/docs/advertiser-api-tracking/cancellations)
-- [Universal Tag Integration](https://developers.cj.com/docs/advertiser-site-tracking/universal-tag-integration)
-- [GraphQL Best Practices](https://graphql.org/learn/best-practices/)
+<br />
 
 ***
 
 # Quick Reference: Error Codes
 
-- **Authentication** — HTTP 401 — Invalid token — Regenerate Personal Access Token
-- **Schema Validation** — HTTP 200 with errors — Malformed query — Check field names and structure
-- **Authorization** — HTTP 200 with errors — Insufficient permissions — Verify account access level
-- **Missing Attribution** — HTTP 200 but processing fails — No `cjEvent`, `AID`, or `PID` — Add attribution data
-- **Duplicate Order** — HTTP 200 with errors — Order ID already exists — Use unique IDs or restatement
-- **Locked Order** — HTTP 200 with errors — Past locking period — Use cancellation instead
-- **Rate Limiting** — HTTP 429 or timeout — Too many requests — Reduce batch size and add delays
-- **Internal Error** — HTTP 500 — System issue — Retry with exponential backoff
+* **Authentication** — HTTP 401 — Invalid token — Regenerate Personal Access Token
+* **Schema Validation** — HTTP 200 with errors — Malformed query — Check field names and structure
+* **Authorization** — HTTP 200 with errors — Insufficient permissions — Verify account access level
+* **Missing Attribution** — HTTP 200 but processing fails — No `cjEvent`, `AID`, or `PID` — Add attribution data
+* **Duplicate Order** — HTTP 200 with errors — Order ID already exists — Use unique IDs or restatement
+* **Locked Order** — HTTP 200 with errors — Past locking period — Use cancellation instead
+* **Rate Limiting** — HTTP 429 or timeout — Too many requests — Reduce batch size and add delays
+* **Internal Error** — HTTP 500 — System issue — Retry with exponential backoff
