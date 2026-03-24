@@ -17,21 +17,6 @@ metadata:
   ]}
 />
 
-# Installation Steps
-
-Install and configure the CJ Network App on Shopify to enable affiliate tracking via a custom pixel — no code required.
-
-<Callout icon="📋" theme="default">
-  ### **Before You Implement**
-
-  * Have your CJ-specific IDs ready before you begin: **Enterprise ID**, **Action ID**, and **Tag ID**. These are provided by your CJ Client Integration Engineering (CIE) team.
-  * Ensure you have **admin-level access** to your Shopify store before starting.
-  * Your unique tracking script must be copied directly from the CJ Network App within your Shopify Admin — do not use example code from screenshots.
-  * CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements before configuring privacy settings.
-</Callout>
-
-***
-
 ## Overview
 
 CJ's turnkey plugins make it easy for global advertisers with ecommerce stores — on platforms like Magento, WordPress, Shoplazza, and more — to integrate with the CJ Network. The Shopify–CJ Network Integration Plugin (launched October 2020) allows advertisers to tap into the full spectrum of benefits offered by CJ's Universal Tag and seamlessly join the CJ Network within minutes.
