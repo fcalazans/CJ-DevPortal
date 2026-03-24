@@ -29,3 +29,16 @@ metadata:
 />
 
 <br />
+
+# Pre-Testing Setup
+
+<StepList
+  color="#025450"
+  steps={[
+    { n: "1", body: "Notify your CJ Client Integration Engineer that you are ready to test." },
+    { n: "2", body: "Clear browser data: Delete all cookies and cache, or use incognito mode." },
+    { n: "3", body: "Use the test link: Navigate to the provided testing URL." },
+  ]}
+/>
+
+<br />
