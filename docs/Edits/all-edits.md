@@ -179,7 +179,7 @@ metadata:
 | Component                                     | Used On                               | Owner | Status | Due Date | Date Completed | Reviewed By | Review Date |
 | --------------------------------------------- | ------------------------------------- | ----- | ------ | :------- | -------------- | ----------- | ----------- |
 | `cjevent` brief overview                      | HTTP Cookie Method + others TBD       | Kevin | 🟢     | 3/24     | 3/24           |             |             |
-| How to grab a test link                       | All Testing & Validation pages        | Kevin | 🔵     | 3/24     |                |             |             |
+| How to grab a test link                       | All Testing & Validation pages        | Kevin | 🟢     | 3/24     | 3/24           |             |             |
 | Commissionable subtotal calculation explainer | S2S Testing & Validation + others TBD | Kevin | 🔵     | 3/24     |                |             |             |
 | How to upload a Data File                     | Cancellations + others TBD            | Kevin | 🔵     | 3/24     |                |             |             |
 | Tracking API pre-requisites (URLs + auth)     | All Tracking API pages                | Kevin | 🔵     | 3/24     |                |             |             |
