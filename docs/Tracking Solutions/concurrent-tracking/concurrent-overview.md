@@ -5,19 +5,19 @@ hidden: true
 metadata:
   robots: index
 ---
-# Concurrent Tracking
+# &#x20;Why use Concurrent Tracking?
 
 With the ongoing evolution of default browser privacy settings, deprecation of third-party cookies, and ongoing use of ad blockers, the ability to measure a marketing channel's true impact for a brand is at risk. To solve for this, brands should adopt concurrent tracking with CJ to ensure the best measurement and insights from the channel.
 
-With concurrent tracking, brands adopt CJ tracking solutions that both **(1) run on the browser** and **(2) from the brand's back end in parallel** for the same action event. Tracking the same event concurrently helps offset the risks of tracking loss without risk to duplicating an action's impact on commissioning or reporting in CJ's platform.
+With concurrent tracking, brands adopt CJ tracking solutions that both **(1) run on the frontend** and **(2) from the  back end in parallel** for the same action event. Tracking the same event concurrently helps offset the risks of tracking loss without duplicating an action's commissioning or reporting in CJ's platform.
 
-CJ continues to invest in our browser-based Universal Tag to bring industry leading insights into both customer and channel impact. While our server-side tracking options do not support those insights, they still provide full scalability when it comes to commissioning. Brands can have the best of both worlds — insights & channel measurement integrity — after implementing a concurrent tracking method alongside the Universal Tag implementation.
+CJ continues to invest in our frontend-based Universal Tag to bring industry leading insights into both customer and channel impact. While our server-side tracking options do not support those insights, they still provide full scalability when it comes to commissioning. Brands can have the best of both worlds — insights & channel measurement integrity — after implementing a concurrent tracking method alongside the Universal Tag implementation.
 
 ***
 
 ## Options for Concurrent Tracking
 
-CJ offers three methods for submitting referred action events concurrently with the Universal Tag. Each method offers the same suite of solutions including **Clickless Tracking**, **Situational Commissioning**, and **Item-Based Commissioning**.
+CJ offers three methods for submitting referred action events concurrently with the Universal Tag:
 
 <FeatureGrid>
   <TrackingMethod icon="🔗" title="Advertiser Tracking API (GraphQL)" description="Submit referred action events server-side via CJ's GraphQL API. Includes support for Clickless Tracking, Situational Commissioning, and Item-Based Commissioning." />
@@ -32,7 +32,7 @@ Each concurrent tracking method has unique opportunities and challenges for each
 When considering which option to pursue, determine how your organization shares relevant first-party data with third parties today and which of the three methods differ in their level of effort.
 
 <Callout icon="💡" theme="default">
-  ### **Third-Party Integrations:** Some third parties — such as **Tealium EventStream** and server-side **Google Tag Manager** connectors via **Stape.io** and **Addingwell** — can offer brands server-side tracking solutions that address tracking risks.
+   **Third-Party Integrations:** Some third parties — such as **Tealium EventStream** and server-side **Google Tag Manager** connectors via **Stape.io** and **Addingwell** — can offer brands server-side tracking solutions that address tracking risks.
 </Callout>
 
 ***
