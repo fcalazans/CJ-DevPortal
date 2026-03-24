@@ -171,6 +171,18 @@ if (clickId != null && !clickId.isEmpty()) {
 
 <br />
 
+```php
+<?php
+    $cookie_name = "cje";
+    $domain = ".example.com"; // use your domain, for instance ".example.com"
+    $_GET_lower = array_change_key_case($_GET, CASE_LOWER);
+    $cjevent = $_GET_lower["cjevent"];
+    if ($cjevent) {
+        setcookie($cookie_name, $cjevent, time() + (86400 * 395), "/", $domain, true, false);
+    }
+?>
+```
+
 <br />
 
 <br />
