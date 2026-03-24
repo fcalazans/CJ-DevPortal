@@ -3,7 +3,7 @@ name: FilterableParamTable2
 ---
 import { useState } from "react";
 
-export const FilterableParamTable2 = ({ columns, filters = [], rows, searchKeys, description }) => {
+export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys, description }) => {
   const defaultFilters = filters.reduce((acc, f) => ({ ...acc, [f.key]: "All" }), {});
   const [activeFilters, setActiveFilters] = useState(defaultFilters);
   const [search, setSearch] = useState("");
@@ -210,15 +210,10 @@ export const FilterableParamTable2 = ({ columns, filters = [], rows, searchKeys,
         </p>
       )}
       <table style={s.table}>
-        <colgroup>
-          {columns.map((col) => (
-            <col key={col.key} width={col.width || undefined} />
-          ))}
-        </colgroup>
         <thead>
           <tr>
             {columns.map((col, i) => (
-              <th key={col.key} style={i === columns.length - 1 ? s.lastColTh : s.th}>
+              <th key={col.key} style={{...(i === columns.length - 1 ? s.lastColTh : s.th), ...(col.width ? { width: col.width } : {})}}>
                 {col.label}
               </th>
             ))}
