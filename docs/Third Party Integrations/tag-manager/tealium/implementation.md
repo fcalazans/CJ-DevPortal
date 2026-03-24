@@ -16,7 +16,7 @@ metadata:
 
 ***
 
-# Step 5 — Add the CJ Universal Tag in Tealium
+# Step 1 — Add the CJ Universal Tag in Tealium
 
 CJ Affiliate hosts and manages a Universal Tag template in Tealium. Log into your Tealium account and complete the following steps to add CJ's tag template.
 
@@ -51,7 +51,7 @@ CJ Affiliate hosts and manages a Universal Tag template in Tealium. Log into you
 
 ***
 
-# Step 6 — Map Variables to the CJ Template
+# Step 2 — Map Variables to the CJ Template
 
 With the CJ Universal Tag template added in Tealium, map your conversion properties to the tag's variables. Each data point sent to CJ must be mapped from data on your site (either a JS variable or UTAG data object) to a parameter in the CJ tag.
 
@@ -77,7 +77,7 @@ With the CJ Universal Tag template added in Tealium, map your conversion propert
 
 ***
 
-# Step 7 — Publish Your Tag
+# Step 3 — Publish Your Tag
 
 <StepList
   color="#025450"
