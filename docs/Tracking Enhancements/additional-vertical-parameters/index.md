@@ -206,8 +206,7 @@ All parameters listed below can be utilized regardless of your account's vertica
 
 ## Legend
 
-* ✅ = Available for Situational Commissioning
-* ❌ = Not available for Situational Commissioning
+* <br />
 * **Enum** = Predefined list of accepted values
 * **Standard** = Commonly integrated parameter
 * **Yes** = Frequently used for both reporting and Situational Commissioning
