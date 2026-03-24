@@ -108,15 +108,18 @@ attributes are required unless noted.
 
 ***
 
+<br />
+
 ## Implementation Examples
 
-The examples below show how to capture the `cjevent` parameter and
+The examples below show how to capture the `cjevent` parameter and 
 set the `cje` cookie. Replace `.yoursite.com` with your actual domain.
 
 <DynamicCodeBlock
-  label="PHP"
+  label="PHP | Java | web.xml"
   language="php"
-  snippet={`<?php
+  snippet={`// ─── PHP ────────────────────────────────────────────────
+<?php
 $clickId = $_GET['cjevent'] ?? null;
 
 if ($clickId) {
@@ -129,16 +132,11 @@ if ($clickId) {
         'samesite' => 'Lax'
     ]);
 }
-?>`}
-  params={[
-    { key: "domain", fallback: "yoursite.com" }
-  ]}
-/>
+?>
 
-<DynamicCodeBlock
-  label="Java (Servlet)"
-  language="java"
-  snippet={`String clickId = request.getParameter("cjevent");
+
+// ─── Java (Servlet) ──────────────────────────────────────
+String clickId = request.getParameter("cjevent");
 
 if (clickId != null && !clickId.isEmpty()) {
     Cookie cjeCookie = new Cookie("cje", clickId);
@@ -148,16 +146,11 @@ if (clickId != null && !clickId.isEmpty()) {
     cjeCookie.setSecure(true);
     // HttpOnly is false by default in Java Servlet API
     response.addCookie(cjeCookie);
-}`}
-  params={[
-    { key: "domain", fallback: "yoursite.com" }
-  ]}
-/>
+}
 
-<DynamicCodeBlock
-  label="web.xml"
-  language="xml"
-  snippet={`<!-- Add to your web.xml to enforce Secure and SameSite globally -->
+
+// ─── web.xml ─────────────────────────────────────────────
+<!-- Add to your web.xml to enforce Secure and SameSite globally -->
 <session-config>
     <cookie-config>
         <name>cje</name>
@@ -175,10 +168,6 @@ if (clickId != null && !clickId.isEmpty()) {
     { key: "domain", fallback: "yoursite.com" }
   ]}
 />
-
-```php
-123123
-```
 
 <br />
 
