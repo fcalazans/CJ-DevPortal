@@ -115,62 +115,6 @@ attributes are required unless noted.
 The examples below show how to capture the `cjevent` parameter and
 set the `cje` cookie. Replace `.yoursite.com` with your actual domain.
 
-<DynamicCodeBlock
-  label="PHP | Java | web.xml"
-  language="php"
-  snippet={`// ─── PHP ────────────────────────────────────────────────
-<?php
-$clickId = $_GET['cjevent'] ?? null;
-
-if ($clickId) {
-    setcookie('cje', $clickId, [
-        'expires'  => time() + 33696000,
-        'path'     => '/',
-        'domain'   => '.{{domain}}',
-        'secure'   => true,
-        'httponly' => false,
-        'samesite' => 'Lax'
-    ]);
-}
-?>
-
-
-// ─── Java (Servlet) ──────────────────────────────────────
-String clickId = request.getParameter("cjevent");
-
-if (clickId != null && !clickId.isEmpty()) {
-    Cookie cjeCookie = new Cookie("cje", clickId);
-    cjeCookie.setMaxAge(33696000);
-    cjeCookie.setPath("/");
-    cjeCookie.setDomain(".{{domain}}");
-    cjeCookie.setSecure(true);
-    // HttpOnly is false by default in Java Servlet API
-    response.addCookie(cjeCookie);
-}
-
-
-// ─── web.xml ─────────────────────────────────────────────
-<!-- Add to your web.xml to enforce Secure and SameSite globally -->
-<session-config>
-    <cookie-config>
-        <name>cje</name>
-        <domain>.{{domain}}</domain>
-        <path>/</path>
-        <secure>true</secure>
-        <http-only>false</http-only>
-        <max-age>33696000</max-age>
-    </cookie-config>
-</session-config>
-
-<!-- Note: SameSite is not natively supported in web.xml.
-     Set it programmatically in your servlet filter instead. -->`}
-  params={[
-    { key: "domain", fallback: "yoursite.com" }
-  ]}
-/>
-
-<br />
-
 ```php
 <?php
     $cookie_name = "cje";
