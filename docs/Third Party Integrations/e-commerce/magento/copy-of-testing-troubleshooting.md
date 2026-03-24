@@ -82,11 +82,4 @@ metadata:
   ]}
 />
 
-# Getting Help
-
-Contact your <strong>CJ Client Integration Engineer</strong> for:
-
-* Custom configuration requirements
-* Multiple action tracking setup
-* Testing verification and troubleshooting
-* Commission calculation questions
+<br />
