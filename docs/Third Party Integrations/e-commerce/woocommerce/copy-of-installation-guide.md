@@ -5,450 +5,247 @@ hidden: true
 metadata:
   robots: index
 ---
-<div style={{ fontFamily: "'IBM Plex Sans', sans-serif", maxWidth: "820px" }}>
-  {/* ── Lead paragraph ───────────────────────────────────────────────────── */}
-
-  <p style={{ fontSize: "14px", color: "#374151", lineHeight: 1.75, margin: "0 0 20px" }}>
-    Install and configure the CJ Affiliate plugin directly from your WordPress
-    admin. No file uploads or custom code are required. The plugin activates
-    conversion tracking automatically once your CJ credentials are entered.
-  </p>
-
-  {/* ── Steps at a Glance ────────────────────────────────────────────────── */}
-
-  <h2 style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "0 0 14px", letterSpacing: "-0.01em" }}>
-    Steps at a Glance
-  </h2>
-
-  <IntegrationSteps title="Plugin Installation">
-    <Step title="Access WordPress Admin" description="Navigate to /wp-admin/ and log in with administrator credentials." badge="Step 1" badgeColor="#6b7280" href="#step-1" />
-
-    <Step title="Navigate to Plugins" description={"Click \"Plugins\" in the sidebar, then select \"Add New\"."} badge="Step 2" badgeColor="#6b7280" href="#step-2" />
-
-    <Step title="Search & Install the Plugin" description={"Search for \"CJ Affiliate\" and install \"CJ Affiliate Network Integration\"."} badge="Step 3" badgeColor="#6b7280" href="#step-3" />
-
-    <Step title="Activate & Configure" description="Activate the plugin, then enter your Action ID, Tag ID, and Enterprise ID." badge="Complete" badgeColor="#047857" href="#step-4" />
-  </IntegrationSteps>
-
-  {/* ── Detailed Steps ───────────────────────────────────────────────────── */}
-
-  <h2 style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "32px 0 20px", letterSpacing: "-0.01em" }}>
-    Installation Steps
-  </h2>
-
-  {/* ── Step 1 ─────────────────────────────────────────────────────────── */}
-
-  <div id="step-1" style={{ display: "flex", gap: "16px", marginBottom: "32px", scrollMarginTop: "80px" }}>
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-      <div
-        style={{
-        width: "30px", height: "30px", borderRadius: "50%",
-        background: "rgba(4,120,87,0.08)", border: "1px solid rgba(52,211,153,0.25)",
-        display: "flex", alignItems: "center", justifyContent: "center",
-      }}
-      >
-        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#047857" }}>1</span>
-      </div>
-
-      <div style={{ width: "1px", flex: 1, background: "rgba(4,120,87,0.08)", marginTop: "6px" }} />
-    </div>
-
-    <div style={{ flex: 1, paddingTop: "5px" }}>
-      <h3 style={{ fontSize: "15px", fontWeight: 600, color: "#0f172a", margin: "0 0 4px" }}>
-        Access WordPress Admin
-      </h3>
-
-      <p style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "10px", color: "#6b7280", margin: "0 0 12px" }}>
-        Step 1 of 4
-      </p>
-
-      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
-        Open your web browser and navigate to your store's WordPress admin panel.
-        You must be logged in as an Administrator to install plugins.
-      </p>
-
-      <div
-        style={{
-        background: "#f8fafc", border: "1px solid rgba(51,65,85,0.5)",
-        borderLeft: "3px solid #047857", borderRadius: "6px", padding: "12px 16px", marginBottom: "14px",
-      }}
-      >
-        <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "10px", fontWeight: 600, color: "#6b7280", textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: "7px" }}>
-          WordPress Admin URL
-        </div>
-
-        <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#065f46", display: "block", wordBreak: "break-all" }}>
-          https\://\[yourstore.com]/wp-admin/
-        </code>
-      </div>
-
-      <div
-        style={{
-        background: "rgba(3,105,161,0.06)", border: "1px solid rgba(56,189,248,0.2)",
-        borderLeft: "3px solid #0369a1", borderRadius: "6px", padding: "12px 16px",
-      }}
-      >
-        <div style={{ fontSize: "11px", fontWeight: 700, color: "#0369a1", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
-          Admin Access Required
-        </div>
-
-        <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-          Only the <strong>Administrator</strong> role can install and activate
-          plugins. Editor and Shop Manager roles do not have this permission by
-          default.
-        </p>
-      </div>
-    </div>
-  </div>
-
-  {/* ── Step 2 ─────────────────────────────────────────────────────────── */}
-
-  {/* 📷 Visual Aid: Screenshot of the WordPress left sidebar with "Plugins" expanded and "Add New" highlighted */}
-
-  <div id="step-2" style={{ display: "flex", gap: "16px", marginBottom: "32px", scrollMarginTop: "80px" }}>
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-      <div
-        style={{
-        width: "30px", height: "30px", borderRadius: "50%",
-        background: "rgba(4,120,87,0.08)", border: "1px solid rgba(52,211,153,0.25)",
-        display: "flex", alignItems: "center", justifyContent: "center",
-      }}
-      >
-        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#047857" }}>2</span>
-      </div>
-
-      <div style={{ width: "1px", flex: 1, background: "rgba(4,120,87,0.08)", marginTop: "6px" }} />
-    </div>
-
-    <div style={{ flex: 1, paddingTop: "5px" }}>
-      <h3 style={{ fontSize: "15px", fontWeight: 600, color: "#0f172a", margin: "0 0 4px" }}>
-        Navigate to Plugins
-      </h3>
-
-      <p style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "10px", color: "#6b7280", margin: "0 0 12px" }}>
-        Step 2 of 4
-      </p>
-
-      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
-        From the WordPress admin sidebar, open the plugin installation screen.
-      </p>
-
-      <ol style={{ margin: "0", paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "8px" }}>
-        <li style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6 }}>
-          In the left sidebar, click{" "}
-          <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>Plugins</code>
-        </li>
-
-        <li style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6 }}>
-          Select{" "}
-          <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>Add New</code>{" "}
-          from the submenu
-        </li>
-      </ol>
-    </div>
-  </div>
-
-  {/* ── Step 3 ─────────────────────────────────────────────────────────── */}
-
-  {/* 📷 Visual Aid: Screenshot of WordPress plugin search results showing the "CJ Affiliate Network Integration" card with Install Now button */}
-
-  <div id="step-3" style={{ display: "flex", gap: "16px", marginBottom: "32px", scrollMarginTop: "80px" }}>
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-      <div
-        style={{
-        width: "30px", height: "30px", borderRadius: "50%",
-        background: "rgba(4,120,87,0.08)", border: "1px solid rgba(52,211,153,0.25)",
-        display: "flex", alignItems: "center", justifyContent: "center",
-      }}
-      >
-        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#047857" }}>3</span>
-      </div>
-
-      <div style={{ width: "1px", flex: 1, background: "rgba(4,120,87,0.08)", marginTop: "6px" }} />
-    </div>
-
-    <div style={{ flex: 1, paddingTop: "5px" }}>
-      <h3 style={{ fontSize: "15px", fontWeight: 600, color: "#0f172a", margin: "0 0 4px" }}>
-        Search & Install the Plugin
-      </h3>
-
-      <p style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "10px", color: "#6b7280", margin: "0 0 12px" }}>
-        Step 3 of 4
-      </p>
-
-      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
-        Use the WordPress plugin directory search bar to find the official CJ
-        Affiliate plugin.
-      </p>
-
-      <ol style={{ margin: "0 0 14px", paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "8px" }}>
-        <li style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6 }}>
-          In the search bar, type{" "}
-          <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>CJ Affiliate</code>
-        </li>
-
-        <li style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6 }}>
-          Locate the plugin:{" "}
-          <strong>CJ Affiliate Network Integration</strong>
-        </li>
-
-        <li style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6 }}>
-          Click{" "}
-          <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>Install Now</code>{" "}
-          next to the correct plugin
-        </li>
-      </ol>
-
-      <div
-        style={{
-        background: "rgba(146,64,14,0.06)", border: "1px solid rgba(251,191,36,0.25)",
-        borderLeft: "3px solid #b45309", borderRadius: "6px", padding: "12px 16px",
-      }}
-      >
-        <div style={{ fontSize: "11px", fontWeight: 700, color: "#92400e", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
-          Verify the Publisher
-        </div>
-
-        <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-          Confirm the plugin publisher is <strong>CJ Affiliate</strong> before
-          installing. Several third-party plugins use similar names. The official
-          plugin slug is{" "}
-          <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>cj-affiliate-network-integration</code>.
-        </p>
-      </div>
-    </div>
-  </div>
-
-  {/* ── Step 4 ─────────────────────────────────────────────────────────── */}
-
-  <div id="step-4" style={{ display: "flex", gap: "16px", marginBottom: "36px", scrollMarginTop: "80px" }}>
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0, width: "30px" }}>
-      <div
-        style={{
-        width: "30px", height: "30px", borderRadius: "50%",
-        background: "rgba(4,120,87,0.10)", border: "1px solid rgba(52,211,153,0.4)",
-        display: "flex", alignItems: "center", justifyContent: "center",
-      }}
-      >
-        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", fontWeight: 700, color: "#047857" }}>4</span>
-      </div>
-    </div>
-
-    <div style={{ flex: 1, paddingTop: "5px" }}>
-      <h3 style={{ fontSize: "15px", fontWeight: 600, color: "#0f172a", margin: "0 0 4px" }}>
-        Activate the Plugin
-      </h3>
-
-      <p style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "10px", color: "#6b7280", margin: "0 0 12px" }}>
-        Step 4 of 4
-      </p>
-
-      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 12px" }}>
-        After installation completes, activate the plugin to enable it on your store.
-      </p>
-
-      <ol style={{ margin: "0 0 14px", paddingLeft: "18px", display: "flex", flexDirection: "column", gap: "8px" }}>
-        <li style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6 }}>
-          Click the{" "}
-          <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>Activate</code>{" "}
-          button
-        </li>
-
-        <li style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6 }}>
-          A CJ Affiliate menu item now appears in your WordPress admin sidebar
-        </li>
-      </ol>
-
-      <div
-        style={{
-        background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)",
-        borderLeft: "3px solid #047857", borderRadius: "6px", padding: "12px 16px",
-      }}
-      >
-        <div style={{ fontSize: "11px", fontWeight: 700, color: "#047857", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
-          Plugin Active
-        </div>
-
-        <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-          Go to{" "}
-          <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", background: "#f1f5f9", border: "1px solid #e2e8f0", borderRadius: "4px", padding: "2px 6px", color: "#047857" }}>Plugins → Installed Plugins</code>{" "}
-          and confirm the CJ Affiliate plugin status shows{" "}
-          <strong>Active</strong> before proceeding to configuration.
-        </p>
-      </div>
-    </div>
-  </div>
-
-  {/* ── Plugin Configuration ─────────────────────────────────────────────── */}
-
-  <h2 style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "0 0 10px", letterSpacing: "-0.01em" }}>
-    Plugin Configuration
-  </h2>
-
-  <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 14px" }}>
-    After activating the plugin, enter your CJ credentials in the plugin settings
-    screen. All three values are required — conversion tracking will not function
-    without them.
-  </p>
-
-  <div
-    style={{
-    background: "rgba(91,33,182,0.06)", border: "1px solid rgba(167,139,250,0.2)",
-    borderLeft: "3px solid #5b21b6", borderRadius: "6px", padding: "12px 16px", marginBottom: "16px",
-  }}
-  >
-    <div style={{ fontSize: "11px", fontWeight: 700, color: "#5b21b6", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
-      Where to Find Your Credentials
-    </div>
-
-    <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-      Log in to <strong>cj.com</strong> and navigate to{" "}
-      <strong>Account Settings → Tracking Setup</strong>. If you cannot locate
-      these values, contact your <strong>CJ Client Integration Engineer</strong>.
-    </p>
-  </div>
-
-  {/* 📷 Visual Aid: Annotated screenshot of the CJ Affiliate plugin settings screen in WordPress admin, with each field labelled */}
-
-  <ExpandableParamTable
-    params={[
-      {
-        name: "Action ID",
-        description: "Your CJ purchase action ID. Identifies the conversion event reported to CJ for each completed WooCommerce order.",
-        required: "Required",
-        expandable: true,
-        details: {
-          type: "Integer",
-          format: "Numeric",
-          examples: [{ value: "12345" }],
-          note: "Located in your CJ account under Account Settings → Tracking Setup.",
-        },
-      },
-      {
-        name: "Tag ID",
-        description: "Your CJ tracking tag ID. Used by the Universal Tag to attribute affiliate-driven traffic to your store.",
-        required: "Required",
-        expandable: true,
-        details: {
-          type: "Integer",
-          format: "Numeric",
-          examples: [{ value: "3333333" }],
-          note: "Located in your CJ account under Account Settings → Tracking Setup.",
-        },
-      },
-      {
-        name: "Enterprise ID",
-        description: "Your CJ advertiser enterprise ID. Links the plugin configuration to your CJ account.",
-        required: "Required",
-        expandable: true,
-        details: {
-          type: "Integer",
-          format: "Numeric",
-          examples: [{ value: "2222" }],
-          note: "Located in your CJ account under Account Settings → Tracking Setup.",
-        },
-      },
-    ]}
-  />
-
-  {/* ── Testing ──────────────────────────────────────────────────────────── */}
-
-  <h2 style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "32px 0 10px", letterSpacing: "-0.01em" }}>
-    Testing Your Integration
-  </h2>
-
-  <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.7, margin: "0 0 16px" }}>
-    After installation and configuration, validate the setup before activating
-    live affiliate traffic. Confirm that conversion tags fire correctly and all
-    order values are captured accurately.
-  </p>
-
-  <h3 style={{ fontSize: "14px", fontWeight: 600, color: "#0f172a", margin: "0 0 10px" }}>
-    Pre-Testing Checklist
-  </h3>
-
-  {/* 📷 Visual Aid: Annotated DevTools screenshot showing the CJ conversion tag firing on the WooCommerce order confirmation page */}
-
-  <PreflightNote
-    items={[
-      "Plugin installed and showing Active status in WordPress.",
-      "Action ID, Tag ID, and Enterprise ID entered and saved in plugin settings.",
-      "CJ Client Integration Engineer notified and available to assist.",
-      "Browser cookies and cache cleared — or testing in Incognito / Private mode.",
-      "Test purchase completed end-to-end: affiliate link click → product → checkout → order confirmation.",
-    ]}
-  />
-
-  <div
-    style={{
-    background: "rgba(3,105,161,0.06)", border: "1px solid rgba(56,189,248,0.2)",
-    borderLeft: "3px solid #0369a1", borderRadius: "6px", padding: "12px 16px", marginBottom: "32px",
-  }}
-  >
-    <div style={{ fontSize: "11px", fontWeight: 700, color: "#0369a1", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
-      Validation Support
-    </div>
-
-    <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.6, margin: 0 }}>
-      Work with your <strong>CJ Client Integration Engineer</strong> to verify
-      that tags fire on the correct pages and that order values (revenue, item
-      count, order ID) populate dynamically. See the{" "}
-
-      <a href="/docs/how-to-validate-woocommerce-plugin-installation" style={{ color: "#0369a1", textDecoration: "none" }}>
-        How to Validate WooCommerce Plugin Installation
-      </a>
-
-      {" "}
-
-      guide for the full QA process.
-    </p>
-  </div>
-
-  {/* ── Next Steps ───────────────────────────────────────────────────────── */}
-
-  <h2 style={{ fontSize: "18px", fontWeight: 700, color: "#0f172a", margin: "0 0 14px", letterSpacing: "-0.01em" }}>
-    Next Steps
-  </h2>
-
-  <IntegrationSteps title="After Installation">
-    <Step title="How to Validate WooCommerce Plugin Installation" description="Step-by-step QA process to confirm tags are firing and order data is accurate." badge="Next" badgeColor="#0369a1" href="/docs/how-to-validate-woocommerce-plugin-installation" />
-
-    <Step title="Troubleshooting & QA" description="Resolve common issues: missing cookies, duplicate conversion tags, or incorrect order values." badge="Reference" badgeColor="#374151" href="/docs/woocommerce-troubleshooting" />
-
-    <Step title="Set Up Concurrent Tracking" description="Add a server-side method (S2S Postback or New Orders API) alongside the plugin for more resilient tracking." badge="Recommended" badgeColor="#92400e" href="/docs/concurrent-tracking" />
-  </IntegrationSteps>
-
-  {/* ── Need Help ────────────────────────────────────────────────────────── */}
-
-  <div
-    style={{
-    background: "linear-gradient(135deg, rgba(52,211,153,0.06) 0%, rgba(56,189,248,0.04) 100%)",
-    border: "1px solid rgba(52,211,153,0.25)",
-    borderRadius: "10px", padding: "20px 24px",
-    display: "flex", gap: "16px", alignItems: "flex-start",
-  }}
-  >
-    <span style={{ fontSize: "22px" }}>🔧</span>
-
-    <div>
-      <div style={{ fontSize: "14px", fontWeight: 600, color: "#0f172a", marginBottom: "6px" }}>
-        Need Help?
-      </div>
-
-      <p style={{ fontSize: "13px", color: "#374151", lineHeight: 1.65, margin: 0 }}>
-        Contact your{" "}
-        <strong style={{ color: "#065f46" }}>CJ Client Integration Engineer</strong>{" "}
-        for assistance with installation, configuration, or credential questions.
-        You can also{" "}
-
-        <a href="/docs/submitting-a-support-request" style={{ color: "#0369a1", textDecoration: "none" }}>
-          submit a support request
-        </a>
-
-        {" "}
-
-        via the developer portal.
-      </p>
-    </div>
-  </div>
-</div>
+# Installation Steps
+
+Install and configure the CJ Network App on Shopify to enable affiliate tracking via a custom pixel — no code required.
+
+<PreflightNote
+  items={[
+    "Have your CJ-specific IDs ready before you begin: Enterprise ID, Action ID, and Tag ID. These are provided by your CJ Client Integration Engineering (CIE) team.",
+    "Ensure you have admin-level access to your Shopify store before starting.",
+    "Your unique tracking script must be copied directly from the CJ Network App within your Shopify Admin — do not use example code from screenshots.",
+    "CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements before configuring privacy settings.",
+  ]}
+/>
+
+---
+
+## Overview
+
+CJ's turnkey plugins make it easy for global advertisers with ecommerce stores — on platforms like Magento, WordPress, Shoplazza, and more — to integrate with the CJ Network. The Shopify–CJ Network Integration Plugin (launched October 2020) allows advertisers to tap into the full spectrum of benefits offered by CJ's Universal Tag and seamlessly join the CJ Network within minutes.
+
+<FeatureGrid>
+  <FeatureWhite icon="⚡" title="Fast Setup" description="Go live in minutes with a guided installation flow — no custom development required." />
+  <FeatureWhite icon="🛒" title="Order Tracking" description="Capture conversions and item-level purchase data via Shopify's Custom Pixel sandbox." />
+  <FeatureWhite icon="🌐" title="Universal Tag" description="Unlocks the full CJ Universal Tag feature set including cross-channel journey tracking." />
+  <FeatureWhite icon="🔒" title="Privacy Safe" description="Only pseudonymised data used. No PII such as address or phone numbers is stored." />
+</FeatureGrid>
+
+---
+
+## Prerequisite
+
+Please ensure you have the correct permissions before starting.
+
+If you are a Shopify Partner or Collaborator, an admin can grant the required permissions by navigating to **Settings → Users and Permissions**, selecting the collaborator, and enabling **View customer events** and **Manage and add custom pixels** under Store permissions.
+
+![Manage Custom Pixels permission screen](https://developers.cj.com/images/ShopifyPlugin-Prerequisite-ManageCustomPixels.png)
+
+Also update your browser settings to allow the Shopify Admin page to send pop-ups and use redirects. We recommend using Google Chrome.
+
+![Allow pop-ups and redirects in browser](https://developers.cj.com/images/ShopifyPlugin-Prerequisite-AllowRedirects.png)
+
+---
+
+## Step 1 — Install the CJ Network App
+
+Install the CJ Network App directly from the Shopify App Store to add affiliate tracking to your store.
+
+<StepList
+  color="#025450"
+  steps={[
+    { n: "1", body: <>Log into your <strong>Shopify Admin</strong> panel.</> },
+    { n: "2", body: <>Click the installation link provided by your CJ CIE team, or find the <strong>CJ Network App</strong> in the Shopify App Store.</> },
+    { n: "3", body: <>On the app listing page, click <strong>Install</strong>.</> },
+    { n: "4", body: <>On the "Install app" confirmation screen, click <strong>Install</strong> again to authorize.</> },
+  ]}
+/>
+
+![Install app confirmation screen](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Scope.png)
+
+> 🔧 **TROUBLESHOOTING**
+>
+> If the app page doesn't load, check for pop-up blockers in your browser's address bar and ensure pop-ups and redirects are allowed for `apps.shopify.com`.
+
+---
+
+## Step 2 — Configure Plugin Settings
+
+After installation, configure your CJ credentials and tax settings before copying the tracking code.
+
+### 2.1 — Add Your Account IDs
+
+<StepList
+  color="#293990"
+  steps={[
+    { n: "1", body: <>After installation completes, scroll to the bottom of the CJ Network App page and click <strong>Edit</strong>.</> },
+    { n: "2", body: <>Enter the credentials provided by your CJ CIE team: <strong>Enterprise ID</strong>, <strong>Action ID</strong>, and <strong>Tag ID</strong>.</> },
+  ]}
+/>
+
+![Click Edit on the CJ Network App page](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Edit-NoTaxBox.png)
+
+![Enter Enterprise ID, Action ID, and Tag ID](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-ProvideIDs-NoTaxBox.png)
+
+### 2.2 — Configure Tax Settings
+
+<StepList
+  color="#293990"
+  steps={[
+    { n: "1", body: <>Determine the correct tax setting based on how your Shopify product prices are configured.</> },
+    { n: "2", body: <>Check the <strong>tax exclusion box</strong> if your Shopify product prices <em>include</em> taxes. Leave unchecked if your product prices <em>exclude</em> taxes.</> },
+  ]}
+/>
+
+> ⚠️ **IMPORTANT**
+>
+> CJ calculates commissions based on pre-tax amounts. Incorrect tax settings will cause inaccurate commission calculations for your publishers.
+
+### 2.3 — Save Configuration
+
+<StepList
+  color="#293990"
+  steps={[
+    { n: "1", body: <>Scroll to the bottom of the screen and click <strong>Save</strong> to apply your settings.</> },
+  ]}
+/>
+
+![Save your configuration](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-SaveID.png)
+
+### 2.4 — Copy Tracking Code
+
+<StepList
+  color="#293990"
+  steps={[
+    { n: "1", body: <>Locate the <strong>CJ Tracking code snippet</strong> section within the CJ Network App.</> },
+    { n: "2", body: <>Click <strong>Copy To Clipboard</strong>.</> },
+    { n: "3", body: <>Keep this code available — you will paste it in <strong>Step 5</strong>.</> },
+  ]}
+/>
+
+> 📘 **NOTE**
+>
+> If you need custom tracking code modifications, use the script provided directly by your CJ CIE team instead of the default snippet.
+
+---
+
+## Step 3 — Create Custom Pixel
+
+Shopify uses a Custom Pixel to execute the CJ tracking code at the browser level. Create the pixel container before adding the tracking code.
+
+<StepList
+  color="#b45309"
+  steps={[
+    { n: "1", body: <>In your Shopify Admin, navigate to <strong>Settings → Customer events</strong>.</> },
+    { n: "2", body: <>Click <strong>Add custom pixel</strong> (or use the direct link provided in the CJ Network App's "Next Steps" section).</> },
+    { n: "3", body: <>On the next screen, click <strong>Add custom pixel</strong> to confirm.</> },
+    { n: "4", body: <>Name the pixel exactly: <code>cj-network-integration-pixel</code>. The pixel name must match exactly — it is referenced during testing.</> },
+    { n: "5", body: <>Click <strong>Add Pixel</strong> to create the container.</> },
+  ]}
+/>
+
+![Add custom pixel in Customer events](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Addcustompixel.png)
+
+![Name and create the pixel](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Addpixel.png)
+
+---
+
+## Step 4 — Configure Privacy Settings
+
+Shopify requires privacy setting selections for all Custom Pixels. Review CJ's data practices before making your selections.
+
+<StepList
+  color="#7c3aed"
+  steps={[
+    { n: "1", body: <>Within the <code>cj-network-integration-pixel</code> setup screen, review the privacy settings options presented by Shopify.</> },
+    { n: "2", body: <>Select the appropriate settings for your jurisdiction. CJ uses only pseudonymized personal data for purchase attribution and does not use cookies or customer information for ad customization.</> },
+  ]}
+/>
+
+![Customer privacy settings screen](https://developers.cj.com/images/ShopifyPlugin-InstallApp-CustomerPrivacy.png)
+
+> ⚠️ **IMPORTANT**
+>
+> CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements before confirming your settings.
+
+---
+
+## Step 5 — Add Tracking Code
+
+Paste the CJ tracking script copied in Step 2.4 into the custom pixel's code field.
+
+<StepList
+  color="#0369a1"
+  steps={[
+    { n: "1", body: <>Within the <code>cj-network-integration-pixel</code> editor, locate the <strong>Code</strong> input field.</> },
+    { n: "2", body: <>Delete any pre-populated placeholder instructions from the code field.</> },
+    { n: "3", body: <>Paste the custom script you copied from the <strong>CJ Tracking code snippet</strong> section in Step 2.4.</> },
+    { n: "4", body: <>Click <strong>Save</strong> in the top-right corner of the menu bar.</> },
+  ]}
+/>
+
+![Paste tracking code and save](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Savepixel.png)
+
+> ❗ **WARNING**
+>
+> Do **NOT** copy example code shown in any screenshot. Your unique tracking script must be copied directly from the CJ Tracking section in the CJ Network App within your Shopify Admin. Using a generic or example script will result in failed tracking.
+
+---
+
+## Step 6 — Activate Custom Pixel
+
+After saving your tracking code, connect the pixel to make it active on your storefront.
+
+<StepList
+  color="#be123c"
+  steps={[
+    { n: "1", body: <>After saving, click <strong>Connect</strong> to initialize the Custom Pixel.</> },
+    { n: "2", body: <>On the confirmation dialog, click <strong>Connect</strong> again to confirm.</> },
+    { n: "3", body: <>Confirm the pixel status now displays as <strong>Active</strong>.</> },
+  ]}
+/>
+
+![Connect the custom pixel](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-ConnectPixel.png)
+
+---
+
+## Step 7 — Test Integration
+
+After connecting your pixel, verify it is loading correctly before proceeding to full end-to-end testing with your CJ team.
+
+### 7.1 — Verify Pixel Installation
+
+Use Shopify's built-in Pixel Helper to confirm the pixel container is active on your storefront.
+
+<StepList
+  color="#047857"
+  steps={[
+    { n: "1", body: <>In your Shopify Admin, navigate to <strong>Settings → Customer events</strong> and open <code>cj-network-integration-pixel</code>.</> },
+    { n: "2", body: <>Click the <strong>Test</strong> button.</> },
+    { n: "3", body: <>A new browser tab opens with your live storefront. The Pixel Helper window will appear in the corner of the page.</> },
+    { n: "4", body: <>Confirm that the helper shows <code>cj-network-integration-pixel</code> with a green <strong>"Loaded"</strong> status on all pages.</> },
+  ]}
+/>
+
+> 📘 **NOTE**
+>
+> This test only confirms the pixel container is loading. It does not validate conversion event data or end-to-end tracking accuracy.
+
+### 7.2 — End-to-End Testing with Your CJ Team
+
+Once you've confirmed the pixel is loading, work with your CJ CIE team to validate the full data flow.
+
+<StepList
+  color="#047857"
+  steps={[
+    { n: "1", body: <>Work with your CJ CIE team to place test orders through your Shopify storefront using CJ affiliate links.</> },
+    { n: "2", body: <>Verify that conversion events appear correctly in <strong>CJ's reporting dashboard</strong> after test orders are placed.</> },
+    { n: "3", body: <>Confirm that order values, product data, and attribution all match between your <strong>Shopify Admin</strong> and CJ's records.</> },
+  ]}
+/>
+
+---
+
+> 🔧 **NEED HELP?**
+>
+> Contact your **CJ Client Integration Engineer** for assistance with installation, configuration, or credential questions. You can also submit a support request via the developer portal.
