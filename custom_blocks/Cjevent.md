@@ -385,19 +385,6 @@ export const CJEventOverview = () => (
 
       </div>
     </div>
-
-    <hr className="cje-divider" />
-
-    {/* Implementation note */}
-    <div className="cje-note">
-      <svg className="cje-note-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
-        <circle cx="8" cy="8" r="7" stroke="#d97706" strokeWidth="1.4" />
-        <path d="M8 5v4M8 10.5v.5" stroke="#d97706" strokeWidth="1.5" strokeLinecap="round" />
-      </svg>
-      <span>
-        <strong>Implementation note:</strong> You must capture <code>cjevent</code> from the landing page URL and store it as a server-side cookie named <code>cje</code> — not a client-side cookie — to ensure it survives browser-level cookie restrictions and ITP (Intelligent Tracking Prevention).
-      </span>
-    </div>
   </div>
 );
 
