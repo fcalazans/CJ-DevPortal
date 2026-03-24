@@ -8,8 +8,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 # Installation Steps
 
 Install and configure the CJ Network App on Shopify to enable affiliate tracking via a custom pixel — no code required.
@@ -29,10 +27,15 @@ Install and configure the CJ Network App on Shopify to enable affiliate tracking
 
 CJ's turnkey plugins make it easy for global advertisers with ecommerce stores — on platforms like Magento, WordPress, Shoplazza, and more — to integrate with the CJ Network. The Shopify–CJ Network Integration Plugin (launched October 2020) allows advertisers to tap into the full spectrum of benefits offered by CJ's Universal Tag and seamlessly join the CJ Network within minutes.
 
-|                                                                                                                |                                                                                                              |
-| -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| ⚡ **Fast Setup** — Go live in minutes with a guided installation flow — no custom development required.        | 🛒 **Order Tracking** — Capture conversions and item-level purchase data via Shopify's Custom Pixel sandbox. |
-| 🌐 **Universal Tag** — Unlocks the full CJ Universal Tag feature set including cross-channel journey tracking. | 🔒 **Privacy Safe** — Only pseudonymised data used. No PII such as address or phone numbers is stored.       |
+<FeatureGrid>
+  <FeatureWhite icon="⚡" title="Fast Setup" description="Go live in minutes with a guided installation flow — no custom development required." />
+
+  <FeatureWhite icon="🛒" title="Order Tracking" description="Capture conversions and item-level purchase data via Shopify's Custom Pixel sandbox." />
+
+  <FeatureWhite icon="🌐" title="Universal Tag" description="Unlocks the full CJ Universal Tag feature set including cross-channel journey tracking." />
+
+  <FeatureWhite icon="🔒" title="Privacy Safe" description="Only pseudonymised data used. No PII such as address or phone numbers is stored." />
+</FeatureGrid>
 
 ***
 
@@ -212,5 +215,3 @@ Once you've confirmed the pixel is loading, work with your CJ CIE team to valida
 <Callout icon="🔧" theme="default">
   ### **Need Help?** Contact your CJ Client Integration Engineer for assistance with installation, configuration, or credential questions. You can also submit a support request via the developer portal.
 </Callout>
-
-<br />
