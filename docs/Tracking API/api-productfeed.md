@@ -103,7 +103,7 @@ mutation {
   }
 }
 ```
-```Text cURL
+```curl cURL
 curl 'https://ads.api.cj.com/query' \
   -X POST \
   -H 'Authorization: Bearer <your-personal-access-token>' \
@@ -153,7 +153,7 @@ mutation {
   }
 }
 ```
-```Text cURL
+```curl cURL
 curl 'https://ads.api.cj.com/query' \
   -X POST \
   -H 'Authorization: Bearer <your-personal-access-token>' \
@@ -198,7 +198,7 @@ mutation {
   }
 }
 ```
-```Text GraphQL - Update
+```graphql GraphQL - Update
 mutation {
   updateCreditCardProducts(
     adId: "12345678"
@@ -227,7 +227,7 @@ mutation {
   }
 }
 ```
-```Text GraphQL - Delete
+```graphql GraphQL - Delete
 mutation {
   deleteProducts(
     adId: 12345678
@@ -238,7 +238,7 @@ mutation {
   }
 }
 ```
-```Text cURL - Delete
+```curl cURL - Delete
 curl 'https://ads.api.cj.com/query' \
   -X POST \
   -H 'Authorization: Bearer <your-personal-access-token>' \
@@ -584,7 +584,7 @@ subscription {
   }
 }
 ```
-```Text cURL
+```curl cURL
 curl 'https://ads.api.cj.com/query' \
   -X POST \
   -H 'Authorization: Bearer <your-personal-access-token>' \
