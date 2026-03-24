@@ -334,7 +334,7 @@ After submitting your restatement file, you will receive two automated email not
 <SectionWhite anchor="notification-2">
   **Email 2 — Order Restatements File Processed**
 
-  Sent once processing is complete. The subject line will include a status indicator — **Success**, **Partial Failure**, or **Failure** — so you can triage at a glance without opening the email.
+  Sent once processing is complete. The subject line will include a status indicator — **Success**, **Partial Failure**, or **Failure**.
 
   | Status              | What it means                          | Next step                                                                                                  |
   | ------------------- | -------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
