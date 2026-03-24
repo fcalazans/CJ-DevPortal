@@ -47,7 +47,7 @@ Situational Commissioning leverages vertical parameters to enable flexible, attr
 
 All parameters listed below can be utilized regardless of your account's vertical classification. There are no restrictions on cross-vertical usage.
 
-<FilterableParamTable
+<FilterableParamTable2
   description="optional parameters available for situational commissioning and reporting."
   columns={[
     { key: "Parameter",             label: "Parameter",                  isCode: true },
