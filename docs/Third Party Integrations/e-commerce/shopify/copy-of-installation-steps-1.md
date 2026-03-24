@@ -8,56 +8,33 @@ hidden: true
 metadata:
   robots: index
 ---
-<PreflightNote
-  items={[
-    "Have your CJ-specific IDs ready before you begin: Enterprise ID, Action ID, and Tag ID. These are provided by your CJ Client Integration Engineering (CIE) team.",
-    "Ensure you have admin-level access to your Shopify store before starting.",
-    "Your unique tracking script must be copied directly from the CJ Network App within your Shopify Admin — do not use example code from screenshots.",
-    "CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements before configuring privacy settings.",
-  ]}
-/>
-
-<br />
+<Callout icon="📋" theme="info">
+**Before You Implement**
+- Have your CJ-specific IDs ready before you begin: Enterprise ID, Action ID, and Tag ID. These are provided by your CJ Client Integration Engineering (CIE) team.
+- Ensure you have admin-level access to your Shopify store before starting.
+- Your unique tracking script must be copied directly from the CJ Network App within your Shopify Admin — do not use example code from screenshots.
+- CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements before configuring privacy settings.
+</Callout>
 
 ## Overview
 
 CJ's turnkey plugins make it easy for global advertisers with ecommerce stores — on platforms like Magento, WordPress, Shoplazza, and more — to integrate with the CJ Network. The **Shopify–CJ Network Integration Plugin** (launched October 2020) allows advertisers to tap into the full spectrum of benefits offered by CJ's Universal Tag and seamlessly join the CJ Network within minutes.
 
-<FeatureGrid>
-  <FeatureWhite icon="⚡" title="Fast Setup" description="Go live in minutes with a guided installation flow — no custom development required." />
-
-  <FeatureWhite icon="🛒" title="Order Tracking" description="Capture conversions and item-level purchase data via Shopify's Custom Pixel sandbox." />
-
-  <FeatureWhite icon="🌐" title="Universal Tag" description="Unlocks the full CJ Universal Tag feature set including cross-channel journey tracking." />
-
-  <FeatureWhite icon="🔒" title="Privacy Safe" description="Only pseudonymised data used. No PII such as address or phone numbers is stored." />
-</FeatureGrid>
+<Cards columns={2}>
+  <Card title="⚡ Fast Setup" icon="fa-bolt">Go live in minutes with a guided installation flow — no custom development required.</Card>
+  <Card title="🛒 Order Tracking" icon="fa-shopping-cart">Capture conversions and item-level purchase data via Shopify's Custom Pixel sandbox.</Card>
+  <Card title="🌐 Universal Tag" icon="fa-globe">Unlocks the full CJ Universal Tag feature set including cross-channel journey tracking.</Card>
+  <Card title="🔒 Privacy Safe" icon="fa-lock">Only pseudonymised data used. No PII such as address or phone numbers is stored.</Card>
+</Cards>
 
 # Step 1 — Install the CJ Network App
 
 Install the CJ Network App directly from the Shopify App Store to add affiliate tracking to your store.
 
-<StepList
-  color="#025450"
-  steps={[
-    {
-      n: "1",
-      body: <>Log into your <strong>Shopify Admin</strong> panel.</>,
-    },
-    {
-      n: "2",
-      body: <>Click the <strong>installation link</strong> provided by your CJ CIE team, or find the CJ Network App in the Shopify App Store.</>,
-    },
-    {
-      n: "3",
-      body: <>On the app listing page, click <code>Install</code>.</>,
-    },
-    {
-      n: "4",
-      body: <>On the <strong>"Install app"</strong> confirmation screen, click <code>Install</code> again to authorize.</>,
-    },
-  ]}
-/>
+1. Log into your **Shopify Admin** panel.
+2. Click the **installation link** provided by your CJ CIE team, or find the CJ Network App in the Shopify App Store.
+3. On the app listing page, click `Install`.
+4. On the **"Install app"** confirmation screen, click `Install` again to authorize.
 
 <Image align="center" border={true} width="500px" src="https://files.readme.io/37524eac0aa828d978de32c0b469637b89938bca8e2b6b57467a3bda72a521d1-sc-3.png" className="border" />
 
@@ -71,63 +48,22 @@ After installation, configure your CJ credentials and tax settings before copyin
 
 ## 2.1 — Add Your Account IDs
 
-<StepList
-  color="#7c3aed"
-  steps={[
-    {
-      n: "1",
-      body: <>After installation completes, scroll to the bottom of the CJ Network App page and click <code>Edit</code>.</>,
-    },
-    {
-      n: "2",
-      body: (
-        <>
-          Enter the credentials provided by your CJ CIE team:
-          <ul style={{ marginTop: "8px", paddingLeft: "20px", lineHeight: "2" }}>
-            <li><strong>Enterprise ID</strong></li>
-            <li><strong>Action ID</strong></li>
-            <li><strong>Tag ID</strong></li>
-          </ul>
-        </>
-      ),
-    },
-  ]}
-/>
+1. After installation completes, scroll to the bottom of the CJ Network App page and click `Edit`.
+2. Enter the credentials provided by your CJ CIE team:
+   - **Enterprise ID**
+   - **Action ID**
+   - **Tag ID**
 
 ## 2.2 — Configure Tax Settings
 
-<StepList
-  color="#7c3aed"
-  steps={[
-    {
-      n: "1",
-      body: <>Determine the correct tax setting based on how your Shopify product prices are configured.</>,
-    },
-    {
-      n: "2",
-      body: (
-        <>
-          <strong>Check</strong> the tax exclusion box if your Shopify product prices <em>include</em> taxes.<br />
-          <strong>Leave unchecked</strong> if your product prices <em>exclude</em> taxes.
-        </>
-      ),
-    },
-  ]}
-/>
+1. Determine the correct tax setting based on how your Shopify product prices are configured.
+2. **Check** the tax exclusion box if your Shopify product prices *include* taxes. **Leave unchecked** if your product prices *exclude* taxes.
 
 ⚠️ **Important:** CJ calculates commissions based on pre-tax amounts. Incorrect tax settings will cause inaccurate commission calculations for your publishers.
 
 ## 2.3 — Save Configuration
 
-<StepList
-  color="#7c3aed"
-  steps={[
-    {
-      n: "1",
-      body: <>Scroll to the bottom of the screen and click <code>Save</code> to apply your settings.</>,
-    },
-  ]}
-/>
+1. Scroll to the bottom of the screen and click `Save` to apply your settings.
 
 <Callout icon="📷" theme="default">
 
@@ -137,23 +73,9 @@ After installation, configure your CJ credentials and tax settings before copyin
 
 ## 2.4 — Copy Tracking Code
 
-<StepList
-  color="#7c3aed"
-  steps={[
-    {
-      n: "1",
-      body: <>Locate the <strong>CJ Tracking code snippet</strong> section within the CJ Network App.</>,
-    },
-    {
-      n: "2",
-      body: <>Click <code>Copy To Clipboard</code>.</>,
-    },
-    {
-      n: "3",
-      body: <>Keep this code available — you will paste it in <strong>Step 5</strong>.</>,
-    },
-  ]}
-/>
+1. Locate the **CJ Tracking code snippet** section within the CJ Network App.
+2. Click `Copy To Clipboard`.
+3. Keep this code available — you will paste it in **Step 5**.
 
 <Callout icon="📷" theme="default">
 
@@ -169,36 +91,11 @@ After installation, configure your CJ credentials and tax settings before copyin
 
 Shopify uses a Custom Pixel to execute the CJ tracking code at the browser level. Create the pixel container before adding the tracking code.
 
-<StepList
-  color="#0369a1"
-  steps={[
-    {
-      n: "1",
-      body: <>In your Shopify Admin, navigate to <strong>Settings → Customer events</strong>.</>,
-    },
-    {
-      n: "2",
-      body: <>Click <code>Add custom pixel</code> (or use the direct link provided in the CJ Network App's "Next Steps" section).</>,
-    },
-    {
-      n: "3",
-      body: <>On the next screen, click <code>Add custom pixel</code> to confirm.</>,
-    },
-    {
-      n: "4",
-      body: (
-        <>
-          Name the pixel exactly: <code>cj-network-integration-pixel</code><br />
-          <span style={{ fontSize: "12px", color: "#64748b" }}>The pixel name must match exactly — it is referenced during testing.</span>
-        </>
-      ),
-    },
-    {
-      n: "5",
-      body: <>Click <code>Add Pixel</code> to create the container.</>,
-    },
-  ]}
-/>
+1. In your Shopify Admin, navigate to **Settings → Customer events**.
+2. Click `Add custom pixel` (or use the direct link provided in the CJ Network App's "Next Steps" section).
+3. On the next screen, click `Add custom pixel` to confirm.
+4. Name the pixel exactly: `cj-network-integration-pixel`. The pixel name must match exactly — it is referenced during testing.
+5. Click `Add Pixel` to create the container.
 
 <Callout icon="📷" theme="default">
 
@@ -216,28 +113,11 @@ Shopify uses a Custom Pixel to execute the CJ tracking code at the browser level
 
 Shopify requires privacy setting selections for all Custom Pixels. Review CJ's data practices before making your selections.
 
-<StepList
-  color="#b45309"
-  steps={[
-    {
-      n: "1",
-      body: <>Within the <code>cj-network-integration-pixel</code> setup screen, review the privacy settings options presented by Shopify.</>,
-    },
-    {
-      n: "2",
-      body: (
-        <>
-          Select the appropriate settings for your jurisdiction, keeping in mind CJ's data practices:
-          <ul style={{ marginTop: "8px", paddingLeft: "20px", lineHeight: "2", fontSize: "13px", color: "#475569" }}>
-            <li>CJ uses only <strong>pseudonymized personal data</strong> for purchase attribution.</li>
-            <li>CJ does <strong>not</strong> use cookies or customer information for ad customization.</li>
-            <li>CJ's data collection is outlined in the <a href="https://www.cj.com/legal/privacy">Global Privacy Policy</a> and <a href="https://www.cj.com/legal/eu-privacy">Europe and UK-specific Privacy Policy</a>.</li>
-          </ul>
-        </>
-      ),
-    },
-  ]}
-/>
+1. Within the `cj-network-integration-pixel` setup screen, review the privacy settings options presented by Shopify.
+2. Select the appropriate settings for your jurisdiction, keeping in mind CJ's data practices:
+   - CJ uses only **pseudonymized personal data** for purchase attribution.
+   - CJ does **not** use cookies or customer information for ad customization.
+   - CJ's data collection is outlined in the [Global Privacy Policy](https://www.cj.com/legal/privacy) and [Europe and UK-specific Privacy Policy](https://www.cj.com/legal/eu-privacy).
 
 ⚠️ **Important:** CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements before confirming your settings.
 
@@ -247,27 +127,10 @@ Shopify requires privacy setting selections for all Custom Pixels. Review CJ's d
 
 Paste the CJ tracking script copied in Step 2.4 into the custom pixel's code field.
 
-<StepList
-  color="#dc2626"
-  steps={[
-    {
-      n: "1",
-      body: <>Within the <code>cj-network-integration-pixel</code> editor, locate the <strong>Code</strong> input field.</>,
-    },
-    {
-      n: "2",
-      body: <>Delete any pre-populated placeholder instructions from the code field.</>,
-    },
-    {
-      n: "3",
-      body: <>Paste the custom script you copied from the <strong>CJ Tracking code snippet</strong> section in Step 2.4.</>,
-    },
-    {
-      n: "4",
-      body: <>Click <code>Save</code> in the top-right corner of the menu bar.</>,
-    },
-  ]}
-/>
+1. Within the `cj-network-integration-pixel` editor, locate the **Code** input field.
+2. Delete any pre-populated placeholder instructions from the code field.
+3. Paste the custom script you copied from the **CJ Tracking code snippet** section in Step 2.4.
+4. Click `Save` in the top-right corner of the menu bar.
 
 <Callout icon="📷" theme="default">
 
@@ -283,23 +146,9 @@ Paste the CJ tracking script copied in Step 2.4 into the custom pixel's code fie
 
 After saving your tracking code, connect the pixel to make it active on your storefront.
 
-<StepList
-  color="#047857"
-  steps={[
-    {
-      n: "1",
-      body: <>After saving, click <code>Connect</code> to initialize the Custom Pixel.</>,
-    },
-    {
-      n: "2",
-      body: <>On the confirmation dialog, click <code>Connect</code> again to confirm.</>,
-    },
-    {
-      n: "3",
-      body: <>Confirm the pixel status now displays as <strong>Active</strong>.</>,
-    },
-  ]}
-/>
+1. After saving, click `Connect` to initialize the Custom Pixel.
+2. On the confirmation dialog, click `Connect` again to confirm.
+3. Confirm the pixel status now displays as **Active**.
 
 <Callout icon="📷" theme="default">
   click save
@@ -329,27 +178,10 @@ After connecting your pixel, verify it is loading correctly before proceeding to
 
 Use Shopify's built-in Pixel Helper to confirm the pixel container is active on your storefront.
 
-<StepList
-  color="#0f766e"
-  steps={[
-    {
-      n: "1",
-      body: <>In your Shopify Admin, navigate to <strong>Settings → Customer events</strong> and open <code>cj-network-integration-pixel</code>.</>,
-    },
-    {
-      n: "2",
-      body: <>Click the <code>Test</code> button.</>,
-    },
-    {
-      n: "3",
-      body: <>A new browser tab opens with your live storefront. The <strong>Pixel Helper</strong> window will appear in the corner of the page.</>,
-    },
-    {
-      n: "4",
-      body: <>Confirm that the helper shows <code>cj-network-integration-pixel</code> with a green <strong>"Loaded"</strong> status on all pages.</>,
-    },
-  ]}
-/>
+1. In your Shopify Admin, navigate to **Settings → Customer events** and open `cj-network-integration-pixel`.
+2. Click the `Test` button.
+3. A new browser tab opens with your live storefront. The **Pixel Helper** window will appear in the corner of the page.
+4. Confirm that the helper shows `cj-network-integration-pixel` with a green **"Loaded"** status on all pages.
 
 🔔 This test only confirms the pixel container is loading. It does not validate conversion event data or end-to-end tracking accuracy.
 
@@ -357,12 +189,10 @@ Use Shopify's built-in Pixel Helper to confirm the pixel container is active on 
 
 Once you've confirmed the pixel is loading, work with your CJ CIE team to validate the full data flow.
 
-<IntegrationSteps title="End-to-End Testing Checklist">
-  <Step title="Place Test Orders" description="Work with your CJ CIE team to place test orders through your Shopify storefront using CJ affiliate links." badge="Required" badgeColor="#34d399" />
-
-  <Step title="Confirm Successful Tracking" description="Verify that conversion events appear correctly in CJ's reporting dashboard after test orders are placed." badge="Required" badgeColor="#34d399" />
-
-  <Step title="Verify Data Accuracy" description="Confirm that order values, product data, and attribution all match between your Shopify Admin and CJ's records." badge="Required" badgeColor="#34d399" />
-</IntegrationSteps>
+| Step | Description |
+| --- | --- |
+| **Place Test Orders** | Work with your CJ CIE team to place test orders through your Shopify storefront using CJ affiliate links. |
+| **Confirm Successful Tracking** | Verify that conversion events appear correctly in CJ's reporting dashboard after test orders are placed. |
+| **Verify Data Accuracy** | Confirm that order values, product data, and attribution all match between your Shopify Admin and CJ's records. |
 
 <br />
