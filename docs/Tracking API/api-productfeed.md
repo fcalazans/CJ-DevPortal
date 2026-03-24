@@ -103,8 +103,7 @@ mutation {
   }
 }
 ```
-
-```curl
+```Text cURL
 curl 'https://ads.api.cj.com/query' \
   -X POST \
   -H 'Authorization: Bearer <your-personal-access-token>' \
@@ -154,8 +153,7 @@ mutation {
   }
 }
 ```
-
-```curl
+```Text cURL
 curl 'https://ads.api.cj.com/query' \
   -X POST \
   -H 'Authorization: Bearer <your-personal-access-token>' \
@@ -164,9 +162,7 @@ curl 'https://ads.api.cj.com/query' \
 
 ## Finance Products (Credit Card)
 
-### Create
-
-```graphql
+```graphql GraphQL - Create
 mutation {
   createCreditCardProducts(
     adId: "12345678"
@@ -202,10 +198,7 @@ mutation {
   }
 }
 ```
-
-### Update
-
-```graphql
+```Text GraphQL - Update
 mutation {
   updateCreditCardProducts(
     adId: "12345678"
@@ -234,12 +227,7 @@ mutation {
   }
 }
 ```
-
-## Delete Products
-
-Applies to both Shopping and Finance products.
-
-```graphql
+```Text GraphQL - Delete
 mutation {
   deleteProducts(
     adId: 12345678
@@ -250,8 +238,7 @@ mutation {
   }
 }
 ```
-
-```curl
+```Text cURL - Delete
 curl 'https://ads.api.cj.com/query' \
   -X POST \
   -H 'Authorization: Bearer <your-personal-access-token>' \
@@ -597,8 +584,7 @@ subscription {
   }
 }
 ```
-
-```curl
+```Text cURL
 curl 'https://ads.api.cj.com/query' \
   -X POST \
   -H 'Authorization: Bearer <your-personal-access-token>' \
