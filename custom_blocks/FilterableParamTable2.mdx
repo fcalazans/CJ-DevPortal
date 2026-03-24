@@ -3,7 +3,7 @@ name: FilterableParamTable2
 ---
 import { useState } from "react";
 
-export const FilterableParamTable2 = ({ columns, filters = [], rows, searchKeys, description }) => {
+export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys, description }) => {
   const defaultFilters = filters.reduce((acc, f) => ({ ...acc, [f.key]: "All" }), {});
   const [activeFilters, setActiveFilters] = useState(defaultFilters);
   const [search, setSearch] = useState("");
