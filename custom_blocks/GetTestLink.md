@@ -19,16 +19,13 @@ export const GetTestLink = () => (
         letter-spacing: 0.08em;
         text-transform: uppercase;
         color: #94a3b8;
-        margin-bottom: 16px;
+        margin-bottom: 18px;
       }
-      .gtl-row {
-        display: flex;
-        align-items: flex-start;
-        gap: 0;
-        margin-bottom: 16px;
-      }
-      .gtl-row:last-of-type {
-        margin-bottom: 0;
+      .gtl-grid {
+        display: grid;
+        grid-template-columns: 1fr 24px 1fr 24px 1fr 24px 1fr;
+        grid-template-rows: auto auto;
+        row-gap: 20px;
       }
       .gtl-step {
         display: flex;
@@ -36,7 +33,6 @@ export const GetTestLink = () => (
         align-items: center;
         text-align: center;
         gap: 8px;
-        flex: 1;
       }
       .gtl-num {
         width: 28px;
@@ -58,14 +54,30 @@ export const GetTestLink = () => (
         line-height: 1.4;
       }
       .gtl-arrow {
-        flex-shrink: 0;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        padding-top: 7px;
         color: #cbd5e1;
         font-size: 16px;
-        margin-top: 6px;
-        padding: 0 4px;
+      }
+      .gtl-breadcrumb {
+        display: inline-flex;
+        align-items: center;
+        gap: 3px;
+        margin-top: 2px;
+        font-family: 'IBM Plex Mono', monospace;
+        font-size: 10px;
+        font-weight: 500;
+        color: #025450;
+        background: #e8f4f3;
+        border: 1px solid #b2d8d6;
+        padding: 2px 7px;
+        border-radius: 4px;
+        white-space: nowrap;
       }
       .gtl-note {
-        margin-top: 14px;
+        margin-top: 16px;
         padding-top: 14px;
         border-top: 1px solid #e2e8f0;
         font-size: 11px;
@@ -88,46 +100,60 @@ export const GetTestLink = () => (
     <div className="gtl-wrap">
       <div className="gtl-label">How to get a CJ test link</div>
 
-      {/* Row 1 — steps 01 to 04 */}
-      <div className="gtl-row">
+      <div className="gtl-grid">
+
+        {/* Row 1 */}
         <div className="gtl-step">
           <div className="gtl-num">01</div>
           <div className="gtl-text">Log into<br />CJ Account Manager</div>
         </div>
+
         <div className="gtl-arrow">→</div>
+
         <div className="gtl-step">
           <div className="gtl-num">02</div>
-          <div className="gtl-text">Account<br />→ Tag Testing</div>
+          <div className="gtl-text">Navigate to Tag Testing</div>
+          <span className="gtl-breadcrumb">Account › Tag Testing</span>
         </div>
+
         <div className="gtl-arrow">→</div>
+
         <div className="gtl-step">
           <div className="gtl-num">03</div>
           <div className="gtl-text">Use existing link<br />or Create Test Link</div>
         </div>
+
         <div className="gtl-arrow">→</div>
+
         <div className="gtl-step">
           <div className="gtl-num">04</div>
           <div className="gtl-text">Name the<br />test link</div>
         </div>
-      </div>
 
-      {/* Row 2 — steps 05 to 07 */}
-      <div className="gtl-row">
+        {/* Row 2 */}
         <div className="gtl-step">
           <div className="gtl-num">05</div>
           <div className="gtl-text">Enter destination URL<br />(must be https://)</div>
         </div>
+
         <div className="gtl-arrow">→</div>
+
         <div className="gtl-step">
           <div className="gtl-num">06</div>
           <div className="gtl-text">Hit<br />Save</div>
         </div>
+
         <div className="gtl-arrow">→</div>
+
         <div className="gtl-step">
           <div className="gtl-num">07</div>
           <div className="gtl-text">Click Place Test Order<br />to generate a link</div>
         </div>
-        <div style={{ flex: 1 }} />
+
+        {/* Empty cells to fill row 2 */}
+        <div />
+        <div />
+
       </div>
 
       <div className="gtl-note">
@@ -138,4 +164,4 @@ export const GetTestLink = () => (
   </div>
 );
 
-<GetTestLink/>
+<GetTestLink />
