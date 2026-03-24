@@ -50,12 +50,12 @@ All parameters listed below can be utilized regardless of your account's vertica
 <FilterableParamTable2
   description="optional parameters available for situational commissioning and reporting."
   columns={[
-    { key: "Parameter",             label: "Parameter",                  isCode: true },
-    { key: "Description",           label: "Description" },
-    { key: "ValueType",             label: "Value Type" },
-    { key: "SituationalCommissioning", label: "Situational Commissioning" },
-    { key: "CommonlyIntegrated",    label: "Commonly Integrated" },
- 		{ key: "Vertical",                    label: "Vertical" },
+    { key: "Parameter",             label: "Parameter",isCode: true, width: "150px" },
+    { key: "Description",           label: "Description",width: "150px"  },
+    { key: "ValueType",             label: "Value Type",width: "150px"  },
+    { key: "SituationalCommissioning", label: "Situational Commissioning",width: "150px"  },
+    { key: "CommonlyIntegrated",    label: "Commonly Integrated",width: "150px"  },
+ 		{ key: "Vertical",                    label: "Vertical",width: "150px"  },
   ]}
   filters={[
     {
