@@ -15,11 +15,8 @@ To take your data analysis, budget management, and optimization to the next leve
 
 # Vertical-Specific Parameters
 
-Vertical conversion parameters allow you to pass industry-specific metadata to CJ. This data enriches your reporting and allows for more granular commissioning strategies.
-
-In the table below you can filter for vertical-specific parameters in the travel, finance and network service verticals.
-
-Keep in mind all parameters listed below can be utilized regardless of your account's vertical classification. There are no restrictions on cross-vertical usage.
+Vertical conversion parameters let you send industry-specific metadata directly to CJ, enriching your reporting and enabling more targeted commissioning strategies.
+Use the table below to explore parameters specific to the travel, finance, and network service verticals. Note that any parameter in the list can be used across all verticals — your account's vertical classification does not limit which parameters you can apply.
 
 ### Situational Commissioning
 
