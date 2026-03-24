@@ -13,7 +13,7 @@ metadata:
 
 With the ongoing evolution of default browser privacy settings, deprecation of third-party cookies, and ongoing use of ad blockers, the ability to measure a marketing channel's true impact for an advertiser is at risk. To solve for this, the adoption of concurrent tracking with CJ to ensure the best measurement and insights from the channel.
 
-With concurrent tracking, brands adopt CJ tracking solutions that both run on the frontend and from backend in parallel for the same action event. Tracking the same event mitigates the risks of tracking loss without duplicating an action's impact on commissioning or reporting in CJ's platform.
+Advertisers have the ability to opt for CJ tracking solutions that both run on the frontend and from backend in parallel for the same action event. Tracking the same event mitigates the risks of tracking loss without duplicating an action's impact on commissioning or reporting in CJ's platform.
 
 ***
 
