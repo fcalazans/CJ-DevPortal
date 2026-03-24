@@ -8,46 +8,46 @@ metadata:
 ---
 # Troubleshooting & Common Errors: CJ Tracking API
 
-This guide helps developers troubleshoot CJ Tracking API integrations across three key areas:
+This guide helps developers troubleshoot CJ Tracking API integrations across three sections:
 
-* **New Orders**
-* **Restatements**
-* **Cancellations**
+- **New Orders**
+- **Restatements**
+- **Cancellations**
 
-***
+---
 
 <PreflightNote
   items={[
     "Ensure you have a valid Personal Access Token from the CJ Developer Portal.",
-    "Confirm you are using the correct endpoint (test vs production).",
+    "Confirm you are using the correct endpoint for test mode or production.",
     "Verify your token is authorized for the advertiser account.",
-    "Ensure attribution data is included (cjEvent preferred, or AID + PID).",
+    "Ensure attribution data is included. cjEvent is preferred. AID and PID may be used as fallback values.",
   ]}
 />
 
 ## Error Validation Order
 
-CJ's Tracking API processes errors in a specific hierarchy. Always resolve errors in this order:
+CJ's Tracking API processes errors in a specific hierarchy. Resolve errors in this order:
 
-1. Authentication
-2. Schema validation
-3. Authorization
-4. Field-level validation
-5. Processing
+1. Authentication errors
+2. Schema errors
+3. Authorization errors
+4. Field-level validation errors
+5. Processing errors
 
-**Important:** You will only see the next error level after fixing the current one.
+You will only see the next error level after fixing the current one.
 
-***
+---
 
 # Authentication Errors
 
-## Error #1 - Unauthorized / 401
+## Error #1: Unauthorized or 401
 
 <ExpandableParamTable
   params={[
     {
-      name: "Unauthorized / 401",
-      description: "Request rejected before processing begins.",
+      name: "Unauthorized or 401",
+      description: "The request is rejected before processing begins.",
       required: "Authentication",
       expandable: true,
       details: {
@@ -55,7 +55,7 @@ CJ's Tracking API processes errors in a specific hierarchy. Always resolve error
         examples: [
           { value: "HTTP/1.1 401 Unauthorized" }
         ],
-        note: "Common causes include a missing or expired Personal Access Token, an incorrect Authorization header format, or a token that is not associated with the advertiser account. Verify that the request uses the Authorization header in the format 'Bearer YOUR_TOKEN_HERE'. Once corrected, the API should return a GraphQL response with HTTP 200."
+        note: "Common causes include a missing or expired Personal Access Token, an incorrect Authorization header format, or a token that is not associated with the advertiser account. Verify that the request uses the Authorization header in the format Bearer YOUR_TOKEN_HERE. After fixing the issue, the API should return a GraphQL response with HTTP 200."
       },
     },
   ]}
@@ -68,11 +68,11 @@ CJ's Tracking API processes errors in a specific hierarchy. Always resolve error
   -XPOST https://tracking.api.cj.com/graphql`}
 />
 
-***
+---
 
 # Schema & Query Structure Errors
 
-## Error #2 - Field does not exist on type
+## Error #2: Field does not exist on type
 
 <ExpandableParamTable
   params={[
@@ -117,17 +117,19 @@ mutation {
 }`}
 />
 
-***
+---
 
 # New Orders
 
-## Error #3 - Order accepted but failed in processing
+Use this section to troubleshoot errors related to the `createOrders` mutation.
+
+## Error #3: Order accepted but failed in processing
 
 <ExpandableParamTable
   params={[
     {
       name: "Order accepted but failed in processing",
-      description: "The request is accepted but the order does not process successfully.",
+      description: "The request is accepted, but the order does not process successfully.",
       required: "Processing",
       expandable: true,
       details: {
@@ -135,7 +137,7 @@ mutation {
         examples: [
           { value: "Order failed processing" }
         ],
-        note: "Common causes include missing attribution data, a future eventTime, or invalid order data. Provide cjEvent when available, ensure eventTime is current or in the past, and validate all required order fields. Orders that process successfully should appear in Commission Detail within minutes."
+        note: "Common causes include missing attribution data, a future eventTime, or invalid order data. Provide cjEvent when available, ensure eventTime is current or in the past, and validate all required order fields. Successful orders should appear in Commission Detail within minutes."
       },
     },
   ]}
@@ -165,13 +167,19 @@ mutation {
 }`}
 />
 
-## Error #4 - Order ID already exists
+### Attribution Priority
+
+- **Preferred:** `cjEvent`
+- **Fallback:** `AID` and `PID`
+- If all values are present, `cjEvent` takes precedence
+
+## Error #4: Order ID already exists
 
 <ExpandableParamTable
   params={[
     {
       name: "Order ID already exists",
-      description: "Duplicate order submission detected.",
+      description: "A duplicate order submission was detected.",
       required: "Field Validation",
       expandable: true,
       details: {
@@ -181,7 +189,7 @@ mutation {
           { value: "ORDER123_1699024800" },
           { value: "ORDER123_retry1" }
         ],
-        note: "Common causes include resubmitting the same order, retry logic sending duplicates, or using non-unique order IDs. Use unique order identifiers and use restateOrders for updates instead of resending the order as a new order."
+        note: "Common causes include resubmitting the same order, retry logic sending duplicates, or using non-unique order IDs. Use unique order identifiers and use restateOrders for updates instead of sending the same order again as a new order."
       },
     },
   ]}
@@ -198,17 +206,19 @@ if (!submittedOrders.has(orderId)) {
 }`}
 />
 
-***
+---
 
 # Restatements
 
-## Error #5 - Cannot restate locked or closed order
+Use this section to troubleshoot errors related to the `restateOrders` mutation.
+
+## Error #5: Cannot restate locked or closed order
 
 <ExpandableParamTable
   params={[
     {
       name: "Cannot restate locked or closed order",
-      description: "Restatement rejected for an order that can no longer be modified.",
+      description: "The restatement is rejected because the order can no longer be modified.",
       required: "Processing",
       expandable: true,
       details: {
@@ -222,7 +232,7 @@ if (!submittedOrders.has(orderId)) {
   ]}
 />
 
-## Error #6 - Restatement would make order non-commissionable
+## Error #6: Restatement would make order non-commissionable
 
 <ExpandableParamTable
   params={[
@@ -255,26 +265,28 @@ if (!submittedOrders.has(orderId)) {
 }`}
 />
 
-### Understanding Restatement Records
+## Understanding Restatement Records
 
-When a restatement processes successfully, you will see **two new records** in Commission Detail:
+When a restatement processes successfully, you will see two new records in Commission Detail:
 
-1. A zero or reversal record for the original order
+1. A reversal record for the original order
 2. A new state record with the updated order information
 
-This provides a full audit trail while updating commission amounts.
+This creates a full audit trail while updating commission amounts.
 
-***
+---
 
 # Cancellations
 
-## Error #7 - Order requires Declined status
+Use this section to troubleshoot errors related to the `cancelOrders` mutation.
+
+## Error #7: Order requires Declined status
 
 <ExpandableParamTable
   params={[
     {
       name: "Order requires Declined status",
-      description: "Cancellation rejected because orderStatus is required.",
+      description: "The cancellation is rejected because orderStatus is required.",
       required: "Processing",
       expandable: true,
       details: {
@@ -282,7 +294,7 @@ This provides a full audit trail while updating commission amounts.
         examples: [
           { value: "Declined" }
         ],
-        note: "This usually applies to programs using open-ended locking. Include orderStatus: 'Declined' when required. For programs using standard locking, the status field may not be necessary."
+        note: "This usually applies to programs using open-ended locking. Include orderStatus with the value Declined when required. For programs using standard locking, the status field may not be necessary."
       },
     },
   ]}
@@ -307,7 +319,7 @@ This provides a full audit trail while updating commission amounts.
 }`}
 />
 
-## Error #8 - Order not found
+## Error #8: Order not found
 
 <ExpandableParamTable
   params={[
@@ -327,11 +339,21 @@ This provides a full audit trail while updating commission amounts.
   ]}
 />
 
-***
+<DynamicCodeBlock
+  label="Exact Order ID Example"
+  language="graphql"
+  snippet={`cancelOrders(input: {
+  orders: [{
+    orderId: "ORDER-123"
+  }]
+})`}
+/>
+
+---
 
 # Rate Limiting & Performance Errors
 
-## Error #9 - Too many requests or timeout
+## Error #9: Too many requests or timeout
 
 <ExpandableParamTable
   params={[
@@ -370,13 +392,13 @@ This provides a full audit trail while updating commission amounts.
 }`}
 />
 
-## Error #10 - Internal Server Error
+## Error #10: Internal Server Error
 
 <ExpandableParamTable
   params={[
     {
       name: "Internal Server Error",
-      description: "Unexpected system error during processing.",
+      description: "An unexpected system error occurs during processing.",
       required: "Server",
       expandable: true,
       details: {
@@ -412,7 +434,7 @@ This provides a full audit trail while updating commission amounts.
 }`}
 />
 
-***
+---
 
 # Test Mode vs Production
 
@@ -425,22 +447,22 @@ https://tracking.api.cj.com/graphql`}
 
 Test mode validates requests through the full validation flow but does not post transactions to production reporting.
 
-***
+---
 
 # Validation Checklist
 
-* Personal Access Token is valid and authorized
-* GraphQL query syntax is correct
-* Order IDs are unique
-* eventTime is not in the future
-* Attribution data is included
-* Batch size is under 10,000 orders
-* Currency codes use valid ISO 4217 values
-* Amounts use proper decimal format
-* Requests pass in test mode
-* Error handling is implemented
+- Personal Access Token is valid and authorized
+- GraphQL query syntax is correct
+- Order IDs are unique
+- eventTime is not in the future
+- Attribution data is included
+- Batch size is under 10,000 orders
+- Currency codes use valid ISO 4217 values
+- Amounts use proper decimal format
+- Requests pass in test mode
+- Error handling is implemented
 
-***
+---
 
 # Debugging Steps
 
@@ -468,19 +490,27 @@ Test mode validates requests through the full validation flow but does not post 
 }`}
 />
 
-***
+---
 
 # Quick Reference: Error Codes
 
-| Error Type          | HTTP Status               | Typical Cause            | Quick Fix                        |
-| ------------------- | ------------------------- | ------------------------ | -------------------------------- |
-| Authentication      | 401                       | Invalid token            | Regenerate Personal Access Token |
-| Schema Validation   | 200 + errors              | Malformed query          | Check field names and structure  |
-| Authorization       | 200 + errors              | Insufficient permissions | Verify account access level      |
-| Missing Attribution | 200 (processes but fails) | No cjEvent, AID, or PID  | Add attribution data             |
-| Duplicate Order     | 200 + errors              | Order ID exists          | Use unique IDs or restatement    |
-| Locked Order        | 200 + errors              | Past locking period      | Use cancellation instead         |
-| Rate Limiting       | 429 or timeout            | Too many requests        | Reduce batch size and add delays |
-| Internal Error      | 500                       | System issue             | Retry with exponential backoff   |
-
-<br />
+<FilterableParamTable
+  description="Use this table as a quick reference for common Tracking API error categories."
+  columns={[
+    { key: "errorType", label: "Error Type" },
+    { key: "httpStatus", label: "HTTP Status" },
+    { key: "cause", label: "Typical Cause" },
+    { key: "fix", label: "Quick Fix" },
+  ]}
+  searchKeys={["errorType", "cause", "fix"]}
+  rows={[
+    { errorType: "Authentication", httpStatus: "401", cause: "Invalid token", fix: "Regenerate Personal Access Token" },
+    { errorType: "Schema Validation", httpStatus: "200 + errors", cause: "Malformed query", fix: "Check field names and structure" },
+    { errorType: "Authorization", httpStatus: "200 + errors", cause: "Insufficient permissions", fix: "Verify account access level" },
+    { errorType: "Missing Attribution", httpStatus: "200 (processes but fails)", cause: "No cjEvent, AID, or PID", fix: "Add attribution data" },
+    { errorType: "Duplicate Order", httpStatus: "200 + errors", cause: "Order ID exists", fix: "Use unique IDs or restatement" },
+    { errorType: "Locked Order", httpStatus: "200 + errors", cause: "Past locking period", fix: "Use cancellation instead" },
+    { errorType: "Rate Limiting", httpStatus: "429 or timeout", cause: "Too many requests", fix: "Reduce batch size and add delays" },
+    { errorType: "Internal Error", httpStatus: "500", cause: "System issue", fix: "Retry with exponential backoff" },
+  ]}
+/>
