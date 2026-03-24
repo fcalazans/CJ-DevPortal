@@ -48,7 +48,7 @@ Leverage CJ's example documentation to explore the options within your organizat
 
   <Step number="03" title="Evaluate Level of Effort" description="Compare the three methods based on your team's technical resources and existing infrastructure to choose the right approach." badge="Required" />
 
-  <Step number="04" title="Engage Your CJ Team" description="Reach out to your CJ team or submit a case via the CJ Support Center to get support and build a path forward." badge="Recommended" />
+  <Step number="04" title="Engage Your CJ Team" description="Reach out to your CJ team or submit a case via the CJ Support Center to get support and build a path forward." badge="Recommended" badgeColor="#fbbf24" />
 </IntegrationSteps>
 
 <br />
