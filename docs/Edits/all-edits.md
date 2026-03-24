@@ -43,7 +43,7 @@ metadata:
 
 | Page                           | Updates Required                                                         | Owner | Status | Date Completed | Reviewed By | Review Date |
 | ------------------------------ | ------------------------------------------------------------------------ | ----- | ------ | -------------- | ----------- | ----------- |
-| Additional Vertical Parameters | Rework opening section; implement FilterableParamTable. See notes below. | Nick  | 🔴     |                |             |             |
+| Additional Vertical Parameters | Rework opening section; implement FilterableParamTable. See notes below. | Nick  | 🟡     |                |             |             |
 
 ### Additional Vertical Parameters: Detailed Notes
 
@@ -98,7 +98,7 @@ metadata:
 
 | Page               | Updates Required                                             | Owner   | Status | Date Completed | Reviewed By | Review Date |
 | ------------------ | ------------------------------------------------------------ | ------- | ------ | -------------- | ----------- | ----------- |
-| HTTP Cookie Method | Reduce detail; restructure into 3 sections. See notes below. | Alex K. | 🔴     |                |             |             |
+| HTTP Cookie Method | Reduce detail; restructure into 3 sections. See notes below. | Alex K. | 🔵     |                |             |             |
 
 ### HTTP Cookie Method: Detailed Notes
 
@@ -114,11 +114,11 @@ metadata:
 
 | Page                             | Updates Required                                                                                                      | Owner   | Status | Date Completed | Reviewed By | Review Date |
 | -------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------- | ------ | -------------- | ----------- | ----------- |
-| Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🔴     |                |             |             |
-| Magento — Installation Guide     | Combine Installation, Configuration, and Uninstallation onto one page; reformat to follow `StepList` custom component | Razvan  | 🔴     |                |             |             |
-| WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🔴     |                |             |             |
+| Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🟡     |                |             |             |
+| Magento — Installation Guide     | Combine Installation, Configuration, and Uninstallation onto one page; reformat to follow `StepList` custom component | Razvan  | 🟡     |                |             |             |
+| WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🟡     |                |             |             |
 | WooCommerce — How to Validate    | ✅ Use as reference template when setting up other validation pages                                                    |         | 🔵     |                |             |             |
-| Tealium — Implementation         | Reformat and remove sections. See notes below.                                                                        | Kevin   | 🔴     |                |             |             |
+| Tealium — Implementation         | Reformat and remove sections. See notes below.                                                                        | Kevin   | 🟢     |                |             |             |
 
 ### Tealium — Implementation: Detailed Notes
 
@@ -136,7 +136,7 @@ metadata:
 
 | Page         | Updates Required                                                                                    | Owner | Status | Date Completed | Reviewed By | Review Date |
 | ------------ | --------------------------------------------------------------------------------------------------- | ----- | ------ | -------------- | ----------- | ----------- |
-| Product Feed | Merge all content into a single code table; add reusable component at top of page. See notes below. |       | 🔴     |                |             |             |
+| Product Feed | Merge all content into a single code table; add reusable component at top of page. See notes below. | April | 🟡     |                |             |             |
 
 ### Tracking API — Product Feed: Detailed Notes
 
