@@ -112,7 +112,7 @@ attributes are required unless noted.
 
 ## Implementation Examples
 
-The examples below show how to capture the `cjevent` parameter and 
+The examples below show how to capture the `cjevent` parameter and
 set the `cje` cookie. Replace `.yoursite.com` with your actual domain.
 
 <DynamicCodeBlock
@@ -171,4 +171,6 @@ if (clickId != null && !clickId.isEmpty()) {
 
 <br />
 
-***
+<br />
+
+<br />
