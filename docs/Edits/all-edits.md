@@ -26,7 +26,7 @@ metadata:
 | New Orders Data File — Implementation | Add metadata; add link to Tracking Validation → New Orders Data File → Testing & Validation at end of page |       | 🔴     |                |             |             |
 | Server-to-Server — Overview           | Add metadata                                                                                               |       | 🔴     |                |             |             |
 | Server-to-Server — Implementation     | Add metadata; add link to Tracking Validation → Server to Server → Testing & Validation at end of page     |       | 🔴     |                |             |             |
-| Concurrent Tracking — Overview        | Redo full page design. See notes below.                                                                    |       | 🔴     |                |             |             |
+| Concurrent Tracking — Overview        | Redo full page design. See notes below.                                                                    | Mac   | 🔴     |                |             |             |
 
 ### Concurrent Tracking — Overview: Detailed Notes
 
