@@ -23,9 +23,9 @@ metadata:
   <IntegrationSteps title="Plugin Installation">
     <Step title="Access WordPress Admin" description="Navigate to /wp-admin/ and log in with administrator credentials." badge="Step 1" badgeColor="#6b7280" href="#step-1" />
 
-    <Step title="Navigate to Plugins" description="Click &#x22;Plugins&#x22; in the sidebar, then select &#x22;Add New&#x22;." badge="Step 2" badgeColor="#6b7280" href="#step-2" />
+    <Step title="Navigate to Plugins" description={"Click \"Plugins\" in the sidebar, then select \"Add New\"."} badge="Step 2" badgeColor="#6b7280" href="#step-2" />
 
-    <Step title="Search & Install the Plugin" description="Search for &#x22;CJ Affiliate&#x22; and install &#x22;CJ Affiliate Network Integration&#x22;." badge="Step 3" badgeColor="#6b7280" href="#step-3" />
+    <Step title="Search & Install the Plugin" description={"Search for \"CJ Affiliate\" and install \"CJ Affiliate Network Integration\"."} badge="Step 3" badgeColor="#6b7280" href="#step-3" />
 
     <Step title="Activate & Configure" description="Activate the plugin, then enter your Action ID, Tag ID, and Enterprise ID." badge="Complete" badgeColor="#047857" href="#step-4" />
   </IntegrationSteps>
