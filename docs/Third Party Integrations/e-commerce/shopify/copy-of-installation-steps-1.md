@@ -31,6 +31,12 @@ export default function ShopifyInstallationSteps() {
   return (
     <div>
 
+      {/* ─── Page intro ───────────────────────────────────────────────────── */}
+
+      <p>Install and configure the CJ Network App on Shopify to enable affiliate tracking via a custom pixel — no code required.</p>
+
+      {/* ─── Before You Implement ─────────────────────────────────────────── */}
+
       <div className="readme-tailwind">
         <div className="preflight">
           <div className="preflight__header">
@@ -46,9 +52,38 @@ export default function ShopifyInstallationSteps() {
         </div>
       </div>
 
+      {/* ─── Overview ─────────────────────────────────────────────────────── */}
+
+      <h1>Overview</h1>
+
+      <p>CJ's turnkey plugins make it easy for global advertisers with ecommerce stores — on platforms like Magento, WordPress, Shoplazza, and more — to integrate with the CJ Network. The Shopify–CJ Network Integration Plugin (launched October 2020) allows advertisers to tap into the full spectrum of benefits offered by CJ's Universal Tag and seamlessly join the CJ Network within minutes.</p>
+
+      <div className="readme-tailwind">
+        <div className="feature-grid">
+          <div className="feature-grid__item">
+            <div className="feature-grid__title">⚡ Fast Setup</div>
+            <div className="feature-grid__desc">Go live in minutes with a guided installation flow — no custom development required.</div>
+          </div>
+          <div className="feature-grid__item">
+            <div className="feature-grid__title">🛒 Order Tracking</div>
+            <div className="feature-grid__desc">Capture conversions and item-level purchase data via Shopify's Custom Pixel sandbox.</div>
+          </div>
+          <div className="feature-grid__item">
+            <div className="feature-grid__title">🌐 Universal Tag</div>
+            <div className="feature-grid__desc">Unlocks the full CJ Universal Tag feature set including cross-channel journey tracking.</div>
+          </div>
+          <div className="feature-grid__item">
+            <div className="feature-grid__title">🔒 Privacy Safe</div>
+            <div className="feature-grid__desc">Only pseudonymised data used. No PII such as address or phone numbers is stored.</div>
+          </div>
+        </div>
+      </div>
+
       {/* ─── Step 1 — Install the CJ Network App ─────────────────────────── */}
 
       <h1>Step 1 — Install the CJ Network App</h1>
+
+      <p>Install the CJ Network App directly from the Shopify App Store to add affiliate tracking to your store.</p>
 
       <div className="readme-tailwind">
         <StepList
@@ -62,9 +97,17 @@ export default function ShopifyInstallationSteps() {
         />
       </div>
 
+      <div className="readme-tailwind">
+        <div className="callout callout--warning">
+          <strong>Troubleshooting:</strong> If the app page doesn't load, check for pop-up blockers in your browser's address bar and ensure pop-ups and redirects are allowed for <code className="step-list__code">apps.shopify.com</code>.
+        </div>
+      </div>
+
       {/* ─── Step 2 — Configure Plugin Settings ──────────────────────────── */}
 
       <h1>Step 2 — Configure Plugin Settings</h1>
+
+      <p>After installation, configure your CJ credentials and tax settings before copying the tracking code.</p>
 
       <h2>2.1 — Add Your Account IDs</h2>
 
@@ -88,6 +131,12 @@ export default function ShopifyInstallationSteps() {
             { n: "2", body: <>Check the <strong>tax exclusion box</strong> if your Shopify product prices <em>include</em> taxes. Leave unchecked if your product prices <em>exclude</em> taxes.</> },
           ]}
         />
+      </div>
+
+      <div className="readme-tailwind">
+        <div className="callout callout--warning">
+          <strong>⚠️ Important:</strong> CJ calculates commissions based on pre-tax amounts. Incorrect tax settings will cause inaccurate commission calculations for your publishers.
+        </div>
       </div>
 
       <h2>2.3 — Save Configuration</h2>
@@ -114,9 +163,17 @@ export default function ShopifyInstallationSteps() {
         />
       </div>
 
+      <div className="readme-tailwind">
+        <div className="callout callout--note">
+          🔔 If you need custom tracking code modifications, use the script provided directly by your CJ CIE team instead of the default snippet.
+        </div>
+      </div>
+
       {/* ─── Step 3 — Create Custom Pixel ────────────────────────────────── */}
 
       <h1>Step 3 — Create Custom Pixel</h1>
+
+      <p>Shopify uses a Custom Pixel to execute the CJ tracking code at the browser level. Create the pixel container before adding the tracking code.</p>
 
       <div className="readme-tailwind">
         <StepList
@@ -135,6 +192,8 @@ export default function ShopifyInstallationSteps() {
 
       <h1>Step 4 — Configure Privacy Settings</h1>
 
+      <p>Shopify requires privacy setting selections for all Custom Pixels. Review CJ's data practices before making your selections.</p>
+
       <div className="readme-tailwind">
         <StepList
           color="#025450"
@@ -145,9 +204,17 @@ export default function ShopifyInstallationSteps() {
         />
       </div>
 
+      <div className="readme-tailwind">
+        <div className="callout callout--warning">
+          <strong>⚠️ Important:</strong> CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements before confirming your settings.
+        </div>
+      </div>
+
       {/* ─── Step 5 — Add Tracking Code ──────────────────────────────────── */}
 
       <h1>Step 5 — Add Tracking Code</h1>
+
+      <p>Paste the CJ tracking script copied in Step 2.4 into the custom pixel's code field.</p>
 
       <div className="readme-tailwind">
         <StepList
@@ -161,9 +228,17 @@ export default function ShopifyInstallationSteps() {
         />
       </div>
 
+      <div className="readme-tailwind">
+        <div className="callout callout--danger">
+          <strong>❗️ Do NOT</strong> copy example code shown in any screenshot. Your unique tracking script must be copied directly from the CJ Tracking section in the CJ Network App within your Shopify Admin. Using a generic or example script will result in failed tracking.
+        </div>
+      </div>
+
       {/* ─── Step 6 — Activate Custom Pixel ──────────────────────────────── */}
 
       <h1>Step 6 — Activate Custom Pixel</h1>
+
+      <p>After saving your tracking code, connect the pixel to make it active on your storefront.</p>
 
       <div className="readme-tailwind">
         <StepList
@@ -180,7 +255,11 @@ export default function ShopifyInstallationSteps() {
 
       <h1>Step 7 — Test Integration</h1>
 
+      <p>After connecting your pixel, verify it is loading correctly before proceeding to full end-to-end testing with your CJ team.</p>
+
       <h2>7.1 — Verify Pixel Installation</h2>
+
+      <p>Use Shopify's built-in Pixel Helper to confirm the pixel container is active on your storefront.</p>
 
       <div className="readme-tailwind">
         <StepList
@@ -194,7 +273,15 @@ export default function ShopifyInstallationSteps() {
         />
       </div>
 
+      <div className="readme-tailwind">
+        <div className="callout callout--note">
+          🔔 This test only confirms the pixel container is loading. It does not validate conversion event data or end-to-end tracking accuracy.
+        </div>
+      </div>
+
       <h2>7.2 — End-to-End Testing with Your CJ Team</h2>
+
+      <p>Once you've confirmed the pixel is loading, work with your CJ CIE team to validate the full data flow.</p>
 
       <div className="readme-tailwind">
         <StepList
@@ -205,6 +292,14 @@ export default function ShopifyInstallationSteps() {
             { n: "3", body: <>Confirm that order values, product data, and attribution all match between your <strong>Shopify Admin</strong> and CJ's records.</> },
           ]}
         />
+      </div>
+
+      {/* ─── Need Help ────────────────────────────────────────────────────── */}
+
+      <div className="readme-tailwind">
+        <div className="callout callout--info">
+          🔧 <strong>Need Help?</strong> Contact your CJ Client Integration Engineer for assistance with installation, configuration, or credential questions. You can also submit a support request via the developer portal.
+        </div>
       </div>
 
     </div>
