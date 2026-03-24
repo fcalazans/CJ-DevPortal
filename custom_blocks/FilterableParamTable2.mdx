@@ -27,7 +27,7 @@ export const FilterableParamTable2 = ({ columns, filters = [], rows, searchKeys,
   const s = {
     wrapper: {
       fontFamily: "'Inter', sans-serif",
-      maxWidth: "100%",
+      maxWidth: "600px",
     },
     controls: {
       display: "flex",
@@ -92,7 +92,8 @@ export const FilterableParamTable2 = ({ columns, filters = [], rows, searchKeys,
       marginBottom: "10px",
     },
     table: {
-      width: "auto",         // ← changed from "100%"
+      width: "100%",
+      maxWidth: "600px",
       borderCollapse: "collapse",
       borderSpacing: 0,
     },
