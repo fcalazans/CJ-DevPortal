@@ -40,7 +40,7 @@ Situational Commissioning leverages vertical parameters to enable flexible, attr
 
 > ⚠️ **Important**: Vertical parameters are only available at the **Order Level**. Item-level vertical parameters are not currently supported.
 
-## All Verticals Parameters
+# All Verticals Parameters
 
 All parameters listed below can be utilized regardless of your account's vertical classification. There are no restrictions on cross-vertical usage.
 
@@ -207,13 +207,13 @@ All parameters listed below can be utilized regardless of your account's vertica
 * **Standard** = Commonly integrated parameter
 * **Yes** = Frequently used for both reporting and Situational Commissioning
 
-## Next Steps
+# Next Steps
 
 * Review parameters relevant to your business model
 * Consult with your CJ team about implementation
 * Review tracking method documentation for parameter integration
 * Test parameters in your development environment before production deployment
 
-## Support
+# Support
 
 Questions about implementing vertical parameters? Contact your CJ account team or submit a case via the [CJ Support Center](https://support.cj.com).
