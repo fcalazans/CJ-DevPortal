@@ -8,6 +8,53 @@ hidden: true
 metadata:
   robots: index
 ---
+import { useState } from "react";
+
+export const FeatureGrid = ({ children }) => (
+  <div style={{
+    display: "grid",
+    gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+    gap: "12px",
+  }}>
+    {children}
+  </div>
+);
+
+export const FeatureWhite = ({ icon, title, description }) => {
+  const [hovered, setHovered] = useState(false);
+  return (
+    <div
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
+      style={{
+        background: hovered ? "#ffffff" : "#f8fafc",
+        borderRadius: "12px",
+        padding: "24px",
+        border: "1px solid",
+        borderColor: hovered ? "#cbd5e1" : "#e2e8f0",
+        transition: "all 0.2s ease",
+        boxShadow: hovered ? "0 4px 12px rgba(0,0,0,0.05)" : "none",
+        cursor: "pointer",
+      }}
+    >
+      <div style={{ fontSize: "24px", marginBottom: "12px" }}>{icon}</div>
+      <div style={{
+        fontSize: "15px",
+        fontWeight: 600,
+        color: "#0f172a",
+        marginBottom: "8px",
+        fontFamily: "'IBM Plex Sans', sans-serif",
+      }}>{title}</div>
+      <div style={{
+        fontSize: "13px",
+        color: "#475569",
+        lineHeight: 1.6,
+        fontFamily: "'IBM Plex Sans', sans-serif",
+      }}>{description}</div>
+    </div>
+  );
+};
+
 export const StepList = ({ steps, color = "#92400e" }) => (
   <div className="step-list">
     {steps.map(({ n, body }, i, arr) => (
@@ -59,24 +106,12 @@ export default function ShopifyInstallationSteps() {
       <p>CJ's turnkey plugins make it easy for global advertisers with ecommerce stores — on platforms like Magento, WordPress, Shoplazza, and more — to integrate with the CJ Network. The Shopify–CJ Network Integration Plugin (launched October 2020) allows advertisers to tap into the full spectrum of benefits offered by CJ's Universal Tag and seamlessly join the CJ Network within minutes.</p>
 
       <div className="readme-tailwind">
-        <div className="feature-grid">
-          <div className="feature-grid__item">
-            <div className="feature-grid__title">⚡ Fast Setup</div>
-            <div className="feature-grid__desc">Go live in minutes with a guided installation flow — no custom development required.</div>
-          </div>
-          <div className="feature-grid__item">
-            <div className="feature-grid__title">🛒 Order Tracking</div>
-            <div className="feature-grid__desc">Capture conversions and item-level purchase data via Shopify's Custom Pixel sandbox.</div>
-          </div>
-          <div className="feature-grid__item">
-            <div className="feature-grid__title">🌐 Universal Tag</div>
-            <div className="feature-grid__desc">Unlocks the full CJ Universal Tag feature set including cross-channel journey tracking.</div>
-          </div>
-          <div className="feature-grid__item">
-            <div className="feature-grid__title">🔒 Privacy Safe</div>
-            <div className="feature-grid__desc">Only pseudonymised data used. No PII such as address or phone numbers is stored.</div>
-          </div>
-        </div>
+        <FeatureGrid>
+          <FeatureWhite icon="⚡" title="Fast Setup"     description="Go live in minutes with a guided installation flow — no custom development required." />
+          <FeatureWhite icon="🛒" title="Order Tracking" description="Capture conversions and item-level purchase data via Shopify's Custom Pixel sandbox." />
+          <FeatureWhite icon="🌐" title="Universal Tag"  description="Unlocks the full CJ Universal Tag feature set including cross-channel journey tracking." />
+          <FeatureWhite icon="🔒" title="Privacy Safe"   description="Only pseudonymised data used. No PII such as address or phone numbers is stored." />
+        </FeatureGrid>
       </div>
 
       {/* ─── Step 1 — Install the CJ Network App ─────────────────────────── */}
