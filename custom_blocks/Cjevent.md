@@ -402,28 +402,6 @@ export const CJEventOverview = () => (
         <strong>Implementation note:</strong> You must capture <code>cjevent</code> from the landing page URL and store it as a server-side cookie named <code>cje</code> — not a client-side cookie — to ensure it survives browser-level cookie restrictions and ITP (Intelligent Tracking Prevention).
       </span>
     </div>
-
-    {/* Next steps */}
-    <p className="cje-section-heading">Next steps</p>
-    <div className="cje-next">
-
-      <a className="cje-next-link" href="/docs/server-side-cookie">
-        <span>Server-Side Cookie — How to capture and store <code>cjevent</code> correctly</span>
-        <span className="cje-next-link-arrow">→</span>
-      </a>
-
-      <a className="cje-next-link" href="/docs/page-visit-tags">
-        <span>Page Visit Tags — Tracking browsing activity across your site</span>
-        <span className="cje-next-link-arrow">→</span>
-      </a>
-
-      <a className="cje-next-link" href="/docs/conversion-tag">
-        <span>Conversion Tag — Passing <code>cjevent</code> at checkout to report transactions</span>
-        <span className="cje-next-link-arrow">→</span>
-      </a>
-
-    </div>
-
   </div>
 );
 
