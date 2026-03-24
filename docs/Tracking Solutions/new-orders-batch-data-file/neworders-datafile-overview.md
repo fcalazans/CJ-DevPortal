@@ -50,3 +50,7 @@ metadata:
     <TrackingMethod icon="🔗" title="S2S Postback" description="Send real-time server-to-server postback requests to CJ upon conversion. No browser dependency required." />
   </div>
 </SectionWhite>
+
+<DataFileUpload />
+
+<br />
