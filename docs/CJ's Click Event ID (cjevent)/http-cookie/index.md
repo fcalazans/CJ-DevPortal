@@ -6,11 +6,7 @@ icon: far fa-cookie
 metadata:
   robots: index
 ---
-<br />
-
-Capture CJ's Click ID and store it in a server-side HTTP cookie to
-ensure accurate conversion attribution across redirects and multi-step
-purchase flows.
+**Capture CJ's Click ID and store it in a server-side HTTP cookie to ensure accurate conversion attribution across redirects and multi-step purchase flows.**
 
 ***
 
