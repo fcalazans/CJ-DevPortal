@@ -10,10 +10,6 @@ metadata:
 
 Get quick solutions to common issues when working with CJ's Tracking API for new orders, restatements, and cancellations. This guide helps developers and technical users resolve errors efficiently.
 
-**Time to resolve most issues:** 5-15 minutes  
-**Audience:** Developers, Technical Integrators  
-**API Type:** GraphQL
-
 ***
 
 ## Prerequisites
