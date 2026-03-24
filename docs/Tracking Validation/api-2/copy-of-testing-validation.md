@@ -6,6 +6,223 @@ icon: far fa-cart-circle-check
 metadata:
   robots: index
 ---
+# Create the markdown file with the content
+content = """# Troubleshooting New Orders API Validation
+
+This guide helps validate your `createOrders` integration and troubleshoot common errors before moving to production.
+
+---
+
+<PreflightNote
+  items={[
+    "Ensure your Personal Access Token is valid and authorized for the advertiser account.",
+    "All requests should be tested in test mode before sending production traffic.",
+  ]}
+/>
+
+---
+
+## Validation Order
+
+Errors are typically returned in the following order. Always resolve the first error before moving forward.
+
+1. Authentication  
+2. Schema validation  
+3. Authorization  
+4. Field validation  
+5. Processing  
+
+---
+
+## Common Validation Errors
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "Unauthorized / 401",
+      description: "The request was rejected before validation started.",
+      required: "Authentication",
+      expandable: true,
+      details: {
+        type: "Error",
+        note: "Occurs when authentication fails.",
+        additional: [
+          "Missing or expired Personal Access Token",
+          "Incorrect Authorization header format",
+          "Token not associated with the advertiser account"
+        ],
+        resolution: [
+          "Use header: Authorization: Bearer YOUR_TOKEN",
+          "Generate a new token if needed",
+          "Verify correct advertiser account"
+        ],
+        expected: "Request proceeds to schema validation."
+      },
+    },
+    {
+      name: "Schema validation error",
+      description: "The GraphQL request structure is invalid.",
+      required: "Schema",
+      expandable: true,
+      details: {
+        type: "GraphQL",
+        note: "Occurs when request fields or structure are incorrect.",
+        additional: [
+          "Misspelled field names",
+          "Incorrect mutation name",
+          "Wrong field casing"
+        ],
+        resolution: [
+          "Use createOrders (not createOrder)",
+          "Verify orderId, cjEvent fields",
+          "Match request with current schema"
+        ],
+        expected: "Request passes schema validation."
+      },
+    },
+    {
+      name: "Order accepted but failed in processing",
+      description: "The request passed validation but failed during processing.",
+      required: "Processing",
+      expandable: true,
+      details: {
+        type: "Processing",
+        note: "Occurs after request is accepted but cannot be completed.",
+        additional: [
+          "Missing attribution data",
+          "eventTime is in the future",
+          "Invalid or incomplete order data"
+        ],
+        resolution: [
+          "Use cjEvent when available",
+          "Ensure eventTime is current or past (ISO 8601)",
+          "Review order-level error response"
+        ],
+        expected: "Order processes successfully once corrected."
+      },
+    },
+    {
+      name: "Order ID already exists",
+      description: "The order has already been submitted.",
+      required: "Validation",
+      expandable: true,
+      details: {
+        type: "Deduplication",
+        note: "Duplicate order submissions are not allowed.",
+        additional: [
+          "Same order submitted multiple times",
+          "Retry logic without deduplication",
+          "Non-unique order IDs"
+        ],
+        resolution: [
+          "Ensure orderId is unique",
+          "Track submitted orders",
+          "Use restateOrders for updates"
+        ],
+        expected: "Each order is submitted only once."
+      },
+    },
+    {
+      name: "Too many requests / timeout",
+      description: "Request volume or concurrency is too high.",
+      required: "Performance",
+      expandable: true,
+      details: {
+        type: "Rate limiting",
+        note: "Occurs when system limits are exceeded.",
+        additional: [
+          "Large batch sizes",
+          "Too many concurrent requests",
+          "High request frequency"
+        ],
+        resolution: [
+          "Reduce batch size",
+          "Add delay between requests",
+          "Implement throttling or queueing"
+        ],
+        expected: "Requests complete consistently."
+      },
+    },
+    {
+      name: "Internal Server Error",
+      description: "The request could not be completed due to a server issue.",
+      required: "Processing",
+      expandable: true,
+      details: {
+        type: "Server",
+        note: "Usually temporary or environment-related.",
+        additional: [
+          "Temporary service disruption",
+          "High system load",
+          "Malformed data"
+        ],
+        resolution: [
+          "Retry with exponential backoff",
+          "Validate payload in test mode",
+          "Log request and response"
+        ],
+        expected: "Retries succeed or issue can be escalated."
+      },
+    },
+  ]}
+/>
+
+---
+
+## Test vs Production Endpoints
+
+<DynamicCodeBlock
+  label="Endpoints"
+  language="text"
+  snippet={`Test: https://tracking-test.api.cj.com/graphql
+Production: https://tracking.api.cj.com/graphql`}
+/>
+
+Test mode validates requests but does not post transactions to reporting.
+
+---
+
+## Validation Checklist
+
+Before moving to production, confirm:
+
+- Token is valid  
+- GraphQL mutation is correct  
+- `orderId` is unique  
+- `eventTime` is not in the future  
+- Attribution data is included (`cjEvent` preferred)  
+- Batch size is within limits  
+- Currency and amounts are valid  
+- Retry logic is implemented  
+- Request passes in test mode  
+
+---
+
+## Debugging Tips
+
+- Fix the first error returned  
+- Log full request and response  
+- Test with a single order instead of a batch  
+- Compare failing vs working requests  
+- Review the GraphQL `errors` object  
+
+---
+
+## Related Flows
+
+- Use `restateOrders` to update an order  
+- Use `cancelOrders` to cancel an order  
+- Some updates may fail if the order is locked  
+"""
+
+file_path = "/mnt/data/new_orders_troubleshooting.md"
+with open(file_path, "w") as f:
+    f.write(content)
+
+file_path
+
+--------------------------------------
+OLD
 # Troubleshooting & Common Errors: CJ Tracking API
 
 Get quick solutions to common issues when working with CJ's Tracking API for new orders, restatements, and cancellations. This guide helps developers and technical users resolve errors efficiently.
