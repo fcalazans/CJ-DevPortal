@@ -17,12 +17,6 @@ To improve your data analysis, budget management and optimization, we recommend 
 
 Vertical conversion parameters allow you to pass industry-specific metadata to CJ. This data enriches your reporting and allows for more granular commissioning strategies.
 
-### Jump to Your Industry
-
-* [Travel Verticals](#travel-verticals)
-* [Finance Verticals](#finance-verticals)
-* [Network Service Verticals](#network-service-verticals)
-
 ### Situational Commissioning
 
 Situational Commissioning leverages vertical parameters to enable flexible, attribute-based commission structures. Instead of a single commission rate, you can vary rates based on specific purchase characteristics.
