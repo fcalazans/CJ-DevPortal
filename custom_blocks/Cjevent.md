@@ -427,6 +427,6 @@ export const CJEventOverview = () => (
   </div>
 );
 
-<br />
+<CJEventOverview />
 
 <br />
