@@ -47,7 +47,7 @@ All parameters listed below can be utilized regardless of your account's vertica
 <br />
 
 <FilterableParamTable
-  description="54 optional parameters available for situational commissioning and reporting."
+  description="optional parameters available for situational commissioning and reporting."
   columns={[
     { key: "Parameter",             label: "Parameter",                  isCode: true },
     { key: "Description",           label: "Description" },
