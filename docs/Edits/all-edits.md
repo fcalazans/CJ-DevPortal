@@ -114,9 +114,9 @@ metadata:
 
 | Page                             | Updates Required                                                                                                      | Owner   | Status | Date Completed | Reviewed By | Review Date |
 | -------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------- | ------ | -------------- | ----------- | ----------- |
-| Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🔴     |                |             |             |
-| Magento — Installation Guide     | Combine Installation, Configuration, and Uninstallation onto one page; reformat to follow `StepList` custom component | Razvan  | 🔴     |                |             |             |
-| WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🔴     |                |             |             |
+| Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🟡     |                |             |             |
+| Magento — Installation Guide     | Combine Installation, Configuration, and Uninstallation onto one page; reformat to follow `StepList` custom component | Razvan  | 🟡     |                |             |             |
+| WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🟡     |                |             |             |
 | WooCommerce — How to Validate    | ✅ Use as reference template when setting up other validation pages                                                    |         | 🔵     |                |             |             |
 | Tealium — Implementation         | Reformat and remove sections. See notes below.                                                                        | Kevin   | 🟢     | 3/23/26        |             |             |
 
