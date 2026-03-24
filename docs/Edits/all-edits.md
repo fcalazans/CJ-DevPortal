@@ -91,9 +91,9 @@ metadata:
 
 | Page                             | Updates Required                                                                                                      | Owner   | Status | Due Date | Date Completed | Reviewed By | Review Date |
 | -------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------- | ------ | :------- | -------------- | ----------- | ----------- |
-| Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🟡     | 3/24     |                |             |             |
+| Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🟢     | 3/24     |                |             |             |
 | Magento — Installation Guide     | Combine Installation, Configuration, and Uninstallation onto one page; reformat to follow `StepList` custom component | Razvan  | 🟡     | 3/24     |                |             |             |
-| WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🟡     | 3/25     |                |             |             |
+| WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🟢     | 3/25     |                |             |             |
 | WooCommerce — How to Validate    | ✅ Use as reference template when setting up other validation pages                                                    |         | 🔵     | 3/26     |                |             |             |
 | Tealium — Implementation         | Reformat and remove sections. See notes below.                                                                        | Kevin   | 🟢     | 3/24     | 3/24/26        |             |             |
 
@@ -157,7 +157,7 @@ metadata:
 | --------------------------------------------- | ------------------------------------- | ----- | ------ | :------- | -------------- | ----------- | ----------- |
 | `cjevent` brief overview                      | HTTP Cookie Method + others TBD       | Kevin | 🟢     | 3/24     | 3/24           |             |             |
 | How to grab a test link                       | All Testing & Validation pages        | Kevin | 🟢     | 3/24     | 3/24           |             |             |
-| Commissionable subtotal calculation explainer | S2S Testing & Validation + others TBD | Kevin | 🔵     | 3/24     |                |             |             |
+| Commissionable subtotal calculation explainer | S2S Testing & Validation + others TBD | Kevin | 🟢     | 3/24     | 3/24           |             |             |
 | How to upload a Data File                     | Cancellations + others TBD            | Kevin | 🔵     | 3/24     |                |             |             |
 | Tracking API pre-requisites (URLs + auth)     | All Tracking API pages                | Kevin | 🔵     | 3/24     |                |             |             |
 
