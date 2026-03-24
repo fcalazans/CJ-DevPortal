@@ -3,6 +3,22 @@ title: Overview
 deprecated: false
 hidden: true
 metadata:
+  title: CJ New Orders API | GraphQL Affiliate Order Tracking
+  description: >-
+    Submit affiliate orders via CJ's GraphQL API. Implement the createOrders
+    mutation for real-time attribution, situational commissioning, and full
+    order lifecycle management.
+  keywords:
+    - createOrders mutation
+    - CJ GraphQL API
+    - Commission Junction API
+    - affiliate order tracking API
+    - server-side affiliate tracking
+    - real-time affiliate attribution
+    - situational commissioning
+    - affiliate conversion tracking
+    - CJ order lifecycle API
+    - affiliate API integration
   robots: index
 ---
 # New Orders API
