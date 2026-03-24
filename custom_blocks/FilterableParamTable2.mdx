@@ -207,6 +207,11 @@ export const FilterableParamTable2 = ({ columns, filters = [], rows, searchKeys,
         </p>
       )}
       <table style={s.table}>
+        <colgroup>
+          {columns.map((col) => (
+            <col key={col.key} style={{ width: col.width || "auto" }} />
+          ))}
+        </colgroup>
         <thead>
           <tr>
             {columns.map((col, i) => (
@@ -243,4 +248,3 @@ export const FilterableParamTable2 = ({ columns, filters = [], rows, searchKeys,
     </div>
   );
 };
-
