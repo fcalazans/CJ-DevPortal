@@ -1,8 +1,6 @@
 ---
 name: DataFileUpload
 ---
-<br />
-
 export const DataFileUpload = () => (
   <div style={{ fontFamily: "'IBM Plex Sans', sans-serif", color: "#1e293b", padding: "0 0 2rem" }}>
 
