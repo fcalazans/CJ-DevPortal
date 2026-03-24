@@ -51,7 +51,7 @@ All parameters listed below can be utilized regardless of your account's vertica
   description="optional parameters available for situational commissioning and reporting."
   columns={[
     { key: "Parameter", label: "Parameter", isCode: true, width: "180px" },
-  { key: "Description", label: "Description", width: "5%" },
+  { key: "Description", label: "Description", width: "10%" },
   { key: "ValueType", label: "Value Type", width: "20%" },
   { key: "SituationalCommissioning", label: "Situational Commissioning", width: "130px" },
   { key: "CommonlyIntegrated", label: "Commonly Integrated", width: "120px" },
