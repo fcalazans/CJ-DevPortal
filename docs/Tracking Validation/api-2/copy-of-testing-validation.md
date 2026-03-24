@@ -6,8 +6,6 @@ icon: far fa-cart-circle-check
 metadata:
   robots: index
 ---
-
-
 # Troubleshooting & Common Errors: CJ Tracking API
 
 Get quick solutions to common issues when working with CJ's Tracking API for new orders, restatements, and cancellations. This guide helps developers and technical users resolve errors efficiently.
@@ -578,14 +576,6 @@ Verify order status:
 2. Navigate to Commission Detail report
 3. Search by order ID, date range, or commission ID
 4. Review transaction history and corrections
-
-### Contact CJ Support
-
-For unresolved issues:
-
-* **Email:** [support@cj.com](mailto:support@cj.com)
-* **Subject:** Include "Tracking API" and error type
-* **Include:** Request/response samples, order IDs, timestamps
 
 ### Developer Resources
 
