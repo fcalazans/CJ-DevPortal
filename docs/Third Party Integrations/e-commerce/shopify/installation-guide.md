@@ -59,11 +59,7 @@ Install the CJ Network App directly from the Shopify App Store to add affiliate 
   ]}
 />
 
-<Callout icon="📷" theme="default">
-
-
-  <Image align="center" border={true} width="500px" src="https://files.readme.io/37524eac0aa828d978de32c0b469637b89938bca8e2b6b57467a3bda72a521d1-sc-3.png" className="border" />
-</Callout>
+<Image align="center" border={true} width="500px" src="https://files.readme.io/37524eac0aa828d978de32c0b469637b89938bca8e2b6b57467a3bda72a521d1-sc-3.png" className="border" />
 
 ⚠️ **Troubleshooting:** If the app page doesn't load, check for pop-up blockers in your browser's address bar and ensure pop-ups and redirects are allowed for `apps.shopify.com`.
 
