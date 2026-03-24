@@ -118,17 +118,17 @@ metadata:
 | Magento — Installation Guide     | Combine Installation, Configuration, and Uninstallation onto one page; reformat to follow `StepList` custom component | Razvan  | 🔴     |                |             |             |
 | WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🔴     |                |             |             |
 | WooCommerce — How to Validate    | ✅ Use as reference template when setting up other validation pages                                                    |         | 🔵     |                |             |             |
-| Tealium — Implementation         | Reformat and remove sections. See notes below.                                                                        | Kevin   | 🔴     |                |             |             |
+| Tealium — Implementation         | Reformat and remove sections. See notes below.                                                                        | Kevin   | 🟢     | 3/23/26        |             |             |
 
 ### Tealium — Implementation: Detailed Notes
 
-* [ ] Reconfigure Five Steps to CJ Integration to use the Dark Grid Box component
-* [ ] Remove "Before you Begin" section
-* [ ] Remove RP section
-* [ ] Reformat remaining content to follow `StepList` format
-* [ ] Remove "Set Up Concurrent Tracking" section
-* [ ] Remove Test and Publish section
-* [ ] Remove Troubleshooting section
+* [x] Reconfigure Five Steps to CJ Integration to use the Dark Grid Box component
+* [x] Remove "Before you Begin" section
+* [x] Remove RP section
+* [x] Reformat remaining content to follow `StepList` format
+* [x] Remove "Set Up Concurrent Tracking" section
+* [x] Remove Test and Publish section
+* [x] Remove Troubleshooting section
 
 ***
 
@@ -153,7 +153,7 @@ metadata:
 | Page          | Updates Required                                                                                                                   | Owner | Status | Date Completed | Reviewed By | Review Date |
 | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ----- | ------ | -------------- | ----------- | ----------- |
 | Product Feed  | Update to reference all data from original dev portal section; implement searchable/filterable table component to reduce scrolling |       | 🔴     |                |             |             |
-| Restatements  | Multiple changes. See notes below.                                                                                                 | Dasha | 🟡     |                |             |             |
+| Restatements  | Multiple changes. See notes below.                                                                                                 | Dasha | 🔴     |                |             |             |
 | Cancellations | Multiple changes. See notes below.                                                                                                 |       | 🔴     |                |             |             |
 
 ### Restatements: Detailed Notes
