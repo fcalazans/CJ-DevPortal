@@ -11,7 +11,7 @@ link:
 metadata:
   robots: index
 ---
-To improve your data analysis, budget management and optimization, we recommend enhancing your integration by adding more vertical parameters. Before you proceed, please consult with the CJ team. This will help ensure that the new parameters are compatible with your existing tracking method and are in line with your business goals.
+To take your data analysis, budget management, and optimization to the next level, consider expanding your integration with additional vertical parameters. However, be sure to check in with the CJ team first — they'll help confirm that the new parameters align with your current tracking setup and overall business objectives.
 
 # Vertical-Specific Parameters
 
