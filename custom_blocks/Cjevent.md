@@ -289,55 +289,6 @@ export const CJEventOverview = () => (
       </div>
     </div>
 
-    {/* Why it matters */}
-    <p className="cje-section-heading">Why it matters</p>
-    <div className="cje-cards">
-
-      <div className="cje-card">
-        <div className="cje-card-icon">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-            <path d="M2 8h12M8 2l6 6-6 6" stroke="#025450" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
-        </div>
-        <div className="cje-card-title">Attribution</div>
-        <div className="cje-card-desc">Links every sale or lead back to the specific publisher and click that drove it.</div>
-      </div>
-
-      <div className="cje-card">
-        <div className="cje-card-icon">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-            <circle cx="8" cy="8" r="5.5" stroke="#025450" strokeWidth="1.5" />
-            <path d="M8 5v3l2 2" stroke="#025450" strokeWidth="1.5" strokeLinecap="round" />
-          </svg>
-        </div>
-        <div className="cje-card-title">Session durability</div>
-        <div className="cje-card-desc">Persists across the customer journey via a server-side cookie, surviving browser restrictions.</div>
-      </div>
-
-      <div className="cje-card">
-        <div className="cje-card-icon">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-            <rect x="2" y="4" width="12" height="9" rx="2" stroke="#025450" strokeWidth="1.5" />
-            <path d="M5 4V3a2 2 0 014 0v1" stroke="#025450" strokeWidth="1.5" />
-          </svg>
-        </div>
-        <div className="cje-card-title">Commission accuracy</div>
-        <div className="cje-card-desc">Passed at checkout so publishers receive credit for the conversions they drove.</div>
-      </div>
-
-      <div className="cje-card">
-        <div className="cje-card-icon">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-            <path d="M3 11V5a1 1 0 011-1h8a1 1 0 011 1v6" stroke="#025450" strokeWidth="1.5" strokeLinecap="round" />
-            <path d="M1 11h14" stroke="#025450" strokeWidth="1.5" strokeLinecap="round" />
-          </svg>
-        </div>
-        <div className="cje-card-title">Cross-channel support</div>
-        <div className="cje-card-desc">Foundation for Cross-Channel Journey tracking, connecting clicks across devices and sessions.</div>
-      </div>
-
-    </div>
-
     <hr className="cje-divider" />
 
     {/* Flow */}
