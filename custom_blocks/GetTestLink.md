@@ -137,3 +137,5 @@ export const GetTestLink = () => (
 
   </div>
 );
+
+<GetTestLink/>
