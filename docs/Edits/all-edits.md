@@ -91,9 +91,9 @@ metadata:
 
 | Page                             | Updates Required                                                                                                      | Owner   | Status | Due Date | Date Completed | Reviewed By | Review Date |
 | -------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------- | ------ | :------- | -------------- | ----------- | ----------- |
-| Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🟢     | 3/24     |                |             |             |
+| Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🟢     | 3/24     | 3/24           |             |             |
 | Magento — Installation Guide     | Combine Installation, Configuration, and Uninstallation onto one page; reformat to follow `StepList` custom component | Razvan  | 🟡     | 3/24     |                |             |             |
-| WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🟢     | 3/25     |                |             |             |
+| WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🟢     | 3/25     | 3/24           |             |             |
 | WooCommerce — How to Validate    | ✅ Use as reference template when setting up other validation pages                                                    |         | 🔵     | 3/26     |                |             |             |
 | Tealium — Implementation         | Reformat and remove sections. See notes below.                                                                        | Kevin   | 🟢     | 3/24     | 3/24/26        |             |             |
 
@@ -113,7 +113,7 @@ metadata:
 
 | Page         | Updates Required                                                                                    | Owner | Status | Due Date | Date Completed | Reviewed By | Review Date |
 | ------------ | --------------------------------------------------------------------------------------------------- | ----- | ------ | :------- | -------------- | ----------- | ----------- |
-| Product Feed | Merge all content into a single code table; add reusable component at top of page. See notes below. | April | 🟡     | 3/25     |                |             |             |
+| Product Feed | Merge all content into a single code table; add reusable component at top of page. See notes below. | April | 🟢     | 3/25     | 3/24           |             |             |
 
 ### Tracking API — Product Feed: Detailed Notes
 
