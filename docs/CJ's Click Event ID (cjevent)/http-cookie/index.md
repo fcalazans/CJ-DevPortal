@@ -6,15 +6,19 @@ icon: far fa-cookie
 metadata:
   robots: index
 ---
-When a user clicks an affiliate link and lands on your site, CJ passes
-a Click ID in the URL as the `cjevent` parameter. Capturing that value
-in a server-side HTTP cookie ensures accurate attribution — even when
-JavaScript hasn't executed yet or the user moves through a multi-step
-purchase flow before converting.
-
-> Server-side cookies are recommended for reliability (avoid browser blocking/ITP)
+Capture CJ's Click ID and store it in a server-side HTTP cookie to
+ensure accurate conversion attribution across redirects and multi-step
+purchase flows.
 
 ***
+
+## What is cjevent?
+
+When a user clicks a CJ affiliate link and lands on your site, CJ 
+appends a `cjevent` parameter to the URL containing a unique Click ID. 
+This value identifies the affiliate click that drove the visit and must 
+be captured and stored to attribute any resulting conversion back to 
+the correct publisher.
 
 <PreflightNote
   items={[
