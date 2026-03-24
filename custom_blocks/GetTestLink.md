@@ -1,8 +1,6 @@
 ---
 name: GetTestLink
 ---
-<br />
-
 export const GetTestLink = ({
   note,
 }) => (
@@ -329,3 +327,5 @@ export const GetTestLink = ({
 
   </div>
 );
+
+<GetTestLink />
