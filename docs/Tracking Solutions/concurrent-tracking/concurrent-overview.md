@@ -24,11 +24,11 @@ CJ continues to invest in our frontend-based Universal Tag to bring industry lea
 CJ offers three methods for submitting referred action events concurrently with the Universal Tag:
 
 <FeatureGrid>
-  <TrackingMethod icon="🔗" title="Advertiser Tracking API (GraphQL)" description="Submit referred action events server-side via CJ's GraphQL API. Includes support for Clickless Tracking, Situational Commissioning, and Item-Based Commissioning." />
+  <TrackingMethod icon="🔗" title="Advertiser Tracking API (GraphQL)" description="Submit referred action events server-side via CJ's GraphQL API." />
 
-  <TrackingMethod icon="📂" title="New Orders Data File Import" description="Batch import order data directly into CJ's platform. Includes support for Clickless Tracking, Situational Commissioning, and Item-Based Commissioning." />
+  <TrackingMethod icon="📂" title="New Orders Data File Import" description="Batch import order data directly into CJ's platform." />
 
-  <TrackingMethod icon="🔁" title="Server to Server Post Back" description="Send action event data from your server directly to CJ's servers in real time. Includes support for Clickless Tracking, Situational Commissioning, and Item-Based Commissioning." />
+  <TrackingMethod icon="🔁" title="Server to Server Post Back" description="Send action event data from your server directly to CJ's servers in real time." />
 </FeatureGrid>
 
 Each concurrent tracking method has unique opportunities and challenges for each brand. CJ strives to ensure a brand's integration with our tracking solutions is purpose driven, seamless, and impactful.
