@@ -37,7 +37,7 @@ CJ offers three methods for submitting referred action events concurrently with 
 
 ## Next Steps
 
-Leverage CJ's example documentation to explore the options within your organization. Our teams are ready and able to address questions that arise and help build a path forward. For questions, reach out to your CJ team or submit a case via the CJ Support Center.
+Leverage CJ's example documentation to explore the options within your organization. For questions, reach out to your CJ team or submit a case via the CJ Support Center.
 
 ### Integration at a Glance
 
