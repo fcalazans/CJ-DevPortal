@@ -78,7 +78,9 @@ export default function ShopifyInstallationSteps() {
   return (
     <div>
 
-      {/* ─── Page intro ───────────────────────────────────────────────────── */}
+      {/* ─── Page title ───────────────────────────────────────────────────── */}
+
+      <h1>Installation Steps</h1>
 
       <p>Install and configure the CJ Network App on Shopify to enable affiliate tracking via a custom pixel — no code required.</p>
 
@@ -101,7 +103,7 @@ export default function ShopifyInstallationSteps() {
 
       {/* ─── Overview ─────────────────────────────────────────────────────── */}
 
-      <h1>Overview</h1>
+      <h2>Overview</h2>
 
       <p>CJ's turnkey plugins make it easy for global advertisers with ecommerce stores — on platforms like Magento, WordPress, Shoplazza, and more — to integrate with the CJ Network. The Shopify–CJ Network Integration Plugin (launched October 2020) allows advertisers to tap into the full spectrum of benefits offered by CJ's Universal Tag and seamlessly join the CJ Network within minutes.</p>
 
@@ -114,9 +116,9 @@ export default function ShopifyInstallationSteps() {
         </FeatureGrid>
       </div>
 
-      {/* ─── Step 1 — Install the CJ Network App ─────────────────────────── */}
+      {/* ─── Step 1 ───────────────────────────────────────────────────────── */}
 
-      <h1>Step 1 — Install the CJ Network App</h1>
+      <h2>Step 1 — Install the CJ Network App</h2>
 
       <p>Install the CJ Network App directly from the Shopify App Store to add affiliate tracking to your store.</p>
 
@@ -138,13 +140,13 @@ export default function ShopifyInstallationSteps() {
         </div>
       </div>
 
-      {/* ─── Step 2 — Configure Plugin Settings ──────────────────────────── */}
+      {/* ─── Step 2 ───────────────────────────────────────────────────────── */}
 
-      <h1>Step 2 — Configure Plugin Settings</h1>
+      <h2>Step 2 — Configure Plugin Settings</h2>
 
       <p>After installation, configure your CJ credentials and tax settings before copying the tracking code.</p>
 
-      <h2>2.1 — Add Your Account IDs</h2>
+      <h3>2.1 — Add Your Account IDs</h3>
 
       <div className="readme-tailwind">
         <StepList
@@ -156,7 +158,7 @@ export default function ShopifyInstallationSteps() {
         />
       </div>
 
-      <h2>2.2 — Configure Tax Settings</h2>
+      <h3>2.2 — Configure Tax Settings</h3>
 
       <div className="readme-tailwind">
         <StepList
@@ -174,7 +176,7 @@ export default function ShopifyInstallationSteps() {
         </div>
       </div>
 
-      <h2>2.3 — Save Configuration</h2>
+      <h3>2.3 — Save Configuration</h3>
 
       <div className="readme-tailwind">
         <StepList
@@ -185,7 +187,7 @@ export default function ShopifyInstallationSteps() {
         />
       </div>
 
-      <h2>2.4 — Copy Tracking Code</h2>
+      <h3>2.4 — Copy Tracking Code</h3>
 
       <div className="readme-tailwind">
         <StepList
@@ -204,9 +206,9 @@ export default function ShopifyInstallationSteps() {
         </div>
       </div>
 
-      {/* ─── Step 3 — Create Custom Pixel ────────────────────────────────── */}
+      {/* ─── Step 3 ───────────────────────────────────────────────────────── */}
 
-      <h1>Step 3 — Create Custom Pixel</h1>
+      <h2>Step 3 — Create Custom Pixel</h2>
 
       <p>Shopify uses a Custom Pixel to execute the CJ tracking code at the browser level. Create the pixel container before adding the tracking code.</p>
 
@@ -223,9 +225,9 @@ export default function ShopifyInstallationSteps() {
         />
       </div>
 
-      {/* ─── Step 4 — Configure Privacy Settings ─────────────────────────── */}
+      {/* ─── Step 4 ───────────────────────────────────────────────────────── */}
 
-      <h1>Step 4 — Configure Privacy Settings</h1>
+      <h2>Step 4 — Configure Privacy Settings</h2>
 
       <p>Shopify requires privacy setting selections for all Custom Pixels. Review CJ's data practices before making your selections.</p>
 
@@ -245,9 +247,9 @@ export default function ShopifyInstallationSteps() {
         </div>
       </div>
 
-      {/* ─── Step 5 — Add Tracking Code ──────────────────────────────────── */}
+      {/* ─── Step 5 ───────────────────────────────────────────────────────── */}
 
-      <h1>Step 5 — Add Tracking Code</h1>
+      <h2>Step 5 — Add Tracking Code</h2>
 
       <p>Paste the CJ tracking script copied in Step 2.4 into the custom pixel's code field.</p>
 
@@ -269,9 +271,9 @@ export default function ShopifyInstallationSteps() {
         </div>
       </div>
 
-      {/* ─── Step 6 — Activate Custom Pixel ──────────────────────────────── */}
+      {/* ─── Step 6 ───────────────────────────────────────────────────────── */}
 
-      <h1>Step 6 — Activate Custom Pixel</h1>
+      <h2>Step 6 — Activate Custom Pixel</h2>
 
       <p>After saving your tracking code, connect the pixel to make it active on your storefront.</p>
 
@@ -286,13 +288,13 @@ export default function ShopifyInstallationSteps() {
         />
       </div>
 
-      {/* ─── Step 7 — Test Integration ───────────────────────────────────── */}
+      {/* ─── Step 7 ───────────────────────────────────────────────────────── */}
 
-      <h1>Step 7 — Test Integration</h1>
+      <h2>Step 7 — Test Integration</h2>
 
       <p>After connecting your pixel, verify it is loading correctly before proceeding to full end-to-end testing with your CJ team.</p>
 
-      <h2>7.1 — Verify Pixel Installation</h2>
+      <h3>7.1 — Verify Pixel Installation</h3>
 
       <p>Use Shopify's built-in Pixel Helper to confirm the pixel container is active on your storefront.</p>
 
@@ -314,7 +316,7 @@ export default function ShopifyInstallationSteps() {
         </div>
       </div>
 
-      <h2>7.2 — End-to-End Testing with Your CJ Team</h2>
+      <h3>7.2 — End-to-End Testing with Your CJ Team</h3>
 
       <p>Once you've confirmed the pixel is loading, work with your CJ CIE team to validate the full data flow.</p>
 
