@@ -50,9 +50,9 @@ The `tag.js` call loads the CJ tracking script on your page.
 
 1. With developer tools open, click on the **Network** tab
 2. Click your test link (with the cjevent parameter in the URL)
-3. Type `tag.js` into the Network tab's search filter  
+3. Type `tag.js` into the Network tab's search filter
 
-   <Image align="center" border={false} src="https://files.readme.io/f8b940925288ab0bc732e905a7384d8223e8cda1ed224a5e3679494819122b5c-tag.js.png" />
+   <Image align="center" src="https://files.readme.io/f8b940925288ab0bc732e905a7384d8223e8cda1ed224a5e3679494819122b5c-tag.js.png" />
 4. Verify the following:
    * **Status Code**: The call returns a `200` status code
    * **Request URL**: The URL matches the path in your Page Visit Tag Code (typically: `https://www.mczbf.com/tags/{tagId}/tag.js`)
@@ -132,3 +132,7 @@ Contact your CJ Integration Engineer (CIE) for:
 * Account-specific Enterprise IDs
 * Test links for your account
 * Additional troubleshooting support
+
+<GetTestLink />
+
+<br />
