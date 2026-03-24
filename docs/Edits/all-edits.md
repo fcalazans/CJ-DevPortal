@@ -41,9 +41,9 @@ metadata:
 
 ## Tracking Enhancements
 
-| Page                           | Updates Required                                                         | Owner | Status | Date Completed | Reviewed By | Review Date |
-| ------------------------------ | ------------------------------------------------------------------------ | ----- | ------ | -------------- | ----------- | ----------- |
-| Additional Vertical Parameters | Rework opening section; implement FilterableParamTable. See notes below. | Nick  | 🟡     |                |             |             |
+| Page                           | Updates Required                                                         | Owner | Status | Due Date | Date Completed | Reviewed By | Review Date |
+| ------------------------------ | ------------------------------------------------------------------------ | ----- | ------ | :------- | -------------- | :---------- | ----------- |
+| Additional Vertical Parameters | Rework opening section; implement FilterableParamTable. See notes below. | Nick  | 🟡     | 3/25     |                |             |             |
 
 ### Additional Vertical Parameters: Detailed Notes
 
@@ -54,12 +54,12 @@ metadata:
 
 ## Tracking Validation
 
-| Page                                        | Updates Required                                                                                                     | Owner | Status | Date Completed | Reviewed By | Review Date |
-| ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ----- | ------ | -------------- | ----------- | ----------- |
-| Universal Tag — Testing & Validation        | Rework UX; split into 3 sections; add Conversion Tag validation; remove troubleshooting references. See notes below. |       | 🔴     |                |             |             |
-| New Orders API — Testing & Validation       | Rework content display; implement ExpandableParamTable for errors. See notes below.                                  | Dasha | 🟡     |                |             |             |
-| New Orders Data File — Testing & Validation | Retool entire section; split into 2 parts. See notes below.                                                          |       | 🔴     |                |             |             |
-| Server-to-Server — Testing & Validation     | Remove everything above Testing Your Integration; add reusable components. See notes below.                          |       | 🔴     |                |             |             |
+| Page                                        | Updates Required                                                                                                     | Owner | Status | Due Date | Date Completed | Reviewed By | Review Date |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ----- | ------ | :------- | -------------- | ----------- | ----------- |
+| Universal Tag — Testing & Validation        | Rework UX; split into 3 sections; add Conversion Tag validation; remove troubleshooting references. See notes below. |       | 🔴     |          |                |             |             |
+| New Orders API — Testing & Validation       | Rework content display; implement ExpandableParamTable for errors. See notes below.                                  | Dasha | 🟡     | 3/25     |                |             |             |
+| New Orders Data File — Testing & Validation | Retool entire section; split into 2 parts. See notes below.                                                          |       | 🔴     |          |                |             |             |
+| Server-to-Server — Testing & Validation     | Remove everything above Testing Your Integration; add reusable components. See notes below.                          |       | 🔴     |          |                |             |             |
 
 ### Universal Tag — Testing & Validation: Detailed Notes
 
