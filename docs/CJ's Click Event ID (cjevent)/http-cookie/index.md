@@ -8,8 +8,6 @@ metadata:
 ---
 <Cjevent />
 
-<br />
-
 ***
 
 ## Cookie Attributes
