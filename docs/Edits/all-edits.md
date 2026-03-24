@@ -48,7 +48,7 @@ metadata:
 ### Additional Vertical Parameters: Detailed Notes
 
 * [ ] Rework opening section — explain benefits of returning additional vertical parameters and why CJ recommends returning as many additional data points as possible on the conversion event
-* [ ] Implement `FilterableParamTable` to list all additional vertical parameters with ability to filter by vertical
+* [x] Implement `FilterableParamTable` to list all additional vertical parameters with ability to filter by vertical
 
 ***
 
