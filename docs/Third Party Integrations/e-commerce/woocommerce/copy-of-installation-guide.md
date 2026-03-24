@@ -63,9 +63,13 @@ Install the CJ Network App directly from the Shopify App Store to add affiliate 
 
 ![Install app confirmation screen](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Scope.png)
 
-> 🔧 **TROUBLESHOOTING**
->
-> If the app page doesn't load, check for pop-up blockers in your browser's address bar and ensure pop-ups and redirects are allowed for `apps.shopify.com`.
+<div style={{ borderRadius: "12px", border: "1px solid #64748b33", borderLeft: "4px solid #64748b", background: "#64748b0d", padding: "16px 20px", marginBottom: "16px" }}>
+  <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
+    <span>🔧</span>
+    <span style={{ fontSize: "11px", fontWeight: 700, color: "#64748b", textTransform: "uppercase", letterSpacing: "0.08em" }}>Troubleshooting</span>
+  </div>
+  <div style={{ fontSize: "14px", color: "#374151", lineHeight: 1.7 }}>If the app page doesn't load, check for pop-up blockers in your browser's address bar and ensure pop-ups and redirects are allowed for <code>apps.shopify.com</code>.</div>
+</div>
 
 ---
 
@@ -97,9 +101,13 @@ After installation, configure your CJ credentials and tax settings before copyin
   ]}
 />
 
-> ⚠️ **IMPORTANT**
->
-> CJ calculates commissions based on pre-tax amounts. Incorrect tax settings will cause inaccurate commission calculations for your publishers.
+<div style={{ borderRadius: "12px", border: "1px solid #d9770633", borderLeft: "4px solid #d97706", background: "#d977060d", padding: "16px 20px", marginBottom: "16px" }}>
+  <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
+    <span>⚠️</span>
+    <span style={{ fontSize: "11px", fontWeight: 700, color: "#d97706", textTransform: "uppercase", letterSpacing: "0.08em" }}>Important</span>
+  </div>
+  <div style={{ fontSize: "14px", color: "#374151", lineHeight: 1.7 }}>CJ calculates commissions based on pre-tax amounts. Incorrect tax settings will cause inaccurate commission calculations for your publishers.</div>
+</div>
 
 ### 2.3 — Save Configuration
 
@@ -123,9 +131,13 @@ After installation, configure your CJ credentials and tax settings before copyin
   ]}
 />
 
-> 📘 **NOTE**
->
-> If you need custom tracking code modifications, use the script provided directly by your CJ CIE team instead of the default snippet.
+<div style={{ borderRadius: "12px", border: "1px solid #0369a133", borderLeft: "4px solid #0369a1", background: "#0369a10d", padding: "16px 20px", marginBottom: "16px" }}>
+  <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
+    <span>🔔</span>
+    <span style={{ fontSize: "11px", fontWeight: 700, color: "#0369a1", textTransform: "uppercase", letterSpacing: "0.08em" }}>Note</span>
+  </div>
+  <div style={{ fontSize: "14px", color: "#374151", lineHeight: 1.7 }}>If you need custom tracking code modifications, use the script provided directly by your CJ CIE team instead of the default snippet.</div>
+</div>
 
 ---
 
@@ -164,9 +176,13 @@ Shopify requires privacy setting selections for all Custom Pixels. Review CJ's d
 
 ![Customer privacy settings screen](https://developers.cj.com/images/ShopifyPlugin-InstallApp-CustomerPrivacy.png)
 
-> ⚠️ **IMPORTANT**
->
-> CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements before confirming your settings.
+<div style={{ borderRadius: "12px", border: "1px solid #d9770633", borderLeft: "4px solid #d97706", background: "#d977060d", padding: "16px 20px", marginBottom: "16px" }}>
+  <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
+    <span>⚠️</span>
+    <span style={{ fontSize: "11px", fontWeight: 700, color: "#d97706", textTransform: "uppercase", letterSpacing: "0.08em" }}>Important</span>
+  </div>
+  <div style={{ fontSize: "14px", color: "#374151", lineHeight: 1.7 }}>CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements before confirming your settings.</div>
+</div>
 
 ---
 
@@ -186,9 +202,13 @@ Paste the CJ tracking script copied in Step 2.4 into the custom pixel's code fie
 
 ![Paste tracking code and save](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Savepixel.png)
 
-> ❗ **WARNING**
->
-> Do **NOT** copy example code shown in any screenshot. Your unique tracking script must be copied directly from the CJ Tracking section in the CJ Network App within your Shopify Admin. Using a generic or example script will result in failed tracking.
+<div style={{ borderRadius: "12px", border: "1px solid #dc262633", borderLeft: "4px solid #dc2626", background: "#dc26260d", padding: "16px 20px", marginBottom: "16px" }}>
+  <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
+    <span>❗️</span>
+    <span style={{ fontSize: "11px", fontWeight: 700, color: "#dc2626", textTransform: "uppercase", letterSpacing: "0.08em" }}>Warning</span>
+  </div>
+  <div style={{ fontSize: "14px", color: "#374151", lineHeight: 1.7 }}>Do <strong>NOT</strong> copy example code shown in any screenshot. Your unique tracking script must be copied directly from the CJ Tracking section in the CJ Network App within your Shopify Admin. Using a generic or example script will result in failed tracking.</div>
+</div>
 
 ---
 
@@ -227,9 +247,13 @@ Use Shopify's built-in Pixel Helper to confirm the pixel container is active on 
   ]}
 />
 
-> 📘 **NOTE**
->
-> This test only confirms the pixel container is loading. It does not validate conversion event data or end-to-end tracking accuracy.
+<div style={{ borderRadius: "12px", border: "1px solid #0369a133", borderLeft: "4px solid #0369a1", background: "#0369a10d", padding: "16px 20px", marginBottom: "16px" }}>
+  <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
+    <span>🔔</span>
+    <span style={{ fontSize: "11px", fontWeight: 700, color: "#0369a1", textTransform: "uppercase", letterSpacing: "0.08em" }}>Note</span>
+  </div>
+  <div style={{ fontSize: "14px", color: "#374151", lineHeight: 1.7 }}>This test only confirms the pixel container is loading. It does not validate conversion event data or end-to-end tracking accuracy.</div>
+</div>
 
 ### 7.2 — End-to-End Testing with Your CJ Team
 
@@ -246,6 +270,10 @@ Once you've confirmed the pixel is loading, work with your CJ CIE team to valida
 
 ---
 
-> 🔧 **NEED HELP?**
->
-> Contact your **CJ Client Integration Engineer** for assistance with installation, configuration, or credential questions. You can also submit a support request via the developer portal.
+<div style={{ borderRadius: "12px", border: "1px solid #02545033", borderLeft: "4px solid #025450", background: "#0254500d", padding: "16px 20px", marginBottom: "16px" }}>
+  <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
+    <span>🔧</span>
+    <span style={{ fontSize: "11px", fontWeight: 700, color: "#025450", textTransform: "uppercase", letterSpacing: "0.08em" }}>Need Help?</span>
+  </div>
+  <div style={{ fontSize: "14px", color: "#374151", lineHeight: 1.7 }}>Contact your <strong>CJ Client Integration Engineer</strong> for assistance with installation, configuration, or credential questions. You can also submit a support request via the developer portal.</div>
+</div>
