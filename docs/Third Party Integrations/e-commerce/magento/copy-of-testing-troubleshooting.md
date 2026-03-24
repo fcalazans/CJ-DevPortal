@@ -41,20 +41,8 @@ metadata:
 
 # Troubleshooting: Common Issues
 
-<StepList
-  color="#025450"
-  steps={[
-    { n: "1", body: "Module Not Appearing in Admin: CJ Affiliate module does not show in Module Manager. Verify directory structure at app/code/CjPublicis/UniversalTag. Check file permissions (should be readable by web server user)." },
-    { n: "2", body: "Tracking Not Working: Conversions not appearing in CJ dashboard. Confirm Content Security Policy includes required domains. Verify the cjdata parameter is accepted on landing pages. Check configuration values match those provided by CJ. Test in incognito mode to rule out browser caching." },
-    { n: "3", body: "Installation Commands Failing: Ensure proper file permissions. Verify Magento version compatibility (2.0+). Check server resources and restart if needed. Review Magento log files at var/log/system.log and var/log/exception.log." },
-  ]}
-/>
 
-<DynamicCodeBlock
-  label="Bash"
-  language="bash"
-  snippet={`bin/magento setup:upgrade\nbin/magento cache:flush`}
-/>
+<DynamicCodeBlock label="Bash" language="bash" snippet={`bin/magento setup:upgrade\nbin/magento cache:flush`} />
 
 # Getting Help
 
