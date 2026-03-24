@@ -14,10 +14,6 @@ metadata:
     - tracking settings
   robots: index
 ---
-<br />
-
-<br />
-
 # Access Configuration Settings
 
 <StepList
@@ -103,14 +99,5 @@ metadata:
   ]}
 />
 
-<StepList
-  color="#047857"
-  steps={[
-    { n: "1", body: <>Enter the provided tracking parameters.</> },
-    { n: "2", body: <>Select your customer tracking preferences.</> },
-    { n: "3", body: <>Click <strong>Save Config</strong> at the top of the page.</> },
-    { n: "4", body: <>Optionally configure specific website or store views by changing the <strong>Scope</strong>.</> },
-  ]}
-/>
 
 <br />
