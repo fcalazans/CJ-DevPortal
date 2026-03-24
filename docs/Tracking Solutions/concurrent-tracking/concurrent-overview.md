@@ -25,18 +25,21 @@ With concurrent tracking, brands adopt CJ tracking solutions that both (1) run o
 
 CJ offers three methods for submitting referred action events concurrently with the Universal Tag. Each method offers the same suite of solutions including Clickless Tracking, Situational Commissioning, and Item-Based Commissioning.
 
+<SectionWhite>
 <FeatureGrid>
   <TrackingMethod icon="🔗" title="Advertiser Tracking API (GraphQL)" description="Submit referred action events server-side via CJ's GraphQL API in real time." />
 
   <TrackingMethod icon="📂" title="New Orders Data File Import" description="Batch import order data directly into CJ's platform on a scheduled basis." />
 
   <TrackingMethod icon="🔁" title="Server to Server Post Back" description="Send action event data from your server directly to CJ's servers in real time." />
-</FeatureGrid>
+  </FeatureGrid>
+</SectionWhite>
+
 
 Each concurrent tracking method has unique opportunities and challenges for each brand. CJ strives to ensure a brand's integration with our tracking solutions is purpose driven, seamless, and impactful. When considering which option to pursue, determine how your organization shares relevant first-party data with third parties today and which of the three methods differ in their level of effort.
 
 <Callout icon="💡" theme="default">
-   **Third-Party Integrations:** Some third parties — such as Tealium EventStream and server-side Google Tag Manager connectors via Stape.io and Addingwell — can offer brands server-side tracking solutions that address tracking risks.
+  **Third-Party Integrations:** Some third parties — such as Tealium EventStream and server-side Google Tag Manager connectors via Stape.io and Addingwell — can offer brands server-side tracking solutions that address tracking risks.
 </Callout>
 
 ***
