@@ -17,8 +17,6 @@ metadata:
 ---
 <br />
 
-<br />
-
 # Important Limitations
 
 <PreflightNote
