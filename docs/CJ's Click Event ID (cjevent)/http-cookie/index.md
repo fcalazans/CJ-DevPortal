@@ -182,7 +182,21 @@ if (clickId != null && !clickId.isEmpty()) {
     }
 ?>
 ```
+```Text Java
+String clickId = request.getParameter("cjevent");
 
-<br />
+
+
+if (clickId != null && !clickId.isEmpty()) {
+    Cookie cjeCookie = new Cookie("cje", clickId);
+    cjeCookie.setMaxAge(33696000);
+    cjeCookie.setPath("/");
+    cjeCookie.setDomain(".{{domain}}");
+    cjeCookie.setSecure(true);
+    // HttpOnly is false by default in Java Servlet API
+    response.addCookie(cjeCookie);
+}
+
+```
 
 <br />
