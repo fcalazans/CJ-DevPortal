@@ -14,14 +14,14 @@ This guide helps developers troubleshoot CJ Tracking API integrations across thr
 - **Restatements**
 - **Cancellations**
 
----
+***
 
 <PreflightNote
   items={[
     "Ensure you have a valid Personal Access Token from the CJ Developer Portal.",
     "Confirm you are using the correct endpoint for test mode or production.",
     "Verify your token is authorized for the advertiser account.",
-    "Ensure attribution data is included. cjEvent is preferred. AID and PID may be used as fallback values.",
+    "Ensure attribution data is included. cjEvent is preferred. AID and PID may be used as fallback values."
   ]}
 />
 
@@ -37,11 +37,11 @@ CJ's Tracking API processes errors in a specific hierarchy. Resolve errors in th
 
 You will only see the next error level after fixing the current one.
 
----
+***
 
 # Authentication Errors
 
-## Error #1: Unauthorized or 401
+## Error 1: Unauthorized or 401
 
 <ExpandableParamTable
   params={[
@@ -56,16 +56,13 @@ You will only see the next error level after fixing the current one.
           { value: "HTTP/1.1 401 Unauthorized" }
         ],
         note: "Common causes include a missing or expired Personal Access Token, an incorrect Authorization header format, or a token that is not associated with the advertiser account. Verify that the request uses the Authorization header in the format Bearer YOUR_TOKEN_HERE. After fixing the issue, the API should return a GraphQL response with HTTP 200."
-      },
-    },
+      }
+    }
   ]}
 />
 
-<DynamicCodeBlock
-  label="Authorization Header Example"
-  language="bash"
-  snippet={`curl -H "Authorization: Bearer YOUR_TOKEN_HERE" \\
-  -XPOST https://tracking.api.cj.com/graphql`}
-/>
+**Authorization Header Example**
 
----
+```bash
+curl -H "Authorization: Bearer YOUR_TOKEN_HERE" \
+  -XPOST https://tracking.api.cj.com/graphql
