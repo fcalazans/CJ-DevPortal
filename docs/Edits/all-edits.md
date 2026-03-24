@@ -56,10 +56,10 @@ metadata:
 
 | Page                                        | Updates Required                                                                                                     | Owner | Status | Due Date | Date Completed | Reviewed By | Review Date |
 | ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ----- | ------ | :------- | -------------- | ----------- | ----------- |
-| Universal Tag — Testing & Validation        | Rework UX; split into 3 sections; add Conversion Tag validation; remove troubleshooting references. See notes below. |       | 🔴     |          |                |             |             |
+| Universal Tag — Testing & Validation        | Rework UX; split into 3 sections; add Conversion Tag validation; remove troubleshooting references. See notes below. |       | 🔴     | 3/30     |                |             |             |
 | New Orders API — Testing & Validation       | Rework content display; implement ExpandableParamTable for errors. See notes below.                                  | Dasha | 🟡     | 3/25     |                |             |             |
-| New Orders Data File — Testing & Validation | Retool entire section; split into 2 parts. See notes below.                                                          |       | 🔴     |          |                |             |             |
-| Server-to-Server — Testing & Validation     | Remove everything above Testing Your Integration; add reusable components. See notes below.                          |       | 🔴     |          |                |             |             |
+| New Orders Data File — Testing & Validation | Retool entire section; split into 2 parts. See notes below.                                                          |       | 🔴     | 3/30     |                |             |             |
+| Server-to-Server — Testing & Validation     | Remove everything above Testing Your Integration; add reusable components. See notes below.                          |       | 🔴     | 3/30     |                |             |             |
 
 ### Universal Tag — Testing & Validation: Detailed Notes
 
@@ -117,7 +117,7 @@ metadata:
 | Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🟡     | 3/24     |                |             |             |
 | Magento — Installation Guide     | Combine Installation, Configuration, and Uninstallation onto one page; reformat to follow `StepList` custom component | Razvan  | 🟡     | 3/24     |                |             |             |
 | WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🟡     | 3/25     |                |             |             |
-| WooCommerce — How to Validate    | ✅ Use as reference template when setting up other validation pages                                                    |         | 🔵     |          |                |             |             |
+| WooCommerce — How to Validate    | ✅ Use as reference template when setting up other validation pages                                                    |         | 🔵     | 3/26     |                |             |             |
 | Tealium — Implementation         | Reformat and remove sections. See notes below.                                                                        | Kevin   | 🟢     | 3/24     | 3/24/26        |             |             |
 
 ### Tealium — Implementation: Detailed Notes
