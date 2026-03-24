@@ -73,11 +73,6 @@ All parameters listed below can be utilized regardless of your account's vertica
       label: "Vertical",
       options: ["Travel","Finance","Network Service"],
     },
-    {
-      key: "ValueType",
-      label: "Value Type",
-      options: ["Alphanumeric", "Numeric", "Enum", "Integer", "ISO 8601 Timestamp", "ISO 3166-1 alpha-2"],
-    },
   ]}
   searchKeys={["Parameter", "Description"]}
   rows={[
