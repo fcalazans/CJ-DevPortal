@@ -8,8 +8,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 # Installation Steps
 
 Install and configure the CJ Network App on Shopify to enable affiliate tracking via a custom pixel — no code required.
@@ -23,7 +21,7 @@ Install and configure the CJ Network App on Shopify to enable affiliate tracking
   ]}
 />
 
-***
+---
 
 ## Overview
 
@@ -31,15 +29,12 @@ CJ's turnkey plugins make it easy for global advertisers with ecommerce stores �
 
 <FeatureGrid>
   <FeatureWhite icon="⚡" title="Fast Setup" description="Go live in minutes with a guided installation flow — no custom development required." />
-
   <FeatureWhite icon="🛒" title="Order Tracking" description="Capture conversions and item-level purchase data via Shopify's Custom Pixel sandbox." />
-
   <FeatureWhite icon="🌐" title="Universal Tag" description="Unlocks the full CJ Universal Tag feature set including cross-channel journey tracking." />
-
   <FeatureWhite icon="🔒" title="Privacy Safe" description="Only pseudonymised data used. No PII such as address or phone numbers is stored." />
 </FeatureGrid>
 
-***
+---
 
 ## Prerequisite
 
@@ -53,7 +48,7 @@ Also update your browser settings to allow the Shopify Admin page to send pop-up
 
 ![Allow pop-ups and redirects in browser](https://developers.cj.com/images/ShopifyPlugin-Prerequisite-AllowRedirects.png)
 
-***
+---
 
 ## Step 1 — Install the CJ Network App
 
@@ -71,13 +66,9 @@ Install the CJ Network App directly from the Shopify App Store to add affiliate 
 
 ![Install app confirmation screen](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Scope.png)
 
-<PreflightNote
-  items={[
-    "Troubleshooting: If the app page doesn't load, check for pop-up blockers in your browser's address bar and ensure pop-ups and redirects are allowed for apps.shopify.com.",
-  ]}
-/>
+> 🔧 **Troubleshooting:** If the app page doesn't load, check for pop-up blockers in your browser's address bar and ensure pop-ups and redirects are allowed for `apps.shopify.com`.
 
-***
+---
 
 ## Step 2 — Configure Plugin Settings
 
@@ -107,11 +98,7 @@ After installation, configure your CJ credentials and tax settings before copyin
   ]}
 />
 
-<PreflightNote
-  items={[
-    "Important: CJ calculates commissions based on pre-tax amounts. Incorrect tax settings will cause inaccurate commission calculations for your publishers.",
-  ]}
-/>
+> ⚠️ **Important:** CJ calculates commissions based on pre-tax amounts. Incorrect tax settings will cause inaccurate commission calculations for your publishers.
 
 ### 2.3 — Save Configuration
 
@@ -135,13 +122,9 @@ After installation, configure your CJ credentials and tax settings before copyin
   ]}
 />
 
-<PreflightNote
-  items={[
-    "If you need custom tracking code modifications, use the script provided directly by your CJ CIE team instead of the default snippet.",
-  ]}
-/>
+> 🔔 **Note:** If you need custom tracking code modifications, use the script provided directly by your CJ CIE team instead of the default snippet.
 
-***
+---
 
 ## Step 3 — Create Custom Pixel
 
@@ -162,7 +145,7 @@ Shopify uses a Custom Pixel to execute the CJ tracking code at the browser level
 
 ![Name and create the pixel](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Addpixel.png)
 
-***
+---
 
 ## Step 4 — Configure Privacy Settings
 
@@ -178,13 +161,9 @@ Shopify requires privacy setting selections for all Custom Pixels. Review CJ's d
 
 ![Customer privacy settings screen](https://developers.cj.com/images/ShopifyPlugin-InstallApp-CustomerPrivacy.png)
 
-<PreflightNote
-  items={[
-    "Important: CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements before confirming your settings.",
-  ]}
-/>
+> ⚠️ **Important:** CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements before confirming your settings.
 
-***
+---
 
 ## Step 5 — Add Tracking Code
 
@@ -202,13 +181,9 @@ Paste the CJ tracking script copied in Step 2.4 into the custom pixel's code fie
 
 ![Paste tracking code and save](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Savepixel.png)
 
-<PreflightNote
-  items={[
-    "Do NOT copy example code shown in any screenshot. Your unique tracking script must be copied directly from the CJ Tracking section in the CJ Network App within your Shopify Admin. Using a generic or example script will result in failed tracking.",
-  ]}
-/>
+> ❗️ **Warning:** Do NOT copy example code shown in any screenshot. Your unique tracking script must be copied directly from the CJ Tracking section in the CJ Network App within your Shopify Admin. Using a generic or example script will result in failed tracking.
 
-***
+---
 
 ## Step 6 — Activate Custom Pixel
 
@@ -225,7 +200,7 @@ After saving your tracking code, connect the pixel to make it active on your sto
 
 ![Connect the custom pixel](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-ConnectPixel.png)
 
-***
+---
 
 ## Step 7 — Test Integration
 
@@ -245,11 +220,7 @@ Use Shopify's built-in Pixel Helper to confirm the pixel container is active on 
   ]}
 />
 
-<PreflightNote
-  items={[
-    "This test only confirms the pixel container is loading. It does not validate conversion event data or end-to-end tracking accuracy.",
-  ]}
-/>
+> 🔔 **Note:** This test only confirms the pixel container is loading. It does not validate conversion event data or end-to-end tracking accuracy.
 
 ### 7.2 — End-to-End Testing with Your CJ Team
 
@@ -264,10 +235,6 @@ Once you've confirmed the pixel is loading, work with your CJ CIE team to valida
   ]}
 />
 
-***
+---
 
-<PreflightNote
-  items={[
-    "Need Help? Contact your CJ Client Integration Engineer for assistance with installation, configuration, or credential questions. You can also submit a support request via the developer portal.",
-  ]}
-/>
+> 🔧 **Need Help?** Contact your CJ Client Integration Engineer for assistance with installation, configuration, or credential questions. You can also submit a support request via the developer portal.
