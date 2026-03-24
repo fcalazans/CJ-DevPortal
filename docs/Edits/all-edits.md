@@ -26,7 +26,7 @@ metadata:
 | New Orders Data File — Implementation | Add metadata; add link to Tracking Validation → New Orders Data File → Testing & Validation at end of page |       | 🔴     |                |             |             |
 | Server-to-Server — Overview           | Add metadata                                                                                               |       | 🔴     |                |             |             |
 | Server-to-Server — Implementation     | Add metadata; add link to Tracking Validation → Server to Server → Testing & Validation at end of page     |       | 🔴     |                |             |             |
-| Concurrent Tracking — Overview        | Redo full page design. See notes below.                                                                    | Mac   | 🟡     |                |             |             |
+| Concurrent Tracking — Overview        | Redo full page design. See notes below.                                                                    | Mac   | 🔴     |                |             |             |
 
 ### Concurrent Tracking — Overview: Detailed Notes
 
@@ -43,7 +43,7 @@ metadata:
 
 | Page                           | Updates Required                                                         | Owner | Status | Date Completed | Reviewed By | Review Date |
 | ------------------------------ | ------------------------------------------------------------------------ | ----- | ------ | -------------- | ----------- | ----------- |
-| Additional Vertical Parameters | Rework opening section; implement FilterableParamTable. See notes below. | Nick  | 🟡     |                |             |             |
+| Additional Vertical Parameters | Rework opening section; implement FilterableParamTable. See notes below. | Nick  | 🔴     |                |             |             |
 
 ### Additional Vertical Parameters: Detailed Notes
 
@@ -58,7 +58,7 @@ metadata:
 | ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ----- | ------ | -------------- | ----------- | ----------- |
 | Universal Tag — Testing & Validation        | Rework UX; split into 3 sections; add Conversion Tag validation; remove troubleshooting references. See notes below. |       | 🔴     |                |             |             |
 | New Orders API — Testing & Validation       | Rework content display; implement ExpandableParamTable for errors. See notes below.                                  |       | 🔴     |                |             |             |
-| New Orders Data File — Testing & Validation | Retool entire section; split into 2 parts. See notes below.                                                          |       | 🔴     |                |             |             |
+| New Orders Data File — Testing & Validation | Retool entire section; split into 2 parts. See notes below.                                                          | Fiona | 🟡     |                |             |             |
 | Server-to-Server — Testing & Validation     | Remove everything above Testing Your Integration; add reusable components. See notes below.                          |       | 🔴     |                |             |             |
 
 ### Universal Tag — Testing & Validation: Detailed Notes
@@ -98,7 +98,7 @@ metadata:
 
 | Page               | Updates Required                                             | Owner   | Status | Date Completed | Reviewed By | Review Date |
 | ------------------ | ------------------------------------------------------------ | ------- | ------ | -------------- | ----------- | ----------- |
-| HTTP Cookie Method | Reduce detail; restructure into 3 sections. See notes below. | Alex K. | 🔵     |                |             |             |
+| HTTP Cookie Method | Reduce detail; restructure into 3 sections. See notes below. | Alex K. | 🔴     |                |             |             |
 
 ### HTTP Cookie Method: Detailed Notes
 
@@ -114,11 +114,11 @@ metadata:
 
 | Page                             | Updates Required                                                                                                      | Owner   | Status | Date Completed | Reviewed By | Review Date |
 | -------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------- | ------ | -------------- | ----------- | ----------- |
-| Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🟡     |                |             |             |
-| Magento — Installation Guide     | Combine Installation, Configuration, and Uninstallation onto one page; reformat to follow `StepList` custom component | Razvan  | 🟡     |                |             |             |
-| WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🟡     |                |             |             |
+| Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🔴     |                |             |             |
+| Magento — Installation Guide     | Combine Installation, Configuration, and Uninstallation onto one page; reformat to follow `StepList` custom component | Razvan  | 🔴     |                |             |             |
+| WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🔴     |                |             |             |
 | WooCommerce — How to Validate    | ✅ Use as reference template when setting up other validation pages                                                    |         | 🔵     |                |             |             |
-| Tealium — Implementation         | Reformat and remove sections. See notes below.                                                                        | Kevin   | 🟢     |                |             |             |
+| Tealium — Implementation         | Reformat and remove sections. See notes below.                                                                        | Kevin   | 🔴     |                |             |             |
 
 ### Tealium — Implementation: Detailed Notes
 
@@ -136,7 +136,7 @@ metadata:
 
 | Page         | Updates Required                                                                                    | Owner | Status | Date Completed | Reviewed By | Review Date |
 | ------------ | --------------------------------------------------------------------------------------------------- | ----- | ------ | -------------- | ----------- | ----------- |
-| Product Feed | Merge all content into a single code table; add reusable component at top of page. See notes below. | April | 🟡     |                |             |             |
+| Product Feed | Merge all content into a single code table; add reusable component at top of page. See notes below. |       | 🔴     |                |             |             |
 
 ### Tracking API — Product Feed: Detailed Notes
 
