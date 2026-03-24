@@ -54,7 +54,7 @@ export const DataFileUpload = () => (
         flex-shrink: 0;
       }
       .dfu-text {
-        font-size: 11px;
+        font-size: 13px;
         color: #475569;
         line-height: 1.4;
       }
