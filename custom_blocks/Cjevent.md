@@ -283,13 +283,9 @@ export const CJEventOverview = () => (
       <div className="cje-url-row">
         <span className="cje-url-base">https://yourstore.com/products/</span>
         <span className="cje-url-sep">?</span>
-        <span className="cje-url-key">utm_source</span>
-        <span className="cje-url-eq">=</span>
-        <span className="cje-url-val">cj</span>
-        <span className="cje-url-sep">&amp;</span>
         <span className="cje-url-key">cjevent</span>
         <span className="cje-url-eq">=</span>
-        <span className="cje-url-val">a1b2c3d4e5f6...</span>
+        <span className="cje-url-val">656e8fa049ec11ea8237023d0a240612</span>
       </div>
     </div>
 
