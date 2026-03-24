@@ -29,7 +29,6 @@ CJ offers three methods for submitting referred action events concurrently with 
   <TrackingMethod icon="🔁" title="Server to Server Post Back" description="Send action event data from your server directly to CJ's servers in real time." />
 </FeatureGrid>
 
-
 <Callout icon="💡" theme="default">
   **Third-Party Integrations:** Some third parties — such as Tealium EventStream and server-side Google Tag Manager connectors via Stape.io and Addingwell — can offer brands server-side tracking solutions that address tracking risks.
 </Callout>
@@ -49,7 +48,7 @@ Leverage CJ's example documentation to explore the options within your organizat
 
   <Step number="03" title="Evaluate Level of Effort" description="Compare the three methods based on your team's technical resources and existing infrastructure to choose the right approach." badge="Required" />
 
-  <Step number="04" title="Engage Your CJ Team" description="Reach out to your CJ team or submit a case via the CJ Support Center to get support and build a path forward." badge="Required" />
+  <Step number="04" title="Engage Your CJ Team" description="Reach out to your CJ team or submit a case via the CJ Support Center to get support and build a path forward." badge="Recommended" />
 </IntegrationSteps>
 
 <br />
