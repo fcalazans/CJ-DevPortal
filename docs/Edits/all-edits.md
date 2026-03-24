@@ -98,7 +98,7 @@ metadata:
 
 | Page               | Updates Required                                             | Owner   | Status | Date Completed | Reviewed By | Review Date |
 | ------------------ | ------------------------------------------------------------ | ------- | ------ | -------------- | ----------- | ----------- |
-| HTTP Cookie Method | Reduce detail; restructure into 3 sections. See notes below. | Alex K. | 🔴     |                |             |             |
+| HTTP Cookie Method | Reduce detail; restructure into 3 sections. See notes below. | Alex K. | 🟡     |                |             |             |
 
 ### HTTP Cookie Method: Detailed Notes
 
