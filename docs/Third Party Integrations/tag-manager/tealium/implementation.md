@@ -49,6 +49,12 @@ CJ Affiliate hosts and manages a Universal Tag template in Tealium. Log into you
   ]}
 />
 
+<Callout icon="📎" theme="default">
+   **Using a reverse proxy?** Some browser privacy restrictions (Safari ITP, iOS) block third-party cookies, which can affect CJ tracking. A reverse proxy routes CJ tag requests through your own domain, resolving this. If your implementation requires one, see the full setup guide before continuing:
+
+  **[→ Reverse Proxy Configuration](/docs/reverse-proxy-configuration)**
+</Callout>
+
 ***
 
 # Step 2 — Map Variables to the CJ Template
