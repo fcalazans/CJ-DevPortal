@@ -16,27 +16,9 @@ metadata:
 ---
 <br />
 
-<SectionWhite>
-  1. Enter the provided tracking parameters
-  2. Select your customer tracking preferences
-  3. Click **Save Config** at the top of the page
-  4. Optionally configure specific website or store views by changing the **Scope**
-</SectionWhite>
-
 <br />
 
-# Pre-requisites
-
-<PreflightNote
-  items={[
-    "Please ensure you have received your CJ-specific IDs (Enterprise ID, Action ID, Tag ID) from your CJ Client Integration Engineer before proceeding.",
-    "Configuration should be completed in a staging environment before deploying to production."
-  ]}
-/>
-
-***
-
-# Step 1: Access Configuration Settings
+# Access Configuration Settings
 
 <StepList
   color="#025450"
@@ -47,27 +29,25 @@ metadata:
   ]}
 />
 
-***
-
-# Step 2: Configure Tracking Parameters
+# Configure Tracking Parameters
 
 <ExpandableParamTable
   params={[
     {
       name: "Enterprise ID",
-      description: "Your unique CJ enterprise identifier. Provided by your CJ Client Integration Engineer.",
+      description: "Your unique CJ enterprise identifier.",
       required: "Required",
       expandable: false,
     },
     {
       name: "Action ID",
-      description: "Conversion action identifier. Provided by your CJ Client Integration Engineer.",
+      description: "Conversion action identifier.",
       required: "Required",
       expandable: false,
     },
     {
       name: "Tag ID",
-      description: "Tracking tag identifier. Provided by your CJ Client Integration Engineer.",
+      description: "Tracking tag identifier.",
       required: "Required",
       expandable: false,
     },
@@ -76,9 +56,9 @@ metadata:
 
 <div
   style={{
-    background: "rgba(255, 235, 238, 1)",
-    border: "1px solid rgba(239, 68, 68, 0.2)",
-    borderLeft: "3px solid #ef4444",
+    background: "rgba(255, 235, 238, 0.6)",
+    border: "1px solid rgba(255, 107, 107, 0.2)",
+    borderLeft: "3px solid #ff6b6b",
     borderRadius: "6px",
     padding: "14px 16px",
     margin: "8px 0 36px",
@@ -87,11 +67,11 @@ metadata:
     alignItems: "flex-start",
   }}
 >
-  <span style={{ fontSize: "20px", flexShrink: 0, marginTop: "1px" }}>❗</span>
+  <span style={{ fontSize: "20px", flexShrink: 0, marginTop: "1px" }}>❗️</span>
 
   <div>
-    <div style={{ fontSize: "11px", fontWeight: 700, color: "#ef4444", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
-      IMPORTANT
+    <div style={{ fontSize: "11px", fontWeight: 700, color: "#ff6b6b", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
+      Important
     </div>
 
     <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.65, margin: 0 }}>
@@ -100,26 +80,28 @@ metadata:
   </div>
 </div>
 
-***
-
-# Step 3: Customer Tracking Settings
+# Customer Tracking Settings
 
 <StepList
-  color="#293990"
+  color="#025450"
   steps={[
     { n: "1", body: <>Choose whether to track:</> },
-    { n: "1a", body: <><strong>New Customers:</strong> First-time purchasers</> },
-    { n: "1b", body: <><strong>Existing Customers:</strong> Returning customers</> },
+    { n: "2", body: <ul><li><strong>New Customers</strong>: First-time purchasers</li><li><strong>Existing Customers</strong>: Returning customers</li></ul> },
+    { n: "3", body: <><strong>Note</strong>: Customer status is determined by the email address entered at checkout.</> },
   ]}
 />
 
-<div style={{ fontSize: "13px", color: "#64748b", margin: "8px 0 36px" }}>
-  <strong>Note:</strong> Customer status is determined by the email address entered at checkout.
-</div>
+# Save Configuration
 
-***
-
-# Step 4: Save Configuration
+<StepList
+  color="#025450"
+  steps={[
+    { n: "1", body: <>Enter the provided tracking parameters.</> },
+    { n: "2", body: <>Select your customer tracking preferences.</> },
+    { n: "3", body: <>Click <strong>Save Config</strong> at the top of the page.</> },
+    { n: "4", body: <>Optionally configure specific website or store views by changing the <strong>Scope</strong>.</> },
+  ]}
+/>
 
 <StepList
   color="#047857"
