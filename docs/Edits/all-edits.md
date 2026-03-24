@@ -96,9 +96,9 @@ metadata:
 
 ## CJ's Click Event ID (cjevent)
 
-| Page               | Updates Required                                             | Owner   | Status | Date Completed | Reviewed By | Review Date |
-| ------------------ | ------------------------------------------------------------ | ------- | ------ | -------------- | ----------- | ----------- |
-| HTTP Cookie Method | Reduce detail; restructure into 3 sections. See notes below. | Alex K. | 🔵     |                |             |             |
+| Page               | Updates Required                                             | Owner   | Status | Due Date | Date Completed | Reviewed By | Review Date |
+| ------------------ | ------------------------------------------------------------ | ------- | ------ | :------- | -------------- | ----------- | ----------- |
+| HTTP Cookie Method | Reduce detail; restructure into 3 sections. See notes below. | Alex K. | 🔵     | 3/24     |                |             |             |
 
 ### HTTP Cookie Method: Detailed Notes
 
@@ -112,13 +112,13 @@ metadata:
 
 ## Third-Party Integrations — E-Commerce Platforms
 
-| Page                             | Updates Required                                                                                                      | Owner   | Status | Date Completed | Reviewed By | Review Date |
-| -------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------- | ------ | -------------- | ----------- | ----------- |
-| Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🟡     |                |             |             |
-| Magento — Installation Guide     | Combine Installation, Configuration, and Uninstallation onto one page; reformat to follow `StepList` custom component | Razvan  | 🟡     |                |             |             |
-| WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🟡     |                |             |             |
-| WooCommerce — How to Validate    | ✅ Use as reference template when setting up other validation pages                                                    |         | 🔵     |                |             |             |
-| Tealium — Implementation         | Reformat and remove sections. See notes below.                                                                        | Kevin   | 🟢     | 3/24/26        |             |             |
+| Page                             | Updates Required                                                                                                      | Owner   | Status | Due Date | Date Completed | Reviewed By | Review Date |
+| -------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------- | ------ | :------- | -------------- | ----------- | ----------- |
+| Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🟡     | 3/24     |                |             |             |
+| Magento — Installation Guide     | Combine Installation, Configuration, and Uninstallation onto one page; reformat to follow `StepList` custom component | Razvan  | 🟡     | 3/24     |                |             |             |
+| WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🟡     | 3/25     |                |             |             |
+| WooCommerce — How to Validate    | ✅ Use as reference template when setting up other validation pages                                                    |         | 🔵     |          |                |             |             |
+| Tealium — Implementation         | Reformat and remove sections. See notes below.                                                                        | Kevin   | 🟢     | 3/24     | 3/24/26        |             |             |
 
 ### Tealium — Implementation: Detailed Notes
 
