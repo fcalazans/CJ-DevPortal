@@ -72,6 +72,4 @@ next:
   <CSPDomains domains={["mczbf.com", "sjwoe.com", "cj.dotomi.com", "emjcd.com", "idsync.rlcdn.com", ".cj.com"]} />
 </SectionWhite>
 
-<Cjevent />
-
 <br />
