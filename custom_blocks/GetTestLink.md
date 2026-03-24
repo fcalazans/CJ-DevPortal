@@ -21,12 +21,14 @@ export const GetTestLink = () => (
         color: #94a3b8;
         margin-bottom: 16px;
       }
-      .gtl-steps {
+      .gtl-row {
         display: flex;
         align-items: flex-start;
         gap: 0;
-        overflow-x: auto;
-        padding-bottom: 4px;
+        margin-bottom: 16px;
+      }
+      .gtl-row:last-of-type {
+        margin-bottom: 0;
       }
       .gtl-step {
         display: flex;
@@ -35,7 +37,6 @@ export const GetTestLink = () => (
         text-align: center;
         gap: 8px;
         flex: 1;
-        min-width: 90px;
       }
       .gtl-num {
         width: 28px;
@@ -65,6 +66,8 @@ export const GetTestLink = () => (
       }
       .gtl-note {
         margin-top: 14px;
+        padding-top: 14px;
+        border-top: 1px solid #e2e8f0;
         font-size: 11px;
         color: #94a3b8;
         display: flex;
@@ -84,49 +87,47 @@ export const GetTestLink = () => (
 
     <div className="gtl-wrap">
       <div className="gtl-label">How to get a CJ test link</div>
-      <div className="gtl-steps">
 
+      {/* Row 1 — steps 01 to 04 */}
+      <div className="gtl-row">
         <div className="gtl-step">
           <div className="gtl-num">01</div>
           <div className="gtl-text">Log into<br />CJ Account Manager</div>
         </div>
         <div className="gtl-arrow">→</div>
-
         <div className="gtl-step">
           <div className="gtl-num">02</div>
           <div className="gtl-text">Account<br />→ Tag Testing</div>
         </div>
         <div className="gtl-arrow">→</div>
-
         <div className="gtl-step">
           <div className="gtl-num">03</div>
           <div className="gtl-text">Use existing link<br />or Create Test Link</div>
         </div>
         <div className="gtl-arrow">→</div>
-
         <div className="gtl-step">
           <div className="gtl-num">04</div>
           <div className="gtl-text">Name the<br />test link</div>
         </div>
-        <div className="gtl-arrow">→</div>
+      </div>
 
+      {/* Row 2 — steps 05 to 07 */}
+      <div className="gtl-row">
         <div className="gtl-step">
           <div className="gtl-num">05</div>
           <div className="gtl-text">Enter destination URL<br />(must be https://)</div>
         </div>
         <div className="gtl-arrow">→</div>
-
         <div className="gtl-step">
           <div className="gtl-num">06</div>
           <div className="gtl-text">Hit<br />Save</div>
         </div>
         <div className="gtl-arrow">→</div>
-
         <div className="gtl-step">
           <div className="gtl-num">07</div>
           <div className="gtl-text">Click Place Test Order<br />to generate a link</div>
         </div>
-
+        <div style={{ flex: 1 }} />
       </div>
 
       <div className="gtl-note">
@@ -136,5 +137,3 @@ export const GetTestLink = () => (
 
   </div>
 );
-
-<GetTestLink />
