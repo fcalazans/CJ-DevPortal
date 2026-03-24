@@ -15,10 +15,6 @@ metadata:
     - help
   robots: index
 ---
-<br />
-
-<br />
-
 # Important Limitations
 
 <PreflightNote
@@ -35,33 +31,62 @@ metadata:
 <StepList
   color="#025450"
   steps={[
-    { n: "1", body: "Notify your CJ Client Integration Engineer that you are ready to test." },
-    { n: "2", body: "Clear browser data: Delete all cookies and cache, or use incognito mode." },
-    { n: "3", body: "Use the test link: Navigate to the provided testing URL." },
+    { n: "1", body: <>Notify your <strong>CJ Client Integration Engineer</strong> that you are ready to test.</> },
+    { n: "2", body: <><strong>Clear browser data</strong>: Delete all cookies and cache, or use incognito mode.</> },
+    { n: "3", body: <><strong>Use the test link</strong>: Navigate to the provided testing URL.</> },
   ]}
 />
 
 # Troubleshooting: Common Issues
 
+## Module Not Appearing in Admin
+
+**Symptoms**: CJ Affiliate module does not show in Module Manager
+
 <StepList
   color="#025450"
   steps={[
-    { n: "1", body: "Module Not Appearing in Admin: CJ Affiliate module does not show in Module Manager. Verify directory structure at app/code/CjPublicis/UniversalTag. Check file permissions (should be readable by web server user). Re-run the installation commands below." },
-    { n: "2", body: "Tracking Not Working: Conversions not appearing in CJ dashboard. Confirm Content Security Policy includes required domains. Verify the cjdata parameter is accepted on landing pages. Check configuration values match those provided by CJ. Test in incognito mode to rule out browser caching." },
-    { n: "3", body: "Installation Commands Failing: Error messages during bin/magento commands. Ensure proper file permissions. Verify Magento version compatibility (2.0+). Check server resources and restart if needed. Review log files at var/log/system.log and var/log/exception.log." },
+    { n: "1", body: <>Verify directory structure: <code>app/code/CjPublicis/UniversalTag</code></> },
+    { n: "2", body: <>Re-run the installation commands below.</> },
+    { n: "3", body: <>Check file permissions (should be readable by web server user).</> },
   ]}
 />
 
-```bash
-bin/magento setup:upgrade
-bin/magento cache:flush
-```
+<DynamicCodeBlock label="Bash" language="bash" snippet={`bin/magento setup:upgrade\nbin/magento cache:flush`} />
+
+## Tracking Not Working
+
+**Symptoms**: Conversions not appearing in CJ dashboard
+
+<StepList
+  color="#025450"
+  steps={[
+    { n: "1", body: <>Confirm Content Security Policy includes required domains.</> },
+    { n: "2", body: <>Verify <code>cjdata</code> parameter acceptance on landing pages.</> },
+    { n: "3", body: <>Check configuration values match those provided by CJ.</> },
+    { n: "4", body: <>Test in incognito mode to rule out browser caching.</> },
+  ]}
+/>
+
+## Installation Commands Failing
+
+**Symptoms**: Error messages during <code>bin/magento</code> commands
+
+<StepList
+  color="#025450"
+  steps={[
+    { n: "1", body: <>Ensure proper file permissions.</> },
+    { n: "2", body: <>Verify Magento version compatibility (2.0+).</> },
+    { n: "3", body: <>Check server resources and restart if needed.</> },
+    { n: "4", body: <>Review Magento log files: <code>var/log/system.log</code> and <code>var/log/exception.log</code></> },
+  ]}
+/>
 
 # Getting Help
 
-<StepList
-  color="#025450"
-  steps={[
-    { n: "1", body: "Contact your CJ Client Integration Engineer for custom configuration requirements, multiple action tracking setup, testing verification and troubleshooting, and commission calculation questions." },
-  ]}
-/>
+Contact your <strong>CJ Client Integration Engineer</strong> for:
+
+* Custom configuration requirements
+* Multiple action tracking setup
+* Testing verification and troubleshooting
+* Commission calculation questions
