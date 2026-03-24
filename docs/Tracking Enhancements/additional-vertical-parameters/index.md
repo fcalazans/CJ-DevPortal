@@ -13,7 +13,7 @@ metadata:
 ---
 To take your data analysis, budget management, and optimization to the next level, consider expanding your integration with additional vertical parameters. However, be sure to check in with the CJ team first — they'll help confirm that the new parameters align with your current tracking setup and overall business objectives.
 
-# Vertical-Specific Parameters
+# Vertical Parameter Use-Case
 
 Vertical conversion parameters let you send industry-specific metadata directly to CJ, enriching your reporting and enabling more targeted commissioning strategies.
 Use the table below to explore parameters specific to the travel, finance, and network service verticals. Note that any parameter in the list can be used across all verticals — your account's vertical classification does not limit which parameters you can apply.
