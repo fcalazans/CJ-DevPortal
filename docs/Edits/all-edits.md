@@ -134,9 +134,9 @@ metadata:
 
 ## Tracking API
 
-| Page         | Updates Required                                                                                    | Owner | Status | Date Completed | Reviewed By | Review Date |
-| ------------ | --------------------------------------------------------------------------------------------------- | ----- | ------ | -------------- | ----------- | ----------- |
-| Product Feed | Merge all content into a single code table; add reusable component at top of page. See notes below. | April | 🟡     |                |             |             |
+| Page         | Updates Required                                                                                    | Owner | Status | Due Date | Date Completed | Reviewed By | Review Date |
+| ------------ | --------------------------------------------------------------------------------------------------- | ----- | ------ | :------- | -------------- | ----------- | ----------- |
+| Product Feed | Merge all content into a single code table; add reusable component at top of page. See notes below. | April | 🟡     | 3/25     |                |             |             |
 
 ### Tracking API — Product Feed: Detailed Notes
 
@@ -150,11 +150,11 @@ metadata:
 
 ## Offline Data File
 
-| Page          | Updates Required                                                                                                                   | Owner | Status | Date Completed | Reviewed By | Review Date |
-| ------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ----- | ------ | -------------- | ----------- | ----------- |
-| Product Feed  | Update to reference all data from original dev portal section; implement searchable/filterable table component to reduce scrolling |       | 🔴     |                |             |             |
-| Restatements  | Multiple changes. See notes below.                                                                                                 | Dasha | 🟡     |                |             |             |
-| Cancellations | Multiple changes. See notes below.                                                                                                 |       | 🔴     |                |             |             |
+| Page          | Updates Required                                                                                                                   | Owner | Status | Due Date | Date Completed | Reviewed By | Review Date |
+| ------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ----- | ------ | :------- | -------------- | ----------- | ----------- |
+| Product Feed  | Update to reference all data from original dev portal section; implement searchable/filterable table component to reduce scrolling |       | 🔴     | 3/26     |                |             |             |
+| Restatements  | Multiple changes. See notes below.                                                                                                 | Dasha | 🟡     | 3/25     |                |             |             |
+| Cancellations | Multiple changes. See notes below.                                                                                                 |       | 🔴     | 3/26     |                |             |             |
 
 ### Restatements: Detailed Notes
 
@@ -176,10 +176,10 @@ metadata:
 
 ## Reusable Components — To Build
 
-| Component                                     | Used On                               | Owner | Status | Date Completed | Reviewed By | Review Date |
-| --------------------------------------------- | ------------------------------------- | ----- | ------ | -------------- | ----------- | ----------- |
-| `cjevent` brief overview                      | HTTP Cookie Method + others TBD       |       | 🔴     |                |             |             |
-| How to grab a test link                       | All Testing & Validation pages        |       | 🔴     |                |             |             |
-| Commissionable subtotal calculation explainer | S2S Testing & Validation + others TBD |       | 🔴     |                |             |             |
-| How to upload a Data File                     | Cancellations + others TBD            |       | 🔴     |                |             |             |
-| Tracking API pre-requisites (URLs + auth)     | All Tracking API pages                |       | 🔴     |                |             |             |
+| Component                                     | Used On                               | Owner | Status | Due Date | Date Completed | Reviewed By | Review Date |
+| --------------------------------------------- | ------------------------------------- | ----- | ------ | :------- | -------------- | ----------- | ----------- |
+| `cjevent` brief overview                      | HTTP Cookie Method + others TBD       | Kevin | 🔵     | 3/24     |                |             |             |
+| How to grab a test link                       | All Testing & Validation pages        | Kevin | 🔵     | 3/24     |                |             |             |
+| Commissionable subtotal calculation explainer | S2S Testing & Validation + others TBD | Kevin | 🔵     | 3/24     |                |             |             |
+| How to upload a Data File                     | Cancellations + others TBD            | Kevin | 🔵     | 3/24     |                |             |             |
+| Tracking API pre-requisites (URLs + auth)     | All Tracking API pages                | Kevin | 🔵     | 3/24     |                |             |             |
