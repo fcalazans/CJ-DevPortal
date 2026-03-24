@@ -18,15 +18,15 @@ metadata:
 
 | Page                                  | Updates Required                                                                                           | Owner | Status | Due Date | Date Completed | Reviewed By | Review Date |
 | ------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ----- | ------ | :------- | -------------- | :---------- | ----------- |
-| Universal Tag — Overview              | Add metadata                                                                                               |       | 🔴     |          |                |             |             |
-| Universal Tag — Implementation        | Add metadata; add link to Tracking Validation → Universal Tag → Testing & Validation at end of page        |       | 🔴     |          |                |             |             |
-| New Orders API — Overview             | Add metadata                                                                                               | Dasha | 🟡     |          |                |             |             |
-| New Orders API — Implementation       | Add metadata; add link to Tracking Validation → New Orders API → Testing & Validation at end of page       |       | 🔴     |          |                |             |             |
-| New Orders Data File — Overview       | Add metadata                                                                                               |       | 🔴     |          |                |             |             |
-| New Orders Data File — Implementation | Add metadata; add link to Tracking Validation → New Orders Data File → Testing & Validation at end of page |       | 🔴     |          |                |             |             |
-| Server-to-Server — Overview           | Add metadata                                                                                               |       | 🔴     |          |                |             |             |
-| Server-to-Server — Implementation     | Add metadata; add link to Tracking Validation → Server to Server → Testing & Validation at end of page     |       | 🔴     |          |                |             |             |
-| Concurrent Tracking — Overview        | Redo full page design. See notes below.                                                                    | Mac   | 🟡     |          |                |             |             |
+| Universal Tag — Overview              | Add metadata                                                                                               |       | 🔴     | 3/31     |                |             |             |
+| Universal Tag — Implementation        | Add metadata; add link to Tracking Validation → Universal Tag → Testing & Validation at end of page        |       | 🔴     | 3/31     |                |             |             |
+| New Orders API — Overview             | Add metadata                                                                                               |       | 🔴     | 3/31     |                |             |             |
+| New Orders API — Implementation       | Add metadata; add link to Tracking Validation → New Orders API → Testing & Validation at end of page       |       | 🔴     | 3/31     |                |             |             |
+| New Orders Data File — Overview       | Add metadata                                                                                               |       | 🔴     | 3/31     |                |             |             |
+| New Orders Data File — Implementation | Add metadata; add link to Tracking Validation → New Orders Data File → Testing & Validation at end of page |       | 🔴     | 3/31     |                |             |             |
+| Server-to-Server — Overview           | Add metadata                                                                                               |       | 🔴     | 3/31     |                |             |             |
+| Server-to-Server — Implementation     | Add metadata; add link to Tracking Validation → Server to Server → Testing & Validation at end of page     |       | 🔴     | 3/31     |                |             |             |
+| Concurrent Tracking — Overview        | Redo full page design. See notes below.                                                                    | Mac   | 🟡     | 3/25     |                |             |             |
 
 ### Concurrent Tracking — Overview: Detailed Notes
 
