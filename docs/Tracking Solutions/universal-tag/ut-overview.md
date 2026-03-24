@@ -6,13 +6,6 @@ metadata:
   robots: index
 next:
   description: Move forward with integrating both the Site Page & Conversion Tags
-  pages:
-    - slug: site-page-tag
-      title: Site Page Tag
-      type: basic
-    - slug: conversion-page-tag
-      title: Conversion Page Tag
-      type: basic
 ---
 # What is the Universal Tag?
 
