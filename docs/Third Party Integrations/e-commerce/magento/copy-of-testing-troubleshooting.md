@@ -28,8 +28,6 @@ metadata:
   ]}
 />
 
-<br />
-
 # Pre-Testing Setup
 
 <StepList
@@ -42,3 +40,16 @@ metadata:
 />
 
 <br />
+
+# Troubleshooting: Common Issues
+
+**Module Not Appearing in Admin**
+
+Symptoms: CJ Affiliate module does not show in Module Manager. Verify directory structure at app/code/CjPublicis/UniversalTag. Check file permissions (should be readable by web server user). Re-run installation commands:
+
+<DynamicCodeBlock
+  label="Bash"
+  language="bash"
+  snippet={`bin/magento setup:upgrade
+bin/magento cache:flush`}
+/>
