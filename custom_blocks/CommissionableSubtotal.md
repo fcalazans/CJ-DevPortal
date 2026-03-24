@@ -232,10 +232,6 @@ export const CommissionableSubtotal = () => (
     `}</style>
 
     {/* Badge + Headline */}
-    <div className="cs-badge">
-      <span className="cs-badge-dot"></span>
-      Conversion Tag
-    </div>
     <h3 className="cs-headline">How the commissionable subtotal is calculated</h3>
     <p className="cs-sub">
       The conversion tag supports two discount parameters — one at the item level and one at the order level. Both are used when calculating the final commissionable subtotal. Taxes and shipping must never be included.
