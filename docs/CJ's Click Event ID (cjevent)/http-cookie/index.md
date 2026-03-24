@@ -198,5 +198,18 @@ if (clickId != null && !clickId.isEmpty()) {
 }
 
 ```
+```Text Web.xml
+<!-- Add to your web.xml to enforce Secure and SameSite globally -->
+<session-config>
+    <cookie-config>
+        <name>cje</name>
+        <domain>.{{domain}}</domain>
+        <path>/</path>
+        <secure>true</secure>
+        <http-only>false</http-only>
+        <max-age>33696000</max-age>
+    </cookie-config>
+</session-config>
+```
 
 <br />
