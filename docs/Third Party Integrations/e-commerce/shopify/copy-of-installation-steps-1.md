@@ -8,6 +8,8 @@ hidden: true
 metadata:
   robots: index
 ---
+# Installation Steps
+
 import { useState } from "react";
 
 export const FeatureGrid = ({ children }) => (
