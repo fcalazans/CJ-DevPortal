@@ -12,30 +12,7 @@ metadata:
 | 🔴 Not Started | 🟡 In Progress |
 | 🟢 Complete    | 🔵 In Review   |
 
-***
-
-## Tracking Solutions
-
-| Page                                  | Updates Required                                                                                           | Owner | Status | Due Date | Date Completed | Reviewed By | Review Date |
-| ------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ----- | ------ | :------- | -------------- | :---------- | ----------- |
-| Universal Tag — Overview              | Add metadata                                                                                               |       | 🔴     | 3/31     |                |             |             |
-| Universal Tag — Implementation        | Add metadata; add link to Tracking Validation → Universal Tag → Testing & Validation at end of page        |       | 🔴     | 3/31     |                |             |             |
-| New Orders API — Overview             | Add metadata                                                                                               |       | 🔴     | 3/31     |                |             |             |
-| New Orders API — Implementation       | Add metadata; add link to Tracking Validation → New Orders API → Testing & Validation at end of page       |       | 🔴     | 3/31     |                |             |             |
-| New Orders Data File — Overview       | Add metadata                                                                                               |       | 🔴     | 3/31     |                |             |             |
-| New Orders Data File — Implementation | Add metadata; add link to Tracking Validation → New Orders Data File → Testing & Validation at end of page |       | 🔴     | 3/31     |                |             |             |
-| Server-to-Server — Overview           | Add metadata                                                                                               |       | 🔴     | 3/31     |                |             |             |
-| Server-to-Server — Implementation     | Add metadata; add link to Tracking Validation → Server to Server → Testing & Validation at end of page     |       | 🔴     | 3/31     |                |             |             |
-| Concurrent Tracking — Overview        | Redo full page design. See notes below.                                                                    | Mac   | 🟡     | 3/25     |                |             |             |
-
-### Concurrent Tracking — Overview: Detailed Notes
-
-* [ ] Explain what Concurrent Tracking is
-* [ ] Explain why Concurrent Tracking is important
-* [ ] Add card-based grid for Integration Options — each card links to the relevant readme page
-* [ ] Add link outs to Google Tag Manager server-side as a concurrent tracking option
-* [ ] Include Stape.io and Addingwell serverside GTM templates
-* [ ] Add metadata
+<br />
 
 ***
 
@@ -183,3 +160,28 @@ metadata:
 | Commissionable subtotal calculation explainer | S2S Testing & Validation + others TBD | Kevin | 🔵     | 3/24     |                |             |             |
 | How to upload a Data File                     | Cancellations + others TBD            | Kevin | 🔵     | 3/24     |                |             |             |
 | Tracking API pre-requisites (URLs + auth)     | All Tracking API pages                | Kevin | 🔵     | 3/24     |                |             |             |
+
+<br />
+
+## Tracking Solutions
+
+| Page                                  | Updates Required                                                                                           | Owner | Status | Due Date | Date Completed | Reviewed By | Review Date |
+| ------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ----- | ------ | :------- | -------------- | :---------- | ----------- |
+| Universal Tag — Overview              | Add metadata                                                                                               |       | 🔴     | 3/31     |                |             |             |
+| Universal Tag — Implementation        | Add metadata; add link to Tracking Validation → Universal Tag → Testing & Validation at end of page        |       | 🔴     | 3/31     |                |             |             |
+| New Orders API — Overview             | Add metadata                                                                                               |       | 🔴     | 3/31     |                |             |             |
+| New Orders API — Implementation       | Add metadata; add link to Tracking Validation → New Orders API → Testing & Validation at end of page       |       | 🔴     | 3/31     |                |             |             |
+| New Orders Data File — Overview       | Add metadata                                                                                               |       | 🔴     | 3/31     |                |             |             |
+| New Orders Data File — Implementation | Add metadata; add link to Tracking Validation → New Orders Data File → Testing & Validation at end of page |       | 🔴     | 3/31     |                |             |             |
+| Server-to-Server — Overview           | Add metadata                                                                                               |       | 🔴     | 3/31     |                |             |             |
+| Server-to-Server — Implementation     | Add metadata; add link to Tracking Validation → Server to Server → Testing & Validation at end of page     |       | 🔴     | 3/31     |                |             |             |
+| Concurrent Tracking — Overview        | Redo full page design. See notes below.                                                                    | Mac   | 🟡     | 3/25     |                |             |             |
+
+### Concurrent Tracking — Overview: Detailed Notes
+
+* [ ] Explain what Concurrent Tracking is
+* [ ] Explain why Concurrent Tracking is important
+* [ ] Add card-based grid for Integration Options — each card links to the relevant readme page
+* [ ] Add link outs to Google Tag Manager server-side as a concurrent tracking option
+* [ ] Include Stape.io and Addingwell serverside GTM templates
+* [ ] Add metadata
