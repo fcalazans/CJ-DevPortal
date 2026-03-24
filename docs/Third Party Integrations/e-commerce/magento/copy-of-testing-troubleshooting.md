@@ -43,8 +43,6 @@ metadata:
 
 ## Module Not Appearing in Admin
 
-**Symptoms**: CJ Affiliate module does not show in Module Manager
-
 <StepList
   color="#025450"
   steps={[
@@ -58,8 +56,6 @@ metadata:
 
 ## Tracking Not Working
 
-**Symptoms**: Conversions not appearing in CJ dashboard
-
 <StepList
   color="#025450"
   steps={[
@@ -71,8 +67,6 @@ metadata:
 />
 
 ## Installation Commands Failing
-
-**Symptoms**: Error messages during `bin/magento` commands
 
 <StepList
   color="#025450"
