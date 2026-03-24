@@ -15,6 +15,8 @@ metadata:
     - help
   robots: index
 ---
+<br />
+
 # Important Limitations
 
 <PreflightNote
@@ -70,7 +72,7 @@ metadata:
 
 ## Installation Commands Failing
 
-**Symptoms**: Error messages during <code>bin/magento</code> commands
+**Symptoms**: Error messages during `bin/magento` commands
 
 <StepList
   color="#025450"
@@ -82,4 +84,11 @@ metadata:
   ]}
 />
 
-<br />
+# Getting Help
+
+Contact your <strong>CJ Client Integration Engineer</strong> for:
+
+* Custom configuration requirements
+* Multiple action tracking setup
+* Testing verification and troubleshooting
+* Commission calculation questions
