@@ -334,19 +334,6 @@ export const CommissionableSubtotal = () => (
 
     </div>
 
-    {/* Discount approaches */}
-    <p className="cs-section-label">Two valid approaches for passing discounts</p>
-    <div className="cs-approach-grid">
-      <div className="cs-approach-card">
-        <div className="cs-approach-title">Split discounts by item</div>
-        <p className="cs-approach-desc">Pass item-level discounts through <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "11px", background: "#e8f4f3", color: "#025450", padding: "1px 5px", borderRadius: "3px", border: "1px solid #b2d8d6" }}>productDiscount</code> and order-level discounts through <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "11px", background: "#e8f4f3", color: "#025450", padding: "1px 5px", borderRadius: "3px", border: "1px solid #b2d8d6" }}>orderLevelDiscount</code>. Required if the team uses SKU-based commissioning.</p>
-      </div>
-      <div className="cs-approach-card">
-        <div className="cs-approach-title">Consolidate at order level</div>
-        <p className="cs-approach-desc">If distributing discounts to the item level is difficult, pass the total discount value through <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "11px", background: "#e8f4f3", color: "#025450", padding: "1px 5px", borderRadius: "3px", border: "1px solid #b2d8d6" }}>orderLevelDiscount</code> only and set <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "11px", background: "#e8f4f3", color: "#025450", padding: "1px 5px", borderRadius: "3px", border: "1px solid #b2d8d6" }}>productDiscount</code> to <code style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: "11px", background: "#e8f4f3", color: "#025450", padding: "1px 5px", borderRadius: "3px", border: "1px solid #b2d8d6" }}>0</code>. The final commissionable subtotal will still reflect the full discount.</p>
-      </div>
-    </div>
-
     {/* Caveat note */}
     <div className="cs-note">
       <svg style={{ flexShrink: 0, marginTop: "1px" }} width="16" height="16" viewBox="0 0 16 16" fill="none">
@@ -361,4 +348,4 @@ export const CommissionableSubtotal = () => (
   </div>
 );
 
-<CommissionableSubtotal/>
+<CommissionableSubtotal />
