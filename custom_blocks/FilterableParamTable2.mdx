@@ -3,7 +3,7 @@ name: FilterableParamTable2
 ---
 import { useState } from "react";
 
-export const FilterableParamTable2 = ({ columns, filters = [], rows, searchKeys, description }) => {
+export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys, description }) => {
   const defaultFilters = filters.reduce((acc, f) => ({ ...acc, [f.key]: "All" }), {});
   const [activeFilters, setActiveFilters] = useState(defaultFilters);
   const [search, setSearch] = useState("");
@@ -27,7 +27,7 @@ export const FilterableParamTable2 = ({ columns, filters = [], rows, searchKeys,
   const s = {
     wrapper: {
       fontFamily: "'Inter', sans-serif",
-      maxWidth: "600px",
+      maxWidth: "800px",
     },
     controls: {
       display: "flex",
@@ -93,7 +93,7 @@ export const FilterableParamTable2 = ({ columns, filters = [], rows, searchKeys,
     },
     table: {
       width: "100%",
-      maxWidth: "600px",
+      maxWidth: "800px",
       borderCollapse: "collapse",
       borderSpacing: 0,
     },
@@ -106,7 +106,6 @@ export const FilterableParamTable2 = ({ columns, filters = [], rows, searchKeys,
       textTransform: "uppercase",
       background: "#025450",
       color: "#fff",
-      whiteSpace: "nowrap",
     },
     lastColTh: {
       padding: "10px 16px",
@@ -117,7 +116,6 @@ export const FilterableParamTable2 = ({ columns, filters = [], rows, searchKeys,
       textTransform: "uppercase",
       background: "#025450",
       color: "#fff",
-      whiteSpace: "nowrap",
       borderRight: "1px solid #e2e8f0",
     },
     td: {
