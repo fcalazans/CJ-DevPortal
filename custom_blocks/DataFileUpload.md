@@ -156,7 +156,7 @@ export const DataFileUpload = () => (
         border: 1px solid rgba(52,211,153,0.25);
         padding: 5px 10px;
         border-radius: 5px;
-        text-decoration: none;
+        text-decoration: none !important;
         width: fit-content;
         transition: background 0.15s ease, border-color 0.15s ease;
       }
@@ -245,4 +245,4 @@ export const DataFileUpload = () => (
   </div>
 );
 
-<DataFileUpload />
+<DataFileUpload/>
