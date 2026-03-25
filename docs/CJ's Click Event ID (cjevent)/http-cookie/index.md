@@ -102,17 +102,17 @@ public class CJCookieServletFilter implements Filter {
 }
 ```
 ```Text Web.xml
-<!-- Add to your web.xml to enforce Secure and SameSite globally -->
-<session-config>
-    <cookie-config>
-        <name>cje</name>
-        <domain>.{{domain}}</domain>
-        <path>/</path>
-        <secure>true</secure>
-        <http-only>false</http-only>
-        <max-age>33696000</max-age>
-    </cookie-config>
-</session-config>
+<web-app xmlns="http://java.sun.com/xml/ns/javaee" version="2.5">
+    <filter>
+        <filter-name>CJCookieServletFilter</filter-name>
+        <filter-class>CJCookieServletFilter</filter-class>
+    </filter>
+
+    <filter-mapping>
+        <filter-name>CJCookieServletFilter</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+</web-app>
 ```
 
 <br />
