@@ -15,17 +15,15 @@ metadata:
 Set the following attributes when writing the `cje` cookie. All
 attributes are required unless noted.
 
-
-  * **name** — Must be cje. Required by Google Tag Manager.
-  * **value** — The Click ID value from the cjevent URL parameter.
-  * **expires** — Set to 13 months (33696000 seconds) to cover the full CJ attribution window.
-  * **domain** — Your root domain with a leading dot (e.g., .yoursite.com) so the cookie is available across all subdomains. Omitting the leading dot restricts the cookie to the exact subdomain only.
-  * **path** — Set to / to make the cookie available across your entire site.
-  * **secure** — Set to true. The cookie is only transmitted over HTTPS.
-  * **httponly** — Must be false. The conversion tag reads this cookie value via JavaScript. Setting this to true will prevent the Universal Tag from reading the cookie and break conversion tracking.
-  * **samesite** — Set to Lax. Ensures the cookie is sent on affiliate link redirects.
-    Sonnet 4.6
-
+* **name** — Must be cje. Required by Google Tag Manager.
+* **value** — The Click ID value from the cjevent URL parameter.
+* **expires** — Set to 13 months (33696000 seconds) to cover the full CJ attribution window.
+* **domain** — Your root domain with a leading dot (e.g., .yoursite.com) so the cookie is available across all subdomains. Omitting the leading dot restricts the cookie to the exact subdomain only.
+* **path** — Set to / to make the cookie available across your entire site.
+* **secure** — Set to true. The cookie is only transmitted over HTTPS.
+* **httponly** — Must be false. The conversion tag reads this cookie value via JavaScript. Setting this to true will prevent the Universal Tag from reading the cookie and break conversion tracking.
+* **samesite** — Set to Lax. Ensures the cookie is sent on affiliate link redirects.
+  Sonnet 4.6
 
 ***
 
@@ -102,17 +100,20 @@ public class CJCookieServletFilter implements Filter {
 }
 ```
 ```Text Web.xml
-<web-app xmlns="http://java.sun.com/xml/ns/javaee" version="2.5">
-    <filter>
-        <filter-name>CJCookieServletFilter</filter-name>
-        <filter-class>CJCookieServletFilter</filter-class>
-    </filter>
-
-    <filter-mapping>
-        <filter-name>CJCookieServletFilter</filter-name>
-        <url-pattern>/*</url-pattern>
-    </filter-mapping>
-</web-app>
+<DynamicCodeBlock
+  label="web.xml"
+  language="xml"
+  snippet={`<!-- Add to your web.xml to enforce Secure and SameSite globally -->
+<session-config>
+    <cookie-config>
+        <name>cje</name>
+        <domain>.{{domain}}</domain>
+        <path>/</path>
+        <secure>true</secure>
+        <http-only>false</http-only>
+        <max-age>33696000</max-age>
+    </cookie-config>
+</session-config>
 ```
 
 <br />
