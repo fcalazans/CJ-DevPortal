@@ -111,6 +111,10 @@ metadata:
   3. Locate and click **CJ UNIVERSAL TAG** in the settings list
 </SectionWhite>
 
+![](https://files.readme.io/04fad4998016eb91cbb185baaa913e0292df43f0291ec7bdb35b203dfe795f55-image.png)
+
+<br />
+
 ## Configure Tracking Parameters
 
 <SectionWhite>
@@ -126,6 +130,12 @@ metadata:
   >
   > Never share your Enterprise ID, Action ID, or Tag ID publicly. These values are unique to your account and should be kept confidential.
 </SectionWhite>
+
+<br />
+
+![](https://files.readme.io/16e2f93ac306637896c20443a0fba181a9aa9225299bc10a4cb95eaf97f460b6-image.png)
+
+<br />
 
 ## Customer Tracking Settings
 
