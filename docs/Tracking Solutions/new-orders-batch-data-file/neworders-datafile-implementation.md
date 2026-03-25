@@ -1,5 +1,9 @@
 ---
 title: Implementation
+excerpt: >-
+  Format and submit new affiliate order records to CJ using a structured CSV
+  file, with support for item-level data, custom parameters, and both manual and
+  SFTP upload methods.
 deprecated: false
 hidden: true
 metadata:
@@ -8,6 +12,30 @@ metadata:
 # New Order CSV
 
 This section covers how to submit new order data to CJ using a CSV file. It includes field definitions, formatting requirements, and item-level parameter references.
+
+<div style={{ marginBottom: "24px" }}>
+  <div style={{ fontSize: "12px", fontWeight: 700, color: "#64748b", textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: "10px" }}>Keywords</div>
+  <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>New Orders</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>CSV</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Data Import</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Order Attribution</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Item-Level Tracking</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Action Tracker</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>cjEvent</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Order ID</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Batch Submission</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>SFTP Upload</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Situational Commissioning</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>SKU</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Custom Parameters</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>ISO 8601</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Currency</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Coupon</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Publisher Attribution</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Commission Detail</span>
+  </div>
+</div>
 
 <PreflightNote
   items={[
