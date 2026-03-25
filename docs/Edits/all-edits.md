@@ -126,11 +126,11 @@ metadata:
 
 ## Offline Data File
 
-| Page          | Updates Required                                                                                                                   | Owner | Status | Due Date | Date Completed | Reviewed By | Review Date |
-| ------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ----- | ------ | :------- | -------------- | ----------- | ----------- |
-| Product Feed  | Update to reference all data from original dev portal section; implement searchable/filterable table component to reduce scrolling |       | 🔴     | 3/26     |                |             |             |
-| Restatements  | Multiple changes. See notes below.                                                                                                 | Dasha | 🟡     | 3/25     |                |             |             |
-| Cancellations | Multiple changes. See notes below.                                                                                                 | Nick  | 🟡     | 3/26     |                |             |             |
+| Page          | Updates Required                                                                                                                   | Owner       | Status | Due Date | Date Completed | Reviewed By | Review Date |
+| ------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ----------- | ------ | :------- | -------------- | ----------- | ----------- |
+| Product Feed  | Update to reference all data from original dev portal section; implement searchable/filterable table component to reduce scrolling |             | 🔴     | 3/26     |                |             |             |
+| Restatements  | Updated the restatement data file custom component to show restatement example .csv                                                | Dasha/Kevin | 🟡     | 3/26     |                |             |             |
+| Cancellations | Multiple changes. See notes below.                                                                                                 | Nick        | 🟡     | 3/26     |                |             |             |
 
 ### Restatements: Detailed Notes
 
