@@ -159,7 +159,7 @@ export const APISetup = () => (
         margin-top: 4px;
       }
       .api-code-block {
-        background: #0f172a;
+        background: #0f172a !important;
         border: 1px solid rgba(51,65,85,0.5);
         border-radius: 6px;
         overflow: hidden;
@@ -192,6 +192,8 @@ export const APISetup = () => (
         line-height: 1.7;
         margin: 0;
         white-space: pre;
+        background: #0f172a !important;
+        border: none !important;
       }
       .api-code-key { color: #7dd3fc; }
       .api-code-val { color: #34d399; }
