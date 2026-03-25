@@ -20,7 +20,7 @@ metadata:
 
 | Page                           | Updates Required                                                         | Owner | Status | Due Date | Date Completed | Reviewed By | Review Date |
 | ------------------------------ | ------------------------------------------------------------------------ | ----- | ------ | :------- | -------------- | :---------- | ----------- |
-| Additional Vertical Parameters | Rework opening section; implement FilterableParamTable. See notes below. | Nick  | 🟡     | 3/25     |                |             |             |
+| Additional Vertical Parameters | Rework opening section; implement FilterableParamTable. See notes below. | Nick  | 🟢     | 3/25     | 3/25           |             |             |
 
 ### Additional Vertical Parameters: Detailed Notes
 
@@ -36,7 +36,7 @@ metadata:
 | Universal Tag — Testing & Validation        | Rework UX; split into 3 sections; add Conversion Tag validation; remove troubleshooting references. See notes below. | Kevin | 🟡     | 3/30     |                |             |             |
 | New Orders API — Testing & Validation       | Rework content display; implement ExpandableParamTable for errors. See notes below.                                  | Dasha | 🟡     | 3/26     |                |             |             |
 | New Orders Data File — Testing & Validation | Retool entire section; split into 2 parts. See notes below.                                                          | Fiona | 🟡     | 3/26     |                |             |             |
-| Server-to-Server — Testing & Validation     | Remove everything above Testing Your Integration; add reusable components. See notes below.                          | Mac   | 🟡     | 3/25     |                |             |             |
+| Server-to-Server — Testing & Validation     | Remove everything above Testing Your Integration; add reusable components. See notes below.                          | Mac   | 🟡     | 3/26     |                |             |             |
 
 ### Universal Tag — Testing & Validation: Detailed Notes
 
@@ -130,7 +130,7 @@ metadata:
 | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ----- | ------ | :------- | -------------- | ----------- | ----------- |
 | Product Feed  | Update to reference all data from original dev portal section; implement searchable/filterable table component to reduce scrolling |       | 🔴     | 3/26     |                |             |             |
 | Restatements  | Multiple changes. See notes below.                                                                                                 | Dasha | 🟡     | 3/25     |                |             |             |
-| Cancellations | Multiple changes. See notes below.                                                                                                 |       | 🔴     | 3/26     |                |             |             |
+| Cancellations | Multiple changes. See notes below.                                                                                                 | Nick  | 🟡     | 3/26     |                |             |             |
 
 ### Restatements: Detailed Notes
 
@@ -164,17 +164,17 @@ metadata:
 
 ## Tracking Solutions
 
-| Page                                  | Updates Required                                                                                           | Owner    | Status | Due Date | Date Completed | Reviewed By | Review Date |
-| ------------------------------------- | ---------------------------------------------------------------------------------------------------------- | -------- | ------ | :------- | -------------- | :---------- | ----------- |
-| Universal Tag — Overview              | Add metadata                                                                                               |          | 🔴     | 3/31     |                |             |             |
-| Universal Tag — Implementation        | Add metadata; add link to Tracking Validation → Universal Tag → Testing & Validation at end of page        |          | 🔴     | 3/31     |                |             |             |
-| New Orders API — Overview             | Add metadata                                                                                               |          | 🔴     | 3/31     |                |             |             |
-| New Orders API — Implementation       | Add metadata; add link to Tracking Validation → New Orders API → Testing & Validation at end of page       |          | 🔴     | 3/31     |                |             |             |
-| New Orders Data File — Overview       | Add metadata                                                                                               |          | 🔴     | 3/31     |                |             |             |
-| New Orders Data File — Implementation | Add metadata; add link to Tracking Validation → New Orders Data File → Testing & Validation at end of page |          | 🔴     | 3/31     |                |             |             |
-| Server-to-Server — Overview           | Add metadata                                                                                               | Alex K.  | 🔴     | 3/26     |                |             |             |
-| Server-to-Server — Implementation     | Add metadata; add link to Tracking Validation → Server to Server → Testing & Validation at end of page     | Alex K.  | 🔴     | 3/26     |                |             |             |
-| Concurrent Tracking — Overview        | Redo full page design. See notes below.                                                                    | Mac      | 🟡     | 3/25     |                |             |             |
+| Page                                  | Updates Required                                                                                           | Owner   | Status | Due Date | Date Completed | Reviewed By | Review Date |
+| ------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ------- | ------ | :------- | -------------- | :---------- | ----------- |
+| Universal Tag — Overview              | Add metadata                                                                                               |         | 🔴     | 3/31     |                |             |             |
+| Universal Tag — Implementation        | Add metadata; add link to Tracking Validation → Universal Tag → Testing & Validation at end of page        |         | 🔴     | 3/31     |                |             |             |
+| New Orders API — Overview             | Add metadata                                                                                               |         | 🔴     | 3/31     |                |             |             |
+| New Orders API — Implementation       | Add metadata; add link to Tracking Validation → New Orders API → Testing & Validation at end of page       |         | 🔴     | 3/31     |                |             |             |
+| New Orders Data File — Overview       | Add metadata                                                                                               |         | 🔴     | 3/31     |                |             |             |
+| New Orders Data File — Implementation | Add metadata; add link to Tracking Validation → New Orders Data File → Testing & Validation at end of page |         | 🔴     | 3/31     |                |             |             |
+| Server-to-Server — Overview           | Add metadata                                                                                               | Alex K. | 🔴     | 3/26     |                |             |             |
+| Server-to-Server — Implementation     | Add metadata; add link to Tracking Validation → Server to Server → Testing & Validation at end of page     | Alex K. | 🔴     | 3/26     |                |             |             |
+| Concurrent Tracking — Overview        | Redo full page design. See notes below.                                                                    | Mac     | 🟡     | 3/25     |                |             |             |
 
 ### Concurrent Tracking — Overview: Detailed Notes
 
