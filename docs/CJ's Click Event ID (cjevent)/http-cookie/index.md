@@ -43,7 +43,7 @@ set the `cje` cookie. Replace `.yoursite.com` with your actual domain.
     }
 ?>
 ```
-```Text Java
+```java Java
 public class CJCookieServletFilter implements Filter {
 
     @Override
