@@ -99,8 +99,10 @@ public class CJCookieServletFilter implements Filter {
     public void destroy() { }
 }
 ```
-```Text Web.xml
-<web-app xmlns="http://java.sun.com/xml/ns/javaee" version="2.5">
+```xml Web.xml
+<web-app xmlns="http://java.sun.com/xml/ns/javaee"
+         version="2.5">
+
     <filter>
         <filter-name>CJCookieServletFilter</filter-name>
         <filter-class>CJCookieServletFilter</filter-class>
@@ -110,6 +112,7 @@ public class CJCookieServletFilter implements Filter {
         <filter-name>CJCookieServletFilter</filter-name>
         <url-pattern>/*</url-pattern>
     </filter-mapping>
+
 </web-app>
 ```
 
