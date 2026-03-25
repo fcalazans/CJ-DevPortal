@@ -160,10 +160,6 @@ export const APIEndpoints = () => (
     `}</style>
 
     {/* Badge + Headline */}
-    <div className="ae-badge">
-      <span className="ae-badge-dot"></span>
-      Tracking API
-    </div>
     <h3 className="ae-headline">API endpoints</h3>
     <p className="ae-sub">
       CJ's Tracking API has two endpoints — one for testing during development and one for production. Always validate in Test Mode before sending live data.
@@ -224,4 +220,4 @@ export const APIEndpoints = () => (
   </div>
 );
 
-<APIEndpoints/>
+<APIEndpoints />
