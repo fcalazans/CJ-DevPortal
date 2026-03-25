@@ -263,12 +263,6 @@ export const CJEventOverview = () => (
       }
     `}</style>
 
-    {/* Badge */}
-    <div className="cje-badge">
-      <span className="cje-badge-dot"></span>
-      Core Concept
-    </div>
-
     {/* Headline */}
     <h2 className="cje-headline">What is <code>cjevent</code>?</h2>
 
