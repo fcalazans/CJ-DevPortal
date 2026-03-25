@@ -1,5 +1,5 @@
 ---
-title: Testing & Validation
+title: Error Report
 deprecated: false
 hidden: true
 icon: far fa-cart-circle-check
