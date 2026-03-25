@@ -16,6 +16,8 @@ metadata:
     - files
   robots: index
 ---
+# Installation 
+
 <PreflightNote
   items={[
     "Have your CJ-specific IDs ready before you begin: Enterprise ID, Action ID, and Tag ID. These are provided by your CJ Client Integration Engineering (CIE) team.",
@@ -25,7 +27,7 @@ metadata:
   ]}
 />
 
-# Step 1: Access Magento Marketplace
+## Step 1: Access Magento Marketplace
 
 <StepList
   color="#025440"
@@ -38,7 +40,7 @@ metadata:
   ]}
 />
 
-# Step 2: Download the Extension
+## &#x20;Step 2: Download the Extension
 
 <StepList
   color="#025490"
@@ -48,7 +50,7 @@ metadata:
   ]}
 />
 
-# Step 3: Create Directory Structure
+## Step 3: Create Directory Structure
 
 <SectionWhite>
   Create the following folder structure in your Magento installation:
@@ -62,7 +64,7 @@ metadata:
   ```
 </SectionWhite>
 
-# Step 4: Extract and Install Files
+## Step 4: Extract and Install Files
 
 <StepList
   color="#007bff"
@@ -72,7 +74,7 @@ metadata:
   ]}
 />
 
-# Step 5: Execute Installation Commands
+## Step 5: Execute Installation Commands
 
 <SectionWhite>
   Run these commands in your Magento root directory:
@@ -88,7 +90,7 @@ metadata:
   ```
 </SectionWhite>
 
-# Step 6: Verify Installation
+## Step 6: Verify Installation
 
 <StepList
   color="#6f42c1"
