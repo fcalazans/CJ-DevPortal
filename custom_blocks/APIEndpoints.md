@@ -1,8 +1,6 @@
 ---
 name: APIEndpoints
 ---
-<br />
-
 export const APIEndpoints = () => (
   <div style={{ fontFamily: "'IBM Plex Sans', sans-serif", color: "#1e293b", padding: "0 0 2rem" }}>
 
@@ -104,6 +102,7 @@ export const APIEndpoints = () => (
         color: #64748b;
         line-height: 1.65;
         margin: 0;
+        min-height: 54px;
       }
 
       .ae-endpoint {
