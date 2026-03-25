@@ -93,4 +93,8 @@ metadata:
 
 <APIEndpoints />
 
+<GetTestLink />
+
+<CommissionableSubtotal />
+
 <br />
