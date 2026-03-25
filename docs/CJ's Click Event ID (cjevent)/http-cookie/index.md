@@ -16,89 +16,16 @@ Set the following attributes when writing the `cje` cookie. All
 attributes are required unless noted.
 
 <SectionWhite anchor="what">
-
-* name — Must be cje. Required by Google Tag Manager.
-* value — The Click ID value from the cjevent URL parameter.
-* expires — Set to 13 months (33696000 seconds) to cover the full CJ attribution window.
-* domain — Your root domain with a leading dot (e.g., .yoursite.com) so the cookie is available across all subdomains. Omitting the leading dot restricts the cookie to the exact subdomain only.
-* path — Set to / to make the cookie available across your entire site.
-* secure — Set to true. The cookie is only transmitted over HTTPS.
-* httponly — Must be false. The conversion tag reads this cookie value via JavaScript. Setting this to true will prevent the Universal Tag from reading the cookie and break conversion tracking.
-* samesite — Set to Lax. Ensures the cookie is sent on affiliate link redirects.
-  Sonnet 4.6
-
+  * name — Must be cje. Required by Google Tag Manager.
+  * value — The Click ID value from the cjevent URL parameter.
+  * expires — Set to 13 months (33696000 seconds) to cover the full CJ attribution window.
+  * domain — Your root domain with a leading dot (e.g., .yoursite.com) so the cookie is available across all subdomains. Omitting the leading dot restricts the cookie to the exact subdomain only.
+  * path — Set to / to make the cookie available across your entire site.
+  * secure — Set to true. The cookie is only transmitted over HTTPS.
+  * httponly — Must be false. The conversion tag reads this cookie value via JavaScript. Setting this to true will prevent the Universal Tag from reading the cookie and break conversion tracking.
+  * samesite — Set to Lax. Ensures the cookie is sent on affiliate link redirects.
+    Sonnet 4.6
 </SectionWhite>
-
-<ExpandableParamTable
-  params={[
-    {
-      name: "name",
-      description: "Must be cje. Required by Google Tag Manager.",
-      required: "Required",
-      expandable: false
-    },
-    {
-      name: "value",
-      description: "The Click ID value from the cjevent URL parameter.",
-      required: "Required",
-      expandable: false
-    },
-    {
-      name: "expires",
-      description: "Set to 13 months to cover the full CJ attribution window.",
-      required: "Required",
-      expandable: true,
-      details: {
-        type: "Integer",
-        format: "Seconds from now",
-        examples: [{ value: "33696000  (13 × 30 × 24 × 60 × 60)" }],
-        note: "Node.js expects milliseconds — multiply by 1000."
-      }
-    },
-    {
-      name: "domain",
-      description: "Your root domain with a leading dot so the cookie is available across all subdomains.",
-      required: "Required",
-      expandable: true,
-      details: {
-        type: "String",
-        examples: [{ value: ".yoursite.com" }],
-        note: "Omitting the leading dot restricts the cookie to the exact subdomain only."
-      }
-    },
-    {
-      name: "path",
-      description: "Set to / to make the cookie available across your entire site.",
-      required: "Required",
-      expandable: false
-    },
-    {
-      name: "secure",
-      description: "Set to true. The cookie is only transmitted over HTTPS.",
-      required: "Required",
-      expandable: false
-    },
-    {
-      name: "httponly",
-      description: "Must be false. The conversion tag reads this cookie value via JavaScript.",
-      required: "Required",
-      expandable: true,
-      details: {
-        type: "Boolean",
-        allowedValues: [
-          { label: "Required — allows JavaScript to read the cookie", value: "false" }
-        ],
-        note: "Setting this to true will prevent the Universal Tag from reading the cookie and break conversion tracking."
-      }
-    },
-    {
-      name: "samesite",
-      description: "Set to Lax. Ensures the cookie is sent on affiliate link redirects.",
-      required: "Required",
-      expandable: false
-    }
-  ]}
-/>
 
 ***
 
