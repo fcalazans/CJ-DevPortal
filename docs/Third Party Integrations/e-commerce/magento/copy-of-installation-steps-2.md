@@ -111,7 +111,7 @@ metadata:
   3. Locate and click **CJ UNIVERSAL TAG** in the settings list
 </SectionWhite>
 
-<Image align="center" src="https://files.readme.io/04fad4998016eb91cbb185baaa913e0292df43f0291ec7bdb35b203dfe795f55-image.png" />
+<Image align="center" width="60% " src="https://files.readme.io/04fad4998016eb91cbb185baaa913e0292df43f0291ec7bdb35b203dfe795f55-image.png" />
 
 <br />
 
