@@ -10,11 +10,9 @@ metadata:
 
 <DataFileUpload />
 
-<br />
-
 # Validating Import Results Emails
 
-### After a file is processed successfully, you will first receive an email from CJ confirming receipt of the file, and a second with the processing status and results. The results email will typically have a subject of "CJ New Orders File Processed - [result_status]." This email will include aggregated processing results.
+### After a file is processed successfully, you will first receive an email from CJ confirming receipt of the file, and a second with the processing status and results. The results email will typically have a subject of "CJ New Orders File Processed - [result_status]" and will include aggregated processing results.
 
 #### Result Statuses:
 
