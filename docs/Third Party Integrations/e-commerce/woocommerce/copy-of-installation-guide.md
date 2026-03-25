@@ -211,14 +211,14 @@ After installation and configuration, validate the setup before activating live 
 
 ## Next Steps After Installation
 
-Once your plugin is active and your credentials are saved, complete the following to validate and strengthen your integration.
+Once your plugin is active and your credentials are saved, work with your CJ Client Integration Engineer to validate the integration and strengthen your tracking setup.
 
 <StepList
   color="#047857"
   steps={[
-    { n: "1", body: <>Follow the <strong>How to Validate WooCommerce Plugin Installation</strong> guide — a step-by-step QA process to confirm tags are firing and order data is accurate.</> },
-    { n: "2", body: <>Review <strong>Troubleshooting & QA</strong> to resolve common issues such as missing cookies, duplicate conversion tags, or incorrect order values.</> },
-    { n: "3", body: <>Set up <strong>Concurrent Tracking</strong> by adding a server-side method (S2S Postback or New Orders API) alongside the plugin for more resilient tracking.</> },
+    { n: "1", body: <>Follow the <strong>How to Validate WooCommerce Plugin Installation</strong> guide to confirm tags are firing correctly and order data is accurate.</> },
+    { n: "2", body: <>Verify that conversion events appear correctly in <strong>CJ's reporting dashboard</strong> after completing a test purchase end-to-end.</> },
+    { n: "3", body: <>Confirm that order values, product data, and attribution all match between your <strong>WordPress Admin</strong> and CJ's records.</> },
   ]}
 />
 
