@@ -18,6 +18,6 @@ metadata:
 
 * ✅**Success** = There are 0 errors.
 * ⚠️**Partial Failure** = There are a mix of successful and failed records.
-* **Failure** = All records have failed.
+* ❌**Failure** = All records have failed.
 
 <br />
