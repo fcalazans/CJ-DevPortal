@@ -91,4 +91,6 @@ metadata:
 
 <ApiSetup />
 
+<APIEndpoints />
+
 <br />
