@@ -450,7 +450,7 @@ Returns a summary of available product feeds including feed name, product count,
 
 ### Shopping & Travel Products
 
-```graphql
+```graphql GraphQL - Shopping & Travel Products
 {
   products(companyId: "999") {
     resultList {
@@ -465,10 +465,7 @@ Returns a summary of available product feeds including feed name, product count,
   }
 }
 ```
-
-### Finance Products
-
-```graphql
+```graphql GraphQL - Finance Products
 query {
   financeProducts(companyId: 999, adIds: [12345678]) {
     resultList {
@@ -485,6 +482,8 @@ fragment creditCard on CreditCard {
   marketingCopy
 }
 ```
+
+<br />
 
 ## Pagination
 
