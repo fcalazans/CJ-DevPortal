@@ -1,10 +1,35 @@
 ---
 title: Overview
+excerpt: >-
+  Submit affiliate order data to CJ in bulk via scheduled CSV file uploads,
+  enabling accurate publisher attribution without real-time tracking
+  dependencies.
 deprecated: false
 hidden: true
 metadata:
   robots: index
 ---
+<div style={{ marginBottom: "24px" }}>
+  <div style={{ fontSize: "12px", fontWeight: 700, color: "#64748b", textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: "10px" }}>Keywords</div>
+  <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Data Import</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Batch Processing</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>CSV</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>New Orders</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Order Attribution</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Affiliate Tracking</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Concurrent Tracking</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>S2S</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>CJ Network</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Action Tracker</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Publisher Commissions</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Server-Side</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Item-Level Data</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Situational Commissioning</span>
+    <span style={{ background: "#0254500d", border: "1px solid #02545033", borderRadius: "999px", padding: "4px 12px", fontSize: "12px", fontWeight: 600, color: "#025450", fontFamily: "'IBM Plex Sans', sans-serif" }}>Travel Vertical</span>
+  </div>
+</div>
+
 <SectionWhite anchor="what">
   The **New Orders Data File** is a batch-based method for submitting affiliate order data to CJ on a scheduled basis. Upload a CSV file containing your order records and CJ will process and attribute them to the correct publishers.
 
