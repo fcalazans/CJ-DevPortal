@@ -20,7 +20,7 @@ metadata:
 
 | Page                           | Updates Required                                                         | Owner | Status | Due Date | Date Completed | Reviewed By | Review Date |
 | ------------------------------ | ------------------------------------------------------------------------ | ----- | ------ | :------- | -------------- | :---------- | ----------- |
-| Additional Vertical Parameters | Rework opening section; implement FilterableParamTable. See notes below. | Nick  | 🟡     | 3/25     |                |             |             |
+| Additional Vertical Parameters | Rework opening section; implement FilterableParamTable. See notes below. | Nick  | 🟢     | 3/25     | 3/25           | kk          |             |
 
 ### Additional Vertical Parameters: Detailed Notes
 
