@@ -20,7 +20,7 @@ metadata:
 
 | Page                           | Updates Required                                                         | Owner | Status | Due Date | Date Completed | Reviewed By | Review Date |
 | ------------------------------ | ------------------------------------------------------------------------ | ----- | ------ | :------- | -------------- | :---------- | ----------- |
-| Additional Vertical Parameters | Rework opening section; implement FilterableParamTable. See notes below. | Nick  | 🟢     | 3/25     | 3/25           | kk          |             |
+| Additional Vertical Parameters | Rework opening section; implement FilterableParamTable. See notes below. | Nick  | 🟡     | 3/25     |                |             |             |
 
 ### Additional Vertical Parameters: Detailed Notes
 
@@ -31,12 +31,12 @@ metadata:
 
 ## Tracking Validation
 
-| Page                                        | Updates Required                                                                                                     | Owner | Status | Due Date | Date Completed | Reviewed By | Review Date |
-| ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ----- | ------ | :------- | -------------- | ----------- | ----------- |
-| Universal Tag — Testing & Validation        | Rework UX; split into 3 sections; add Conversion Tag validation; remove troubleshooting references. See notes below. |       | 🔴     | 3/30     |                |             |             |
-| New Orders API — Testing & Validation       | Rework content display; implement ExpandableParamTable for errors. See notes below.                                  | Dasha | 🟡     | 3/25     |                |             |             |
-| New Orders Data File — Testing & Validation | Retool entire section; split into 2 parts. See notes below.                                                          | Fiona | 🟡     | 3/25     |                |             |             |
-| Server-to-Server — Testing & Validation     | Remove everything above Testing Your Integration; add reusable components. See notes below.                          | Mac   | 🔴     | 3/30     |                |             |             |
+| Page                                        | Updates Required                                                                                                     | Owner  | Status | Due Date | Date Completed | Reviewed By | Review Date |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ------ | ------ | :------- | -------------- | ----------- | ----------- |
+| Universal Tag — Testing & Validation        | Rework UX; split into 3 sections; add Conversion Tag validation; remove troubleshooting references. See notes below. | Kevin  | 🟡     | 3/30     |                |             |             |
+| New Orders API — Testing & Validation       | Rework content display; implement ExpandableParamTable for errors. See notes below.                                  | Dasha  | 🟡     | 3/26     |                |             |             |
+| New Orders Data File — Testing & Validation | Retool entire section; split into 2 parts. See notes below.                                                          | Fiona  | 🟡     | 3/26     |                |             |             |
+| Server-to-Server — Testing & Validation     | Remove everything above Testing Your Integration; add reusable components. See notes below.                          | Mac    | 🟡     | 3/25     |                |             |             |
 
 ### Universal Tag — Testing & Validation: Detailed Notes
 
@@ -91,9 +91,9 @@ metadata:
 
 | Page                             | Updates Required                                                                                                      | Owner   | Status | Due Date | Date Completed | Reviewed By | Review Date |
 | -------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------- | ------ | :------- | -------------- | ----------- | ----------- |
-| Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🟢     | 3/24     | 3/24           |             |             |
-| Magento — Installation Guide     | Combine Installation, Configuration, and Uninstallation onto one page; reformat to follow `StepList` custom component | Razvan  | 🟡     | 3/24     |                |             |             |
-| WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🟢     | 3/25     | 3/24           |             |             |
+| Shopify — Installation Guide     | Reformat to follow `StepList` custom component                                                                        | Brianna | 🟢     | 3/25     | 3/25           |             |             |
+| Magento — Installation Guide     | Combine Installation, Configuration, and Uninstallation onto one page; reformat to follow `StepList` custom component | Razvan  | 🟡     | 3/25     |                |             |             |
+| WooCommerce — Installation Guide | Reformat to follow `StepList` custom component to align with other installation guide pages                           | Brianna | 🟢     | 3/25     | 3/25           |             |             |
 | WooCommerce — How to Validate    | ✅ Use as reference template when setting up other validation pages                                                    |         | 🔵     | 3/26     |                |             |             |
 | Tealium — Implementation         | Reformat and remove sections. See notes below.                                                                        | Kevin   | 🟢     | 3/24     | 3/24/26        |             |             |
 
