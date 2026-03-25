@@ -17,13 +17,13 @@ attributes are required unless noted.
 
 <SectionWhite anchor="what">
   * **name** — Must be cje. Required by Google Tag Manager.
-  * value — The Click ID value from the cjevent URL parameter.
-  * expires — Set to 13 months (33696000 seconds) to cover the full CJ attribution window.
-  * domain — Your root domain with a leading dot (e.g., .yoursite.com) so the cookie is available across all subdomains. Omitting the leading dot restricts the cookie to the exact subdomain only.
-  * path — Set to / to make the cookie available across your entire site.
-  * secure — Set to true. The cookie is only transmitted over HTTPS.
-  * httponly — Must be false. The conversion tag reads this cookie value via JavaScript. Setting this to true will prevent the Universal Tag from reading the cookie and break conversion tracking.
-  * samesite — Set to Lax. Ensures the cookie is sent on affiliate link redirects.
+  * **value** — The Click ID value from the cjevent URL parameter.
+  * **expires** — Set to 13 months (33696000 seconds) to cover the full CJ attribution window.
+  * **domain** — Your root domain with a leading dot (e.g., .yoursite.com) so the cookie is available across all subdomains. Omitting the leading dot restricts the cookie to the exact subdomain only.
+  * **path** — Set to / to make the cookie available across your entire site.
+  * **secure** — Set to true. The cookie is only transmitted over HTTPS.
+  * **httponly** — Must be false. The conversion tag reads this cookie value via JavaScript. Setting this to true will prevent the Universal Tag from reading the cookie and break conversion tracking.
+  * **samesite** — Set to Lax. Ensures the cookie is sent on affiliate link redirects.
     Sonnet 4.6
 </SectionWhite>
 
