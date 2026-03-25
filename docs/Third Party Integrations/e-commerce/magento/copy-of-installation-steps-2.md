@@ -1,5 +1,5 @@
 ---
-title: Copy of Installation Steps
+title: '--- Installation Steps (2)'
 excerpt: >-
   Install and configure the CJ Network App on Magento to enable affiliate
   tracking via a custom pixel — no code required.
