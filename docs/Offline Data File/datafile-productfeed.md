@@ -25,6 +25,11 @@ metadata:
 ---
 <br />
 
+* How to format a Feed file (Google Shopping)
+* How to upload the feed file (http, sftp, manual upload, client SFTP)
+* Feed parameters
+* Processing Results and status
+
 # Overview
 
 <SectionWhite anchor="overview">Product feeds are essential data files that contain information about your products, enabling CJ's affiliate partners to promote your inventory effectively. This guide walks you through creating, submitting, and managing product feeds in the CJ platform.</SectionWhite>
