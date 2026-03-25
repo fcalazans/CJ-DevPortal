@@ -1,5 +1,5 @@
 ---
-title: Copy of Testing & Validation - Dasha
+title: Copy of Testing & Validation
 deprecated: false
 hidden: true
 icon: far fa-cart-circle-check
