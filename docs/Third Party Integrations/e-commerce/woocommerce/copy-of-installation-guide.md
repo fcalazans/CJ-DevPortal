@@ -211,32 +211,16 @@ After installation and configuration, validate the setup before activating live 
 
 ## Next Steps After Installation
 
-<IntegrationSteps title="After Installation">
-  <Step
-    number="01"
-    title="How to Validate WooCommerce Plugin Installation"
-    description="Step-by-step QA process to confirm tags are firing and order data is accurate."
-    badge="Next"
-    badgeColor="#34d399"
-    href="/docs/validate-woocommerce"
-  />
-  <Step
-    number="02"
-    title="Troubleshooting & QA"
-    description="Resolve common issues: missing cookies, duplicate conversion tags, or incorrect order values."
-    badge="Reference"
-    badgeColor="#94a3b8"
-    href="/docs/troubleshooting"
-  />
-  <Step
-    number="03"
-    title="Set Up Concurrent Tracking"
-    description="Add a server-side method (S2S Postback or New Orders API) alongside the plugin for more resilient tracking."
-    badge="Recommended"
-    badgeColor="#fbbf24"
-    href="/docs/concurrent-tracking"
-  />
-</IntegrationSteps>
+Once your plugin is active and your credentials are saved, complete the following to validate and strengthen your integration.
+
+<StepList
+  color="#047857"
+  steps={[
+    { n: "1", body: <>Follow the <strong>How to Validate WooCommerce Plugin Installation</strong> guide — a step-by-step QA process to confirm tags are firing and order data is accurate.</> },
+    { n: "2", body: <>Review <strong>Troubleshooting & QA</strong> to resolve common issues such as missing cookies, duplicate conversion tags, or incorrect order values.</> },
+    { n: "3", body: <>Set up <strong>Concurrent Tracking</strong> by adding a server-side method (S2S Postback or New Orders API) alongside the plugin for more resilient tracking.</> },
+  ]}
+/>
 
 ---
 
