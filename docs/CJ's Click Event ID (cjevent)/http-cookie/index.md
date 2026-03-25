@@ -29,8 +29,6 @@ attributes are required unless noted.
 
 ***
 
-<br />
-
 ## Implementation Examples
 
 The examples below show how to capture the `cjevent` parameter and
@@ -48,20 +46,60 @@ set the `cje` cookie. Replace `.yoursite.com` with your actual domain.
 ?>
 ```
 ```Text Java
-String clickId = request.getParameter("cjevent");
+public class CJCookieServletFilter implements Filter {
 
+    @Override
+    public void doFilter(ServletRequest request, ServletResponse response, FilterChain chain) throws IOException, ServletException {
+        try {
+            if (response instanceof HttpServletResponse) {
+                HttpServletResponse httpServletResponse = (HttpServletResponse)response;
+                String cjevent = getCJEventValue(request);
+                if (cjevent != null && !cjevent.isEmpty()) {
+                    long expirationInSeconds = 395L * 24 * 60 * 60;
+                    StringBuilder cookieString = new StringBuilder("cjevent_sc=" + cjevent + "; ");
+                    appendToCookie(cookieString, "Path", "/");
+                    appendToCookie(cookieString, "Domain", "localhost"); // use your domain, for instance ".example.com"
+                    appendToCookie(cookieString, "Expires", getExpirationDate(expirationInSeconds * 1000));
+                    appendToCookie(cookieString, "Max-Age", String.valueOf(expirationInSeconds));
+                    cookieString.append("Secure; SameSite=None");
+                    httpServletResponse.addHeader("Set-Cookie", cookieString.toString());
+                }
+            }
+        } catch(Throwable ignored) {
+        }
 
+        chain.doFilter(request, response);
+    }
 
-if (clickId != null && !clickId.isEmpty()) {
-    Cookie cjeCookie = new Cookie("cje", clickId);
-    cjeCookie.setMaxAge(33696000);
-    cjeCookie.setPath("/");
-    cjeCookie.setDomain(".{{domain}}");
-    cjeCookie.setSecure(true);
-    // HttpOnly is false by default in Java Servlet API
-    response.addCookie(cjeCookie);
+    private String getCJEventValue(ServletRequest request) {
+        for (Map.Entry<String, String[]> entry : request.getParameterMap().entrySet()) {
+            if ("cjevent".equals(entry.getKey().toLowerCase())) {
+                if (entry.getValue().length > 0) {
+                    return entry.getValue()[0];
+                }
+            }
+        }
+        return null;
+    }
+
+    private void appendToCookie(StringBuilder cookie, String key, String value) {
+        cookie.append(key + "=" + value + "; ");
+    }
+
+    private String getExpirationDate(long expirationInMilliseconds) {
+        Date expirationDate= new Date();
+        expirationDate.setTime (expirationDate.getTime() + expirationInMilliseconds);
+        DateFormat df = new SimpleDateFormat("EEE, dd MMM yyyy HH:mm:ss zzz", java.util.Locale.US);
+        df.setTimeZone(TimeZone.getTimeZone("GMT"));
+        return df.format(expirationDate);
+    }
+
+    @Override
+    public void init(FilterConfig filterConfig) { }
+
+    @Override
+    public void destroy() { }
 }
-
 ```
 ```Text Web.xml
 <!-- Add to your web.xml to enforce Secure and SameSite globally -->
