@@ -806,20 +806,22 @@ To verify order status:
 
 <br />
 
-NEW:  
+NEW:
 
 # Troubleshooting & Common Errors: CJ Tracking API
 
 Get quick solutions to common issues when working with CJ's Tracking API for **New Orders**, **Restatements**, and **Cancellations**. This guide is designed to help developers validate requests, isolate errors, and resolve issues efficiently.
 
-## Preflight Checklist
+***
 
-Before getting started, ensure you have:
-
-* A valid Personal Access Token from the CJ Developer Portal
-* The correct API endpoint for production or test mode
-* Token authorization for your advertiser account
-* Required attribution data in your requests (cjEvent is preferred; AID and PID may be used as fallback)
+<PreflightNote
+  items={[
+    "Ensure you have a valid Personal Access Token from the CJ Developer Portal.",
+    "Confirm you are using the correct API endpoint for production or test mode.",
+    "Verify your token is authorized for the advertiser account you are working with.",
+    "Ensure your request includes required attribution data. cjEvent is preferred. AID and PID may be used as fallback values."
+  ]}
+/>
 
 ***
 
@@ -835,15 +837,29 @@ CJ's Tracking API processes errors in a specific hierarchy. Fix errors in the fo
 
 **Important:** You will only see the next error level after resolving the current one.
 
-***
+---
 
 # Authentication Errors
 
 ## Error 1: Unauthorized or 401
 
-**HTTP Status:** 401 Unauthorized
-
-**Symptoms**
+<ExpandableParamTable
+  params={[
+    {
+      name: "Unauthorized or 401",
+      description: "The request is rejected before processing begins.",
+      required: "Authentication",
+      expandable: true,
+      details: {
+        type: "HTTP 401",
+        examples: [
+          { value: "HTTP/1.1 401 Unauthorized" }
+        ],
+        note: "This error usually means the Personal Access Token is missing, expired, incorrectly formatted, or not associated with the advertiser account."
+      }
+    }
+  ]}
+/>
 
 * Request is rejected immediately
 * Validation does not begin
@@ -876,15 +892,30 @@ curl -H "Authorization: Bearer YOUR_TOKEN_HERE" \
 
 The API returns a GraphQL response with HTTP 200.
 
-***
+---
 
 # Schema & Query Structure Errors
 
 ## Error 2: Field does not exist on type
 
-**Error Type:** GraphQL Validation Error
-
-**Symptoms**
+<ExpandableParamTable
+  params={[
+    {
+      name: "Field does not exist on type",
+      description: "The GraphQL query structure is invalid.",
+      required: "Schema",
+      expandable: true,
+      details: {
+        type: "GraphQL Validation Error",
+        examples: [
+          { value: "Field 'OrderId' is not defined" },
+          { value: "Field 'CJEvent' is not defined" }
+        ],
+        note: "This error usually means the query contains misspelled fields, incorrect mutation names, deprecated fields, or incorrect casing."
+      }
+    }
+  ]}
+/>
 
 * Query validation fails before the request is processed
 * Examples: "Field 'OrderId' is not defined" or "Field 'CJEvent' is not defined"
@@ -935,7 +966,7 @@ mutation {
 
 The query passes schema validation and moves to the next validation stage.
 
-***
+---
 
 # New Orders
 
@@ -1061,13 +1092,27 @@ curl 'https://tracking.api.cj.com/graphql' \
 }
 ```
 
-***
+---
 
 ## Error 3: Order accepted but failed in processing
 
-**Error Type:** Processing Error
-
-**Symptoms**
+<ExpandableParamTable
+  params={[
+    {
+      name: "Order accepted but failed in processing",
+      description: "The request returns HTTP 200, but the order does not process successfully.",
+      required: "Processing",
+      expandable: true,
+      details: {
+        type: "Processing Error",
+        examples: [
+          { value: "Order failed processing" }
+        ],
+        note: "This error usually occurs when attribution data is missing, eventTime is in the future, or the order payload contains invalid or incomplete data."
+      }
+    }
+  ]}
+/>
 
 * API returns HTTP 200
 * The order does not appear in Commission Detail
@@ -1118,13 +1163,29 @@ mutation {
 
 The order processes successfully and appears in Commission Detail within minutes.
 
-***
+---
 
 ## Error 4: Order ID already exists
 
-**Error Type:** Deduplication Error
-
-**Symptoms**
+<ExpandableParamTable
+  params={[
+    {
+      name: "Order ID already exists",
+      description: "A duplicate order submission was detected.",
+      required: "Field Validation",
+      expandable: true,
+      details: {
+        type: "Deduplication Error",
+        examples: [
+          { value: "Order ID already exists" },
+          { value: "ORDER123_1699024800" },
+          { value: "ORDER123_retry1" }
+        ],
+        note: "This error occurs when the same order is submitted more than once or when order IDs are not unique."
+      }
+    }
+  ]}
+/>
 
 * Duplicate order rejection
 
@@ -1159,7 +1220,7 @@ if (!submittedOrders.has(orderId)) {
 
 Each order ID is processed once successfully.
 
-***
+---
 
 # Restatements
 
@@ -1267,13 +1328,27 @@ curl 'https://tracking.api.cj.com/graphql' \
 }
 ```
 
-***
+---
 
 ## Error 5: Cannot restate locked or closed order
 
-**Error Type:** Business Logic Error
-
-**Symptoms**
+<ExpandableParamTable
+  params={[
+    {
+      name: "Cannot restate locked or closed order",
+      description: "The order can no longer be modified through a restatement.",
+      required: "Processing",
+      expandable: true,
+      details: {
+        type: "Business Logic Error",
+        examples: [
+          { value: "Cannot restate locked or closed order" }
+        ],
+        note: "This error usually occurs when the order has passed the locking period, the publisher has already been paid, or the order is marked as closed."
+      }
+    }
+  ]}
+/>
 
 * Restatement request is rejected for an existing order
 
@@ -1303,13 +1378,27 @@ curl 'https://tracking.api.cj.com/graphql' \
 
 Restatement is accepted for unlocked orders only.
 
-***
+---
 
 ## Error 6: Restatement would make order non-commissionable
 
-**Error Type:** Business Rule Error
-
-**Symptoms**
+<ExpandableParamTable
+  params={[
+    {
+      name: "Restatement would make order non-commissionable",
+      description: "The restatement would remove commission eligibility.",
+      required: "Validation",
+      expandable: true,
+      details: {
+        type: "Business Rule Error",
+        examples: [
+          { value: "Restatement would make order non-commissionable" }
+        ],
+        note: "This error occurs when the restatement adds an excluded coupon code, a publisher-exclusive coupon, or changes attribution to an ineligible source."
+      }
+    }
+  ]}
+/>
 
 * Restatement is rejected even though the order exists
 
@@ -1355,7 +1444,7 @@ When a restatement processes successfully, you will see **two new records** in C
 
 This creates a complete audit trail while updating commission amounts.
 
-***
+---
 
 # Cancellations
 
@@ -1414,13 +1503,27 @@ curl 'https://tracking.api.cj.com/graphql' \
 }
 ```
 
-***
+---
 
 ## Error 7: Order requires Declined status
 
-**Error Type:** Cancellation Error
-
-**Symptoms**
+<ExpandableParamTable
+  params={[
+    {
+      name: "Order requires Declined status",
+      description: "Cancellation is rejected because orderStatus is required.",
+      required: "Processing",
+      expandable: true,
+      details: {
+        type: "Cancellation Error",
+        examples: [
+          { value: "Declined" }
+        ],
+        note: "This requirement usually applies to programs using open-ended locking."
+      }
+    }
+  ]}
+/>
 
 * Cancellation request is rejected for an open-ended locking program
 
@@ -1471,13 +1574,27 @@ mutation {
 
 The order is cancelled successfully and amounts are set to zero where applicable.
 
-***
+---
 
 ## Error 8: Order not found
 
-**Error Type:** Lookup Error
-
-**Symptoms**
+<ExpandableParamTable
+  params={[
+    {
+      name: "Order not found",
+      description: "The specified order cannot be located.",
+      required: "Validation",
+      expandable: true,
+      details: {
+        type: "Lookup Error",
+        examples: [
+          { value: "ORDER-123" }
+        ],
+        note: "This error usually means the order ID is incorrect, the order was never created successfully, or the identifier does not match exactly."
+      }
+    }
+  ]}
+/>
 
 * Cancellation fails because the order cannot be found
 
@@ -1512,15 +1629,31 @@ cancelOrders(input: {
 
 Cancellation succeeds for an existing order with the exact matching ID.
 
-***
+---
 
 # Rate Limiting & Performance Errors
 
 ## Error 9: Too many requests or timeout
 
-**Error Type:** 429 or Timeout
-
-**Symptoms**
+<ExpandableParamTable
+  params={[
+    {
+      name: "Too many requests or timeout",
+      description: "Requests are rejected or slowed because request volume exceeds system limits.",
+      required: "Performance",
+      expandable: true,
+      details: {
+        type: "429 or Timeout",
+        examples: [
+          { value: "429 Too Many Requests" },
+          { value: "1000-5000 orders per batch" },
+          { value: "10000 orders maximum per request" }
+        ],
+        note: "This error usually occurs when too many concurrent connections are used, batch sizes are too large, or overall request volume is too high."
+      }
+    }
+  ]}
+/>
 
 * Requests are rejected or slowed
 * Responses are slow
@@ -1565,13 +1698,27 @@ async function submitOrderBatches(orders) {
 
 Requests complete consistently with proper pacing and batching.
 
-***
+---
 
 ## Error 10: Internal Server Error
 
-**Error Type:** HTTP 500
-
-**Symptoms**
+<ExpandableParamTable
+  params={[
+    {
+      name: "Internal Server Error",
+      description: "An unexpected system error occurs during processing.",
+      required: "Server",
+      expandable: true,
+      details: {
+        type: "HTTP 500",
+        examples: [
+          { value: "500 Internal Server Error" }
+        ],
+        note: "This error is usually temporary and may be caused by excessive system load, temporary service disruption, or malformed data."
+      }
+    }
+  ]}
+/>
 
 * A generic server error is returned
 * The response does not clearly identify the root cause
@@ -1617,25 +1764,27 @@ async function apiCallWithRetry(mutation, maxRetries = 3) {
 
 The request succeeds after retry or after the service issue is resolved.
 
-***
+---
 
 # Test Mode vs Production
 
-## Endpoints
+## Using Test Mode
 
-**Test environment** (for validation and testing):
+Test mode runs requests through the full validation flow but does **not** post transactions to production reporting.
 
-```
+**Test endpoint**
+
+```text
 https://tracking-test.api.cj.com/graphql
 ```
 
-**Production environment** (for live transactions):
+**Production endpoint**
 
-```
+```text
 https://tracking.api.cj.com/graphql
 ```
 
-## Best Practices
+**Best Practices**
 
 * Validate all new integrations in test mode first
 * Test error handling scenarios
@@ -1644,20 +1793,20 @@ https://tracking.api.cj.com/graphql
 
 ***
 
-# Pre-Submission Validation Checklist
+# Validation Checklist
 
 Before submitting to production, verify:
 
-* ✓ Personal Access Token is valid and authorized
-* ✓ GraphQL query syntax is correct
-* ✓ Order IDs are unique
-* ✓ eventTime is not in the future
-* ✓ Attribution data is included (cjEvent, AID, or PID)
-* ✓ Batch size is under 10,000 orders
-* ✓ Currency codes use valid ISO 4217 values
-* ✓ Amounts use proper decimal format
-* ✓ Requests pass in test mode
-* ✓ Error handling is implemented
+* Personal Access Token is valid and authorized
+* GraphQL query syntax is correct
+* Order IDs are unique
+* eventTime is not in the future
+* Attribution data is included
+* Batch size is under 10,000 orders
+* Currency codes use valid ISO 4217 values
+* Amounts use proper decimal format
+* Requests pass in test mode
+* Error handling is implemented
 
 ***
 
@@ -1665,13 +1814,11 @@ Before submitting to production, verify:
 
 When encountering an error:
 
-1. Check the error hierarchy position (authentication → schema → authorization → validation → processing)
+1. Check the error hierarchy position
 2. Review the complete error response
 3. Log the full request and response
 4. Test with a single order first
 5. Compare a working request to a failing request
-
-Use this template to capture full error context:
 
 ```graphql
 mutation {
@@ -1708,17 +1855,17 @@ To verify order status:
 * [Personal Access Tokens](https://developers.cj.com/account/personal-access-tokens)
 * [Commission Detail API](https://developers.cj.com/graphql/reference/Commission%20Detail)
 
+<br />
+
 ***
 
 # Quick Reference: Error Codes
 
-| Error                | HTTP Status           | Root Cause                    | Solution                         |
-| -------------------- | --------------------- | ----------------------------- | -------------------------------- |
-| Unauthorized         | 401                   | Invalid token                 | Regenerate Personal Access Token |
-| Field does not exist | 200 with errors       | Malformed query               | Check field names and structure  |
-| Authorization failed | 200 with errors       | Insufficient permissions      | Verify account access level      |
-| Missing attribution  | 200, processing fails | No cjEvent, AID, or PID       | Add attribution data             |
-| Duplicate order      | 200 with errors       | Order ID already exists       | Use unique IDs or restatement    |
-| Locked order         | 200 with errors       | Past locking period           | Use cancellation instead         |
-| Too many requests    | 429 or timeout        | Request volume exceeds limits | Reduce batch size and add delays |
-| Internal error       | 500                   | System issue                  | Retry with exponential backoff   |
+* **Authentication** — HTTP 401 — Invalid token — Regenerate Personal Access Token
+* **Schema Validation** — HTTP 200 with errors — Malformed query — Check field names and structure
+* **Authorization** — HTTP 200 with errors — Insufficient permissions — Verify account access level
+* **Missing Attribution** — HTTP 200 but processing fails — No `cjEvent`, `AID`, or `PID` — Add attribution data
+* **Duplicate Order** — HTTP 200 with errors — Order ID already exists — Use unique IDs or restatement
+* **Locked Order** — HTTP 200 with errors — Past locking period — Use cancellation instead
+* **Rate Limiting** — HTTP 429 or timeout — Too many requests — Reduce batch size and add delays
+* **Internal Error** — HTTP 500 — System issue — Retry with exponential backoff
