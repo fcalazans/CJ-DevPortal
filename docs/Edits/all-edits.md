@@ -36,7 +36,7 @@ metadata:
 | Universal Tag — Testing & Validation        | Rework UX; split into 3 sections; add Conversion Tag validation; remove troubleshooting references. See notes below. |       | 🔴     | 3/30     |                |             |             |
 | New Orders API — Testing & Validation       | Rework content display; implement ExpandableParamTable for errors. See notes below.                                  | Dasha | 🟡     | 3/25     |                |             |             |
 | New Orders Data File — Testing & Validation | Retool entire section; split into 2 parts. See notes below.                                                          | Fiona | 🟡     | 3/25     |                |             |             |
-| Server-to-Server — Testing & Validation     | Remove everything above Testing Your Integration; add reusable components. See notes below.                          |       | 🔴     | 3/30     |                |             |             |
+| Server-to-Server — Testing & Validation     | Remove everything above Testing Your Integration; add reusable components. See notes below.                          | Mac   | 🔴     | 3/30     |                |             |             |
 
 ### Universal Tag — Testing & Validation: Detailed Notes
 
