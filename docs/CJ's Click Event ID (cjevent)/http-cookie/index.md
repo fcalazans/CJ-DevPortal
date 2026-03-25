@@ -15,7 +15,7 @@ metadata:
 Set the following attributes when writing the `cje` cookie. All
 attributes are required unless noted.
 
-<SectionWhite anchor="what">
+
   * **name** — Must be cje. Required by Google Tag Manager.
   * **value** — The Click ID value from the cjevent URL parameter.
   * **expires** — Set to 13 months (33696000 seconds) to cover the full CJ attribution window.
@@ -25,7 +25,7 @@ attributes are required unless noted.
   * **httponly** — Must be false. The conversion tag reads this cookie value via JavaScript. Setting this to true will prevent the Universal Tag from reading the cookie and break conversion tracking.
   * **samesite** — Set to Lax. Ensures the cookie is sent on affiliate link redirects.
     Sonnet 4.6
-</SectionWhite>
+
 
 ***
 
