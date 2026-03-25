@@ -231,10 +231,6 @@ export const APISetup = () => (
     `}</style>
 
     {/* Badge + Headline */}
-    <div className="api-badge">
-      <span className="api-badge-dot"></span>
-      API Setup
-    </div>
     <h3 className="api-headline">Getting started with the CJ API</h3>
     <p className="api-sub">
       Follow the steps below to authenticate and start making API requests. You will need a Personal Access Token before you can access any CJ API endpoints.
@@ -303,4 +299,4 @@ export const APISetup = () => (
   </div>
 );
 
-<APISetup/>
+<APISetup />
