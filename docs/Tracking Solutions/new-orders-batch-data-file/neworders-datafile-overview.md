@@ -31,11 +31,6 @@ metadata:
   </div>
 </div>
 
-<br />
-
-<br />
-
-
 <SectionWhite anchor="what">
   The **New Orders Data File** is a batch-based method for submitting affiliate order data to CJ on a scheduled basis. Upload a CSV file containing your order records and CJ will process and attribute them to the correct publishers.
 
