@@ -128,7 +128,7 @@ metadata:
 
 | Page          | Updates Required                                                                                                                   | Owner       | Status | Due Date | Date Completed | Reviewed By | Review Date |
 | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ----------- | ------ | :------- | -------------- | ----------- | ----------- |
-| Product Feed  | Update to reference all data from original dev portal section; implement searchable/filterable table component to reduce scrolling |             | 🔴     | 3/26     |                |             |             |
+| Product Feed  | Update to reference all data from original dev portal section; implement searchable/filterable table component to reduce scrolling | April       | 🟡     | 3/26     |                |             |             |
 | Restatements  | Updated the restatement data file custom component to show restatement example .csv                                                | Dasha/Kevin | 🟡     | 3/26     |                |             |             |
 | Cancellations | Multiple changes. See notes below.                                                                                                 | Nick        | 🟡     | 3/26     |                |             |             |
 
@@ -170,8 +170,8 @@ metadata:
 | Universal Tag — Implementation        | Add metadata; add link to Tracking Validation → Universal Tag → Testing & Validation at end of page        |         | 🔴     | 3/31     |                |             |             |
 | New Orders API — Overview             | Add metadata                                                                                               |         | 🔴     | 3/31     |                |             |             |
 | New Orders API — Implementation       | Add metadata; add link to Tracking Validation → New Orders API → Testing & Validation at end of page       |         | 🔴     | 3/31     |                |             |             |
-| New Orders Data File — Overview       | Add metadata                                                                                               |         | 🔴     | 3/31     |                |             |             |
-| New Orders Data File — Implementation | Add metadata; add link to Tracking Validation → New Orders Data File → Testing & Validation at end of page |         | 🔴     | 3/31     |                |             |             |
+| New Orders Data File — Overview       | Add metadata                                                                                               | Brianna | 🔴     | 3/26     |                |             |             |
+| New Orders Data File — Implementation | Add metadata; add link to Tracking Validation → New Orders Data File → Testing & Validation at end of page | Brianna | 🔴     | 3/26     |                |             |             |
 | Server-to-Server — Overview           | Add metadata                                                                                               | Alex K. | 🔴     | 3/26     |                |             |             |
 | Server-to-Server — Implementation     | Add metadata; add link to Tracking Validation → Server to Server → Testing & Validation at end of page     | Alex K. | 🔴     | 3/26     |                |             |             |
 | Concurrent Tracking — Overview        | Redo full page design. See notes below.                                                                    | Mac     | 🟡     | 3/25     |                |             |             |
