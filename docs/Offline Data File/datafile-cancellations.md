@@ -217,8 +217,6 @@ intervention.
   <Step title="Confirm Processing" description="CJ sends a status email upon file receipt and again after processing completes. Review any error reports for failed rows and resubmit them in a separate file." badge="Automated" badgeColor="#38bdf8" />
 </IntegrationSteps>
 
-<br />
-
 # After Processing
 
 Once your cancellation file is processed:
@@ -229,8 +227,6 @@ Once your cancellation file is processed:
   **Commission Detail** reporting, typically within 2 hours of processing
 * **Error rows** — Rows that fail processing are listed in the error
   report email. Resubmit only the failed rows in a new file
-
-<br />
 
 # Best Practices
 
@@ -244,36 +240,34 @@ Once your cancellation file is processed:
 * Resubmit only failed rows, not the full file, to avoid duplicate
   cancellation attempts
 
-<br />
+# Security and Compliance Considerations
 
-## Security and Compliance Considerations
-
-### Data Protection
+## Data Protection
 
 * Implement secure file transfer protocols for sensitive data
 * Use encryption for API communications (HTTPS/TLS)
 
-### Compliance Requirements
+## Compliance Requirements
 
 * Document cancellation reasons for compliance
 * Maintain records of processing dates and user actions
 * Regular reconciliation and reporting procedures
 
-## Support and Additional Resources
+# Support and Additional Resources
 
-### Getting Help
+## Getting Help
 
 * **CJ Developer Portal:** Access technical documentation and submit support tickets, comprehensive API documentation and code examples
 * **Account Management:** Contact your dedicated account manager for process guidance
 
-### Additional Documentation
+## Additional Documentation
 
 * CJ Affiliate API Reference Guide
 * Data Import Specifications
 * Transaction Reporting Documentation
 * Account Management Best Practices
 
-## Support
+# Support
 
 **CJ Client Integration team** — Your assigned integration engineer can
 verify your file configuration, review error reports with you, and
@@ -283,5 +277,3 @@ the [CJ Developer Portal](https://developers.cj.com/).
 **CJ Account Manager** — Contact your account manager for guidance on
 reconciliation processes, locking cycle questions, or commission
 reversal timing.
-
-<br />
