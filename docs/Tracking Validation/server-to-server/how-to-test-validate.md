@@ -203,6 +203,10 @@ https://www.emjcd.com/u?CID={{cid}}&TYPE={{type}}&METHOD=S2S&CJEVENT=XBMn0HYfI5K
 
 <CommissionableSubtotal />
 
+<Callout icon="✅" theme="okay">
+  CJ's servers will send a `received` response upon a successfully transmitted S2S call.
+</Callout>
+
 <PreflightNote
   items={[
     "Clear all browser cookies before starting a test session.",
@@ -212,6 +216,4 @@ https://www.emjcd.com/u?CID={{cid}}&TYPE={{type}}&METHOD=S2S&CJEVENT=XBMn0HYfI5K
   ]}
 />
 
-<Callout icon="✅" theme="okay">
-  CJ's servers will send a `received` response upon a successful S2S call.
-</Callout>
+<br />
