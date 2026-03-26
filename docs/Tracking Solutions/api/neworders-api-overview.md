@@ -5,13 +5,9 @@ hidden: true
 metadata:
   title: CJ New Orders API | GraphQL Affiliate Order Tracking
   description: >-
-    An overview of CJ's New Orders API — a GraphQL-based server-to-server
-    tracking API for submitting affiliate conversion data. Covers the purpose of
-    the API, key capabilities (real-time attribution, concurrent tracking,
-    Situational Commissioning, and full order lifecycle management), API
-    endpoints for test and production environments, and a five-step integration
-    guide covering authentication, CJEVENT capture, mutation submission,
-    response validation, and lifecycle management.
+    An overview of CJ's GraphQL-based New Orders API for submitting affiliate
+    conversion data server-to-server, covering key capabilities, test and
+    production endpoints, and a five-step integration guide.
   keywords:
     - CJ New Orders API
     - GraphQL tracking API
@@ -22,13 +18,6 @@ metadata:
     - Situational Commissioning
     - CJEVENT
     - order lifecycle management
-    - restateOrders
-    - cancelOrders
-    - CJ affiliate network
-    - personal access token
-    - test endpoint
-    - production endpoint
-    - affiliate commission tracking
     - CJ Developer Portal
   robots: index
 ---
