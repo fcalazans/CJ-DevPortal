@@ -23,7 +23,7 @@ Order Cancellations allow you to cancel an existing order previously accepted in
 
 <br />
 
-> **Important:** For orders with an **open-ended locking cycle**, you must always pass the ** Status field** in the Order Cancellation files. If Status is not passed, the request will fail at the point of processing. It will not fail at the point of receipt because our system identifies the locking cycle for an order when we attempt to process a change. Order Cancellation files support a status of ** 'Declined'**.
+> **Important:** For orders with an **open-ended locking cycle**, you must always pass the **Status field** in the Order Cancellation files. If Status is not passed, the request will fail at the point of processing. It will not fail at the point of receipt because our system identifies the locking cycle for an order when we attempt to process a change. Order Cancellation files support a status of **'Declined'**.
 
 # Cancellation Guide - Bulk File Upload
 
