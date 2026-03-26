@@ -8,8 +8,6 @@ metadata:
 ---
 <br />
 
-# Product Feeds
-
 Product feeds let you import your product catalog into CJ so publishers can discover, promote, and link to your products. CJ accepts the **Shopping (Google Format)** feed for retail advertisers — ideal for physical products with unique SKUs such as apparel, electronics, housewares, cosmetics, and software.
 
 If you already submit a product feed to Google Merchant Center, you can use the same feed in CJ with minor modifications.
