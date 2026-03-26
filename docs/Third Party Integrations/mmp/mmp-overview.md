@@ -3,6 +3,25 @@ title: Mobile Measurement Partner (MMP) Overview
 deprecated: false
 hidden: true
 metadata:
+  description: >-
+
+    This page explains how to integrate CJ's affiliate tracking with Mobile
+    Measurement Partners (MMPs) — covering supported platforms, prerequisites,
+    and common implementation questions for front-end and back-end developers
+    building mobile app attribution.
+  keywords:
+    - Mobile Measurement Partner (MMP)
+    - app install tracking
+    - mobile app attribution
+    - affiliate tracking
+    - in-app purchase tracking
+    - Kochava
+    - Branch
+    - Adjust
+    - AppsFlyer
+    - mobile SDK implementation
+    - conversion tracking
+    - cross-channel attribution
   robots: index
 ---
 ## Overview
