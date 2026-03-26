@@ -6,6 +6,21 @@ excerpt: >-
 deprecated: false
 hidden: true
 metadata:
+  description: >-
+    Step-by-step guide to installing and configuring the CJ Network App on
+    Shopify, enabling affiliate tracking via custom pixels - no coding required
+    - with best practices for privacy, tax settings, and end-to-end testing.
+  keywords:
+    - CJ Shopify integration
+    - affiliate tracking setup
+    - custom pixel
+    - Shopify app installation
+    - CJ Network App
+    - conversion tracking
+    - privacy compliance
+    - tax settings
+    - test orders
+    - CJ tracking code
   robots: index
 ---
 <PreflightNote
