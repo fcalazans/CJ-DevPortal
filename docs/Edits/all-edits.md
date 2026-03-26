@@ -166,10 +166,10 @@ metadata:
 
 | Page                                  | Updates Required                                                                                           | Owner   | Status | Due Date | Date Completed | Reviewed By | Review Date |
 | ------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ------- | ------ | :------- | -------------- | :---------- | ----------- |
-| Universal Tag — Overview              | Add metadata                                                                                               |         | 🔴     | 3/31     |                |             |             |
-| Universal Tag — Implementation        | Add metadata; add link to Tracking Validation → Universal Tag → Testing & Validation at end of page        |         | 🔴     | 3/31     |                |             |             |
-| New Orders API — Overview             | Add metadata                                                                                               |         | 🔴     | 3/31     |                |             |             |
-| New Orders API — Implementation       | Add metadata; add link to Tracking Validation → New Orders API → Testing & Validation at end of page       |         | 🔴     | 3/31     |                |             |             |
+| Universal Tag — Overview              | Add metadata                                                                                               | Nick    | 🔴     | 3/27     |                |             |             |
+| Universal Tag — Implementation        | Add metadata; add link to Tracking Validation → Universal Tag → Testing & Validation at end of page        | Nick    | 🔴     | 3/27     |                |             |             |
+| New Orders API — Overview             | Add metadata                                                                                               | Mac     | 🔴     | 3/27     |                |             |             |
+| New Orders API — Implementation       | Add metadata; add link to Tracking Validation → New Orders API → Testing & Validation at end of page       | Mac     | 🔴     | 3/27     |                |             |             |
 | New Orders Data File — Overview       | Add metadata                                                                                               | Brianna | 🔴     | 3/26     |                |             |             |
 | New Orders Data File — Implementation | Add metadata; add link to Tracking Validation → New Orders Data File → Testing & Validation at end of page | Brianna | 🔴     | 3/26     |                |             |             |
 | Server-to-Server — Overview           | Add metadata                                                                                               | Alex K. | 🔴     | 3/26     |                |             |             |
