@@ -163,56 +163,33 @@ metadata:
 
 <br />
 
-<IntegrationSteps title="Removal Steps">
-  <Step title="Remove Files" description="Delete the CjPublicis extension directory from your Magento installation." />
-
-  <Step title="Clean Database" description="Remove all CJ Universal Tag configuration entries from your database." />
-
-  <Step title="Finalize Removal" description="Run Magento's setup upgrade command and restart your server." />
-</IntegrationSteps>
-
-## Step 1: Remove Files
-
-<SectionWhite anchor="plugin">
-  Delete the extension directory:
-
-  ```bash
-  rm -rf <Magento_Installation_Folder>/app/code/CjPublicis
-  ```
-</SectionWhite>
-
-## Step 2: Clean Database
-
-<SectionWhite>
-  Execute these SQL statements in your database:
-
-  ```sql
-  DELETE FROM core_config_data WHERE path='universaltag/general/enterprise_id';
-  DELETE FROM core_config_data WHERE path='universaltag/general/action_id';
-  DELETE FROM core_config_data WHERE path='universaltag/general/tag_id';
-  DELETE FROM core_config_data WHERE path='universaltag/general/customer_status';
-  ```
-
-  > ❗️ **Warning**
-  >
-  > Back up your database before executing SQL statements. These changes cannot be undone.
-</SectionWhite>
-
-## Step 3: Finalize Removal
-
-<SectionWhite>
-  ```bash
-  bin/magento setup:upgrade
-  # Restart your server
-  ```
-</SectionWhite>
-
-<SectionWhite>
-  ```bash
-  bin/magento setup:upgrade
-
-  # Restart your server
-  ```
-</SectionWhite>
-
-<br />
+<StepList
+  color="#025450"
+  steps={[
+    {
+      n: "1",
+      body: <>
+        <strong>Remove Files</strong> — Delete the extension directory:
+        <pre><code>rm -rf &lt;Magento_Installation_Folder&gt;/app/code/CjPublicis</code></pre>
+      </>
+    },
+    {
+      n: "2",
+      body: <>
+        <strong>Clean Database</strong> — Execute these SQL statements in your database:
+        <pre><code>{`DELETE FROM core_config_data WHERE path='universaltag/general/enterprise_id';
+DELETE FROM core_config_data WHERE path='universaltag/general/action_id';
+DELETE FROM core_config_data WHERE path='universaltag/general/tag_id';
+DELETE FROM core_config_data WHERE path='universaltag/general/customer_status';`}</code></pre>
+        <strong>⚠️ Warning:</strong> Back up your database before executing SQL statements. These changes cannot be undone.
+      </>
+    },
+    {
+      n: "3",
+      body: <>
+        <strong>Finalize Removal</strong> — Run Magento's setup upgrade and restart your server:
+        <pre><code>{`bin/magento setup:upgrade\n# Restart your server`}</code></pre>
+      </>
+    },
+  ]}
+/>
