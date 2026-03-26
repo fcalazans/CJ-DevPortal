@@ -3,7 +3,22 @@ title: HTTP Cookie — Server-Side Implementation
 deprecated: false
 hidden: true
 icon: far fa-cookie
+link:
+  new_tab: false
 metadata:
+  title: Server-Side Cookie Implementation | CJ Integration Guide
+  description: >-
+    Learn how to implement the CJ server-side cje cookie. Covers required cookie
+    attributes, 13-month expiration, and code examples in PHP and Java.
+  keywords:
+    - cje cookie
+    - server-side cookie
+    - cjevent parameter
+    - CJ click ID
+    - cookie attributes
+    - PHP cookie implementation
+    - Java cookie filter
+    - affiliate tracking cookie
   robots: index
 ---
 <Cjevent />
