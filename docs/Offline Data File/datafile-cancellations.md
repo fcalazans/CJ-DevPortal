@@ -14,16 +14,16 @@ Order Cancellations allow you to cancel an existing order previously accepted in
 
 ### Guidelines
 
-<br />
-
 * Order Cancellations do not allow you to change any order attributes directly, rather you identify the order you want to cancel and CJ's system processes the cancellation
 * When you request to cancel an order, CJ will process the cancellation and adjust the sale amount, item quantities, publisher commission, and CJ fee to '0'
 * If the order you intend to cancel uses open-ended locking, you must pass an order status of 'Declined' in the file
-*  You may pass an optional Correction Reason with an order cancellation request
+* You may pass an optional Correction Reason with an order cancellation request
 * If you need to change any other order attributes before cancelling an order, you must do so by restating the orders first
-*  Cancellations cannot be processed for orders that are already in a Locked or Closed status
+* Cancellations cannot be processed for orders that are already in a Locked or Closed status
 
+<br />
 
+> **Important:** For orders with an **open-ended locking cycle**, you must always pass the** Status field** in the Order Cancellation files. If Status is not passed, the request will fail at the point of processing. It will not fail at the point of receipt because our system identifies the locking cycle for an order when we attempt to process a change. Order Cancellation files support a status of** 'Declined'**.
 
 # Cancellation Guide - Bulk File Upload
 
