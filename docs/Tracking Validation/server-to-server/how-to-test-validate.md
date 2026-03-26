@@ -14,7 +14,6 @@ Server-to-Server (S2S) tracking allows your server to send transaction or lead d
 to CJ's servers without relying on a browser pixel. It can be used as a standalone or
 supplementary tracking method depending on your program's needs.
 
-
 <IntegrationSteps title="When to Use S2S Tracking">
   <Step number="01" title="Primary Tracking" description="Use S2S as your sole tracking method when you prefer backend tracking over a client-side pixel." badge="Standalone" badgeColor="#38bdf8" />
 
@@ -27,11 +26,9 @@ supplementary tracking method depending on your program's needs.
 
 ## How Concurrent S2S Tracking Works
 
-<SectionWhite anchor="how-concurrent-works">
-  Concurrent tracking runs alongside your default frontend integration. If a transaction is
-  missed due to browser restrictions or technical errors, the S2S call ensures it is still
-  recorded by CJ.
-</SectionWhite>
+Concurrent tracking runs alongside your default frontend integration. If a transaction is
+missed due to browser restrictions or technical errors, the S2S call ensures it is still
+recorded by CJ.
 
 <PreflightNote
   items={[
