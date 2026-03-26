@@ -2,7 +2,25 @@
 title: Overview
 deprecated: false
 hidden: true
+link:
+  new_tab: false
 metadata:
+  title: Universal Tag Overview | CJ Integration Guide
+  description: >-
+    Learn how the CJ Universal Tag enables site page tracking and conversion
+    tracking. Explore integration steps, concurrent tracking options, and CSP
+    requirements.
+  keywords:
+    - universal tag
+    - CJ tag
+    - affiliate tracking
+    - site page tracking
+    - conversion tracking
+    - server-side cookie
+    - cjevent
+    - concurrent tracking
+    - GDPR
+    - CSP whitelist
   robots: index
 next:
   description: Move forward with integrating both the Site Page & Conversion Tags
