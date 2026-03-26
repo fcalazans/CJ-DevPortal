@@ -25,11 +25,18 @@ Order Cancellations allow you to cancel an existing order previously accepted in
 
 > **Important:** For orders with an **open-ended locking cycle**, you must always pass the **Status field** in the Order Cancellation files. If Status is not passed, the request will fail at the point of processing. It will not fail at the point of receipt because our system identifies the locking cycle for an order when we attempt to process a change. Order Cancellation files support a status of **'Declined'**.
 
-# Cancellation Guide - Bulk File Upload
+# When to Use Bulk File Upload
 
 Use bulk file upload to cancel orders in CJ by submitting a formatted
 CSV file manually through the UI or automatically via SFTP. This method
 is best suited for high-volume, scheduled, or batch cancellation workflows.
+
+Bulk file upload is the right choice when you:
+
+* Process cancellations in high volume or on a recurring schedule
+* Have automated systems that generate cancellation files
+* Run scheduled reconciliation processes (daily, weekly, or monthly)
+* Prefer batch processing over real-time API calls
 
 > **Looking for a different cancellation method?**
 >
@@ -50,15 +57,6 @@ is best suited for high-volume, scheduled, or batch cancellation workflows.
     "Code and file examples are for reference only. CJ does not guarantee compatibility with all platforms or setups."
   ]}
 />
-
-## When to Use Bulk File Upload
-
-Bulk file upload is the right choice when you:
-
-* Process cancellations in high volume or on a recurring schedule
-* Have automated systems that generate cancellation files
-* Run scheduled reconciliation processes (daily, weekly, or monthly)
-* Prefer batch processing over real-time API calls
 
 <NewOrdersDataFile />
 
