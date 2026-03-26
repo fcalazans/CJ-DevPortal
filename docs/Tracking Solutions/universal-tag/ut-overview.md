@@ -18,9 +18,6 @@ metadata:
     - conversion tracking
     - server-side cookie
     - cjevent
-    - concurrent tracking
-    - GDPR
-    - CSP whitelist
   robots: index
 next:
   description: Move forward with integrating both the Site Page & Conversion Tags
