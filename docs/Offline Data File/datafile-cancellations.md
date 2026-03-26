@@ -14,7 +14,7 @@ Order Cancellations allow you to cancel an existing order previously accepted in
 
 ### Guidelines
 
-* Order Cancellations do not allow you to change any order attributes directly, rather you identify the order you want to cancel and CJ's system processes the cancellation
+* Order Cancellations do not allow you to change any order attributes directly, rather you identify the order you want to cancel and CJ's system processes the cancellation. If you do want to modify an existing order please consult our page related to[ Restatements](https://docs.cj.com/update/docs/datafile-restatements) .
 * When you request to cancel an order, CJ will process the cancellation and adjust the sale amount, item quantities, publisher commission, and CJ fee to '0'
 * If the order you intend to cancel uses open-ended locking, you must pass an order status of 'Declined' in the file
 * You may pass an optional Correction Reason with an order cancellation request
