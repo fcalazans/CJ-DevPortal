@@ -189,7 +189,7 @@ follow the column structure below.
 
 <br />
 
-# How to Upload Correction Data File
+# How to Upload Cancellation Data File
 
 ## Manual Upload Process
 
