@@ -203,9 +203,10 @@ https://www.emjcd.com/u?CID={{cid}}&TYPE={{type}}&METHOD=S2S&CJEVENT=XBMn0HYfI5K
 
 <CommissionableSubtotal />
 
-<Callout icon="✅" theme="okay">
+<Callout icon="📡">
   CJ's servers will send a `received` response upon a successfully transmitted S2S call.
 </Callout>
+
 
 <PreflightNote
   items={[
