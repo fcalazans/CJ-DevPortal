@@ -7,7 +7,7 @@ metadata:
 ---
 <br />
 
-## Troubleshooting Common Issues
+## Troubleshooting Common Issues (This is from the cancellation data file)
 
 ### File Upload Issues
 
@@ -22,8 +22,6 @@ metadata:
 * **Solution:** Review error report for specific line-item issues
 * **Solution:** Validate data completeness and format consistency
 * **Solution:** Resubmit failed transactions in a separate file
-
-
 
 ## Troubleshooting
 
