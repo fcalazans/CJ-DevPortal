@@ -6,7 +6,6 @@ icon: far fa-box
 metadata:
   title: Product Feed
   description: >-
-
     Meta Description: Complete step-by-step guide for setting up CJ product
     feeds. Learn file formats, upload methods, troubleshooting, and best
     practices for affiliate marketing success.
