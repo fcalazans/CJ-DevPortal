@@ -11,16 +11,12 @@ metadata:
     feeds. Learn file formats, upload methods, troubleshooting, and best
     practices for affiliate marketing success.
   keywords:
-    - CJ product feed
-    - Commission Junction product feed
-    - CJ feed setup
-    - affiliate product feed
-    - CJ SFTP upload
-    - product feed troubleshooting
+    - product feed
+    - feed setup
+    - SFTP upload
     - Google Shopping feed format
     - product feed errors
     - feed subscription setup
-    - CJ Developer Portal
   robots: index
 ---
 <br />
