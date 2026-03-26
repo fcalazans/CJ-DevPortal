@@ -33,7 +33,7 @@ recorded by CJ.
 
 ***
 
-## Components of an S2S Call
+## S2S Call Examples
 
 An S2S call is a server-to-server HTTP request containing parameters that CJ uses to
 attribute and process transactions. The request is sent as a query string to CJ's endpoint.
