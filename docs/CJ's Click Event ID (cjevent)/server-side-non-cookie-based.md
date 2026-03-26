@@ -4,6 +4,22 @@ deprecated: false
 hidden: true
 icon: far fa-circle-question
 metadata:
+  description: >-
+    A guide to server-side click ID storage as a cookie-free alternative for
+    capturing and persisting CJ's cjevent parameter between click and
+    conversion, including how it works, its limitations, and when it is worth
+    implementing.
+  keywords:
+    - server-side click ID storage
+    - cjevent
+    - non-cookie tracking
+    - affiliate click tracking
+    - cookie-free attribution
+    - Safari ITP
+    - browser privacy restrictions
+    - session storage
+    - CJ affiliate tracking
+    - conversion attribution
   robots: index
 ---
 # Server-Side Click ID Storage
