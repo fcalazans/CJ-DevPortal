@@ -3,6 +3,24 @@ title: Implementation
 deprecated: false
 hidden: true
 metadata:
+  title: Site Page Tag & Conversion Tag Implementation | CJ Integration Guide
+  description: >-
+    Complete reference for implementing the CJ Site Page Tag and Conversion Tag.
+    Covers code examples, required parameters, pageType values, and item-level
+    tracking.
+  keywords:
+    - site page tag
+    - conversion tag
+    - CJ universal tag
+    - enterpriseId
+    - actionTrackerId
+    - cjevent
+    - pageType
+    - cart tracking
+    - order tracking
+    - item-level tracking
+    - affiliate conversion
+    - CJ integration
   robots: index
 next:
   pages:
