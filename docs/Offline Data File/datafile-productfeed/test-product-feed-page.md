@@ -18,10 +18,6 @@ If you already submit a product feed to Google Merchant Center, you can use the 
 
 Your feed must be a **plain text (TSV) or XML file** containing only the column names listed below. Column order does not matter, but column names must match exactly. Unlike older CJ feed versions, the Shopping feed does not include a separate header block with account information.
 
-<Callout icon="📸" theme="default">
-  ### **[Screenshot recommended]**: Show a sample TSV file open in a text editor alongside the same data in an XML structure — helps developers visualize both formats side by side.
-</Callout>
-
 ### Required Fields
 
 | Field         | Description                                                                                                                                                                                                                                                         |
