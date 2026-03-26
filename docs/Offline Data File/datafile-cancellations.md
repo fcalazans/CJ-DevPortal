@@ -189,7 +189,9 @@ follow the column structure below.
 
 <br />
 
-# Manual Upload
+# How to Upload
+
+## Manual Upload
 
 To upload a cancellation file directly through the CJ interface:
 
