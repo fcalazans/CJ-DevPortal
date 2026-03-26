@@ -4,6 +4,12 @@ deprecated: false
 hidden: true
 icon: far fa-circle-info
 metadata:
+  keywords:
+    - cjevent
+    - click ID
+    - capture rate
+    - cookie
+    - server-side
   robots: index
 ---
 <Cjevent />
