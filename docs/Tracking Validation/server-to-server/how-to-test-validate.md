@@ -225,8 +225,10 @@ attribute and process transactions. The request is sent as a query string to CJ'
     "Disable any Ad Blockers that may interfere with tracking requests.",
     "Use Incognito Mode with Developer Tools open (F12 → Network tab).",
     "Have your test URL ready — provided by your CIE or generated via Account → Tag Testing."
-  ]}/>
+  ]}
+  />
 
-<Callout icon="🚧">
+
+<Callout icon="✅">
   CJ's servers will send a `received` response upon a successful S2S call
 </Callout>
