@@ -60,7 +60,7 @@ Bulk file upload is the right choice when you:
 
 <NewOrdersDataFile />
 
-## File Format Requirements
+# File Format Requirements
 
 CJ accepts cancellation files in **CSV format only**. Each file must
 follow the column structure below.
@@ -189,7 +189,7 @@ follow the column structure below.
 
 <br />
 
-## Manual Upload
+# Manual Upload
 
 To upload a cancellation file directly through the CJ interface:
 
@@ -202,7 +202,7 @@ Processing begins immediately upon upload. You will receive a
 confirmation email when the file has been received and again when
 processing is complete.
 
-## SFTP File Upload Process
+# SFTP File Upload Process
 
 Use SFTP to automate file delivery on a schedule without manual
 intervention.
@@ -219,9 +219,7 @@ intervention.
 
 <br />
 
-<br />
-
-## After Processing
+# After Processing
 
 Once your cancellation file is processed:
 
@@ -234,7 +232,7 @@ Once your cancellation file is processed:
 
 <br />
 
-## Best Practices
+# Best Practices
 
 * Validate your CSV format locally before uploading — check column
   names, delimiters, and encoding (UTF-8)
