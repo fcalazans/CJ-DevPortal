@@ -273,11 +273,7 @@ the two methods are in agreement and attributing the same transaction correctly.
 
 ## Tracking Additional Parameters
 
-<SectionWhite anchor="additional-parameters">
-  CJ supports many vertical-specific parameters that can be used for custom reporting or
-  commissioning. Your CIE will recommend which parameters best suit your program, provide
-  expected parameter names and accepted value formats, and confirm that CJ's system is
-  receiving and recording the values correctly after test orders are placed.
-</SectionWhite>
-
-<br />
+CJ supports many vertical-specific parameters that can be used for custom reporting or
+commissioning. Your CIE will recommend which parameters best suit your program, provide
+expected parameter names and accepted value formats, and confirm that CJ's system is
+receiving and recording the values correctly after test orders are placed.
