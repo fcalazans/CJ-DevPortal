@@ -236,6 +236,7 @@ attribute and process transactions. The request is sent as a query string to CJ'
   ]}
 />
 
+
 <IntegrationSteps title="Steps to Place a Test Order">
   <Step number="01" title="Open the Test URL" description="Open your test link in an incognito browser window with the Network tab visible." badge="Required" badgeColor="#34d399" />
 
