@@ -248,21 +248,17 @@ attribute and process transactions. The request is sent as a query string to CJ'
 
 ### Testing for Lead Actions
 
-<SectionWhite anchor="lead-testing">
-  If you track leads instead of sales, replicate the user flow that triggers your lead tag
-  and provide the Order ID (OID) or lead identifier generated when the tag fires. Your CIE
-  will confirm successful receipt on CJ's end.
-</SectionWhite>
+If you track leads instead of sales, replicate the user flow that triggers your lead tag
+and provide the Order ID (OID) or lead identifier generated when the tag fires. Your CIE
+will confirm successful receipt on CJ's end.
 
 ***
 
 ## Validating S2S Calls
 
-<SectionWhite anchor="validating">
-  When validating concurrent S2S tracking, compare the S2S server call and the frontend pixel
-  call for the same Order ID. Both should report matching order-level data, confirming that
-  the two methods are in agreement and attributing the same transaction correctly.
-</SectionWhite>
+When validating concurrent S2S tracking, compare the S2S server call and the frontend pixel
+call for the same Order ID. Both should report matching order-level data, confirming that
+the two methods are in agreement and attributing the same transaction correctly.
 
 <PreflightNote
   items={[
