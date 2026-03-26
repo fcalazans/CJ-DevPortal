@@ -191,6 +191,10 @@ follow the column structure below.
 
 # How to Upload Cancellation Data File
 
+<DataFileUpload />
+
+<br />
+
 ## Manual Upload Process
 
 To upload a cancellation file directly through the CJ interface:
