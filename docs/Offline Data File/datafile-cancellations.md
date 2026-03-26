@@ -245,7 +245,7 @@ Once your cancellation file is processed:
 * Transaction Reporting Documentation
 * Account Management Best Practices
 
-# Support
+## Client Support
 
 **CJ Client Integration team** — Your assigned integration engineer can
 verify your file configuration, review error reports with you, and
