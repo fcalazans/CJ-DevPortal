@@ -12,6 +12,19 @@ metadata:
 
 Order Cancellations allow you to cancel an existing order previously accepted into the CJ system. This concept is similar to what CJ has traditionally called a "full correction" for Advertisers using our batch corrections process.
 
+### Guidelines
+
+<br />
+
+* Order Cancellations do not allow you to change any order attributes directly, rather you identify the order you want to cancel and CJ's system processes the cancellation
+* When you request to cancel an order, CJ will process the cancellation and adjust the sale amount, item quantities, publisher commission, and CJ fee to '0'
+* If the order you intend to cancel uses open-ended locking, you must pass an order status of 'Declined' in the file
+*  You may pass an optional Correction Reason with an order cancellation request
+* If you need to change any other order attributes before cancelling an order, you must do so by restating the orders first
+*  Cancellations cannot be processed for orders that are already in a Locked or Closed status
+
+
+
 # Cancellation Guide - Bulk File Upload
 
 Use bulk file upload to cancel orders in CJ by submitting a formatted
