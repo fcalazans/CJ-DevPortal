@@ -19,8 +19,6 @@ metadata:
     - cart tracking
     - order tracking
     - item-level tracking
-    - affiliate conversion
-    - CJ integration
   robots: index
 next:
   pages:
