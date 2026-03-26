@@ -14,14 +14,6 @@ Server-to-Server (S2S) tracking allows your server to send transaction or lead d
 to CJ's servers without relying on a browser pixel. It can be used as a standalone or
 supplementary tracking method depending on your program's needs.
 
-<IntegrationSteps title="When to Use S2S Tracking">
-  <Step number="01" title="Primary Tracking" description="Use S2S as your sole tracking method when you prefer backend tracking over a client-side pixel." badge="Standalone" badgeColor="#38bdf8" />
-
-  <Step number="02" title="Concurrent Tracking" description="Run S2S alongside your frontend pixel as a backup to capture transactions missed due to browser restrictions (e.g., ITP)." badge="Recommended" badgeColor="#fbbf24" />
-
-  <Step number="03" title="In-App Tracking" description="Use S2S for mobile apps or environments where frontend pixels cannot fire." badge="Mobile" badgeColor="#a78bfa" />
-</IntegrationSteps>
-
 ***
 
 ## How Concurrent S2S Tracking Works
@@ -225,55 +217,16 @@ attribute and process transactions. The request is sent as a query string to CJ'
 
 <GetTestLink />
 
+<CommissionableSubtotal />
+
 <PreflightNote
   items={[
     "Clear all browser cookies before starting a test session.",
     "Disable any Ad Blockers that may interfere with tracking requests.",
     "Use Incognito Mode with Developer Tools open (F12 → Network tab).",
     "Have your test URL ready — provided by your CIE or generated via Account → Tag Testing."
-  ]}
-/>
+  ]}/>
 
-<IntegrationSteps title="Steps to Place a Test Order">
-  <Step number="01" title="Open the Test URL" description="Open your test link in an incognito browser window with the Network tab visible." badge="Required" badgeColor="#34d399" />
-
-  <Step number="02" title="Build a Representative Cart" description="Add multiple items with varying quantities (e.g., 1 of X, 2 of Y, 3 of Z). Include sale items and coupon codes to verify discount logic." badge="Required" badgeColor="#34d399" />
-
-  <Step number="03" title="Complete the Purchase" description="Proceed to checkout and complete the transaction. Once redirected to the confirmation page, search for 'emjcd' in the Network tab." badge="Required" badgeColor="#34d399" />
-
-  <Step number="04" title="Verify the Network Request" description="Confirm that the request to emjcd.com returns a 200 response. This indicates a successful pixel fire." badge="Required" badgeColor="#34d399" />
-
-  <Step number="05" title="Share Results with Your CIE" description="Share the confirmation page URL or a Network tab screenshot with your CIE. They will look up the order in CJ's system and confirm it was received and processed." badge="Required" badgeColor="#34d399" />
-</IntegrationSteps>
-
-### Testing for Lead Actions
-
-If you track leads instead of sales, replicate the user flow that triggers your lead tag
-and provide the Order ID (OID) or lead identifier generated when the tag fires. Your CIE
-will confirm successful receipt on CJ's end.
-
-***
-
-## Validating S2S Calls
-
-When validating concurrent S2S tracking, compare the S2S server call and the frontend pixel
-call for the same Order ID. Both should report matching order-level data, confirming that
-the two methods are in agreement and attributing the same transaction correctly.
-
-<PreflightNote
-  items={[
-    "Compare the S2S call and the frontend pixel call for the same Order ID.",
-    "Order-level fields — AMOUNT, CURRENCY, COUPON — should match across both calls.",
-    "S2S calls will include additional backend-specific parameters such as method=S2S and eventTime that do not appear in the frontend pixel.",
-    "Consistent data across both calls confirms parity and correct attribution."
-  ]}
-/>
-
-***
-
-## Tracking Additional Parameters
-
-CJ supports many vertical-specific parameters that can be used for custom reporting or
-commissioning. Your CIE will recommend which parameters best suit your program, provide
-expected parameter names and accepted value formats, and confirm that CJ's system is
-receiving and recording the values correctly after test orders are placed.
+<Callout icon="🚧">
+  CJ's servers will send a `received` response upon a successful S2S call
+</Callout>
