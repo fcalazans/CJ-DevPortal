@@ -38,31 +38,12 @@ recorded by CJ.
 An S2S call is a server-to-server HTTP request containing parameters that CJ uses to
 attribute and process transactions. The request is sent as a query string to CJ's endpoint.
 
-<DynamicCodeBlock
-  label="Simple Action (no item-level data)"
-  language="http"
-  snippet={`method=S2S&DISCOUNT=5.00&AMOUNT=10&CID={{CID}}&signature={{signature}}&cjevent={{cjevent}}&TYPE={{TYPE}}&eventTime=2025-10-29T12%3A59%3A11%2B00%3A00&CURRENCY=USD&OID={{OID}}&COUPON=FIVEOFF`}
-  params={[
-    { key: "CID",       fallback: "1234567" },
-    { key: "signature", fallback: "9ee39f394d21a7f4848ab78a78da00c3" },
-    { key: "cjevent",   fallback: "06c9d7f9b4c611f082dd00ff0a1ajepwm" },
-    { key: "TYPE",      fallback: "12345" },
-    { key: "OID",       fallback: "654321" },
-  ]}
-/>
+```html
+method=S2S&DISCOUNT=5.00&AMOUNT=10&CID={CID}&cjevent={cjevent}&TYPE={TYPE}&eventTime=2025-10-29T12%3A59%3A11%2B00%3A00&CURRENCY=USD&OID={OID}&COUPON=FIVEOFF
 
-<DynamicCodeBlock
-  label="Advanced Action (includes item-level data)"
-  language="http"
-  snippet={`method=S2S&DISCOUNT=5.00&AMOUNT=1391.07&CID={{CID}}&signature={{signature}}&cjevent={{cjevent}}&TYPE={{TYPE}}&eventTime=2025-10-29T12%3A59%3A11%2B00%3A00&CURRENCY=USD&OID={{OID}}&COUPON=FIVEOFF&item2=50167465&qty2=1&item1=50167464&qty1=1&amt2=686.61&dcnt2=132.22&amt1=704.46&dcnt1=135.64`}
-  params={[
-    { key: "CID",       fallback: "1234567" },
-    { key: "signature", fallback: "9ee39f394d21a7f4848ab78a78da00c3" },
-    { key: "cjevent",   fallback: "06c9d7f9b4c611f082dd00ff0a1ajepwm" },
-    { key: "TYPE",      fallback: "12345" },
-    { key: "OID",       fallback: "654321" },
-  ]}
-/>
+```
+
+<br />
 
 ***
 
