@@ -10,11 +10,10 @@ metadata:
 
 ## Overview
 
-<SectionWhite anchor="overview">
-  Server-to-Server (S2S) tracking allows your server to send transaction or lead data directly
-  to CJ's servers without relying on a browser pixel. It can be used as a standalone or
-  supplementary tracking method depending on your program's needs.
-</SectionWhite>
+Server-to-Server (S2S) tracking allows your server to send transaction or lead data directly
+to CJ's servers without relying on a browser pixel. It can be used as a standalone or
+supplementary tracking method depending on your program's needs.
+
 
 <IntegrationSteps title="When to Use S2S Tracking">
   <Step number="01" title="Primary Tracking" description="Use S2S as your sole tracking method when you prefer backend tracking over a client-side pixel." badge="Standalone" badgeColor="#38bdf8" />
