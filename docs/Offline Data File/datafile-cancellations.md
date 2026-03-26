@@ -191,7 +191,7 @@ follow the column structure below.
 
 # How to Upload
 
-## Manual Upload
+## Manual Upload Process
 
 To upload a cancellation file directly through the CJ interface:
 
@@ -204,7 +204,7 @@ Processing begins immediately upon upload. You will receive a
 confirmation email when the file has been received and again when
 processing is complete.
 
-# SFTP File Upload Process
+## SFTP File Upload Process
 
 Use SFTP to automate file delivery on a schedule without manual
 intervention.
