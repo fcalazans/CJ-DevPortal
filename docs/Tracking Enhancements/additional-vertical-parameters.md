@@ -9,6 +9,19 @@ hidden: true
 link:
   new_tab: false
 metadata:
+  description: >-
+    Learn how to use CJ’s vertical-specific parameters for travel, finance, and
+    network services to enrich reporting, enable situational commissioning, and
+    optimize your data analysis and budget management.
+  keywords:
+    - CJ vertical parameters
+    - situational commissioning
+    - data analysis
+    - travel
+    - finance
+    - network service
+    - CJ integration
+    - reporting
   robots: index
 ---
 To take your data analysis, budget management, and optimization to the next level, consider expanding your integration with additional vertical parameters. However, be sure to check in with the CJ team first — they'll help confirm that the new parameters align with your current tracking setup and overall business objectives.
