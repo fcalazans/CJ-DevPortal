@@ -3,6 +3,60 @@ title: Implementation
 deprecated: false
 hidden: true
 metadata:
+  description: >-
+    A technical implementation guide for integrating CJ Affiliate's
+    Server-to-Server (S2S) postback tracking, covering required and optional URL
+    parameters, item-level indexing rules, and example postback calls.
+  keywords:
+    - CJ Affiliate
+    - server-to-server postback
+    - S2S tracking
+    - affiliate tracking integration
+    - postback URL
+    - CID
+    - Company ID
+    - Action Tracker ID
+    - TYPE parameter
+    - CJEVENT
+    - click ID
+    - OID
+    - Order ID
+    - CURRENCY
+    - ISO 4217
+    - COUPON
+    - DISCOUNT
+    - CUST_STATUS
+    - customer status
+    - EVENTTIME
+    - ISO 8601 timestamp
+    - ITEMx
+    - AMTx
+    - QTYx
+    - DCNTx
+    - item-level parameters
+    - line item tracking
+    - multi-item order
+    - lead action
+    - conversion tracking
+    - affiliate attribution
+    - publisher attribution
+    - commissionable action
+    - query string parameters
+    - postback implementation
+    - emjcd.com
+    - hard-coded parameters
+    - order tracking
+    - SKU
+    - promo code
+    - coupon tracking
+    - segmentation commissioning
+    - affiliate marketing
+    - performance marketing
+    - tracking method
+    - METHOD parameter
+    - S2S integration
+    - client integration
+    - CJ Account Manager
   robots: index
 ---
 # Implementing Server-to-Server (S2S) Postback
