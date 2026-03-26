@@ -46,7 +46,6 @@ recorded by CJ.
 An S2S call is a server-to-server HTTP request containing parameters that CJ uses to
 attribute and process transactions. The request is sent as a query string to CJ's endpoint.
 
-
 <DynamicCodeBlock
   label="Simple Action (no item-level data)"
   language="http"
@@ -224,12 +223,10 @@ attribute and process transactions. The request is sent as a query string to CJ'
 
 ## Testing Your Integration
 
-<SectionWhite anchor="testing">
-  Testing confirms that your integration is functioning correctly before launch. Your Client
-  Integration Engineer (CIE) will assist you throughout this process. You can create a test
-  link in your CJ Account Manager under <strong>Account → Tag Testing</strong>, or ask your
-  CIE to provide one for your staging or production environment.
-</SectionWhite>
+Testing confirms that your integration is functioning correctly before launch. Your Client
+Integration Engineer (CIE) will assist you throughout this process. You can create a test
+link in your CJ Account Manager under <strong>Account → Tag Testing</strong>, or ask your
+CIE to provide one for your staging or production environment.
 
 <PreflightNote
   items={[
