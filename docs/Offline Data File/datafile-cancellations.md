@@ -12,7 +12,6 @@ metadata:
 
 Order Cancellations allow you to cancel an existing order previously accepted into the CJ system. This concept is similar to what CJ has traditionally called a "full correction" for Advertisers using our batch corrections process.
 
-<NewOrdersDataFile />
 
 
 # Cancellation Guide - Bulk File Upload
@@ -49,6 +48,8 @@ Bulk file upload is the right choice when you:
 * Have automated systems that generate cancellation files
 * Run scheduled reconciliation processes (daily, weekly, or monthly)
 * Prefer batch processing over real-time API calls
+
+<NewOrdersDataFile />
 
 ## File Format Requirements
 
