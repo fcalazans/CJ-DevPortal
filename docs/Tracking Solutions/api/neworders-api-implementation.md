@@ -5,31 +5,20 @@ hidden: true
 metadata:
   description: >-
     A technical implementation guide for CJ's New Orders API createOrders
-    GraphQL mutation. Includes the full mutation schema, all supported request
-    parameters (enterpriseId, actionTrackerId, eventTime, orderId, cjEvent,
-    amount, currency, discount, coupon, and items array), item-level parameter
-    definitions, request/response examples in GraphQL and cURL, and
-    implementation constraints such as maximum 10,000 orders per request and 100
-    line items per order.
+    GraphQL mutation, including the full schema, all supported parameters,
+    item-level field definitions, and cURL and GraphQL request/response
+    examples.
   keywords:
-    - CJ New Orders API
     - createOrders mutation
     - GraphQL mutation
-    - affiliate tracking implementation
+    - CJ New Orders API
     - enterpriseId
     - actionTrackerId
     - cjEvent
-    - ISO 8601 eventTime
-    - order line items
-    - SKU tracking
-    - unitPrice
-    - Situational Commissioning
     - item-level attribution
+    - Situational Commissioning
+    - SKU tracking
     - server-to-server API
-    - cURL request
-    - GraphQL API implementation
-    - CJ Developer Portal
-    - affiliate commission API
   robots: index
 ---
 # createOrders Mutation
