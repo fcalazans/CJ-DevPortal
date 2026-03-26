@@ -230,5 +230,5 @@ attribute and process transactions. The request is sent as a query string to CJ'
 
 
 <Callout icon="✅">
-  CJ's servers will send a `received` response upon a successful S2S call
+  CJ's servers will send a `received` response upon a successful S2S call.
 </Callout>
