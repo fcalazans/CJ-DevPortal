@@ -4,64 +4,9 @@ deprecated: false
 hidden: true
 metadata:
   description: >-
-    Server-to-Server (S2S) - A server-side tracking method that sends conversion
-    data directly to CJ without relying on the user's browser.
-
-    Inbound Postback - An HTTP GET request fired from your server to CJ's
-    tracking endpoint when a commissionable event occurs.
-
-    cjevent - CJ's unique click ID appended to affiliate URLs, used to attribute
-    conversions to the correct publisher.
-
-    cje cookie - A server-side cookie that stores the cjevent value for up to 13
-    months to persist attribution data.
-
-    Conversion Tracking - The process of recording a commissionable event and
-    attributing it to a CJ publisher.
-
-    Affiliate Attribution - The method by which CJ identifies and credits the
-    publisher responsible for driving a conversion.
-
-    HTTP GET Request - The network call your server makes to CJ's endpoint
-    containing order details as query string parameters.
-
-    CID - A static, CJ-provided advertiser account identifier included in every
-    postback URL.
-
-    TYPE - A static, CJ-provided parameter that defines the event type being
-    tracked in the postback.
-
-    Ad Blocker Resilience - The ability of S2S tracking to fire successfully
-    regardless of browser-based ad blocking tools.
-
-    Cookie Restriction Proof - S2S's resistance to browser privacy measures like
-    Apple ITP and Firefox ETP that shorten cookie lifespans.Real-Time
-    AttributionThe immediate firing of a postback at the moment of order
-    confirmation on the server.
-
-    Concurrent Tracking - Running S2S alongside other CJ tracking methods like
-    the Universal Tag for redundant coverage.
-
-    Universal Tag - CJ's browser-based JavaScript tracking tag that can run in
-    parallel with S2S postback.
-
-    Data File Import - An alternative CJ tracking method that can be used
-    concurrently with S2S for additional redundancy.
-
-    Apple ITP - Intelligent Tracking Prevention, a Safari privacy feature that
-    limits cookie duration and impacts browser-based tracking.
-
-    Firefox ETP - Enhanced Tracking Protection, a Firefox feature that blocks
-    tracking cookies and scripts.
-
-    Client Integration Engineer - A CJ technical resource that assists with
-    validating postback implementation during testing and QA.
-
-    Postback URL - The constructed endpoint URL containing both static CJ
-    parameters and dynamic order data sent during a conversion.
-
-    Server-Side Cookie Storage - Storing the cjevent value on the server rather
-    than the browser to protect against client-side cookie restrictions.
+    An overview of CJ Affiliate's Server-to-Server (S2S) Postback tracking
+    method, explaining how it works, why it's preferred over browser-based
+    tracking, and the four integration steps required to implement it.
   keywords:
     - Server-to-Server (S2S)
     - Inbound Postback
