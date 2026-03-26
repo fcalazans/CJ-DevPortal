@@ -4,6 +4,9 @@ deprecated: false
 hidden: true
 icon: far fa-circle-info
 metadata:
+  description: >-
+    Learn what cjevent is, how it works in your integration, how it is stored
+    and captured, and why it is so critical in the current digital landscape.
   keywords:
     - cjevent
     - click ID
