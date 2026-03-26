@@ -8,26 +8,13 @@ metadata:
     method, explaining how it works, why it's preferred over browser-based
     tracking, and the four integration steps required to implement it.
   keywords:
-    - Server-to-Server (S2S)
-    - Inbound Postback
-    - cjevent
-    - cje cookie
-    - Conversion Tracking
-    - Affiliate Attribution
-    - HTTP GET Request
-    - CID
-    - TYPE
-    - Ad Blocker Resilience
-    - Cookie Restriction Proof
-    - Cookie Restriction Proof
-    - Concurrent Tracking
-    - Universal Tag
-    - Data File Import
-    - Apple ITP
-    - Firefox ETP
-    - Client Integration Engineer
-    - Postback URL
-    - Server-Side Cookie Storage
+    - Server-to-Server Postback
+    - S2S Tracking
+    - Affiliate Conversion Tracking
+    - CJ Affiliate Integration
+    - Ad Blocker Resistant Tracking
+    - Real-Time Attribution
+    - Postback URL Implementation
   robots: index
 ---
 # What is Server-to-Server
