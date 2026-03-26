@@ -161,6 +161,16 @@ metadata:
 
 # Uninstalling The Extension
 
+<br />
+
+<IntegrationSteps title="Removal Steps">
+  <Step title="Remove Files" description="Delete the CjPublicis extension directory from your Magento installation." />
+
+  <Step title="Clean Database" description="Remove all CJ Universal Tag configuration entries from your database." />
+
+  <Step title="Finalize Removal" description="Run Magento's setup upgrade command and restart your server." />
+</IntegrationSteps>
+
 ## Step 1: Remove Files
 
 <SectionWhite anchor="plugin">
@@ -189,6 +199,13 @@ metadata:
 </SectionWhite>
 
 ## Step 3: Finalize Removal
+
+<SectionWhite>
+  ```bash
+  bin/magento setup:upgrade
+  # Restart your server
+  ```
+</SectionWhite>
 
 <SectionWhite>
   ```bash
