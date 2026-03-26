@@ -38,12 +38,15 @@ recorded by CJ.
 An S2S call is a server-to-server HTTP request containing parameters that CJ uses to
 attribute and process transactions. The request is sent as a query string to CJ's endpoint.
 
-```html
-method=S2S&DISCOUNT=5.00&AMOUNT=10&CID={CID}&cjevent={cjevent}&TYPE={TYPE}&eventTime=2025-10-29T12%3A59%3A11%2B00%3A00&CURRENCY=USD&OID={OID}&COUPON=FIVEOFF
-
+```text Simple Action / Single Order
+https://www.emjcd.com/u?CID={{cid}}&TYPE={{type}}&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-03-15T14%3A30%3A00Z&OID=Order-145683&CURRENCY=USD&COUPON=SAVE20&ITEM1=productA&AMT1=49.99&QTY1=1&DISCOUNT=0&CUST_STATUS=New
 ```
-
-<br />
+```text Multi-Item Order w/ discounts
+https://www.emjcd.com/u?CID={{cid}}&TYPE={{type}}&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-03-15T14%3A30%3A00Z&OID=Order-145684&CURRENCY=USD&COUPON=SPRING25&ITEM1=sku-001&AMT1=29.99&QTY1=2&DCNT1=5.00&ITEM2=sku-002&AMT2=14.99&QTY2=1&DCNT2=0&DISCOUNT=10.00&CUST_STATUS=Return
+```
+```Text Lead Action (No Item Data)
+https://www.emjcd.com/u?CID={{cid}}&TYPE={{type}}&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-03-15T14%3A30%3A00Z&OID=Lead-78901&CURRENCY=USD&ITEM1=lead&AMT1=0&QTY1=1
+```
 
 ***
 
@@ -207,9 +210,8 @@ method=S2S&DISCOUNT=5.00&AMOUNT=10&CID={CID}&cjevent={cjevent}&TYPE={TYPE}&event
     "Use Incognito Mode with Developer Tools open (F12 → Network tab).",
     "Have your test URL ready — provided by your CIE or generated via Account → Tag Testing."
   ]}
-  />
+/>
 
-
-<Callout icon="✅">
+<Callout icon="✅" theme="okay">
   CJ's servers will send a `received` response upon a successful S2S call.
 </Callout>
