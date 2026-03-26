@@ -1,5 +1,5 @@
 ---
-title: Troubleshooting
+title: Troubleshooting & Error Reports
 deprecated: false
 hidden: true
 metadata:
