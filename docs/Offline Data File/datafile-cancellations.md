@@ -6,7 +6,14 @@ icon: far fa-eraser
 metadata:
   robots: index
 ---
+# Cancellation Data File
+
+## Overview
+
+Order Cancellations allow you to cancel an existing order previously accepted into the CJ system. This concept is similar to what CJ has traditionally called a "full correction" for Advertisers using our batch corrections process.
+
 <NewOrdersDataFile />
+
 
 # Cancellation Guide - Bulk File Upload
 
