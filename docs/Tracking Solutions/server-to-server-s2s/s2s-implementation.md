@@ -28,7 +28,7 @@ metadata:
   ]}
 />
 
-## S2S Postback Structure
+# S2S Postback Structure
 
 <DynamicCodeBlock
   label="Server-to-Server"
@@ -39,7 +39,7 @@ metadata:
   ]}
 />
 
-## S2S Parameters
+# S2S Parameters
 
 <ExpandableParamTable
   params={[
@@ -195,7 +195,7 @@ export const ParamTable = ({ params }) => (
   </div>
 );
 
-## Item-Level Parameters
+# Item-Level Parameters
 
 Item-level parameters use an indexed naming pattern — `ITEM1`, `AMT1`, `QTY1` for the first item, `ITEM2`, `AMT2`, `QTY2` for the second, and so on. The sequence must be unbroken (no gaps in the numbering). A maximum of 100 item sets is supported per order.
 
