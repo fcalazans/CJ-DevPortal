@@ -3,7 +3,27 @@ title: WooCommerce
 deprecated: false
 hidden: true
 icon: fab fa-wordpress-simple
+link:
+  new_tab: false
 metadata:
+  title: 'CJ Affiliate WooCommerce Plugin: Pre-Integration Setup & Prerequisites Guide'
+  description: >-
+    Complete pre-integration guide for CJ Affiliate WooCommerce plugin -
+    includes cjdata parameter configuration, Content Security Policy setup, and
+    prerequisites for accurate conversion tracking on WordPress stores
+  keywords:
+    - WooCommerce CJ Affiliate plugin
+    - CJ Affiliate WooCommerce integration
+    - WordPress affiliate tracking
+    - WooCommerce conversion tracking
+    - CJ WooCommerce setup
+    - Affiliate attribution WooCommerce
+    - Content Security Policy CSP
+    - WooCommerce plugin configuration
+    - CJ Universal Tag WooCommerce
+    - How to install CJ on WooCommerce
+    - WordPress e-commerce affiliate tracking
+    - cjdata parameter configuration
   robots: index
 ---
 <div style={{ fontFamily: "'IBM Plex Sans', sans-serif", maxWidth: "820px" }}>
@@ -15,7 +35,6 @@ metadata:
     long-term tracking capabilities, enabling accurate commission tracking and
     real-time transparency for your affiliate marketing program.
   </p>
-
 
   {/* ── What the Plugin Delivers ─────────────────────────────────────────── */}
 
@@ -243,16 +262,16 @@ metadata:
         </div>
 
         {["mczbf.com", "cj.dotomi.com", "emjcd.com", ".cj.com"].map((domain, i, arr) => (
-                                  <div key={domain} style={{
-                                    padding: "9px 16px",
-                                    borderBottom: i < arr.length - 1 ? "1px solid rgba(51,65,85,0.3)" : "none",
-                                    fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#047857",
-                                    display: "flex", alignItems: "center", gap: "10px",
-                                  }}>
-                                    <span style={{ color: "#6b7280", fontSize: "10px" }}>›</span>
-                                    {domain}
-                                  </div>
-                                ))}
+                                          <div key={domain} style={{
+                                            padding: "9px 16px",
+                                            borderBottom: i < arr.length - 1 ? "1px solid rgba(51,65,85,0.3)" : "none",
+                                            fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#047857",
+                                            display: "flex", alignItems: "center", gap: "10px",
+                                          }}>
+                                            <span style={{ color: "#6b7280", fontSize: "10px" }}>›</span>
+                                            {domain}
+                                          </div>
+                                        ))}
       </div>
 
       <div
