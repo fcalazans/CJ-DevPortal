@@ -46,7 +46,7 @@ metadata:
 
 ### New Orders Data File — Implementation
 
-* [ ] SEO Title
+* [x] SEO Title
 * [x] Description
 * [x] Keywords
 * [x] Slug
@@ -175,7 +175,7 @@ metadata:
 * [x] Keywords
 * [x] Slug
 
-### Reverse Proxy
+### Reverse Proxy (mac)
 
 * [ ] SEO Title
 * [ ] Description
