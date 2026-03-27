@@ -21,6 +21,10 @@ metadata:
   robots: index
 next:
   description: Move forward with integrating both the Site Page & Conversion Tags
+  pages:
+    - slug: ut-implementation
+      title: Implementation
+      type: basic
 ---
 # What is the Universal Tag?
 
