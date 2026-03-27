@@ -6,8 +6,6 @@ icon: far fa-network-wired
 metadata:
   robots: index
 ---
-<br />
-
 <SectionWhite anchor="overview">
   CJ's reverse proxy configuration enables tracking to function properly on websites
   where third-party cookies are blocked by default — including Safari and all iOS devices.
