@@ -5,6 +5,22 @@ hidden: true
 icon: far fa-network-wired
 metadata:
   title: Reverse Proxy | CJ Developer Portal
+  description: >-
+    The reverse proxy configuration enables affiliate tracking to function
+    accurately on websites where third-party cookies are blocked by default —
+    including Safari and all iOS devices — by routing CJ tag requests through
+    your own domain so tracking appears first-party to the browser.
+  keywords:
+    - reverse proxy
+    - CJ affiliate tracking
+    - third-party cookie blocking
+    - first-party tracking
+    - Safari tracking
+    - iOS cookie restrictions
+    - affiliate tag routing
+    - conversion tracking
+    - CJ Developer Portal
+    - cookie-less tracking
   robots: index
 ---
 <SectionWhite anchor="overview">
