@@ -2,7 +2,10 @@
 title: Installation Steps
 deprecated: false
 hidden: true
+link:
+  new_tab: false
 metadata:
+  title: 'CJ Affiliate Extension for Magento 2: Installation & Configuration Guide'
   description: How to Install the Magento Plugin
   keywords:
     - magento
