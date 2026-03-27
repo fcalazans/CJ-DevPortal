@@ -48,7 +48,7 @@ metadata:
 
 ### New Orders API — Implementation
 
-* [ ] SEO Title
+* [x] SEO Title
 * [x] Description
 * [x] Keywords
 * [x] Slug
