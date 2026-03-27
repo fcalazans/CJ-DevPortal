@@ -5,8 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 ## Troubleshooting Common Issues (This is from the cancellation data file)
 
 ### File Upload Issues
