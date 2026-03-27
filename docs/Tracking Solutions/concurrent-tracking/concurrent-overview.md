@@ -5,8 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 # Concurrent Tracking Overview
 
 ## What is Concurrent Tracking?
