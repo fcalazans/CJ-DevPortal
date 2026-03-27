@@ -9,6 +9,9 @@ hidden: true
 link:
   new_tab: false
 metadata:
+  title: >-
+    CJ Situational Commissioning: Vertical Parameters & Integration Guide | CJ
+    Developer Portal
   description: >-
     Learn how to use CJ’s vertical-specific parameters for travel, finance, and
     network services to enrich reporting, enable situational commissioning, and
