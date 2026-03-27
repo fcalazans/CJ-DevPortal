@@ -53,14 +53,14 @@ metadata:
 
 ### Server-to-Server — Overview
 
-* [ ] SEO Title
+* [x] SEO Title
 * [x] Description
 * [x] Keywords
 * [x] Slug
 
 ### Server-to-Server — Implementation
 
-* [ ] SEO Title
+* [x] SEO Title
 * [x] Description
 * [x] Keywords
 * [x] Slug
