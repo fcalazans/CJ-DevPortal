@@ -3,8 +3,8 @@ title: Mobile Measurement Partner (MMP) Overview
 deprecated: false
 hidden: true
 metadata:
+  title: Mobile Measurement Partner (MMP) Overview | CJ Developer Portal
   description: >-
-
     This page explains how to integrate CJ's affiliate tracking with Mobile
     Measurement Partners (MMPs) — covering supported platforms, prerequisites,
     and common implementation questions for front-end and back-end developers
