@@ -78,14 +78,14 @@ metadata:
 
 ### Additional Vertical Parameters
 
-* [ ] SEO Title
+* [x] SEO Title
 * [x] Description
 * [x] Keywords
 * [x] Slug
 
 ### Consent Signal & Loyalty Exemption
 
-* [ ] SEO Title
+* [x] SEO Title
 * [x] Description
 * [x] Keywords
 * [x] Slug
