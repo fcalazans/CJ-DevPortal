@@ -3,6 +3,22 @@ title: Edits by 3/31 pt. 2
 deprecated: false
 hidden: true
 metadata:
+  title: Troubleshooting & QA for CJ S2S Tracking | CJ Integration Docs
+  description: >-
+    Identify and fix common S2S tracking errors with CJ. Covers missing CJEVENT
+    values, invalid Order IDs, postback failures, duplicate transactions,
+    attribution issues, and concurrent tracking timing.
+  keywords:
+    - S2S troubleshooting
+    - CJEVENT not captured
+    - postback failures
+    - duplicate transaction prevention
+    - affiliate attribution errors
+    - concurrent tracking timing
+    - Order ID validation
+    - S2S parameter errors
+    - CJ tracking QA
+    - conversion attribution debugging
   robots: index
 ---
 # Metadata Checklist
