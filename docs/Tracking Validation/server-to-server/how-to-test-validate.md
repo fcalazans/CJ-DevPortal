@@ -4,6 +4,22 @@ deprecated: false
 hidden: true
 icon: far fa-cart-circle-check
 metadata:
+  title: Testing & Validating S2S Tracking | CJ Integration Docs
+  description: >-
+    Learn how to test, validate, and troubleshoot Server-to-Server (S2S)
+    tracking with CJ. Covers S2S call parameters, concurrent tracking setup,
+    deduplication logic, and step-by-step test link generation.
+  keywords:
+    - S2S tracking
+    - server-to-server tracking
+    - CJ affiliate tracking
+    - cjevent parameter
+    - concurrent tracking
+    - order deduplication
+    - commissionable subtotal
+    - tag testing
+    - S2S call parameters
+    - affiliate conversion tracking
   robots: index
 ---
 # Validating and Troubleshooting Server-to-Server (S2S) Tracking
