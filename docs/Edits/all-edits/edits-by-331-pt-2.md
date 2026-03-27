@@ -200,21 +200,21 @@ metadata:
 
 ## Third-Party Integrations — E-Commerce Platforms
 
-### Shopify — Installation Guide
+### Shopify — Installation Guide - dasha
 
 * [ ] SEO Title
 * [x] Description
 * [x] Keywords
 * [x] Slug
 
-### Magento — Installation Guide
+### Magento — Installation Guide - dasha
 
 * [ ] SEO Title
 * [x] Description
 * [x] Keywords
 * [x] Slug
 
-### WooCommerce — Installation Guide
+### WooCommerce — Installation Guide - dasha
 
 * [ ] SEO Title
 * [ ] Description
