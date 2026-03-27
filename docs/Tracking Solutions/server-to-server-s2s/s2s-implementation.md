@@ -3,6 +3,7 @@ title: Implementation
 deprecated: false
 hidden: true
 metadata:
+  title: 'S2S Postback URL Structure & Parameters: Complete Implementation Reference'
   description: >-
     A technical implementation guide for integrating CJ Affiliate's
     Server-to-Server (S2S) postback tracking, covering required and optional URL
