@@ -4,6 +4,9 @@ deprecated: false
 hidden: true
 icon: far fa-circle-question
 metadata:
+  title: >-
+    CJ Server-Side Click ID Storage Implementation & Best Practices | CJ
+    Developer Portal
   description: >-
     A guide to server-side click ID storage as a cookie-free alternative for
     capturing and persisting CJ's cjevent parameter between click and
