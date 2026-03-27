@@ -9,6 +9,7 @@ deprecated: false
 hidden: true
 icon: fab fa-shopify
 metadata:
+  title: 'CJ Shopify Plugin: Affiliate Tracking Setup Guide & Requirements'
   description: >-
     The CJ Shopify Integration Plugin enables quick, seamless affiliate tracking
     for your Shopify store using CJ’s Universal Tag, allowing you to join the CJ
