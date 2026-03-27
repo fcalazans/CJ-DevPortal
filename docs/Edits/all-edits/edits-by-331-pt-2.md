@@ -182,14 +182,14 @@ metadata:
 * [ ] Keywords
 * [x] Slug
 
-### Server-Side (Non-Cookie Based)
+### Server-Side (Non-Cookie Based) - raz
 
 * [ ] SEO Title
 * [x] Description
 * [x] Keywords
 * [x] Slug
 
-### cjevent Troubleshooting
+### cjevent Troubleshooting - raz
 
 * [ ] SEO Title
 * [ ] Description
