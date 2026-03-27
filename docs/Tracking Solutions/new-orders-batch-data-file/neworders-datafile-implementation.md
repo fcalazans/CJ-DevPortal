@@ -7,6 +7,29 @@ excerpt: >-
 deprecated: false
 hidden: true
 metadata:
+  description: >-
+    This section covers how to submit new order data to CJ using a CSV file. It
+    includes field definitions, formatting requirements, and item-level
+    parameter references.
+  keywords:
+    - New Orders
+    - CSV
+    - Data Import
+    - Order Attribution
+    - Item-Level Tracking
+    - Action Tracker
+    - cjEvent
+    - Order ID
+    - Batch Submission
+    - SFTP Upload
+    - Situational Commissioning
+    - SKU
+    - Custom Parameters
+    - ISO 8601
+    - Currency
+    - Coupon
+    - Publisher Attribution
+    - Commission Detail
   robots: index
 ---
 # New Order CSV
