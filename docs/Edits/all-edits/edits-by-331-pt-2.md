@@ -204,23 +204,23 @@ metadata:
 
 ### Shopify — Installation Guide - dasha
 
-* [ ] SEO Title
+* [x] SEO Title
 * [x] Description
 * [x] Keywords
 * [x] Slug
 
 ### Magento — Installation Guide - dasha
 
-* [ ] SEO Title
+* [x] SEO Title
 * [x] Description
 * [x] Keywords
 * [x] Slug
 
 ### WooCommerce — Installation Guide - dasha
 
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
+* [x] SEO Title
+* [x] Description
+* [x] Keywords
 * [x] Slug
 
 ### Google Tag Manager — Overview - mac
