@@ -6,7 +6,32 @@ excerpt: >-
   dependencies.
 deprecated: false
 hidden: true
+link:
+  new_tab: false
 metadata:
+  title: >-
+    CJ New Orders Data File Import: Batch CSV Upload for Affiliate Order
+    Tracking
+  description: >-
+    Submit affiliate orders to CJ in bulk using CSV batch files—ideal for
+    scheduled data pipelines. Run alongside Universal Tag or GraphQL API for
+    concurrent, redundant tracking coverage.
+  keywords:
+    - CJ Data File Import
+    - CJ New Orders batch upload
+    - CSV order data import
+    - CJ bulk order tracking
+    - How to import orders to CJ
+    - Data File Import CSV format
+    - Batch order submission CJ
+    - CJ concurrent tracking methods
+    - Scheduled order import
+    - CJ order data integration
+    - Batch affiliate tracking
+    - CSV bulk upload CJ
+    - CJ Data Import System
+    - Order restatement CJ
+    - CJ tracking methods
   robots: index
 ---
 <SectionWhite anchor="what">
