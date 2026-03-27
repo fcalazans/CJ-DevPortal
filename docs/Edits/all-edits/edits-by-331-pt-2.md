@@ -55,9 +55,9 @@ metadata:
 
 ### New Orders Data File — Overview
 
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
+* [x] SEO Title
+* [x] Description
+* [x] Keywords
 * [x] Slug
 
 ### New Orders Data File — Implementation
