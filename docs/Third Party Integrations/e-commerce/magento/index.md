@@ -6,6 +6,7 @@ icon: fab fa-magento
 link:
   new_tab: false
 metadata:
+  title: CJ Affiliate Magento Plugin Overview
   description: CJ Affiliate Magento Plugin Overview
   keywords:
     - overview
