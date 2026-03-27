@@ -3,6 +3,7 @@ title: Overview
 deprecated: false
 hidden: true
 metadata:
+  title: 'Server-to-Server Tracking: S2S Postback Integration Guide for Affiliates'
   description: >-
     An overview of CJ Affiliate's Server-to-Server (S2S) Postback tracking
     method, explaining how it works, why it's preferred over browser-based
