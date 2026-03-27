@@ -6,268 +6,334 @@ icon: far fa-network-wired
 metadata:
   robots: index
 ---
-# Reverse Proxy Configuration
+<SectionWhite anchor="overview">
+  CJ's reverse proxy configuration enables tracking to function properly on websites
+  where third-party cookies are blocked by default — including Safari and all iOS devices.
+  By routing CJ tag requests through your own domain, tracking appears first-party to the
+  browser, ensuring accurate conversion attribution across your entire affiliate program.
+</SectionWhite>
 
-## Overview
+<PreflightNote
+  items={[
+    "Your site must be served over HTTPS. All proxy requests require a secure connection.",
+    "You need access to modify your web server configuration files (Apache or NGINX).",
+    "The default proxy path is /proxydirectory/ — contact your Client Integration Engineer (CIE) if this conflicts with your existing site structure.",
+    "After applying configuration changes, restart your web server before testing.",
+    "Schedule a verification session with your CIE before deploying to production."
+  ]}
+/>
 
-CJ's reverse proxy configuration enables tracking to function properly on websites where third-party cookies are blocked by default (Safari, iOS devices, etc.). This solution allows tracking tags to utilize first-party storage solutions in your domain, ensuring accurate conversion tracking and affiliate attribution.
+# How It Works
 
-## How It Works
+<SectionWhite anchor="how-it-works">
+  The reverse proxy creates a seamless bridge between your visitor's browser and CJ's
+  tracking servers — without the browser ever making a direct third-party request.
 
-The reverse proxy creates a seamless bridge between your website and CJ's tracking servers:
+  <FeatureGrid>
+    <FeatureWhite icon="🏷️" title="Tags Fire First-Party" description="CJ tracking tags make requests to your domain instead of directly to CJ servers, bypassing third-party cookie restrictions in Safari and iOS." />
 
-1. **Tags fire** in the customer's browser and make requests to your web server
-2. **Your reverse proxy** automatically forwards these requests to CJ's tracking server
-3. **Server responds** with tracking content to your web server
-4. **Your proxy passes** the response back to the customer's browser as a first-party cookie
+    <FeatureWhite icon="🔀" title="Proxy Forwards the Request" description="Your web server automatically forwards the request to CJ's tracking server at mczbf.com with the required attribution headers." />
 
-This process makes tracking appear to originate from your domain, bypassing third-party cookie restrictions.
+    <FeatureWhite icon="🍪" title="Response Sets First-Party Cookie" description="CJ's server responds through your proxy, and the browser receives the tracking cookie as a first-party cookie on your domain." />
+  </FeatureGrid>
+</SectionWhite>
 
-## Prerequisites
+# Implementation
 
-* Secure HTTPS connection required for all proxy requests
-* Access to configure your web server (Apache or NGINX)
-* Ability to modify server configuration files
+<IntegrationSteps title="Reverse Proxy Setup">
+  <Step number="01" title="Configure Proxy Path" description="Set up your web server to forward requests from /proxydirectory/ on your domain to https://www.mczbf.com/." badge="Required" />
 
-## Configuration Requirements
+  <Step number="02" title="Add Required HTTP Headers" description="Configure your proxy to pass the five required X-Forwarded headers so CJ can correctly identify the originating request." badge="Required" />
 
-### Proxy Path Setup
+  <Step number="03" title="Enable SSL Proxy" description="Enable SSL proxy support so your server can securely forward requests to CJ's HTTPS endpoint." badge="Required" />
 
-Configure your reverse proxy to handle requests from:
+  <Step number="04" title="Verify Configuration" description="Use browser DevTools or Fiddler to confirm tag requests are routing through your domain with the correct headers and responses." badge="Required" />
 
-```
-https://www.{YOUR-DOMAIN}.com/proxydirectory/
-```
+  <Step number="05" title="Update Tag Implementation" description="Ensure your CJ tracking tags are pointed to your proxy path rather than directly to CJ servers." badge="Required" />
+</IntegrationSteps>
 
-And forward them to CJ's servers:
+# Proxy Path Setup
 
-```
-https://www.mczbf.com/
-```
+<SectionWhite anchor="proxy-path">
+  Configure your reverse proxy to intercept requests at your proxy directory and
+  forward them to CJ's tracking server.
 
-> **Note:** The `/proxydirectory/` path is the default. If this conflicts with your existing site structure, contact your Client Integration Engineer (CIE) for alternative directory options.
+  <ExpandableParamTable
+    params={[
+      {
+        name: "Incoming Path",
+        description: "The path on your domain that receives CJ tag requests from the browser.",
+        required: "Required",
+        expandable: true,
+        details: {
+          type: "String",
+          examples: [{ value: "https://www.yourdomain.com/proxydirectory/" }],
+          note: "The /proxydirectory/ path is the default. If it conflicts with your existing URL structure, contact your CIE for an alternative.",
+        },
+      },
+      {
+        name: "Forwarding Target",
+        description: "CJ's tracking server that receives the forwarded requests from your proxy.",
+        required: "Required",
+        expandable: false,
+        details: {
+          type: "String",
+          examples: [{ value: "https://www.mczbf.com/" }],
+        },
+      },
+    ]}
+  />
+</SectionWhite>
 
-### Required HTTP Headers
+# Required HTTP Headers
 
-Your proxy configuration must pass the following HTTP headers to ensure proper tracking functionality:
+<SectionWhite anchor="required-headers">
+  Your proxy must pass the following five headers with every forwarded request.
+  Missing or malformed headers will cause tracking to fail or attribution to be
+  incorrect.
 
-| Header                     | Description                      | Required Value           | Example                                |
-| -------------------------- | -------------------------------- | ------------------------ | -------------------------------------- |
-| `X-Forwarded-For`          | Customer's IP address            | IPv4 format only         | `192.168.1.100`                        |
-| `X-Forwarded-Host`         | Your website's domain            | Domain without protocol  | `www.yourdomain.com`                   |
-| `X-Forwarded-Server`       | Server name handling the request | Server hostname          | `web-server-01`                        |
-| `X-Forwarded-Request-Host` | Your website's domain            | Same as X-Forwarded-Host | `www.yourdomain.com`                   |
-| `X-Forwarded-Request-Path` | Full path of the tag request     | Complete request path    | `/proxydirectory/tags/{TAG_ID}/tag.js` |
+  <ExpandableParamTable
+    params={[
+      {
+        name: "X-Forwarded-For",
+        description: "The customer's originating IP address. Must be IPv4 format only.",
+        required: "Required",
+        expandable: true,
+        details: {
+          type: "String",
+          format: "IPv4",
+          examples: [{ value: "192.168.1.100" }],
+          note: "IPv6 addresses are not supported. Ensure your server extracts and forwards the IPv4 address only.",
+        },
+      },
+      {
+        name: "X-Forwarded-Host",
+        description: "Your website's domain, without the protocol prefix.",
+        required: "Required",
+        expandable: true,
+        details: {
+          type: "String",
+          examples: [{ value: "www.yourdomain.com" }],
+        },
+      },
+      {
+        name: "X-Forwarded-Server",
+        description: "The hostname of the server handling the proxy request.",
+        required: "Required",
+        expandable: true,
+        details: {
+          type: "String",
+          examples: [{ value: "web-server-01" }],
+        },
+      },
+      {
+        name: "X-Forwarded-Request-Host",
+        description: "Your website's domain. Should match the value of X-Forwarded-Host.",
+        required: "Required",
+        expandable: true,
+        details: {
+          type: "String",
+          examples: [{ value: "www.yourdomain.com" }],
+          note: "This header must match X-Forwarded-Host exactly. A mismatch may cause CJ to reject the request.",
+        },
+      },
+      {
+        name: "X-Forwarded-Request-Path",
+        description: "The full path of the incoming tag request, including the proxy directory. This helps CJ identify your proxy directory configuration.",
+        required: "Required",
+        expandable: true,
+        details: {
+          type: "String",
+          examples: [{ value: "/proxydirectory/tags/TAG_ID/tag.js" }],
+          note: "This must be the complete request path. Passing only the proxy directory root will cause CJ to misidentify the request.",
+        },
+      },
+    ]}
+  />
+</SectionWhite>
 
-> **Important:** The `X-Forwarded-Request-Path` must include the complete path to help CJ identify your proxy directory configuration.
+# Server Configuration
 
-## Implementation Examples
+## Apache
 
-### Apache Configuration
+<SectionWhite anchor="apache-config">
+  The following configuration uses <code>mod\_proxy</code> and <code>mod\_proxy\_http</code>.
+  Confirm both modules are available before applying.
 
-For Apache httpd servers using mod_proxy:
+  <DynamicCodeBlock
+    label="Apache httpd"
+    language="apache"
+    snippet={`# Required Modules
+LoadModule ssl_module          modules/mod_ssl.so
+LoadModule proxy_module        modules/mod_proxy.so
+LoadModule proxy_http_module   modules/mod_proxy_http.so
 
-```apache
-# Required Modules
-LoadModule ssl_module modules/mod_ssl.so
-LoadModule proxy_module modules/mod_proxy.so
-LoadModule proxy_http_module modules/mod_proxy_http.so
+# SSL Proxy Support
+SSLProxyEngine on
 
-# Proxy Configuration
-SSLProxyEngine on;
+# Required Headers
 RequestHeader add "X-Forwarded-Request-Path" "%{REQUEST_URI}s"
 RequestHeader add "X-Forwarded-Request-Host" "%{HTTP_HOST}s"
-ProxyPass "/proxydirectory/" "https://www.mczbf.com/"
-ProxyPassReverse "/proxydirectory/" "https://www.mczbf.com/"
-```
 
-**Configuration Notes:**
+# Proxy Forwarding
+ProxyPass        "/proxydirectory/" "https://www.mczbf.com/"
+ProxyPassReverse "/proxydirectory/" "https://www.mczbf.com/"`}
+    params={[]}
+  />
 
-* Ensure SSL is enabled for secure connections
-* `ProxyPass` handles the forward direction
-* `ProxyPassReverse` manages response headers from CJ servers
+  <ExpandableParamTable
+    params={[
+      {
+        name: "SSLProxyEngine",
+        description: "Enables SSL support for outbound proxy connections to CJ's HTTPS server.",
+        required: "Required",
+        expandable: false,
+      },
+      {
+        name: "ProxyPass",
+        description: "Forwards incoming requests from /proxydirectory/ to CJ's tracking server.",
+        required: "Required",
+        expandable: false,
+      },
+      {
+        name: "ProxyPassReverse",
+        description: "Rewrites response headers from CJ's server so they correctly reference your domain on the way back to the browser.",
+        required: "Required",
+        expandable: false,
+      },
+    ]}
+  />
+</SectionWhite>
 
-### NGINX Configuration
+## NGINX
 
-For NGINX servers:
+<SectionWhite anchor="nginx-config">
+  The following configuration uses NGINX's built-in <code>proxy\_pass</code> directive.
+  Replace <code>YOUR\_SERVER\_HOST\_NAME</code> with your actual server hostname before
+  deploying.
 
-```nginx
-server {
+  <DynamicCodeBlock
+    label="NGINX"
+    language="nginx"
+    snippet={`server {
     server_name YOUR_SERVER_HOST_NAME;
-    
+
     location /proxydirectory/ {
         proxy_ssl_server_name on;
         proxy_pass https://www.mczbf.com/;
-        
+
         # Required Headers
-        proxy_set_header X-Forwarded-For $remote_addr;
-        proxy_set_header X-Forwarded-Host $host;
-        proxy_set_header X-Forwarded-Server $server_name;
+        proxy_set_header X-Forwarded-For          $remote_addr;
+        proxy_set_header X-Forwarded-Host         $host;
+        proxy_set_header X-Forwarded-Server       $server_name;
         proxy_set_header X-Forwarded-Request-Host $host;
         proxy_set_header X-Forwarded-Request-Path $request_uri;
     }
-}
-```
+}`}
+    params={[]}
+  />
 
-**Configuration Notes:**
+  <ExpandableParamTable
+    params={[
+      {
+        name: "proxy_ssl_server_name",
+        description: "Enables SNI for outbound SSL connections so NGINX can correctly establish a secure connection to mczbf.com.",
+        required: "Required",
+        expandable: false,
+      },
+      {
+        name: "proxy_pass",
+        description: "Forwards the request to CJ's tracking server. The trailing slash is required to correctly strip the /proxydirectory/ prefix.",
+        required: "Required",
+        expandable: true,
+        details: {
+          note: "Do not remove the trailing slash from https://www.mczbf.com/ — it tells NGINX to strip /proxydirectory/ from the forwarded path.",
+        },
+      },
+    ]}
+  />
+</SectionWhite>
 
-* Replace `YOUR_SERVER_HOST_NAME` with your actual server name
-* `proxy_ssl_server_name on` ensures proper SSL handling
-* All required headers are automatically populated using NGINX variables
+# Testing & Verification
 
-## Testing and Verification
+<SectionWhite anchor="testing">
+  Before going live, verify your proxy is forwarding requests and setting cookies
+  correctly using the steps below.
 
-### Developer Tools Verification
+  <FeatureGrid>
+    <FeatureWhite icon="🌐" title="Browser DevTools" description="Open the Network tab and look for requests to /proxydirectory/ paths. Confirm all five required headers are present and responses return a 200 status." />
 
-Use browser developer tools to verify your proxy configuration:
+    <FeatureWhite icon="🔍" title="Fiddler" description="Use Fiddler for deeper request inspection across multiple browsers. Available at telerik.com/fiddler — ideal for validating header passthrough and cookie responses." />
 
-1. **Network Tab**: Look for requests to `/proxydirectory/` paths
-2. **Headers**: Confirm all required headers are present in requests
-3. **Response**: Verify successful responses from CJ servers
+    <FeatureWhite icon="✅" title="What to Confirm" description="Tag calls on all pages should route through your domain. Confirmation pages should show emjcd.com calls. Response cookies should be set as first-party." />
+  </FeatureGrid>
+</SectionWhite>
 
-### Verification Tools
+# Troubleshooting
 
-**Recommended Tool:** Fiddler
+<SectionWhite anchor="troubleshooting">
+  Work through the following checks if tracking is not functioning after
+  configuration.
 
-* Multi-browser web debugging proxy
-* Available at: [https://www.telerik.com/fiddler](https://www.telerik.com/fiddler)
-* Allows detailed inspection of proxy requests and responses
+  <ExpandableParamTable
+    params={[
+      {
+        name: "Headers not passing through",
+        description: "CJ is not receiving the required X-Forwarded headers from your proxy.",
+        required: "Check",
+        expandable: true,
+        details: {
+          note: "Verify your server configuration syntax is correct. For Apache, confirm mod_proxy and mod_proxy_http are loaded. For NGINX, confirm the proxy_set_header directives are inside the correct location block. Restart your web server after any changes.",
+        },
+      },
+      {
+        name: "SSL / HTTPS errors",
+        description: "Your server cannot establish a secure connection to CJ's tracking endpoint.",
+        required: "Check",
+        expandable: true,
+        details: {
+          note: "For Apache, confirm SSLProxyEngine is set to on. For NGINX, confirm proxy_ssl_server_name is set to on. Verify your server's own SSL certificate is valid and not expired.",
+        },
+      },
+      {
+        name: "Path conflict with existing routes",
+        description: "The /proxydirectory/ path is already in use on your site.",
+        required: "Check",
+        expandable: true,
+        details: {
+          note: "Contact your Client Integration Engineer (CIE) to request an alternative proxy directory path. Do not attempt to share the path with existing application routes.",
+        },
+      },
+      {
+        name: "Tags not routing through proxy",
+        description: "CJ tag requests are still going directly to CJ servers rather than through your proxy.",
+        required: "Check",
+        expandable: true,
+        details: {
+          note: "Confirm your CJ tracking tags have been updated to point to your proxy path. The tag implementation and proxy configuration must reference the same directory path.",
+        },
+      },
+      {
+        name: "First-party cookies not being set",
+        description: "The proxy is forwarding correctly but no cookies are appearing under your domain.",
+        required: "Check",
+        expandable: true,
+        details: {
+          note: "Confirm ProxyPassReverse (Apache) or equivalent response header rewriting is configured. Without this, the browser may reject cookies that reference mczbf.com instead of your domain.",
+        },
+      },
+    ]}
+  />
+</SectionWhite>
 
-### What to Look For
+# Additional Resources
 
-* Tag calls on all pages should route through your domain
-* Confirmation pages should show `emjcd.com` calls
-* Request headers should match your configuration
-* Response cookies should be set as first-party
+<SectionWhite anchor="resources">
+  <FeatureGrid>
+    <FeatureWhite icon="📄" title="Apache mod_proxy Docs" description="Official Apache documentation covering forward and reverse proxy configuration, including all ProxyPass directives and options." />
 
-## Troubleshooting
+    <FeatureWhite icon="📄" title="NGINX HTTP Proxy Module" description="Complete reference for NGINX proxy_pass, proxy_set_header, and SSL proxy configuration options." />
 
-### Common Issues
-
-**Headers Not Passing Through:**
-
-* Verify your server configuration syntax
-* Check that required modules are loaded (Apache) or enabled (NGINX)
-* Restart your web server after configuration changes
-
-**SSL/HTTPS Errors:**
-
-* Ensure `SSLProxyEngine on` (Apache) or `proxy_ssl_server_name on` (NGINX)
-* Verify your server's SSL certificate is valid
-
-**Path Conflicts:**
-
-* If `/proxydirectory/` conflicts with existing paths, contact your Client Integration Engineer (CIE)
-* Ensure the path in your configuration matches tag implementation
-
-## Next Steps
-
-1. **Implement Configuration**: Apply the appropriate server configuration
-2. **Contact Your CIE**: Schedule testing when ready to verify implementation
-3. **Deploy Tags**: Ensure tracking tags are updated to use your proxy path
-4. **Monitor Performance**: Use verification tools to confirm proper operation
-
-## Additional Resources
-
-### Apache Documentation
-
-* [mod_proxy Forward and Reverse Proxies](http://httpd.apache.org/docs/2.4/mod/mod_proxy.html#forwardreverse)
-* [Apache Reverse Proxy Guide](https://httpd.apache.org/docs/2.4/howto/reverse_proxy.html)
-
-### NGINX Documentation
-
-* [Securing HTTP Traffic to Upstream Servers](https://docs.nginx.com/nginx/admin-guide/security-controls/securing-http-traffic-upstream/)
-* [HTTP Proxy Module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html)
-
-## Support
-
-For implementation questions or custom directory requirements, contact your Client Integration Engineer (CIE).
-
-***
-
-_This documentation enables proper first-party cookie tracking while maintaining affiliate attribution accuracy across all modern browsers and devices._
-
-# SEO Metadata and Keywords
-
-## Metadata Description
-
-### Primary Meta Description (155 characters):
-
-```
-Complete guide for backend developers to configure reverse proxy for CJ tracking. Includes Apache/NGINX templates, required headers, and troubleshooting.
-```
-
-## SEO Keywords
-
-### Primary Keywords (High Search Volume)
-
-* reverse proxy configuration
-* CJ tracking implementation
-* first-party cookie tracking
-* Apache reverse proxy
-* NGINX proxy setup
-* HTTP header forwarding
-* third-party cookie bypass
-* affiliate tracking proxy
-
-### Secondary Keywords (Targeted/Long-tail)
-
-* reverse proxy CJ commission junction
-* Apache mod_proxy configuration
-* NGINX proxy_pass setup
-* X-Forwarded headers configuration
-* proxydirectory CJ tracking
-* SSL reverse proxy setup
-* mczbf.com proxy configuration
-* CIE client integration engineer
-
-### Technical Keywords (Developer-focused)
-
-* mod_proxy_http module
-* proxy_ssl_server_name
-* ProxyPass ProxyPassReverse
-* RequestHeader add configuration
-* proxy_set_header NGINX
-* SSL proxy engine
-* HTTP header passthrough
-* server name forwarding
-
-### Problem-solving Keywords (User Intent)
-
-* fix third-party cookies blocked
-* Safari cookie tracking issues
-* iOS tracking implementation
-* cookie attribution problems
-* affiliate tracking not working
-* proxy server troubleshooting
-* CJ tag implementation guide
-* conversion tracking setup
-
-### Competitive Keywords
-
-* reverse proxy tutorial
-* web server proxy configuration
-* tracking pixel implementation
-* cookie policy compliance
-* cross-domain tracking solution
-* server-side tracking setup
-
-## Additional SEO Recommendations
-
-### URL Slug Suggestions:
-
-* `/reverse-proxy-configuration`
-* `/cj-reverse-proxy-setup`
-* `/apache-nginx-proxy-guide`
-
-### Title Tag Variations:
-
-* "CJ Reverse Proxy Configuration Guide - Apache & NGINX Setup"
-* "Reverse Proxy Setup for CJ Tracking - Complete Developer Guide"
-* "Fix Third-Party Cookie Blocking with CJ Reverse Proxy Configuration"
-
-### Header Tag Structure for SEO:
-
-* **H1:** "Reverse Proxy Configuration for CJ Tracking"
-* **H2:** Key sections (Overview, Configuration Requirements, Implementation Examples)
-* **H3:** Subsections (Apache Configuration, NGINX Configuration, etc.)
+    <FeatureWhite icon="🛠️" title="Fiddler Web Debugger" description="Download Fiddler at telerik.com/fiddler for detailed multi-browser inspection of proxy requests, headers, and cookie responses." />
+  </FeatureGrid>
+</SectionWhite>
