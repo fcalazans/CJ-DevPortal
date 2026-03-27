@@ -4,6 +4,9 @@ deprecated: false
 hidden: true
 icon: far fa-eraser
 metadata:
+  title: >-
+    CJ Order Cancellations API: Automate & Manage Commission Refunds | CJ
+    Developer Portal
   description: >-
     Learn how to use CJ's Order Cancellation API to programmatically cancel
     orders, prevent commission charges, and manage transactions. Complete guide
