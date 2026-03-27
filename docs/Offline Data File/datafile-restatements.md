@@ -3,7 +3,27 @@ title: Restatements
 deprecated: false
 hidden: true
 icon: far fa-arrows-repeat
+link:
+  new_tab: false
 metadata:
+  title: >-
+    Order Restatements: Update & Correct Tracked Transactions | CJ Developer
+    Portal
+  description: >-
+    Learn how to use CJ order restatements to update commission-eligible
+    transactions. Covers CSV file format, required fields, item-level data,
+    status rules, and processing notifications.
+  keywords:
+    - order restatements
+    - CJ commission tracking
+    - restateOrders
+    - CSV file submission
+    - update order amounts
+    - item-level order correction
+    - open-ended locking
+    - ISO 8601 updateTime
+    - correctionReason field
+    - commission-eligible transactions
   robots: index
 ---
 ## Overview
