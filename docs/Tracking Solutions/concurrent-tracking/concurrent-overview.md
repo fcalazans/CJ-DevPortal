@@ -3,6 +3,33 @@ title: Overview
 deprecated: false
 hidden: true
 metadata:
+  title: Concurrent Tracking Overview | CJ Developer Documentation
+  description: >-
+    Learn how CJ's Concurrent Tracking uses parallel frontend and server-side
+    methods—GraphQL API, Server-to-Server Postback, and Data File Import—to
+    accurately measure affiliate channel impact despite cookie deprecation and
+    ad blockers.
+  keywords:
+    - concurrent tracking
+    - CJ affiliate tracking
+    - server-side tracking
+    - GraphQL API tracking
+    - server-to-server postback
+    - S2S postback
+    - Universal Tag
+    - affiliate measurement
+    - first-party data tracking
+    - clickless tracking
+    - situational commissioning
+    - item-based commissioning
+    - third-party cookie deprecation
+    - ad blocker tracking loss
+    - Tealium EventStream
+    - Google Tag Manager server-side
+    - Stape.io
+    - Addingwell
+    - CJ developer portal
+    - affiliate marketing technology
   robots: index
 ---
 # Concurrent Tracking Overview
