@@ -257,9 +257,9 @@ metadata:
 
 ### Product Feed - fiona
 
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
+* [x] SEO Title
+* [x] Description
+* [x] Keywords
 * [x] Slug
 
 ### Restatements - raz
@@ -303,7 +303,7 @@ metadata:
 
 ### Troubleshooting & Error Reports - alex
 
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
+* [x] SEO Title
+* [x] Description
+* [x] Keywords
 * [x] Slug
