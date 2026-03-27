@@ -83,9 +83,9 @@ metadata:
 
 ### Concurrent Tracking — Overview
 
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
+* [x] SEO Title
+* [x] Description
+* [x] Keywords
 * [x] Slug
 
 ***
@@ -126,51 +126,37 @@ metadata:
 
 ### New Orders API — Testing & Validation
 
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
-* [x] Slug
-
-### New Orders API — Troubleshooting & FAQ
-
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
+* [x] SEO Title
+* [x] Description
+* [x] Keywords
 * [x] Slug
 
 ### New Orders Data File — Testing & Validation
 
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
+* [x] SEO Title
+* [x] Description
+* [x] Keywords
 * [x] Slug
 
 ### New Orders Data File — Error Report
 
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
-* [x] Slug
-
-### New Orders Data File — Troubleshooting & QA
-
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
+* [x] SEO Title
+* [x] Description
+* [x] Keywords
 * [x] Slug
 
 ### Server-to-Server — Testing & Validation
 
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
+* [x] SEO Title
+* [x] Description
+* [x] Keywords
 * [x] Slug
 
 ### Server-to-Server — Troubleshooting & QA
 
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
+* [x] SEO Title
+* [x] Description
+* [x] Keywords
 * [x] Slug
 
 ***
@@ -193,23 +179,23 @@ metadata:
 
 ### Reverse Proxy (mac)
 
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
+* [x] SEO Title
+* [x] Description
+* [x] Keywords
 * [x] Slug
 
 ### Server-Side (Non-Cookie Based) - raz
 
-* [ ] SEO Title
+* [x] SEO Title
 * [x] Description
 * [x] Keywords
 * [x] Slug
 
 ### cjevent Troubleshooting - raz
 
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
+* [x] SEO Title
+* [x] Description
+* [x] Keywords
 * [x] Slug
 
 ***
