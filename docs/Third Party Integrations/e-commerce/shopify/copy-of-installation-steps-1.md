@@ -5,7 +5,27 @@ excerpt: >-
   tracking via a custom pixel — no code required.
 deprecated: false
 hidden: true
+link:
+  new_tab: false
 metadata:
+  title: >-
+    CJ Shopify App Installation Guide: Step-by-Step Affiliate Tracking Setup
+    with Custom Pixels
+  description: >-
+    Complete 7-step guide to installing the CJ Network App on Shopify and
+    configuring Custom Pixel affiliate tracking—no coding required, with privacy
+    compliance and testing validation
+  keywords:
+    - Shopify affiliate tracking
+    - CJ Network App installation
+    - Custom Pixel setup Shopify
+    - Shopify plugin affiliate program
+    - How to install CJ on Shopify
+    - Shopify conversion tracking
+    - Affiliate tracking plugin Shopify
+    - CJ Shopify integration
+    - Shopify Custom Pixel guide
+    - Shopify affiliate network affiliate network
   robots: index
 ---
 # Installation Steps
@@ -21,56 +41,27 @@ Install and configure the CJ Network App on Shopify to enable affiliate tracking
   ]}
 />
 
----
+***
 
 ## Steps at a Glance
 
 <IntegrationSteps title="Plugin Installation">
-  <Step
-    number="01"
-    title="Install the CJ Network App"
-    description="Log into Shopify Admin and install the CJ Network App from the App Store."
-    badge="Step 1"
-  />
-  <Step
-    number="02"
-    title="Configure Plugin Settings"
-    description="Enter your Enterprise ID, Action ID, and Tag ID, configure tax settings, and copy your tracking code."
-    badge="Step 2"
-  />
-  <Step
-    number="03"
-    title="Create Custom Pixel"
-    description="Navigate to Settings → Customer events and create the cj-network-integration-pixel."
-    badge="Step 3"
-  />
-  <Step
-    number="04"
-    title="Configure Privacy Settings"
-    description="Review CJ's data practices and select the appropriate privacy settings for your jurisdiction."
-    badge="Step 4"
-  />
-  <Step
-    number="05"
-    title="Add Tracking Code"
-    description="Paste your unique CJ tracking script into the custom pixel's code field and save."
-    badge="Step 5"
-  />
-  <Step
-    number="06"
-    title="Activate Custom Pixel"
-    description="Click Connect to initialize the pixel and confirm it shows an Active status."
-    badge="Step 6"
-  />
-  <Step
-    number="07"
-    title="Test Integration"
-    description="Verify the pixel is loading and work with your CJ CIE team to validate the full data flow."
-    badge="Step 7"
-  />
+  <Step number="01" title="Install the CJ Network App" description="Log into Shopify Admin and install the CJ Network App from the App Store." badge="Step 1" />
+
+  <Step number="02" title="Configure Plugin Settings" description="Enter your Enterprise ID, Action ID, and Tag ID, configure tax settings, and copy your tracking code." badge="Step 2" />
+
+  <Step number="03" title="Create Custom Pixel" description="Navigate to Settings → Customer events and create the cj-network-integration-pixel." badge="Step 3" />
+
+  <Step number="04" title="Configure Privacy Settings" description="Review CJ's data practices and select the appropriate privacy settings for your jurisdiction." badge="Step 4" />
+
+  <Step number="05" title="Add Tracking Code" description="Paste your unique CJ tracking script into the custom pixel's code field and save." badge="Step 5" />
+
+  <Step number="06" title="Activate Custom Pixel" description="Click Connect to initialize the pixel and confirm it shows an Active status." badge="Step 6" />
+
+  <Step number="07" title="Test Integration" description="Verify the pixel is loading and work with your CJ CIE team to validate the full data flow." badge="Step 7" />
 </IntegrationSteps>
 
----
+***
 
 ## Prerequisite
 
@@ -84,7 +75,7 @@ Also update your browser settings to allow the Shopify Admin page to send pop-up
 
 ![Allow pop-ups and redirects in browser](https://developers.cj.com/images/ShopifyPlugin-Prerequisite-AllowRedirects.png)
 
----
+***
 
 ## Step 1 — Install the CJ Network App
 
@@ -107,10 +98,11 @@ Install the CJ Network App directly from the Shopify App Store to add affiliate 
     <span>🔧</span>
     <span style={{ fontSize: "11px", fontWeight: 700, color: "#64748b", textTransform: "uppercase", letterSpacing: "0.08em" }}>Troubleshooting</span>
   </div>
+
   <div style={{ fontSize: "14px", color: "#374151", lineHeight: 1.7 }}>If the app page doesn't load, check for pop-up blockers in your browser's address bar and ensure pop-ups and redirects are allowed for <code>apps.shopify.com</code>.</div>
 </div>
 
----
+***
 
 ## Step 2 — Configure Plugin Settings
 
@@ -145,6 +137,7 @@ After installation, configure your CJ credentials and tax settings before copyin
     <span>⚠️</span>
     <span style={{ fontSize: "11px", fontWeight: 700, color: "#d97706", textTransform: "uppercase", letterSpacing: "0.08em" }}>Important</span>
   </div>
+
   <div style={{ fontSize: "14px", color: "#374151", lineHeight: 1.7 }}>CJ calculates commissions based on pre-tax amounts. Incorrect tax settings will cause inaccurate commission calculations for your publishers.</div>
 </div>
 
@@ -175,10 +168,11 @@ After installation, configure your CJ credentials and tax settings before copyin
     <span>🔔</span>
     <span style={{ fontSize: "11px", fontWeight: 700, color: "#0369a1", textTransform: "uppercase", letterSpacing: "0.08em" }}>Note</span>
   </div>
+
   <div style={{ fontSize: "14px", color: "#374151", lineHeight: 1.7 }}>If you need custom tracking code modifications, use the script provided directly by your CJ CIE team instead of the default snippet.</div>
 </div>
 
----
+***
 
 ## Step 3 — Create Custom Pixel
 
@@ -199,7 +193,7 @@ Shopify uses a Custom Pixel to execute the CJ tracking code at the browser level
 
 ![Name and create the pixel](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Addpixel.png)
 
----
+***
 
 ## Step 4 — Configure Privacy Settings
 
@@ -220,10 +214,11 @@ Shopify requires privacy setting selections for all Custom Pixels. Review CJ's d
     <span>⚠️</span>
     <span style={{ fontSize: "11px", fontWeight: 700, color: "#d97706", textTransform: "uppercase", letterSpacing: "0.08em" }}>Important</span>
   </div>
+
   <div style={{ fontSize: "14px", color: "#374151", lineHeight: 1.7 }}>CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements before confirming your settings.</div>
 </div>
 
----
+***
 
 ## Step 5 — Add Tracking Code
 
@@ -246,10 +241,11 @@ Paste the CJ tracking script copied in Step 2.4 into the custom pixel's code fie
     <span>❗️</span>
     <span style={{ fontSize: "11px", fontWeight: 700, color: "#dc2626", textTransform: "uppercase", letterSpacing: "0.08em" }}>Warning</span>
   </div>
+
   <div style={{ fontSize: "14px", color: "#374151", lineHeight: 1.7 }}>Do <strong>NOT</strong> copy example code shown in any screenshot. Your unique tracking script must be copied directly from the CJ Tracking section in the CJ Network App within your Shopify Admin. Using a generic or example script will result in failed tracking.</div>
 </div>
 
----
+***
 
 ## Step 6 — Activate Custom Pixel
 
@@ -266,7 +262,7 @@ After saving your tracking code, connect the pixel to make it active on your sto
 
 ![Connect the custom pixel](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-ConnectPixel.png)
 
----
+***
 
 ## Step 7 — Test Integration
 
@@ -291,6 +287,7 @@ Use Shopify's built-in Pixel Helper to confirm the pixel container is active on 
     <span>🔔</span>
     <span style={{ fontSize: "11px", fontWeight: 700, color: "#0369a1", textTransform: "uppercase", letterSpacing: "0.08em" }}>Note</span>
   </div>
+
   <div style={{ fontSize: "14px", color: "#374151", lineHeight: 1.7 }}>This test only confirms the pixel container is loading. It does not validate conversion event data or end-to-end tracking accuracy.</div>
 </div>
 
@@ -307,12 +304,13 @@ Once you've confirmed the pixel is loading, work with your CJ CIE team to valida
   ]}
 />
 
----
+***
 
 <div style={{ borderRadius: "12px", border: "1px solid #02545033", borderLeft: "4px solid #025450", background: "#0254500d", padding: "16px 20px", marginBottom: "16px" }}>
   <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
     <span>🔧</span>
     <span style={{ fontSize: "11px", fontWeight: 700, color: "#025450", textTransform: "uppercase", letterSpacing: "0.08em" }}>Need Help?</span>
   </div>
+
   <div style={{ fontSize: "14px", color: "#374151", lineHeight: 1.7 }}>Contact your <strong>CJ Client Integration Engineer</strong> for assistance with installation, configuration, or credential questions. You can also submit a support request via the developer portal.</div>
 </div>
