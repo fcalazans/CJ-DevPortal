@@ -4,6 +4,22 @@ deprecated: false
 hidden: true
 metadata:
   title: Google Tag Manager Integration Overview | CJ Developer Portal
+  description: >-
+    An overview of how CJ Affiliate integrates with Google Tag Manager,
+    requiring three tags within a GTM container — a Custom HTML tag to call CJ's
+    tracking server and two GTM tag template tags that map data layer variables
+    to CJ's tracking parameters.
+  keywords:
+    - Google Tag Manager
+    - CJ Affiliate
+    - GTM integration
+    - affiliate tracking
+    - GTM container
+    - Custom HTML tag
+    - data layer variables
+    - CJ tracking parameters
+    - GTM tag template
+    - affiliate tag setup
   robots: index
 ---
 <PillGroup
