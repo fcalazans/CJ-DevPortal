@@ -3,6 +3,22 @@ title: Troubleshooting & Error Reports
 deprecated: false
 hidden: true
 metadata:
+  title: Troubleshooting Cancellation Data File Errors | CJ Integration Docs
+  description: >-
+    Resolve common cancellation data file errors with CJ. Covers file upload
+    rejections, partial processing failures, CSV formatting requirements,
+    invalid Order IDs, and how to resubmit failed transactions.
+  keywords:
+    - cancellation data file troubleshooting
+    - file upload rejected CJ
+    - CSV format requirements
+    - partial file processing
+    - orderId validation
+    - UTF-8 encoded CSV
+    - CJ error report
+    - transaction resubmissio
+    - n cancellation file errors
+    - data file column formatting
   robots: index
 ---
 ## Troubleshooting Common Issues (This is from the cancellation data file)
