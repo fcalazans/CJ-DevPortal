@@ -3,6 +3,7 @@ title: Implementation
 deprecated: false
 hidden: true
 metadata:
+  title: New Orders API Implementation Guide | CJ Developer Portal
   description: >-
     A technical implementation guide for CJ's New Orders API createOrders
     GraphQL mutation, including the full schema, all supported parameters,
