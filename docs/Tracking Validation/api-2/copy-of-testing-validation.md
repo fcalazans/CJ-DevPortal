@@ -3,7 +3,25 @@ title: Testing & Validation
 deprecated: false
 hidden: true
 icon: far fa-cart-circle-check
+link:
+  new_tab: false
 metadata:
+  title: 'Troubleshooting & Common Errors: CJ Tracking API | CJ Developer Portal'
+  description: >-
+    Resolve common CJ Tracking API errors for New Orders, Restatements, and
+    Cancellations. Covers authentication, schema validation, rate limiting, and
+    processing errors with code examples.
+  keywords:
+    - CJ Tracking API
+    - GraphQL errors
+    - API troubleshooting
+    - createOrders mutation
+    - restateOrders mutation
+    - cancelOrders mutation
+    - HTTP 401 unauthorized
+    - rate limiting API
+    - order tracking errors
+    - GraphQL schema validation
   robots: index
 ---
 # Troubleshooting & Common Errors: CJ Tracking API
