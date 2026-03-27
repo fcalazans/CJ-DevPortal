@@ -13,8 +13,6 @@ metadata:
     - files
   robots: index
 ---
-# Installation
-
 <PreflightNote
   items={[
     "Have your CJ-specific IDs ready before you begin: Enterprise ID, Action ID, and Tag ID. These are provided by your CJ Client Integration Engineering (CIE) team.",
