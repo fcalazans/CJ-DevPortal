@@ -32,8 +32,6 @@ metadata:
     - Commission Detail
   robots: index
 ---
-# New Order CSV
-
 <PreflightNote
   items={[
     "Each order requires a unique combination of Order ID, Action Tracker ID, and Enterprise ID to be processed.",
