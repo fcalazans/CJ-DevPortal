@@ -223,28 +223,28 @@ metadata:
 * [ ] Keywords
 * [x] Slug
 
-### Google Tag Manager — Overview
+### Google Tag Manager — Overview - mac
 
 * [ ] SEO Title
 * [ ] Description
 * [ ] Keywords
 * [x] Slug
 
-### Google Tag Manager — Implementation
+### Google Tag Manager — Implementation - mac
 
 * [ ] SEO Title
 * [ ] Description
 * [ ] Keywords
 * [x] Slug
 
-### Tealium — Implementation
+### Tealium — Implementation - brianna
 
 * [ ] SEO Title
 * [ ] Description
 * [ ] Keywords
 * [x] Slug
 
-### MMP — Overview
+### MMP — Overview - fiona
 
 * [ ] SEO Title
 * [x] Description
@@ -255,21 +255,21 @@ metadata:
 
 ## Tracking API
 
-### Product Feed
+### Product Feed - fiona
 
 * [ ] SEO Title
 * [ ] Description
 * [ ] Keywords
 * [x] Slug
 
-### Restatements
+### Restatements - raz
 
 * [ ] SEO Title
 * [ ] Description
 * [ ] Keywords
 * [x] Slug
 
-### Cancellations
+### Cancellations - raz
 
 * [ ] SEO Title
 * [x] Description
@@ -287,21 +287,21 @@ metadata:
 * [x] Keywords
 * [x] Slug
 
-### Restatements
+### Restatements - nick
 
 * [ ] SEO Title
 * [ ] Description
 * [ ] Keywords
 * [x] Slug
 
-### Cancellations
+### Cancellations - nick
 
 * [ ] SEO Title
 * [ ] Description
 * [ ] Keywords
 * [x] Slug
 
-### Troubleshooting & Error Reports
+### Troubleshooting & Error Reports - alex
 
 * [ ] SEO Title
 * [ ] Description
