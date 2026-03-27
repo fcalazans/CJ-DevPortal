@@ -4,6 +4,22 @@ deprecated: false
 hidden: true
 icon: far fa-cart-circle-check
 metadata:
+  title: New Orders Data File Error Report Guide | CJ Developer Portal
+  description: >-
+    A complete guide to pre-validating your New Orders Data File before upload,
+    interpreting error codes in the error report, and correcting and
+    re-uploading rejected orders.
+  keywords:
+    - New Orders Data File error report
+    - CJ data file error codes
+    - data file upload validation CJ
+    - CJ order file troubleshooting
+    - DuplicateOrderID error CJ
+    - NoCorrelatedEvents error CJ
+    - affiliate data file rejected orders
+    - CJ batch file pre-validation
+    - order file format errors CJ
+    - CJ Developer Portal error report
   robots: index
 ---
 ## Before You Upload: Pre-Validation Checklist
