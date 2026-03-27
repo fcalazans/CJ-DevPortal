@@ -7,6 +7,7 @@ excerpt: >-
 deprecated: false
 hidden: true
 metadata:
+  title: New Orders Data File Implementation Guide | CJ Developer Portal
   description: >-
     This section covers how to submit new order data to CJ using a CSV file. It
     includes field definitions, formatting requirements, and item-level
