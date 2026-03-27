@@ -3,6 +3,33 @@ title: Implementation
 deprecated: false
 hidden: true
 metadata:
+  title: Tealium Implementation Guide | CJ Universal Tag | CJ Developer Documentation
+  description: >-
+    Step-by-step guide to implementing the CJ Universal Tag via Tealium iQ.
+    Learn how to add the tag template, map UTAG variables to CJ conversion
+    properties, publish to Dev and QA, and configure parameters like
+    actionTrackerId, orderId, cjevent, and item-level details.
+  keywords:
+    - Tealium implementation
+    - CJ Universal Tag Tealium
+    - Tealium iQ CJ Affiliate
+    - UTAG variable mapping
+    - CJ tag template Tealium
+    - actionTrackerId
+    - cjevent
+    - orderId
+    - subTotal
+    - conversion tag properties
+    - item-based commissioning Tealium
+    - affiliate tracking Tealium
+    - reverse proxy CJ
+    - CJ Enterprise ID
+    - Tealium tag manager
+    - affiliate conversion tracking
+    - CJ tag configuration
+    - publish Tealium tag
+    - CJ tracking setup
+    - third-party tag manager integration
   robots: index
 ---
 # Pre-requisites
