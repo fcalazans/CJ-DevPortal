@@ -4,6 +4,22 @@ deprecated: false
 hidden: true
 metadata:
   title: Google Tag Manager Integration Implementation | CJ Developer Portal
+  description: >-
+    A step-by-step implementation guide for setting up CJ Affiliate's three GTM
+    tags — a Custom HTML tag, a Site Page Tag for tracking page visits, and a
+    Conversion Tag that fires on the order confirmation page to report completed
+    transactions.
+  keywords:
+    - GTM implementation
+    - CJ Affiliate setup
+    - Custom HTML tag
+    - Site Page Tag
+    - Conversion Tag
+    - order confirmation tracking
+    - Customer Journey Tool
+    - Google Tag Manager configuration
+    - affiliate conversion tracking
+    - GTM tag firing rules
   robots: index
 ---
 # Pre-requisites
