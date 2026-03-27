@@ -1,5 +1,5 @@
 ---
-title: Copy of Installation Guide
+title: Installation Guide
 deprecated: false
 hidden: true
 metadata:
