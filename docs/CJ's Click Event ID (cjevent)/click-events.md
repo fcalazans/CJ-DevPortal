@@ -17,14 +17,6 @@ metadata:
 ---
 <Cjevent />
 
-<br />
-
-# What is CJ's Click ID (CJEVENT)
-
-`cjevent` is CJ's proprietary **Click ID** — a unique identifier that CJ automatically appends to every affiliate link at the moment a consumer clicks through from a publisher's site to yours. Capturing it, storing it, and returning it at conversion is what allows CJ to attribute a sale or lead back to the publisher who drove it. Without it, conversions go uncredited.
-
-`https://www.yourstore.com/?cjevent=656e8fa049ec11ea8237023d0a240612`
-
 # Capture Rate Definition
 
 Every time a consumer clicks a publisher's affiliate link, CJ creates a unique click event ID called a `cjevent`. For CJ to credit that click when the consumer later makes a purchase, the `cjevent` must be saved as a first-party cookie in the consumer's browser.
