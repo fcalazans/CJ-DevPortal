@@ -8,432 +8,414 @@ metadata:
 ---
 # Order Restatements
 
-Use the `restateOrders` GraphQL mutation to programmatically modify existing order attributes — commissions, item quantities, discounts, and more. Restatements can be sent for any commissionable order that is not already locked or closed.
+**Base URL:** `https://tracking.api.cj.com/graphql/`
+
+Order restatements let you update or correct the attributes of a commissionable order that has not yet been locked or closed. When you send a restatement, you are sending the **full current state of the order** — CJ's system will completely overwrite the existing order with the data you provide.
 
 ***
 
-## Overview
+## How Restatements Work
 
-<FeatureGrid>
-  <FeatureWhite icon="⚡" title="Real-time Processing" description="Submit restatements that process within 1–2 hours." />
+A restatement is not a delta update. Whatever you send in the `restateOrders` mutation becomes the new state of the order. Fields you omit will be removed. Fields you include will replace what was previously on the order.
 
-  <FeatureWhite icon="🔄" title="Complete Overwrite" description="Submit the full order  — CJ's system will not calculate deltas." />
+For every restatement that successfully processes, Commission Detail reports will include two new records with two unique commission IDs — one as a full reversal of the prior state, and one representing the new state of the order.
 
-  <FeatureWhite icon="📊" title="Commission Optimization" description="Publisher commissions and CJ fees are automatically recalculated based on new values." />
+***
 
-  <FeatureWhite icon="🔗" title="Flexible Integration" description="Works with orders submitted via Universal Tag, batch file, or server-to-server." />
-</FeatureGrid>
+## Rules for Restatements
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "Overwrites, not deltas",
+      description: "Restatements replace the entire order. CJ's system does not calculate or apply partial changes — send the complete intended state of the order.",
+      required: "Rule",
+      expandable: false,
+    },
+    {
+      name: "Commissionable orders only",
+      description: "Restatements can only be sent for orders that are commissionable. Non-commissionable orders cannot be restated.",
+      required: "Rule",
+      expandable: false,
+    },
+    {
+      name: "Unlocked and open orders only",
+      description: "Restatements cannot be sent for orders that are locked or closed.",
+      required: "Rule",
+      expandable: false,
+    },
+    {
+      name: "Any original tracking method",
+      description: "Restatements can be sent for orders originally reported through any method — Universal Tag, batch file, or server-to-server.",
+      required: "Rule",
+      expandable: false,
+    },
+    {
+      name: "Cannot change key identifiers",
+      description: "Restatements cannot change the Enterprise ID, Order ID, or Action Tracker ID of the original order.",
+      required: "Rule",
+      expandable: false,
+    },
+    {
+      name: "Status required for open-ended locking",
+      description: "For orders with an open-ended locking cycle, the Status field must be included in every restatement request with a value of Pending or Accepted. If Status is omitted, the request will fail at processing.",
+      required: "Rule",
+      expandable: true,
+      details: {
+        type: "OrderStatus",
+        allowedValues: [
+          { value: "Pending" },
+          { value: "Accepted" },
+        ],
+        note: "The request will not fail at receipt — CJ identifies the locking cycle when processing the change, so the error will appear later. Always pass Status to avoid silent processing failures.",
+      },
+    },
+    {
+      name: "No future update times",
+      description: "Restatements cannot be sent with an updateTime value set in the future.",
+      required: "Rule",
+      expandable: false,
+    },
+    {
+      name: "Cannot change commissionability or publisher",
+      description: "Restatements cannot change whether an order is commissionable, nor which publisher earns the commission. If you want to make a non-commissionable order commissionable, send it as a new order instead.",
+      required: "Rule",
+      expandable: true,
+      details: {
+        note: "You may include a cjEvent value in a restatement, but if it differs from the original order CJ's system will ignore the new value — the original publisher attribution is preserved.",
+      },
+    },
+    {
+      name: "Cannot include disqualifying coupon codes",
+      description: "If a restatement includes an excluded or exclusive coupon code that would make the order non-commissionable, the restatement will fail and the order will not be changed.",
+      required: "Rule",
+      expandable: false,
+    },
+  ]}
+/>
 
 ***
 
 ## Prerequisites
 
-Before starting, ensure you have the following:
-
-<PreflightNote
-  items={[
-    "Personal Access Token — Required to authenticate API requests. Generate one in your CJ Developer account. Your email must first be added to the CJ Account Manager by your account SuperUser.",
-    "Enterprise ID — Your unique CJ enterprise identifier, provided by CJ.",
-    "Action Tracker ID — Your tracking action identifier, provided by CJ.",
-    "Order ID — The unique identifier for the order to restate. Locate this in your original order submission or in Commission Detail reports."
+<ExpandableParamTable
+  params={[
+    {
+      name: "Personal Access Token",
+      description: "Required for authentication on every request. Obtain from the CJ Developer Portal.",
+      required: "Required",
+      expandable: false,
+    },
+    {
+      name: "Enterprise ID",
+      description: "Your CJ Enterprise ID. Must match the account that owns the Action Tracker ID provided in the request.",
+      required: "Required",
+      expandable: false,
+    },
+    {
+      name: "Action Tracker ID",
+      description: "The ID of the action tracker associated with the original order. Must belong to the same account as the Enterprise ID.",
+      required: "Required",
+      expandable: false,
+    },
+    {
+      name: "Order ID",
+      description: "The unique identifier for the order you are restating. Must match the original order exactly.",
+      required: "Required",
+      expandable: false,
+    },
   ]}
 />
 
 ***
 
-## How Order Restatements Work
+## Request Parameters
 
-When you submit a restatement through the `restateOrders` mutation, here is what happens:
-
-<IntegrationSteps title="Restatement Processing Flow">
-  <Step number="01" title="CJ Identifies the Order" description="The system locates the specified order using enterpriseId, actionTrackerId, and orderId. The order must be commissionable and not locked or closed." badge="Required" badgeColor="#34d399" />
-
-  <Step number="02" title="Order State is Completely Overwritten" description="The system replaces the current order state with the new values you provide — sale amount, item quantities, discounts, and vertical parameters. CJ does not calculate deltas." badge="Required" badgeColor="#34d399" />
-
-  <Step number="03" title="Commission is Recalculated" description="Publisher commission and CJ fee are recalculated based on the new values provided in the restatement." badge="Automatic" badgeColor="#60a5fa" />
-
-  <Step number="04" title="Two New Line Items Appear in Commission Detail" description="A zero record is created as a full reversal of the original order, followed by a record representing the new order state. Original data is preserved for audit purposes." badge="Automatic" badgeColor="#60a5fa" />
-</IntegrationSteps>
-
-***
-
-## Endpoints
-
-### Test Mode
-
-Use the test endpoint during development to validate requests without impacting production data.
-
-**Test endpoint:** `https://tracking.api.cj.com/graphqltest`
-
-<SectionWhite anchor="test-mode-details">
-  Any API requests sent to the test endpoint are subject to the same validation as the production endpoint. CJ will run all requests through order processing, but **will not post results into production reporting** and they will not impact any real data for your affiliate program.
-
-  A CJ team member can provide you with the results of your testing during development.
-
-  > **Note:** Test Mode will **not** validate whether an order is locked, closed, or uses open-ended locking. Something may process correctly in Test Mode and error in production based on the order's status.
-</SectionWhite>
-
-### Production Endpoint
-
-Once testing is complete, switch to the production endpoint.
-
-**Production endpoint:** `https://tracking.api.cj.com/graphql`
-
-All valid requests will be run through order processing and posted into production reporting.
-
-***
-
-## Implementation
-
-### GraphQL Mutation
-
-Use the `restateOrders` mutation to submit order restatements. Send the full current state of the order — not a partial update.
-
-```graphql Travel GraphQL
-mutation {
-  restateOrders(restatedOrders:{
-    enterpriseId: 1234567,
-    actionTrackerId: 123456,
-    orderId: "abc12345",
-    updateTime: "2026-10-10T08:01:01.000Z",
-    verticalParameters: {
-        advertiserVertical: Travel,
-        endDateTime: "2026-11-20T00:00:00.0-7:00",
-        confirmationNumber: "YN25890C",
-        originCity: "Los Angeles",
-        originState: "California",
-        destinationCity: "Seattle",
-        destinationState: "Washington",
-        noCancellation: "true"
-    },
-    items: [
-       { unitPrice: 100.75, quantity: 1, sku: "flight", discount: 50.50 },
-       { unitPrice: 100, quantity: 1, sku: "car_rental", discount: 0.00 }
-    ],
-    amount: 200.75,
-    discount: 50.50,
-    status: "Accepted"
-  }) {
-    orders {
-      submissionId,
-      orderReceivedTime,
-      updateTime,
-      verticalParameters { advertiserVertical, confirmationNumber, originCity, originState, destinationCity, destinationState, noCancellation}
-      advertiser { enterpriseId }
-      actionTracker { id }
-      orderId
-      discount
-      items { unitPrice, quantity, sku, discount }
-			status
-    }
-    errors { message, fields }
-  }
-}
-```
-```graphql Retail GraphQL
-mutation {
-  restateOrders(restatedOrders:{
-    enterpriseId: 1234567,
-    actionTrackerId: 123456,
-    orderId: "abc12345",
-    updateTime: "2026-10-10T08:01:01.000Z",
-    verticalParameters: {
-        advertiserVertical: Retail,
-        customerStatus: "return",
-        customerCountry: "US",
-        category: "Shirts",
-        campaignName: "FALL2026",
-        paymentMethod: "Apple Pay"
-    },
-    items: [
-       { unitPrice: 100, quantity: 2, sku: "band_tshirt_med", discount: 20 },
-       { unitPrice: 150, quantity: 1, sku: "denim_button_up_large", discount: 0 }
-    ],
-    amount: 250,
-    coupon: "20OFF",
-    discount: 50
-  }) {
-    orders {
-      submissionId,
-      orderReceivedTime,
-      updateTime,
-      verticalParameters { advertiserVertical, customerStatus, customerCountry, category, campaignName, paymentMethod }
-      advertiser { enterpriseId }
-      actionTracker { id }
-      orderId
-      discount
-      items { unitPrice, quantity, sku, discount }
-			coupon
-    }
-    errors { message, fields }
-  }
-}
-```
-```graphql Finance GraphQL
-mutation {
-  restateOrders(restatedOrders:{
-    enterpriseId: 1234567,
-    actionTrackerId: 123456,
-    orderId: "abc12345",
-    updateTime: "2026-10-10T01:01:01.0-07:00",
-    verticalParameters: {
-        advertiserVertical: Finance,
-        applicationStatus: "instant_approved",
-        fundedAmount: 500,
-        contractLength: 36,
-        introductoryApr: 0,
-    },
-    items: [
-       { unitPrice: 500, quantity: 1, sku: "checking_account", discount: 0 },
-    ],
-    amount: 500,
-  }) {
-    orders {
-      submissionId,
-      orderReceivedTime,
-      updateTime,
-      verticalParameters { advertiserVertical, applicationStatus, fundedAmount, contractlength, introductoryApr }
-      advertiser { enterpriseId }
-      actionTracker { id }
-      orderId
-      items { unitPrice, quantity, sku, discount }
-    }
-    errors { message, fields }
-  }
-}
-```
-
-### cURL Example
-
-```bash bash
-curl 'https://tracking.api.cj.com/graphql' \
-  -X POST \
-  -H 'Authorization: Bearer <your-personal-access-token>' \
-  -d '{"query":"mutation { restateOrders(restatedOrders:{ enterpriseId: <your-enterprise-id>, actionTrackerId: <your-action-tracker-id>, orderId: \"myorderId\", updateTime: \"2025-05-01T01:01:01.0-07:00\", status: Pending, amount: 200.75, discount: 50.50, items: [{ unitPrice: 100.75, quantity: 1, sku: \"sku1\", discount: \"50.50\" }, { unitPrice: 100, quantity: 1, sku: \"sku2\", discount: \"0.00\" }] }) { orders { submissionId orderId updateTime amount discount items { unitPrice quantity sku discount } } errors { message, fields } } }"}'
-```
-
-***
-
-## Parameters
+### OrderRestateRequest
 
 <ExpandableParamTable
   params={[
     {
       name: "enterpriseId",
-      description: "Your CJ Enterprise ID.",
+      description: "Your CJ Enterprise ID. Must match the account that owns the actionTrackerId.",
       required: "Required",
-      details: {
-        type: "Integer",
-        format: "Numeric",
-        note: "This value is provided by CJ and cannot be changed on a restatement."
-      }
+      expandable: false,
+      details: { type: "ID" },
     },
     {
       name: "actionTrackerId",
-      description: "The action ID associated with the original order.",
+      description: "The Action Tracker ID associated with the original order.",
       required: "Required",
-      details: {
-        type: "Integer",
-        format: "Numeric",
-        note: "Must belong to the same account as the enterpriseId provided. Cannot be changed on a restatement."
-      }
+      expandable: false,
+      details: { type: "NonNegativeInt" },
     },
     {
       name: "orderId",
-      description: "Unique identifier for the order to restate.",
+      description: "The unique order identifier for the order being restated. Must match the original order exactly.",
       required: "Required",
-      details: {
-        type: "String",
-        note: "Locate this in your original order submission or Commission Detail reports. Cannot be changed on a restatement."
-      }
+      expandable: false,
+      details: { type: "String" },
     },
     {
       name: "updateTime",
-      description: "Timestamp of the restatement request. Cannot be a future timestamp.",
+      description: "The timestamp for this restatement in UTC ISO 8601 format. Cannot be set in the future.",
       required: "Required",
+      expandable: true,
       details: {
-        type: "String",
-        format: "ISO 8601 — e.g. 2025-05-01T01:01:01.0-07:00",
-        note: "Restatements sent with future timestamps will be rejected."
-      }
+        type: "Instant",
+        format: "UTC ISO 8601 — yyyy-mm-ddThh:mm:ss.sssZ",
+        examples: [
+          { value: "2020-10-10T01:01:01.0-07:00" },
+          { value: "2020-10-10T08:01:01Z" },
+        ],
+        note: "Use the Z designator for UTC offset. Past timestamps only — future timestamps will cause the request to fail.",
+      },
     },
     {
       name: "amount",
-      description: "Total order amount for the restated order.",
+      description: "The updated order total in the currency specified. Do not include taxes or shipping.",
       required: "Optional",
+      expandable: true,
       details: {
-        type: "Decimal",
-        format: "e.g. 200.75",
-        note: "This completely replaces the existing order amount — do not send a delta."
-      }
+        type: "NonNegativeDecimalNumber",
+        format: "Numeric string, e.g. \"200.75\"",
+        examples: [
+          { value: "200.75" },
+          { value: "99.00" },
+        ],
+        note: "This value represents the restated order total. Send the full updated amount, not a delta.",
+      },
     },
     {
       name: "discount",
-      description: "Total discount amount applied to the order.",
+      description: "Total discount applied to the order as a whole. For item-level discounts, use the discount field within each item object.",
       required: "Optional",
+      expandable: true,
       details: {
-        type: "Decimal",
-        format: "e.g. 50.50"
-      }
+        type: "NonNegativeDecimalNumber",
+        format: "Numeric string, e.g. \"50.50\"",
+        examples: [
+          { value: "50.50" },
+          { value: "0.00" },
+        ],
+        note: "Pass 0.00 if no discount applies. Do not omit if the original order included a discount.",
+      },
     },
     {
-      name: "items",
-      description: "Array of order items. Each item includes unitPrice, quantity, sku, and discount.",
+      name: "coupon",
+      description: "Coupon or voucher code applied to the restated order. Do not pass an excluded or exclusive coupon — this will cause the restatement to fail.",
       required: "Optional",
+      expandable: true,
       details: {
-        type: "Array of objects",
-        note: "Send the complete list of items in the order's current state — not just changed items."
-      }
+        type: "String",
+        examples: [
+          { value: "SAVE20" },
+        ],
+        note: "If a coupon code would make the order non-commissionable, the restatement will be rejected and the original order will remain unchanged.",
+      },
+    },
+    {
+      name: "currency",
+      description: "Three-letter ISO 4217 currency code for the order amount.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "ISO 4217 three-letter code",
+        examples: [
+          { value: "USD" },
+          { value: "GBP" },
+          { value: "EUR" },
+        ],
+        note: "Defaults to the advertiser's functional currency if omitted. Submitting an empty value will cause a transaction error.",
+      },
     },
     {
       name: "status",
-      description: "Required for orders with open-ended locking cycles. Accepted values: Pending, Accepted.",
+      description: "Required for orders with open-ended locking cycles. Indicates the current status of the order at the time of restatement.",
       required: "Conditional",
+      expandable: true,
       details: {
-        type: "String",
+        type: "OrderStatus",
         allowedValues: [
-          { label: "restateOrders", value: "Pending" },
-          { label: "restateOrders", value: "Accepted" },
-          { label: "cancelOrders",  value: "Declined" }
+          { value: "Pending" },
+          { value: "Accepted" },
         ],
-        note: "If omitted for open-ended locking orders, the request will fail during processing — not at receipt."
-      }
+        note: "Must be included for all open-ended locking orders. If omitted, the request will be accepted but will fail silently during processing.",
+      },
+    },
+    {
+      name: "correctionReason",
+      description: "An optional reason code describing why the order is being restated.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "CorrectionReason",
+        allowedValues: [
+          { value: "BadDebt" },
+          { value: "Bankruptcy" },
+          { value: "BookingCanceled" },
+          { value: "CannotShipSoldOut" },
+          { value: "Compliance" },
+          { value: "DuplicateOrder" },
+          { value: "InvalidCreditCard" },
+          { value: "Other" },
+          { value: "ReturnedMerchandise" },
+          { value: "UnqualifiedLead" },
+        ],
+      },
+    },
+    {
+      name: "cjEvent",
+      description: "The CJ Event ID (click ID) associated with the original order. Included for reference only — if the value differs from the original, CJ's system will ignore it.",
+      required: "Optional",
+      expandable: false,
+      details: { type: "ID" },
+    },
+    {
+      name: "items",
+      description: "Array of item objects representing all items in the restated order. Only populate on item-based actions.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "Array — [OrderItemInput!]",
+        format: "JSON array of item objects",
+        examples: [
+          { value: '[{ "sku": "sku1", "unitPrice": 100.75, "quantity": 1, "discount": 50.50 }]' },
+          { value: '[{ "sku": "sku1", "unitPrice": 100.75, "quantity": 1, "discount": 50.50 }, { "sku": "sku2", "unitPrice": 100, "quantity": 1, "discount": 0.00 }]' },
+        ],
+        note: "Maximum 100 items per order. Each item must include sku, unitPrice, and quantity. The discount field within each item represents a product-level discount and is divided evenly across all units of that item.",
+      },
     },
     {
       name: "verticalParameters",
-      description: "Vertical-specific fields such as Travel parameters (confirmationNumber, originCity, destinationCity, noCancellation).",
+      description: "Optional vertical-specific attributes for the order such as travel details, finance fields, or retail metadata.",
       required: "Optional",
+      expandable: true,
       details: {
-        type: "Object — VerticalParametersInput",
+        type: "VerticalParametersInput",
+        note: "See the Vertical Parameters reference for the full list of supported fields by vertical. Common fields include advertiserVertical, confirmationNumber, originCity, destinationCity, and noCancellation.",
+      },
+    },
+    {
+      name: "customParameters",
+      description: "Array of custom name-value pairs for advertiser-specific data not covered by standard or vertical parameters.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "Array — [NameValuePairInput!]",
+        format: "Array of { name: String!, value: String! }",
         examples: [
-          { value: "advertiserVertical: Travel" },
-          { value: "confirmationNumber: \"YN25890C\"" },
-          { value: "originCity: \"Los Angeles\"" },
-          { value: "destinationCity: \"Seattle\"" },
-          { value: "noCancellation: \"true\"" }
-        ]
-      }
-    }
+          { value: '[{ "name": "campaignId", "value": "SUMMER2024" }]' },
+        ],
+      },
+    },
+    {
+      name: "bypassChannel",
+      description: "Used to attribute the restatement to a specific bypass channel. Advertiser-specific use only.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "BypassChannelInput",
+        format: "{ name: String!, timestamp: Instant! }",
+      },
+    },
   ]}
 />
 
 ***
 
-### Open-ended Locking (Pending Actions)
+## Code Samples
 
-For orders with an open-ended locking cycle, you must always pass the `status` field in the `restateOrders` ` request.
+### GraphQL Mutation
 
-> **⚠️ Important:** If `status` is not passed for open-ended locking orders, the request **will not fail at receipt** — it will fail during processing. CJ's system identifies the locking cycle only when it attempts to process the change.
+```graphql
+mutation {
+  restateOrders(restatedOrders: {
+    enterpriseId: <your-enterprise-id>,
+    actionTrackerId: 22,
+    orderId: "33",
+    updateTime: "2020-10-10T01:01:01.0-07:00",
+    status: Pending,
+    amount: 200.75,
+    discount: 50.50,
+    verticalParameters: {
+      advertiserVertical: Travel,
+      confirmationNumber: "YN25890C",
+      originCity: "Los Angeles",
+      originState: "California",
+      destinationCity: "Seattle",
+      destinationState: "Washington",
+      noCancellation: "true",
+    },
+    items: [
+      { unitPrice: 100.75, quantity: 1, sku: "sku1", discount: 50.50 },
+      { unitPrice: 100, quantity: 1, sku: "sku2", discount: 0.00 }
+    ],
+  }) {
+    orders {
+      submissionId
+      orderReceivedTime
+      status
+      updateTime
+      orderId
+      discount
+      advertiser { enterpriseId }
+      actionTracker { id }
+      items { unitPrice, quantity, sku, discount }
+      verticalParameters {
+        advertiserVertical
+        confirmationNumber
+        originCity
+        originState
+        destinationCity
+        destinationState
+        noCancellation
+      }
+    }
+    errors { message, fields }
+  }
+}
+```
 
-* The `restateOrders` mutation supports statuses of `Accepted` and `Pending`.
+### cURL
 
-### Restatement Restrictions
+```bash
+curl 'https://tracking.api.cj.com/graphql' \
+  -X POST \
+  -H 'Authorization: Bearer <your-personal-access-token>' \
+  -d '{"query":"mutation { restateOrders(restatedOrders:{ enterpriseId: <your-enterprise-id>, actionTrackerId: 22, orderId: \"33\", updateTime: \"2020-10-10T01:01:01.0-07:00\", status: Pending, verticalParameters: { advertiserVertical: Travel, confirmationNumber: \"YN25890C\", originCity: \"Los Angeles\", originState: \"California\", destinationCity: \"Seattle\", destinationState: \"Washington\", noCancellation: \"true\" }, items: [ { unitPrice: 100.75, quantity: 1, sku: \"sku1\", discount: \"50.50\" }, { unitPrice: 100, quantity: 1, sku: \"sku2\", discount: \"0.00\" } ], amount: 200.75, discount: 50.50 }) { orders { submissionId orderReceivedTime status updateTime verticalParameters { advertiserVertical confirmationNumber originCity originState destinationCity destinationState noCancellation } advertiser { enterpriseId } actionTracker { id } orderId discount items { unitPrice quantity sku discount } } errors { message fields } } }"}'
+```
 
-The following **cannot** be changed via restatement:
+### Sample Response
 
-* Whether an order is commissionable or non-commissionable
-* Which publisher receives commission
-* `enterpriseId`, `orderId`, `actionTrackerId`
-* cjEvent values that differ from the original order
-* `updateTime` timestamps in the future
-* Any attributes would make a commissionable order non-commissionable (e.g., an excluded or exclusive coupon code)
-
-***
-
-## Sample Response
-
-```json JSON Travel
- {
+```json
+{
   "data": {
     "restateOrders": {
       "orders": [
         {
-          "submissionId":      "bcae1c94-0ace-11eb-80b3-00000a00001c",
-          "orderReceivedTime": "2026-10-10T08:01:03.000Z",
-          "orderId":           "abc12345",
-          "updateTime":        "2026-10-10T08:01:01.000Z",
-          "amount":            200.75,
-          "discount":          50.5,
-          "status":            "Accepted",
+          "submissionId": "bcae1c94-0ace-11eb-80b3-00000a00001c",
+          "orderReceivedTime": "2021-05-13T15:49:34.002Z",
+          "status": "Pending",
+          "updateTime": "2020-10-10T08:01:01Z",
+          "orderId": "33",
+          "discount": 50.5,
+          "advertiser": { "enterpriseId": "15058" },
+          "actionTracker": { "id": "22" },
           "items": [
-            { "unitPrice": 100.75, "quantity": 1, "sku": "flight", "discount": 50.5 },
-            { "unitPrice": 100,    "quantity": 1, "sku": "car_rental", "discount": 0 }
+            { "unitPrice": 100.75, "quantity": 1, "sku": "sku1", "discount": 50.5 },
+            { "unitPrice": 100, "quantity": 1, "sku": "sku2", "discount": 0 }
           ],
           "verticalParameters": {
             "advertiserVertical": "Travel",
             "confirmationNumber": "YN25890C",
-            "originCity":         "Los Angeles",
-            "originState":        "California",
-            "destinationCity":    "Seattle",
-            "destinationState":   "Washington",
-            "noCancellation":     "true"
-          },
-          "advertiser":    { "enterpriseId": "1234567" },
-          "actionTracker": { "id": "123456" }
-        }
-      ],
-      "errors": null
-    }
-  }
-}
-```
-```json JSON Retail
- {
-  "data": {
-    "restateOrders": {
-      "orders": [
-        {
-          "submissionId":      "bcae1c94-0ace-11eb-80b3-00000a00001c",
-          "orderReceivedTime": "2026-10-10T08:01:03.000Z",
-          "orderId":           "abc12345",
-          "updateTime":        "2026-10-10T08:01:01.000Z",
-          "amount":            250,
-          "discount":          50,
-          "coupon":            "FALL2026",
-          "items": [
-            { "unitPrice": 100, "quantity": 2, "sku": "band_tshirt_med", "discount": 20 },
-            { "unitPrice": 150,    "quantity": 1, "sku": "denim_button_up_large", "discount": 0 }
-          ],
-          "verticalParameters": {
-            "advertiserVertical": "Retail",
-            "customerStatus":     "return",
-            "customerCountry":    "US",
-            "category":           "Shirts",
-            "campaignName":       "FALL2026",
-            "paymentMethod":      "Apple Pay"
-          },
-          "advertiser":    { "enterpriseId": "1234567" },
-          "actionTracker": { "id": "123456" }
-        }
-      ],
-      "errors": null
-    }
-  }
-}
-```
-```json JSON Finance
- {
-  "data": {
-    "restateOrders": {
-      "orders": [
-        {
-          "submissionId":      "bcae1c94-0ace-11eb-80b3-00000a00001c",
-          "orderReceivedTime": "2026-10-10T08:01:03.000Z",
-          "orderId":           "abc12345",
-          "updateTime":        "2026-10-10T08:01:01.000Z",
-          "amount":            500,
-          "items": [
-            { "unitPrice": 500, "quantity": 1, "sku": "checking_account", "discount": 0 }
-          ],
-          "verticalParameters": {
-            "advertiserVertical": "Finance",
-            "applicationStatus":  "instant_approved",
-            "fundedAmount":       500,
-            "contractLength":     36,
-            "introductoryApr":    0
-          },
-          "advertiser":    { "enterpriseId": "1234567" },
-          "actionTracker": { "id": "123456" }
+            "originCity": "Los Angeles",
+            "originState": "California",
+            "destinationCity": "Seattle",
+            "destinationState": "Washington",
+            "noCancellation": "true"
+          }
         }
       ],
       "errors": null
@@ -444,51 +426,107 @@ The following **cannot** be changed via restatement:
 
 ***
 
-## Verifying Restatements
+## Testing Your Restatement
 
-### Commission Detail Reporting
+Use the test endpoint to validate requests without affecting production data:
 
-Successful restatements create **two new records** in Commission Detail reporting:
+**Test endpoint:** `https://tracking.api.cj.com/graphqltest/`
 
-1. A **"zero" record** — a full reversal of the original order.
-2. A record representing the **new state of the order**, including all information from the restatement.
+**Production endpoint:** `https://tracking.api.cj.com/graphql/`
 
-### Checking Processing Status
-
-<SectionWhite anchor="processing-status">
-  **Processing Time:** Up to 1–2 hours
-
-  **Verification methods:**
-
-  * Commission Detail API
-  * Commission Detail Report in CJ Account Manager
-  * Contact CJ support for details on requests that were accepted but did not appear in reporting — include your `submissionId`
-</SectionWhite>
+The test endpoint applies the same schema and field-level validation as production and runs requests through order processing — but does not post results into production reporting. Note that test mode does not validate whether an order is locked, closed, or uses open-ended locking, so it is possible for a request to succeed in test but fail in production based on order status.
 
 ***
 
-## Processing Requests
+## Verifying Your Request Processed
 
-<br />
+Successful restatements appear in Commission Detail reporting as two new line items tied to the original order:
+
+* A **zero record** — a full reversal of the prior order state
+* A **restatement record** — the new state of the order with all updated values
+
+You can access this in CJ Account Manager under Commission Detail reporting, or via the Commission Detail API. Processing can take up to an hour. If your restatement does not appear after that window, contact your CJ team member for assistance.
 
 ***
 
-## Best Practices
+## Limits
 
-### Submission Limits & Considerations
+<ExpandableParamTable
+  params={[
+    {
+      name: "Orders per submission",
+      description: "Maximum number of orders that can be included in a single API request.",
+      required: "Limit",
+      expandable: false,
+    },
+    {
+      name: "Items per order",
+      description: "Maximum number of item objects allowed within a single order's items array.",
+      required: "Limit",
+      expandable: true,
+      details: {
+        note: "Maximum 100 items per order. Requests exceeding this limit will return a validation error: \"Order may not have more than 100 items\".",
+        examples: [{ value: "100 items max per order" }],
+      },
+    },
+    {
+      name: "Number of restatements per order",
+      description: "There is no limit to how many times an individual order can be restated. However, every restatement adds two records to Commission Detail reporting — keep this in mind for publisher and internal reporting visibility.",
+      required: "Note",
+      expandable: false,
+    },
+  ]}
+/>
 
-<SectionWhite anchor="submission-limits">
-  * **Maximum 10,000 orders** per API request
-  * **No limit** on the number of modifications per individual order
-  * Every successful order change creates **two additional records** in Commission Detail reporting
-</SectionWhite>
+***
 
-### Workflow Recommendations
+## Error Handling
 
-* Validate order state before attempting a restatement
-* Send the **complete** order data — restatements overwrite all existing details
-* Always include the `status` field for orders with open-ended locking cycles
-* Monitor processing results through Commission Detail reports
-* Test thoroughly in Test Mode before deploying to production
+### Real-Time Validation Errors
+
+Errors are returned immediately for schema, authentication, authorization, and field-level issues. CJ processes errors in this order — fix the first error before expecting to see subsequent ones.
+
+<FilterableParamTable
+  columns={[
+    { key: "category", label: "Category" },
+    { key: "description", label: "Error Description" },
+    { key: "message", label: "Error Message", isCode: true },
+  ]}
+  filters={[
+    {
+      key: "category",
+      label: "Category",
+      options: ["Authentication", "Authorization", "Schema", "Field Validation", "Generic"],
+    },
+  ]}
+  searchKeys={["description", "message"]}
+  rows={[
+    { category: "Authentication", description: "Missing authentication token", message: "Missing Token" },
+    { category: "Authentication", description: "Invalid authentication token", message: "Invalid Token" },
+    { category: "Authorization", description: "Enterprise ID is not associated with the token provided", message: "Unauthorized" },
+    { category: "Schema", description: "Incorrectly formatted request", message: "Invalid Syntax" },
+    { category: "Schema", description: "Missing required fields", message: "Validation error of type WrongType: argument ... is missing required fields $FIELDS" },
+    { category: "Schema", description: "Incorrect data format or type", message: "Validation error of type WrongType: argument ... with value ... is not a valid $FIELD_TYPE" },
+    { category: "Schema", description: "Incorrect entry for a value-restricted field", message: "Validation error of type WrongType: argument ... is not a valid $FIELD_Value" },
+    { category: "Schema", description: "Unsupported field name in request", message: "Validation error of type WrongType: argument ... contains a field not in $QUERY_TYPE" },
+    { category: "Field Validation", description: "Too many items in the order", message: "Order may not have more than 100 items" },
+    { category: "Field Validation", description: "updateTime is set in the future", message: "Order may not have an updateTime in the future" },
+    { category: "Generic", description: "Excessive load on the CJ system", message: "504" },
+  ]}
+/>
+
+> If you receive a **504** error, reduce the number of records to 10,000 or fewer and resubmit.
+
+### Processing Errors
+
+Some errors are not returned immediately — they occur when CJ's order processing system evaluates the request after receipt. Common processing failure reasons:
+
+* The order could not be found or is not commissionable
+* The order is locked or closed
+* The Action Tracker ID does not belong to the advertiser account
+* The restatement would change commissionability or publisher attribution
+* The order uses open-ended locking but no `status` field was passed
+
+If a request was accepted but does not appear in Commission Detail reporting after processing, contact your CJ team member for details.
 
 <br />
