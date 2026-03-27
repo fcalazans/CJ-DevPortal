@@ -225,16 +225,16 @@ metadata:
 
 ### Google Tag Manager — Overview - mac
 
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
+* [x] SEO Title
+* [x] Description
+* [x] Keywords
 * [x] Slug
 
 ### Google Tag Manager — Implementation - mac
 
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
+* [x] SEO Title
+* [x] Description
+* [x] Keywords
 * [x] Slug
 
 ### Tealium — Implementation - brianna
