@@ -3,7 +3,25 @@ title: Cancellations
 deprecated: false
 hidden: true
 icon: far fa-eraser
+link:
+  new_tab: false
 metadata:
+  title: Cancellation Data File | CJ Developer Portal
+  description: >-
+    Learn how to submit order cancellations to CJ via bulk CSV file upload or
+    SFTP. Covers file format, required fields, correction reasons, and best
+    practices.
+  keywords:
+    - order cancellation
+    - CJ data file
+    - CSV cancellation
+    - bulk file upload
+    - SFTP cancellation
+    - correctionReason
+    - open-ended locking
+    - commission reversal
+    - subscriptionId
+    - actionTrackerId
   robots: index
 ---
 # Cancellation Data File
