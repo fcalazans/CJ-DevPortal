@@ -4,6 +4,7 @@ deprecated: false
 hidden: true
 icon: far fa-circle-info
 metadata:
+  title: CJ's Click Events | CJ Developer Portal
   description: >-
     Learn what cjevent is, how it works in your integration, how it is stored
     and captured, and why it is so critical in the current digital landscape.
