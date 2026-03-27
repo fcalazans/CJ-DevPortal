@@ -239,9 +239,9 @@ metadata:
 
 ### Tealium — Implementation - brianna
 
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
+* [x] SEO Title
+* [x] Description
+* [x] Keywords
 * [x] Slug
 
 ### MMP — Overview - fiona
