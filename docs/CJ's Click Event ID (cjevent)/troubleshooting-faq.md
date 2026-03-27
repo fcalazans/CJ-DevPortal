@@ -4,6 +4,25 @@ deprecated: false
 hidden: true
 icon: far fa-circle-question
 metadata:
+  title: >-
+    CJ Tracking Troubleshooting: Fixing Click ID Capture Loss & Cookie Issues |
+    CJ Developer Portal
+  description: >-
+    Learn how to diagnose and fix CJ click ID capture loss caused by redirects,
+    consent issues, browser restrictions, and slow page loads. Discover best
+    practices for server-side tracking, preserving query parameters, and
+    ensuring reliable CJ affiliate tracking
+  keywords:
+    - CJ tracking troubleshooting
+    - cjevent capture loss
+    - server-side click ID storage
+    - CJ cookie issues
+    - affiliate tracking redirects
+    - GDPR consent CJ tracking
+    - Safari ITP CJ tracking
+    - Universal Tag deployment
+    - CJ click ID best practices
+    - CJ conversion tracking errors
   robots: index
 ---
 # Common Reasons for Capture Loss
