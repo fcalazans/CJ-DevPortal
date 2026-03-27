@@ -264,14 +264,14 @@ metadata:
 
 ### Restatements - raz
 
-* [ ] SEO Title
-* [ ] Description
-* [ ] Keywords
+* [x] SEO Title
+* [x] Description
+* [x] Keywords
 * [x] Slug
 
 ### Cancellations - raz
 
-* [ ] SEO Title
+* [x] SEO Title
 * [x] Description
 * [x] Keywords
 * [x] Slug
