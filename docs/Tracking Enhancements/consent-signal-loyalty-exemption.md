@@ -3,6 +3,9 @@ title: Consent Signal & Loyalty Exemption
 deprecated: false
 hidden: true
 metadata:
+  title: >-
+    CJ Consent Signal & Loyalty Exemption Implementation Guide | CJ Developer
+    Portal
   description: >-
     Implement CJ's Consent Signal and Loyalty Exemption features to align
     tracking with user privacy preferences. Step-by-step guide for developers
