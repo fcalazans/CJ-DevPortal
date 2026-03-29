@@ -342,15 +342,3 @@ ProxyPassReverse "/proxydirectory/" "https://www.mczbf.com/"`}
     ]}
   />
 </SectionWhite>
-
-# Additional Resources
-
-<SectionWhite anchor="resources">
-  <FeatureGrid>
-    <FeatureWhite icon="📄" title="Apache mod_proxy Docs" description="Official Apache documentation covering forward and reverse proxy configuration, including all ProxyPass directives and options." />
-
-    <FeatureWhite icon="📄" title="NGINX HTTP Proxy Module" description="Complete reference for NGINX proxy_pass, proxy_set_header, and SSL proxy configuration options." />
-
-    <FeatureWhite icon="🛠️" title="Fiddler Web Debugger" description="Download Fiddler at telerik.com/fiddler for detailed multi-browser inspection of proxy requests, headers, and cookie responses." />
-  </FeatureGrid>
-</SectionWhite>
