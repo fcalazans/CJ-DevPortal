@@ -69,11 +69,11 @@ Please ensure you have the correct permissions before starting.
 
 If you are a Shopify Partner or Collaborator, an admin can grant the required permissions by navigating to **Settings → Users and Permissions**, selecting the collaborator, and enabling **View customer events** and **Manage and add custom pixels** under Store permissions.
 
-![Manage Custom Pixels permission screen](https://developers.cj.com/images/ShopifyPlugin-Prerequisite-ManageCustomPixels.png)
+<Image align="center" alt="Manage Custom Pixels permission screen" width="60% " src="https://developers.cj.com/images/ShopifyPlugin-Prerequisite-ManageCustomPixels.png" />
 
 Also update your browser settings to allow the Shopify Admin page to send pop-ups and use redirects. We recommend using Google Chrome.
 
-![Allow pop-ups and redirects in browser](https://developers.cj.com/images/ShopifyPlugin-Prerequisite-AllowRedirects.png)
+<Image align="center" alt="Allow pop-ups and redirects in browser" width="80% " src="https://developers.cj.com/images/ShopifyPlugin-Prerequisite-AllowRedirects.png" />
 
 ***
 
