@@ -39,20 +39,6 @@ Install and configure the CJ Affiliate plugin directly from your WordPress admin
 
 ***
 
-## Steps at a Glance
-
-<IntegrationSteps title="Plugin Installation">
-  <Step number="01" title="Access WordPress Admin" description="Navigate to /wp-admin/ and log in with administrator credentials." badge="Step 1" />
-
-  <Step number="02" title="Navigate to Plugins" description="Click Plugins in the sidebar, then select Add New." badge="Step 2" />
-
-  <Step number="03" title="Search & Install the Plugin" description="Search for CJ Affiliate and install CJ Affiliate Network Integration." badge="Step 3" />
-
-  <Step number="04" title="Activate & Configure" description="Activate the plugin, then enter your Action ID, Tag ID, and Enterprise ID." badge="Step 4" />
-</IntegrationSteps>
-
-***
-
 ## Installation Steps
 
 ### Step 1 — Access WordPress Admin
