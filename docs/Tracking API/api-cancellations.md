@@ -13,13 +13,15 @@ metadata:
     with GraphQL examples, testing procedures, and troubleshooting tips for
     developers and marketers.
   keywords:
-    - '**Primary**: CJ cancellation API'
+    - CJ cancellation API
     - order cancellation
     - cancelOrders mutation
-    - 'commission correction * **Secondary**: GraphQL cancellation'
+    - commission correction
+    - GraphQL cancellation
     - CJ tracking API
     - order management
-    - 'commission reversal * **Long-tail**: how to cancel CJ orders'
+    - commission reversal
+    - how to cancel CJ orders
     - CJ API order cancellation guide
     - troubleshoot CJ cancellation errors
   robots: index
