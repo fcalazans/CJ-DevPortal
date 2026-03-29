@@ -208,16 +208,3 @@ All parameters listed below can be utilized regardless of your account's vertica
 
   ]}
 />
-
-<br />
-
-# Next Steps
-
-* Review parameters relevant to your business model
-* Consult with your CJ team about implementation
-* Review tracking method documentation for parameter integration
-* Test parameters in your development environment before production deployment
-
-# Support
-
-Questions about implementing vertical parameters? Contact your CJ account team or submit a case via the [CJ Support Center](https://support.cj.com).
