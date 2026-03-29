@@ -293,18 +293,6 @@ Item-level data is required for Advanced Sale Actions (item-based commissions). 
 
 <NewOrdersDataFile />
 
-# Verifying Your Submission
-
-<SectionWhite anchor="verify">
-  After submitting your file, CJ sends two email notifications:
-
-  **CJ Import Receipt Confirmation** — confirms your file was received and queued. Receipt does not guarantee successful processing.
-
-  **CJ New Orders File Processed** — sent after processing completes. Includes a status of Success, Partial Failure, or Failure and aggregated results. For Partial Failure or Failure results, review the details in the email body or the attached report file to identify which records failed and why before resubmitting.
-
-  Successfully processed orders appear in the Commission Detail report. You can also access this data via the [Commission Detail API](/graphql/reference/Commission%20Detail).
-</SectionWhite>
-
 <br />
 
 <br />
