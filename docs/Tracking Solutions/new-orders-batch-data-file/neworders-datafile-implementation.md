@@ -305,21 +305,8 @@ Item-level data is required for Advanced Sale Actions (item-based commissions). 
   Successfully processed orders appear in the Commission Detail report. You can also access this data via the [Commission Detail API](/graphql/reference/Commission%20Detail).
 </SectionWhite>
 
-## How to Upload
+<br />
 
-Choose the method that fits your workflow. Both methods accept the same CSV format.
-
-### Method 1: Manual Upload
-
-1. Log into your [CJ Affiliate account](https://members.cj.com).
-2. Navigate to **Account** → **Subscriptions**.
-3. Select **Upload a File**.
-4. Choose your prepared CSV file and click **Upload**.
-
-### Method 2: SFTP Upload
-
-1. Connect to CJ's SFTP server using your credentials.
-2. Upload your CSV file to the root folder.
-3. The file will be processed automatically — no further action required.
+<br />
 
 <br />
