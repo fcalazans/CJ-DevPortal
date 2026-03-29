@@ -1,9 +1,5 @@
 ---
 title: Overview
-excerpt: >-
-  Submit affiliate order data to CJ in bulk via scheduled CSV file uploads,
-  enabling accurate publisher attribution without real-time tracking
-  dependencies.
 deprecated: false
 hidden: true
 link:
