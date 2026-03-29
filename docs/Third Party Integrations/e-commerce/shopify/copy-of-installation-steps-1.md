@@ -91,7 +91,7 @@ Install the CJ Network App directly from the Shopify App Store to add affiliate 
   ]}
 />
 
-![Install app confirmation screen](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Scope.png)
+<Image align="center" alt="Install app confirmation screen" width="60% " src="https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Scope.png" />
 
 <div style={{ borderRadius: "12px", border: "1px solid #64748b33", borderLeft: "4px solid #64748b", background: "#64748b0d", padding: "16px 20px", marginBottom: "16px" }}>
   <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
@@ -118,7 +118,7 @@ After installation, configure your CJ credentials and tax settings before copyin
   ]}
 />
 
-![Click Edit on the CJ Network App page](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Edit-NoTaxBox.png)
+<Image align="center" alt="Click Edit on the CJ Network App page" border={true} width="100% " src="https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Edit-NoTaxBox.png" className="border" />
 
 ![Enter Enterprise ID, Action ID, and Tag ID](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-ProvideIDs-NoTaxBox.png)
 
@@ -150,7 +150,7 @@ After installation, configure your CJ credentials and tax settings before copyin
   ]}
 />
 
-![Save your configuration](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-SaveID.png)
+<Image align="center" alt="Save your configuration" width="80% " src="https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-SaveID.png" />
 
 ### 2.4 — Copy Tracking Code
 
@@ -189,9 +189,9 @@ Shopify uses a Custom Pixel to execute the CJ tracking code at the browser level
   ]}
 />
 
-![Add custom pixel in Customer events](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Addcustompixel.png)
+<Image align="center" alt="Add custom pixel in Customer events" width="80% " src="https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Addcustompixel.png" />
 
-![Name and create the pixel](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Addpixel.png)
+<Image align="center" alt="Name and create the pixel" width="80% " src="https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Addpixel.png" />
 
 ***
 
@@ -207,7 +207,7 @@ Shopify requires privacy setting selections for all Custom Pixels. Review CJ's d
   ]}
 />
 
-![Customer privacy settings screen](https://developers.cj.com/images/ShopifyPlugin-InstallApp-CustomerPrivacy.png)
+<Image align="center" alt="Customer privacy settings screen" width="80% " src="https://developers.cj.com/images/ShopifyPlugin-InstallApp-CustomerPrivacy.png" />
 
 <div style={{ borderRadius: "12px", border: "1px solid #d9770633", borderLeft: "4px solid #d97706", background: "#d977060d", padding: "16px 20px", marginBottom: "16px" }}>
   <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
