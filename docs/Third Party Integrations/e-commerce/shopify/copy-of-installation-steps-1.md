@@ -73,7 +73,7 @@ If you are a Shopify Partner or Collaborator, an admin can grant the required pe
 
 Also update your browser settings to allow the Shopify Admin page to send pop-ups and use redirects. We recommend using Google Chrome.
 
-<Image align="center" alt="Allow pop-ups and redirects in browser" width="80% " src="https://developers.cj.com/images/ShopifyPlugin-Prerequisite-AllowRedirects.png" />
+<Image align="center" alt="Allow pop-ups and redirects in browser" width="95% " src="https://developers.cj.com/images/ShopifyPlugin-Prerequisite-AllowRedirects.png" />
 
 ***
 
