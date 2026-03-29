@@ -76,6 +76,8 @@ metadata:
   </div>
 </SectionWhite>
 
+# How To Upload
+
 <DataFileUpload />
 
 <br />
