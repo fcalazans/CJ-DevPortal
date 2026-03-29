@@ -234,7 +234,7 @@ Paste the CJ tracking script copied in Step 2.4 into the custom pixel's code fie
   ]}
 />
 
-![Paste tracking code and save](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Savepixel.png)
+<Image align="center" alt="Paste tracking code and save" width="80% " src="https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-Savepixel.png" />
 
 <div style={{ borderRadius: "12px", border: "1px solid #dc262633", borderLeft: "4px solid #dc2626", background: "#dc26260d", padding: "16px 20px", marginBottom: "16px" }}>
   <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
@@ -260,7 +260,7 @@ After saving your tracking code, connect the pixel to make it active on your sto
   ]}
 />
 
-![Connect the custom pixel](https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-ConnectPixel.png)
+<Image align="center" alt="Connect the custom pixel" width="80% " src="https://developers.cj.com/images/ShopifyPlugin-InstallApp-New-to-Network-ConnectPixel.png" />
 
 ***
 
