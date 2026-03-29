@@ -43,26 +43,6 @@ Install and configure the CJ Network App on Shopify to enable affiliate tracking
 
 ***
 
-## Steps at a Glance
-
-<IntegrationSteps title="Plugin Installation">
-  <Step number="01" title="Install the CJ Network App" description="Log into Shopify Admin and install the CJ Network App from the App Store." badge="Step 1" />
-
-  <Step number="02" title="Configure Plugin Settings" description="Enter your Enterprise ID, Action ID, and Tag ID, configure tax settings, and copy your tracking code." badge="Step 2" />
-
-  <Step number="03" title="Create Custom Pixel" description="Navigate to Settings → Customer events and create the cj-network-integration-pixel." badge="Step 3" />
-
-  <Step number="04" title="Configure Privacy Settings" description="Review CJ's data practices and select the appropriate privacy settings for your jurisdiction." badge="Step 4" />
-
-  <Step number="05" title="Add Tracking Code" description="Paste your unique CJ tracking script into the custom pixel's code field and save." badge="Step 5" />
-
-  <Step number="06" title="Activate Custom Pixel" description="Click Connect to initialize the pixel and confirm it shows an Active status." badge="Step 6" />
-
-  <Step number="07" title="Test Integration" description="Verify the pixel is loading and work with your CJ CIE team to validate the full data flow." badge="Step 7" />
-</IntegrationSteps>
-
-***
-
 ## Prerequisite
 
 Please ensure you have the correct permissions before starting.
