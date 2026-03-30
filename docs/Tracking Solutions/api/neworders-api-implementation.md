@@ -21,6 +21,11 @@ metadata:
     - SKU tracking
     - server-to-server API
   robots: index
+next:
+  pages:
+    - slug: api-2
+      title: New Orders API
+      type: basic
 ---
 # createOrders Mutation
 
