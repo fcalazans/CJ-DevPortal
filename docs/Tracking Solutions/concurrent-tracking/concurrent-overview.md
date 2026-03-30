@@ -47,7 +47,7 @@ Advertisers have the ability to opt for CJ tracking solutions that both run on t
 CJ offers three methods for submitting referred action events concurrently with the Universal Tag. Each method offers the same suite of solutions including Clickless Tracking, Situational Commissioning, and Item-Based Commissioning.
 
 <FeatureGrid>
-  <TrackingMethod icon="🔗" title="Advertiser Tracking API (GraphQL)" description="Submit referred action events server-side via CJ's GraphQL API in real time." />
+  <TrackingMethod icon="🔗" title="Advertiser Tracking API (GraphQL)" description="Submit referred action events server-side via CJ's GraphQL API in real time." href="https://docs.cj.com/docs/neworders-api-overview" />
 
   <TrackingMethod icon="📂" title="New Orders Data File Import" description="Batch import order data directly into CJ's platform on a scheduled basis." />
 
