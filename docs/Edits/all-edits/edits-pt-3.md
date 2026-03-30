@@ -30,7 +30,7 @@ metadata:
 
 ## New Orders API — Implementation (Fiona)
 
-* [ ] Add "What's Next" page
+* [x] Add "What's Next" page
 
 ***
 
