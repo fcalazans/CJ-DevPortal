@@ -64,8 +64,6 @@ metadata:
 * [ ] Update links in "Concurrent Tracking Methods"
 * [ ] Add "What's Next" page
 
-***
+<br />
 
-## Additional Vertical Parameters (Brianna)
-
-* [ ] Add "What's Next" page
+<br />
