@@ -48,6 +48,12 @@ next:
   </FeatureGrid>
 </SectionWhite>
 
+# Endpoints
+
+<APIEndpoints />
+
+<br />
+
 # Integration Steps
 
 <IntegrationSteps title="Getting Started with the New Orders API">
