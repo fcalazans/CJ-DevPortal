@@ -20,6 +20,11 @@ metadata:
     - order lifecycle management
     - CJ Developer Portal
   robots: index
+next:
+  pages:
+    - slug: neworders-api-implementation
+      title: Implementation
+      type: basic
 ---
 # New Orders API
 
