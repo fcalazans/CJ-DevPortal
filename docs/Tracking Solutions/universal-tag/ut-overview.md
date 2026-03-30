@@ -36,7 +36,7 @@ metadata:
   <FeatureGrid>
     <FeatureWhite icon="🎯" title="Accurate Attribution" description="Works alongside a server-side cookie to capture CJ's unique click ID — even in browsers that block third-party cookies (Safari, iOS, etc.)." href="https://docs.cj.com/docs/click-events" />
 
-    <FeatureWhite icon="🗺️" title="Cross Channel Journey" description="Measure all touchpoints before purchase — Affiliate, Search, Social, Email, Display, and Direct — to understand how affiliate fits your marketing mix." href="https://docs.example.com/cross-channel-journey" />
+    <FeatureWhite icon="🗺️" title="Cross Channel Journey" description="Measure all touchpoints before purchase — Affiliate, Search, Social, Email, Display, and Direct — to understand how affiliate fits your marketing mix." href="https://junction.cj.com/article/cross-channel-customer-journey-is-key-to-proving-how-affiliate-amplifies-all-marketing" />
 
     <FeatureWhite icon="🛡️" title="Privacy Compliance" description="Automatically handles GDPR and other regulations via the cjdata URL parameter. No additional effort from your team required." href="https://www.cj.com/legal/privacy" />
 
