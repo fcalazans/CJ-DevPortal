@@ -21,7 +21,7 @@ metadata:
   robots: index
 next:
   pages:
-    - slug: server-to-server
+    - slug: server-to-server-s2s
       title: Server-to-Server
       type: basic
 ---
