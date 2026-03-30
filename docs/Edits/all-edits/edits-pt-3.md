@@ -10,14 +10,14 @@ metadata:
 
 ## Universal Tag — Overview (Mac)
 
-* [ ] Update links in "Why Use the Universal Tag"
-* [ ] Update links in "Integration Steps"
-* [ ] Update links in "Concurrent Tracking"
-* [ ] Add "What's Next" page
+* [x] Update links in "Why Use the Universal Tag"
+* [x] Update links in "Integration Steps"
+* [x] Update links in "Concurrent Tracking"
+* [x] Add "What's Next" page
 
 ## Universal Tag — Implementation (Raz)
 
-* [ ] Add "What's Next" page
+* [x] Add "What's Next" page
 
 ***
 
@@ -43,7 +43,7 @@ metadata:
 
 ## New Orders Data File — Implementation (alex)
 
-* [ ] Add "What's Next" page
+* [x] Add "What's Next" page
 
 ***
 
@@ -61,11 +61,7 @@ metadata:
 
 ## Concurrent Tracking — Overview (Raz)
 
-* [ ] Update links in "Concurrent Tracking Methods"
+* [x] Update links in "Concurrent Tracking Methods"
 * [ ] Add "What's Next" page
 
-***
-
-## Additional Vertical Parameters (Brianna)
-
-* [ ] Add "What's Next" page
+<br />
