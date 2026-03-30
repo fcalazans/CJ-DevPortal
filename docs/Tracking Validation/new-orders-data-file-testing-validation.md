@@ -5,6 +5,9 @@ hidden: true
 icon: far fa-cart-circle-check
 metadata:
   title: New Orders Data File Testing & Validation Guide | CJ Developer Portal
+  description: >-
+    Learn how to upload your New Orders Data File via manual or SFTP methods and
+    validate your import results by interpreting CJ's processing status emails.
   robots: index
 ---
 # How to Upload Your Data File
