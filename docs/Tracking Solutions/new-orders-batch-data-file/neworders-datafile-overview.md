@@ -58,8 +58,7 @@ next:
 # Integration Steps
 
 <IntegrationSteps title="Getting Started with Data File Import">
-  <Step title="Get Your IDs from CJ" description="Obtain your Company ID (companyId), Subscription ID (subscriptionId), and Action Tracker ID (actionTrackerId) from your CJ team before building your file." href="/docs/data-imports/overview" />
-
+  
   <Step title="Build Your File" description="Structure your file with a header row listing field names and a corresponding data row for each order - use CSV format." href="/docs/data-imports/new-orders-data" />
 
   <Step title="Submit Your File" description="Upload the file to CJ via the Data Import System. You will receive an email confirmation upon receipt." href="/docs/data-imports/new-orders-data" />
