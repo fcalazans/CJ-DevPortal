@@ -34,7 +34,7 @@ metadata:
 
 <SectionWhite anchor="why">
   <FeatureGrid>
-    <FeatureWhite icon="🎯" title="Accurate Attribution" description="Works alongside a server-side cookie to capture CJ's unique click ID — even in browsers that block third-party cookies (Safari, iOS, etc.)." href="https://docs.cj.com/docs/http-cookie" />
+    <FeatureWhite icon="🎯" title="Accurate Attribution" description="Works alongside a server-side cookie to capture CJ's unique click ID — even in browsers that block third-party cookies (Safari, iOS, etc.)." href="https://docs.cj.com/docs/click-events" />
 
     <FeatureWhite icon="🗺️" title="Cross Channel Journey" description="Measure all touchpoints before purchase — Affiliate, Search, Social, Email, Display, and Direct — to understand how affiliate fits your marketing mix." href="https://docs.example.com/cross-channel-journey" />
 
