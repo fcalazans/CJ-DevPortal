@@ -31,6 +31,20 @@ metadata:
     - CJ developer portal
     - affiliate marketing technology
   robots: index
+next:
+  pages:
+    - slug: s2s-validation
+      title: Testing & Validation
+      type: basic
+    - slug: new-orders-data-file-validation
+      title: Testing & Validation
+      type: basic
+    - slug: neworders-api-testing-and-validation
+      title: Testing & Validation
+      type: basic
+    - slug: how-to-validate-universal-tag
+      title: Testing & Validation
+      type: basic
 ---
 # Concurrent Tracking Overview
 
