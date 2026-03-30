@@ -32,6 +32,12 @@ metadata:
     - Publisher Attribution
     - Commission Detail
   robots: index
+next:
+  description: testing & validation
+  pages:
+    - slug: copy-of-testing-validation
+      title: Testing & Validation
+      type: basic
 ---
 <PreflightNote
   items={[
