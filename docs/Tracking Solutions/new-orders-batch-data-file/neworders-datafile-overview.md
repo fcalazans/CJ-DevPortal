@@ -60,10 +60,9 @@ next:
 <IntegrationSteps title="Getting Started with Data File Import">
   <Step title="Build Your File" description="Structure your file with a header row listing field names and a corresponding data row for each order - use CSV format." href="/docs/data-imports/new-orders-data" />
 
-  <Step title="Submit Your File" description="Upload the file to CJ via the Data Import System. You will receive an email confirmation upon receipt." href="/docs/data-imports/new-orders-data" 
-href="https://docs.cj.com/docs/new-orders-data-file-validation"/>
+  <Step title="Submit Your File" description="Upload the file to CJ via the Data Import System. You will receive an email confirmation upon receipt." href="/docs/data-imports/new-orders-data" href="https://docs.cj.com/docs/new-orders-data-file-validation" />
 
-  <Step title="Monitor Processing Results" description="Review the processing result email for Success, Partial Failure, or Failure status. Investigate any failed records using the details provided." href="/docs/data-imports/new-orders-data" />
+  <Step title="Monitor Processing Results" description="Review the processing result email for Success, Partial Failure, or Failure status. Investigate any failed records using the details provided." href="https://docs.cj.com/docs/new-orders-data-file-validation" />
 </IntegrationSteps>
 
 # Concurrent Tracking Methods
