@@ -51,7 +51,7 @@ metadata:
 
   <Step title="Page Visit Tags" description="Add the CJ page visit tag to all pages but the confirmation page to track browsing activity." href="/docs/page-visit-tags" />
 
-  <Step title="Conversion Tag" description="Add the CJ conversion tag to your order confirmation page to report completed transactions." href="/docs/conversion-tag" />
+  <Step title="Conversion Tag" description="Add the CJ conversion tag to your order confirmation page to report completed transactions." href="https://docs.cj.com/docs/ut-implementation#conversion-page-tag" />
 
   <Step title="Concurrent Tracking" description="Set up a server-side tracking method (GraphQL API, Data File Import, or S2S Postback) to run alongside the Universal Tag." badge="Recommended" badgeColor="#fbbf24" href="/docs/concurrent-tracking" />
 
@@ -62,7 +62,7 @@ metadata:
 
 <SectionWhite anchor="concurrent">
   <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "12px" }}>
-    <TrackingMethod icon="⚡" title="GraphQL API" description="Submit conversion events programmatically via CJ's Advertiser Tracking API." href="https://docs.cj.com/docs/http-cookie" />
+    <TrackingMethod icon="⚡" title="GraphQL API" description="Submit conversion events programmatically via CJ's Advertiser Tracking API." />
 
     <TrackingMethod icon="📁" title="Data File Import" description="Upload batch files of conversion data to CJ on a scheduled basis." />
 
