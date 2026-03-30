@@ -31,7 +31,7 @@ metadata:
   robots: index
 next:
   pages:
-    - slug: new-orders-batch-data-file
+    - slug: new-orders-data-file
       title: New Orders Data File
       type: basic
 ---
