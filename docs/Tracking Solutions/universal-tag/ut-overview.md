@@ -47,7 +47,7 @@ metadata:
 # Integration Steps
 
 <IntegrationSteps>
-  <Step title="Server-Side Cookie" description="Capture CJ's click ID (cjevent) from affiliate link URLs and store it in a server-side cje cookie with a 13-month duration." href="/docs/server-side-cookie" />
+  <Step title="Server-Side Cookie" description="Capture CJ's click ID (cjevent) from affiliate link URLs and store it in a server-side cje cookie with a 13-month duration." href="https://docs.cj.com/docs/http-cookie" />
 
   <Step title="Page Visit Tags" description="Add the CJ page visit tag to all pages but the confirmation page to track browsing activity." href="/docs/page-visit-tags" />
 
