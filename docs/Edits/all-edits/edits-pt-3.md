@@ -49,9 +49,9 @@ metadata:
 
 ## Server-to-Server — Overview (April)
 
-* [ ] Update links in "Why Use Server-to-Server"
-* [ ] Update links in "Integration Steps"
-* [ ] Add "What's Next" page
+* [x] Update links in "Why Use Server-to-Server"
+* [x] Update links in "Integration Steps"
+* [x] Add "What's Next" page
 
 ## Server-to-Server — Implementation (Brianna)
 
@@ -64,6 +64,8 @@ metadata:
 * [ ] Update links in "Concurrent Tracking Methods"
 * [ ] Add "What's Next" page
 
-<br />
+***
 
-<br />
+## Additional Vertical Parameters (Brianna)
+
+* [ ] Add "What's Next" page
