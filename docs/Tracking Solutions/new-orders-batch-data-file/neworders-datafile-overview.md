@@ -42,12 +42,12 @@ metadata:
   <FeatureGrid>
     <FeatureWhite icon="📁" title="Batch Submission" description="Upload thousands of orders at once on a scheduled basis — ideal for advertisers with existing order pipelines or delayed confirmation workflows." />
 
-    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Use alongside the Universal Tag or GraphQL API for redundant tracking coverage without replacing your existing setup." 
-href="https://docs.cj.com/docs/concurrent-overview" />
+    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Use alongside the Universal Tag or GraphQL API for redundant tracking coverage without replacing your existing setup." href="https://docs.cj.com/docs/concurrent-overview" />
 
-    <FeatureWhite icon="🎯" title="Situational Commissioning" description="Pass item-level SKU, price, and quantity data to enable dynamic, rules-based commission structures across your product catalog." />
+    <FeatureWhite icon="🎯" title="Situational Commissioning" description="Pass item-level SKU, price, and quantity data to enable dynamic, rules-based commission structures across your product catalog." 
+href="https://cjaffiliate.my.site.com/advertiser/s/article/Advertiser-Situational-Commissioning-Best-Practices"/>
 
-    <FeatureWhite icon="📊" title="Open-Ended Lifecycle" description="Utilized in conjunction with other tracking solutions to close out (Accepted/Declined) pending transactions for the Travel vertical." href="https://docs.cj.com/docs/open-ended-locking-pending-action"/>
+    <FeatureWhite icon="📊" title="Open-Ended Lifecycle" description="Utilized in conjunction with other tracking solutions to close out (Accepted/Declined) pending transactions for the Travel vertical." href="https://docs.cj.com/docs/open-ended-locking-pending-action" />
   </FeatureGrid>
 </SectionWhite>
 
