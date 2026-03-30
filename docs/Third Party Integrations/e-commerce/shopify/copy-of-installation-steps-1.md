@@ -28,8 +28,6 @@ metadata:
     - Shopify affiliate network affiliate network
   robots: index
 ---
-# Installation Steps
-
 Install and configure the CJ Network App on Shopify to enable affiliate tracking via a custom pixel — no code required.
 
 <PreflightNote
@@ -39,7 +37,14 @@ Install and configure the CJ Network App on Shopify to enable affiliate tracking
     "Your unique tracking script must be copied directly from the CJ Network App within your Shopify Admin — do not use example code from screenshots.",
     "CJ cannot provide legal guidance on privacy compliance. Consult your legal team for jurisdiction-specific requirements before configuring privacy settings.",
   ]}
-/>
+  />
+
+
+# Video Walkthrough
+
+<br />
+
+<Embed typeOfEmbed="youtube" url="https://www.youtube.com/watch?v=PiPSUPQMhpI" />
 
 ***
 
