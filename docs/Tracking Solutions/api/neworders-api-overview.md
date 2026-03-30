@@ -80,8 +80,6 @@ next:
 
 <ApiSetup />
 
-<APIEndpoints />
-
 <GetTestLink />
 
 <br />
