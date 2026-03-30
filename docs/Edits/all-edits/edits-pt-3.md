@@ -55,7 +55,7 @@ metadata:
 
 ## Server-to-Server — Implementation (Brianna)
 
-* [ ] Add "What's Next" page
+* [x] Add "What's Next" page
 
 ***
 
