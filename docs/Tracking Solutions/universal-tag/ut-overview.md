@@ -20,7 +20,10 @@ metadata:
     - cjevent
   robots: index
 next:
-  description: https://docs.cj.com/docs/ut-implementation
+  pages:
+    - slug: ut-implementation
+      title: Implementation
+      type: basic
 ---
 # What is the Universal Tag?
 
