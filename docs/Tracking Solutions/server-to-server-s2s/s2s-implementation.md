@@ -21,8 +21,8 @@ metadata:
   robots: index
 next:
   pages:
-    - slug: s2s-validation
-      title: Testing & Validation
+    - slug: s2s-validation-1
+      title: Server-to-Server - Testing & Validation
       type: basic
 ---
 <PreflightNote
