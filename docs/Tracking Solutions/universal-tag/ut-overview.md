@@ -19,6 +19,8 @@ metadata:
     - server-side cookie
     - cjevent
   robots: index
+next:
+  description: https://docs.cj.com/docs/ut-implementation
 ---
 # What is the Universal Tag?
 
