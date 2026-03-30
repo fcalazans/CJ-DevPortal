@@ -33,17 +33,14 @@ metadata:
   robots: index
 next:
   pages:
-    - slug: s2s-validation
-      title: Testing & Validation
+    - slug: new-orders-api-testing-validation
+      title: New Orders API - Testing & Validation
       type: basic
-    - slug: new-orders-data-file-validation
-      title: Testing & Validation
+    - slug: server-to-server-testing-validation
+      title: Server-to-Server - Testing & Validation
       type: basic
-    - slug: neworders-api-testing-and-validation
-      title: Testing & Validation
-      type: basic
-    - slug: how-to-validate-universal-tag
-      title: Testing & Validation
+    - slug: new-orders-data-file-testing-validation
+      title: New Orders Data File - Testing & Validation
       type: basic
 ---
 # Concurrent Tracking Overview
