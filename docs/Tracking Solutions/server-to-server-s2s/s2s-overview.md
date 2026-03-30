@@ -17,6 +17,11 @@ metadata:
     - Real-Time Attribution
     - Postback URL Implementation
   robots: index
+next:
+  pages:
+    - title: Server-to-Server Implementation
+      type: link
+      url: https://docs.cj.com/docs/s2s-implementation
 ---
 # What is Server-to-Server
 
