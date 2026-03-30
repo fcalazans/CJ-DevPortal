@@ -4,6 +4,7 @@ deprecated: false
 hidden: true
 icon: far fa-cart-circle-check
 metadata:
+  title: Testing & Validating S2S Tracking | CJ Integration Docs
   robots: index
 ---
 <br />
