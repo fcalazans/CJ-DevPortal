@@ -48,28 +48,6 @@ next:
   </FeatureGrid>
 </SectionWhite>
 
-# Endpoints
-
-<SectionWhite anchor="endpoints">
-  Use the **test endpoint** during development to validate requests without affecting production data. Switch to the **production endpoint** when you are ready to go live.
-
-  **Test Mode**
-
-  ```
-  https://tracking.api.cj.com/graphqltest
-  ```
-
-  Requests sent to the test endpoint run through full validation and order processing but are not posted to production reporting. Test Mode does not validate order lock or closed status — it is possible for a request to succeed in test but fail in production.
-
-  **Live Mode**
-
-  ```
-  https://tracking.api.cj.com/graphql
-  ```
-
-  All valid requests are processed and appear in production reporting. Processing can take up to an hour.
-</SectionWhite>
-
 # Integration Steps
 
 <IntegrationSteps title="Getting Started with the New Orders API">
