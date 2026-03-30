@@ -23,10 +23,10 @@ metadata:
 
 ## New Orders API — Overview (nick)
 
-* [ ] Update links in "Why Use the New Orders API"
-* [ ] Update Endpoints to use the reusable component for endpoints
-* [ ] Update links in "Integration Steps"
-* [ ] Add "What's Next" page
+* [x] Update links in "Why Use the New Orders API"
+* [x] Update Endpoints to use the reusable component for endpoints
+* [x] Update links in "Integration Steps"
+* [x] Add "What's Next" page
 
 ## New Orders API — Implementation (Fiona)
 
