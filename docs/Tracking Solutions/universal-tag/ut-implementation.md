@@ -20,6 +20,11 @@ metadata:
     - order tracking
     - item-level tracking
   robots: index
+next:
+  pages:
+    - slug: how-to-validate-universal-tag
+      title: Testing & Validation
+      type: basic
 ---
 # Site Page Tag
 
