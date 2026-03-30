@@ -6,8 +6,6 @@ icon: fad fa-hand-wave
 metadata:
   robots: index
 ---
-<br />
-
 # README Edits — Today
 
 ## Universal Tag — Overview
