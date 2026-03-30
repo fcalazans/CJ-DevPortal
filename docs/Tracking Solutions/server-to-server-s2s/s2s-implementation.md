@@ -19,6 +19,11 @@ metadata:
     - commissionable action
     - CJ Affiliate
   robots: index
+next:
+  pages:
+    - slug: server-to-server
+      title: Server-to-Server
+      type: basic
 ---
 <PreflightNote
   items={[
