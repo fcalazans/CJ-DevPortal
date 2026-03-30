@@ -31,8 +31,8 @@ metadata:
   robots: index
 next:
   pages:
-    - slug: new-orders-data-file
-      title: New Orders Data File
+    - slug: neworders-datafile-implementation
+      title: Implementation
       type: basic
 ---
 <SectionWhite anchor="what">
