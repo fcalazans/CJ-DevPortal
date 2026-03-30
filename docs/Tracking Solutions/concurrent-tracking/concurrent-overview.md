@@ -49,9 +49,11 @@ CJ offers three methods for submitting referred action events concurrently with 
 <FeatureGrid>
   <TrackingMethod icon="🔗" title="Advertiser Tracking API (GraphQL)" description="Submit referred action events server-side via CJ's GraphQL API in real time." href="https://docs.cj.com/docs/neworders-api-overview" />
 
-  <TrackingMethod icon="📂" title="New Orders Data File Import" description="Batch import order data directly into CJ's platform on a scheduled basis." />
+  <TrackingMethod icon="📂" title="New Orders Data File Import" description="Batch import order data directly into CJ's platform on a scheduled basis." href="https://docs.cj.com/docs/neworders-datafile-overview"
+/>
 
-  <TrackingMethod icon="🔁" title="Server to Server Post Back" description="Send action event data from your server directly to CJ's servers in real time." />
+  <TrackingMethod icon="🔁" title="Server to Server Post Back" description="Send action event data from your server directly to CJ's servers in real time." href="https://docs.cj.com/docs/s2s-overview"
+/>
 </FeatureGrid>
 
 <Callout icon="💡" theme="default">
