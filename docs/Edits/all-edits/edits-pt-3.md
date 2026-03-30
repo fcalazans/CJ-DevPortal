@@ -36,10 +36,10 @@ metadata:
 
 ## New Orders Data File — Overview (dasha)
 
-* [ ] Update links in "Why Use the Data File Import"
-* [ ] Update links in "Integration Steps"
-* [ ] Update links in "Concurrent Tracking"
-* [ ] Add "What's Next" page
+* [x] Update links in "Why Use the Data File Import"
+* [x] Update links in "Integration Steps"
+* [x] Update links in "Concurrent Tracking"
+* [x] Add "What's Next" page
 
 ## New Orders Data File — Implementation (alex)
 
