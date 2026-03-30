@@ -44,8 +44,7 @@ metadata:
 
     <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Use alongside the Universal Tag or GraphQL API for redundant tracking coverage without replacing your existing setup." href="https://docs.cj.com/docs/concurrent-overview" />
 
-    <FeatureWhite icon="🎯" title="Situational Commissioning" description="Pass item-level SKU, price, and quantity data to enable dynamic, rules-based commission structures across your product catalog." 
-href="https://cjaffiliate.my.site.com/advertiser/s/article/Advertiser-Situational-Commissioning-Best-Practices"/>
+    <FeatureWhite icon="🎯" title="Situational Commissioning" description="Pass item-level SKU, price, and quantity data to enable dynamic, rules-based commission structures across your product catalog." href="https://cjaffiliate.my.site.com/advertiser/s/article/Advertiser-Situational-Commissioning-Best-Practices" />
 
     <FeatureWhite icon="📊" title="Open-Ended Lifecycle" description="Utilized in conjunction with other tracking solutions to close out (Accepted/Declined) pending transactions for the Travel vertical." href="https://docs.cj.com/docs/open-ended-locking-pending-action" />
   </FeatureGrid>
@@ -69,11 +68,14 @@ href="https://cjaffiliate.my.site.com/advertiser/s/article/Advertiser-Situationa
   The Data File Import can run alongside any of CJ's other tracking methods. Use it to supplement browser-based or server-side tracking, or as a standalone solution for batch order pipelines.
 
   <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "12px" }}>
-    <TrackingMethod icon="🏷️" title="Universal Tag" description="Browser-based JavaScript tag for real-time page visit and conversion tracking. Pairs well with Data File Import for concurrent coverage." />
+    <TrackingMethod icon="🏷️" title="Universal Tag" description="Browser-based JavaScript tag for real-time page visit and conversion tracking. Pairs well with Data File Import for concurrent coverage." 
+href="https://docs.cj.com/docs/ut-overview"/>
 
-    <TrackingMethod icon="⚡" title="GraphQL API" description="Submit individual orders programmatically in real time via CJ's Tracking API. Best for low-latency, event-driven architectures." />
+    <TrackingMethod icon="⚡" title="GraphQL API" description="Submit individual orders programmatically in real time via CJ's Tracking API. Best for low-latency, event-driven architectures." 
+href="https://docs.cj.com/docs/neworders-api-overview"/>
 
-    <TrackingMethod icon="🔗" title="S2S Postback" description="Send real-time server-to-server postback requests to CJ upon conversion. No browser dependency required." />
+    <TrackingMethod icon="🔗" title="S2S Postback" description="Send real-time server-to-server postback requests to CJ upon conversion. No browser dependency required." 
+href="https://docs.cj.com/docs/s2s-overview"/>
   </div>
 </SectionWhite>
 
