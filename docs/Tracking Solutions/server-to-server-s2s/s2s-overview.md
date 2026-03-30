@@ -50,7 +50,7 @@ next:
 <IntegrationSteps title="S2S Postback Integration">
   <Step title="Server-Side Cookie" description="Capture CJ's click ID (cjevent) from affiliate link URLs and store it in a server-side cje cookie with a 13-month duration." href="https://docs.cj.com/docs/http-cookie" />
 
-  <Step title="Construct Postback URL" description="Build out postback URL with CJ-provided static values CID and TYPE along with mapping other dynamic parameters to your data layer." />
+  <Step title="Construct Postback URL" description="Build out postback URL with CJ-provided static values CID and TYPE along with mapping other dynamic parameters to your data layer." href="https://docs.cj.com/docs/s2s-implementation" />
 
   <Step title="Automate Postback fires" description="Ensure CJ referred transactions will fire this postback request automatically." />
 
