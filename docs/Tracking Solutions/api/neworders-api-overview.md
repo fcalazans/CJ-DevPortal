@@ -35,9 +35,9 @@ metadata:
   <FeatureGrid>
     <FeatureWhite icon="⚡" title="Real-Time Attribution" description="Submit orders programmatically the moment a transaction completes — no batch delays or file uploads required." />
 
-    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Run alongside the Universal Tag for full measurement redundancy. Capture conversions even when browser-based tracking is blocked." />
+    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Run alongside the Universal Tag for full measurement redundancy. Capture conversions even when browser-based tracking is blocked." href="https://docs.cj.com/update/docs/concurrent-overview" />
 
-    <FeatureWhite icon="🎯" title="Situational Commissioning" description="Pass item-level SKU, price, quantity, and discount data to enable dynamic, rules-based commission structures." />
+    <FeatureWhite icon="🎯" title="Situational Commissioning" description="Pass item-level SKU, price, quantity, and discount data to enable dynamic, rules-based commission structures." href="https://members.cj.com/member/contactSupport.cj?id=Advertiser-Situational-Commissioning-Best-Practices"/>
 
     <FeatureWhite icon="🛡️" title="Full Lifecycle Control" description="Manage the complete order lifecycle — create, restate, and cancel orders — through a single deterministic API." />
   </FeatureGrid>
