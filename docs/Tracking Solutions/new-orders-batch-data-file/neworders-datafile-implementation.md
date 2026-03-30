@@ -34,7 +34,7 @@ metadata:
   robots: index
 next:
   pages:
-    - slug: how-to-validate-universal-tag
+    - slug: copy-of-testing-validation
       title: Testing & Validation
       type: basic
 ---
