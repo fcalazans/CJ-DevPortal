@@ -27,7 +27,7 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
 
   return (
     <div style={{
-      fontFamily: "'IBM Plex Mono', 'SF Mono', 'Fira Code', monospace",
+      fontFamily: "DM Mono, monospace",
       background: "#0f172a",
       borderRadius: "8px",
       padding: "20px",
@@ -40,13 +40,13 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
         alignItems: "center",
         gap: "12px",
         marginBottom: "16px",
-        fontFamily: "'IBM Plex Sans', sans-serif",
+        fontFamily: "DM Sans, sans-serif",
       }}>
         <span style={{ fontSize: "14px", fontWeight: 600, color: "#e2e8f0", letterSpacing: "-0.01em" }}>
           {title}
         </span>
         <div style={{ flex: 1, height: "1px", background: "linear-gradient(to right, #334155, transparent)" }} />
-        <span style={{ fontSize: "11px", color: "#64748b", fontFamily: "'IBM Plex Mono', monospace" }}>
+        <span style={{ fontSize: "11px", color: "#64748b", fontFamily: "DM Mono, monospace" }}>
           {steps.length} {steps.length === 1 ? "step" : "steps"}
         </span>
       </div>
@@ -82,7 +82,7 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
                 fontSize: "11px",
                 fontWeight: 600,
                 color: isHovered ? "#34d399" : "#475569",
-                fontFamily: "'IBM Plex Mono', monospace",
+                fontFamily: "DM Mono, monospace",
                 transition: "color 0.15s ease",
               }}>
                 {step.number}
@@ -92,7 +92,7 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
                   fontSize: "13px",
                   fontWeight: 500,
                   color: "#e2e8f0",
-                  fontFamily: "'IBM Plex Sans', sans-serif",
+                  fontFamily: "DM Sans, sans-serif",
                 }}>
                   {step.title}
                 </span>
@@ -113,7 +113,7 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
                 background: `${step.badgeColor}15`,
                 padding: "2px 8px",
                 borderRadius: "3px",
-                fontFamily: "'IBM Plex Mono', monospace",
+                fontFamily: "DM Mono, monospace",
                 textTransform: "uppercase",
                 letterSpacing: "0.05em",
                 whiteSpace: "nowrap",
