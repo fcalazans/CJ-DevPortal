@@ -1,5 +1,5 @@
 ---
-title: Test
+title: Test v1
 deprecated: false
 hidden: true
 metadata:
