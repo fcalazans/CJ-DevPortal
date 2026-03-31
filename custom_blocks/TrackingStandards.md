@@ -6,7 +6,7 @@ import React, { useState } from 'react';
 export const TrackingStandards = () => (
   <>
     <style>{`
-      @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Mono:wght@400;500&display=swap');
+      @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap');
 
       .ts-root { font-family: DM Sans, sans-serif; max-width: 860px; padding: 0 0 3rem; }
 
@@ -405,4 +405,4 @@ export const TrackingStandards = () => (
   </>
 );
 
-<TrackingStandards/>
+<TrackingStandards />
