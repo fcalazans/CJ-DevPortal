@@ -2,7 +2,7 @@
 name: CommissionableSubtotal
 ---
 export const CommissionableSubtotal = () => (
-  <div style={{ fontFamily: "'IBM Plex Sans', sans-serif", color: "#1e293b", padding: "0 0 2rem" }}>
+  <div style={{ fontFamily: "DM Sans, sans-serif", color: "#1e293b", padding: "0 0 2rem" }}>
 
     <style>{`
       @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap');
@@ -65,7 +65,7 @@ export const CommissionableSubtotal = () => (
         margin: 0 0 24px;
       }
       .cs-formula-step-label {
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 10px;
         font-weight: 600;
         letter-spacing: 0.1em;
@@ -74,7 +74,7 @@ export const CommissionableSubtotal = () => (
         margin-bottom: 8px;
       }
       .cs-formula-line {
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 13px;
         line-height: 1.8;
         margin-bottom: 4px;
@@ -84,7 +84,7 @@ export const CommissionableSubtotal = () => (
       .cs-formula-var { color: #7dd3fc; }
       .cs-formula-paren { color: #94a3b8; }
       .cs-formula-connector {
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 11px;
         color: #475569;
         margin: 8px 0;
@@ -96,7 +96,7 @@ export const CommissionableSubtotal = () => (
         margin: 16px 0;
       }
       .cs-formula-final-label {
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 10px;
         font-weight: 600;
         letter-spacing: 0.1em;
@@ -105,7 +105,7 @@ export const CommissionableSubtotal = () => (
         margin-bottom: 8px;
       }
       .cs-formula-final-line {
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 14px;
         line-height: 1.8;
         font-weight: 500;
@@ -145,19 +145,19 @@ export const CommissionableSubtotal = () => (
       .cs-example-row:last-of-type { border-bottom: none; }
       .cs-example-key {
         color: #64748b;
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 11px;
       }
       .cs-example-val {
         color: #0f172a;
         font-weight: 500;
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 11px;
       }
       .cs-example-calc {
         font-size: 11px;
         color: #94a3b8;
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         padding: 6px 0 2px;
         line-height: 1.6;
       }
@@ -178,7 +178,7 @@ export const CommissionableSubtotal = () => (
         font-size: 12px;
         color: #025450;
         font-weight: 600;
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
       }
 
       .cs-approach-grid {
@@ -223,7 +223,7 @@ export const CommissionableSubtotal = () => (
         line-height: 1.65;
       }
       .cs-note code {
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Sans', monospace;
         font-size: 11px;
         background: rgba(120,53,15,0.08);
         padding: 1px 5px;
