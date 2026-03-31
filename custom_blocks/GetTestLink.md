@@ -40,7 +40,7 @@ export const GetTestLink = () => (
         border-radius: 50%;
         background: #025450;
         color: #fff;
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 11px;
         font-weight: 600;
         display: flex;
@@ -66,7 +66,7 @@ export const GetTestLink = () => (
         align-items: center;
         gap: 3px;
         margin-top: 2px;
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 10px;
         font-weight: 500;
         color: #025450;
@@ -87,7 +87,7 @@ export const GetTestLink = () => (
         gap: 6px;
       }
       .gtl-note code {
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 11px;
         background: #e8f4f3;
         color: #025450;
