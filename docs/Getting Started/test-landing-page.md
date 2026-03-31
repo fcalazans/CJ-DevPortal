@@ -6,6 +6,16 @@ icon: fad fa-hand-wave
 metadata:
   robots: index
 ---
+## General
+
+<FeatureGrid>
+  <FeatureWhite icon="🔑" title="Authentication" description="Generate a Personal Access Token and learn how to authenticate every CJ API request." href="/docs/authentication" />
+
+  <FeatureWhite icon="📘" title="Commission Detail API" description="Query detailed commission data using CJ's upgraded GraphQL protocol." href="/docs/commission-detail-api" />
+
+  <FeatureWhite icon="🎯" title="Additional Vertical Parameters" description="Pass vertical-specific data — travel, finance, retail — to improve attribution accuracy." href="/docs/additional-vertical-parameters" />
+</FeatureGrid>
+
 ## For Advertisers
 
 Set up tracking, report conversions, and send order data to CJ.
@@ -38,18 +48,6 @@ Access product data, find advertisers, and pull creative assets.
   <FeatureWhite icon="🔗" title="Link Search API" description="Search for deep links by keyword, category, country, or relationship status." href="/docs/link-search-api" />
 
   <FeatureWhite icon="💳" title="Automated Offer Feed API" description="Pull credit card content, links, and images from CJ's financial advertisers." href="/docs/automated-offer-feed-api" />
-</FeatureGrid>
-
-***
-
-## General
-
-<FeatureGrid>
-  <FeatureWhite icon="🔑" title="Authentication" description="Generate a Personal Access Token and learn how to authenticate every CJ API request." href="/docs/authentication" />
-
-  <FeatureWhite icon="📘" title="Commission Detail API" description="Query detailed commission data using CJ's upgraded GraphQL protocol." href="/docs/commission-detail-api" />
-
-  <FeatureWhite icon="🎯" title="Additional Vertical Parameters" description="Pass vertical-specific data — travel, finance, retail — to improve attribution accuracy." href="/docs/additional-vertical-parameters" />
 </FeatureGrid>
 
 ***
