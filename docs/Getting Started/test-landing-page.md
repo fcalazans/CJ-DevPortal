@@ -6,48 +6,48 @@ icon: fad fa-hand-wave
 metadata:
   robots: index
 ---
-## Advertiser Tracking Methods
+## Track and report conversions
 
-Choose the integration approach that matches your architecture. Most advertisers implement the Universal Tag plus one concurrent server-side method.
+If you're an advertiser setting up affiliate tracking, follow the integration path below. Each step links to its full reference guide.
+
+<IntegrationSteps title="Advertiser Integration Path">
+  <Step title="Authentication" description="Generate a Personal Access Token before making any API requests." href="/docs/authentication" badge="Start here" badgeColor="#38bdf8" />
+
+  <Step title="Universal Tag" description="Deploy CJ's JavaScript tag across all site pages to track visits and conversions." href="/docs/universal-tag" />
+
+  <Step title="Server-Side Cookie" description="Capture the cjevent click ID and persist it in a server-side cookie for attribution." href="/docs/server-side-cookie" />
+
+  <Step title="Conversion Reporting" description="Choose your method: New Orders API, Data File Import, or Server-to-Server." href="/docs/conversion-reporting" badge="Choose one" badgeColor="#fbbf24" />
+
+  <Step title="Concurrent Tracking" description="Layer a server-side method on top of the Universal Tag for improved reliability." href="/docs/concurrent-tracking" badge="Recommended" badgeColor="#fbbf24" />
+</IntegrationSteps>
+
+***
+
+## Access data and feeds
 
 <FeatureGrid>
-  <TrackingMethod icon="🏷️" title="Universal Tag" description="JavaScript-based tracking for page visits and conversions. The starting point for most advertiser integrations." href="/docs/universal-tag" />
+  <FeatureWhite icon="🛍️" title="Product Feed API" description="Search CJ's product catalog by price, country, currency, UPC, and more using GraphQL." href="/docs/product-feed-api" />
 
-  <TrackingMethod icon="⚡" title="New Orders API" description="Report conversions server-side using CJ's GraphQL API. Best for headless and server-rendered architectures." href="/docs/new-orders-api" />
+  <FeatureWhite icon="💳" title="Automated Offer Feed API" description="Retrieve credit card offers, links, and creative assets from financial advertisers." href="/docs/automated-offer-feed-api" />
 
-  <TrackingMethod icon="📁" title="New Orders Data File" description="Batch-upload order data via SFTP or the Account Manager UI. Suited for offline or delayed reporting." href="/docs/new-orders-data-file" />
-
-  <TrackingMethod icon="📡" title="Server-to-Server" description="Send postback data directly from your server. No browser required." href="/docs/server-to-server" />
-
-  <TrackingMethod icon="🔄" title="Concurrent Tracking" description="Layer a server-side method alongside the Universal Tag for redundancy and higher attribution rates." href="/docs/concurrent-tracking" />
-
-  <TrackingMethod icon="📐" title="Additional Vertical Parameters" description="Pass travel, finance, or retail-specific fields to improve attribution and publisher reporting." href="/docs/additional-vertical-parameters" />
+  <FeatureWhite icon="📊" title="Commission Detail API" description="Query commission data for your program using CJ's GraphQL API." href="/docs/commission-detail-api" />
 </FeatureGrid>
 
 ***
 
-## Publisher APIs
+## Find partners and links
 
 <FeatureGrid>
-  <FeatureWhite icon="🛍️" title="Product Feed API" description="GraphQL API to search CJ's product catalog. Filter by price, country, currency, UPC, and serviceable area." href="/docs/product-feed-api" />
+  <FeatureWhite icon="🔍" title="Advertiser Lookup API" description="Find advertisers joined and not joined with you, and retrieve program details." href="/docs/advertiser-lookup-api" />
 
-  <FeatureWhite icon="🔍" title="Advertiser Lookup API" description="Find and retrieve details on advertisers — both joined and not joined with your account." href="/docs/advertiser-lookup-api" />
+  <FeatureWhite icon="🔗" title="Link Search API" description="Search for deep links by keyword, country, category, or relationship status." href="/docs/link-search-api" />
 
-  <FeatureWhite icon="🔗" title="Link Search API" description="Search for deep links by keyword, country, category, relationship status, or link type." href="/docs/link-search-api" />
-
-  <FeatureWhite icon="💳" title="Automated Offer Feed API" description="Access credit card content, links, and images from CJ's financial advertiser network." href="/docs/automated-offer-feed-api" />
+  <FeatureWhite icon="📦" title="Publisher Lookup API" description="Search and retrieve details on publishers in the CJ network." href="/docs/publisher-lookup-api" />
 </FeatureGrid>
 
 ***
 
-## General & Authentication
+Not sure where to start? Your CJ Client Integration Engineer will guide you through your specific setup. Visit [Support at CJ.com](https://support.cj.com).
 
-<FeatureGrid>
-  <FeatureWhite icon="🔑" title="Authentication" description="Create a Personal Access Token and learn how to pass Bearer credentials with every API request." href="/docs/authentication" />
-
-  <FeatureWhite icon="📊" title="Commission Detail API" description="Query granular commission data across your program using CJ's GraphQL protocol." href="/docs/commission-detail-api" />
-</FeatureGrid>
-
-***
-
-**Have a question?** Visit [Support at CJ.com](https://support.cj.com) · **New to CJ?** [Join at CJ.com](https://cj.com)
+<br />
