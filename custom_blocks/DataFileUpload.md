@@ -2,7 +2,7 @@
 name: DataFileUpload
 ---
 export const DataFileUpload = () => (
-  <div style={{ fontFamily: "'IBM Plex Sans', sans-serif", color: "#1e293b", padding: "0 0 2rem" }}>
+  <div style={{ fontFamily: "'DM Sans', sans-serif", color: "#1e293b", padding: "0 0 2rem" }}>
 
     <style>{`
       @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap');
@@ -45,7 +45,7 @@ export const DataFileUpload = () => (
         border-radius: 50%;
         background: #025450;
         color: #fff;
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 12px;
         font-weight: 600;
         display: flex;
@@ -69,7 +69,7 @@ export const DataFileUpload = () => (
       .dfu-breadcrumb {
         display: inline-flex;
         align-items: center;
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 10px;
         font-weight: 500;
         color: #025450;
@@ -104,7 +104,7 @@ export const DataFileUpload = () => (
         border-right: 1px solid #e2e8f0;
       }
       .dfu-sftp-num {
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 11px;
         font-weight: 600;
         color: #025450;
@@ -167,7 +167,7 @@ export const DataFileUpload = () => (
         color: #025450;
       }
       .dfu-sftp-code {
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 11px;
         color: #025450;
         background: #e8f4f3;
