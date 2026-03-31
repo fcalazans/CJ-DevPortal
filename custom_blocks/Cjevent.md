@@ -8,7 +8,7 @@ export const CJEventOverview = () => (
       @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap');
 
       .cje-root {
-        font-family: 'IBM Plex Sans', sans-serif;
+        font-family: 'DM Sans', sans-serif;
         color: #1e293b;
         padding: 0.5rem 0 2rem;
       }
@@ -43,7 +43,7 @@ export const CJEventOverview = () => (
         letter-spacing: -0.01em;
       }
       .cje-headline code {
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 22px;
         background: #e8f4f3;
         color: #025450;
@@ -58,7 +58,7 @@ export const CJEventOverview = () => (
         max-width: 680px;
       }
       .cje-sub code {
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 13px;
         background: #f1f5f9;
         color: #0f172a;
@@ -86,7 +86,7 @@ export const CJEventOverview = () => (
         align-items: center;
         flex-wrap: wrap;
         gap: 2px;
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 13px;
         line-height: 2;
       }
@@ -181,7 +181,7 @@ export const CJEventOverview = () => (
         display: flex;
         align-items: center;
         justify-content: center;
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 13px;
         font-weight: 600;
         flex-shrink: 0;
@@ -219,7 +219,7 @@ export const CJEventOverview = () => (
         margin: 0 0 28px;
       }
       .cje-note code {
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 12px;
         background: rgba(120, 53, 15, 0.08);
         padding: 1px 5px;
