@@ -404,3 +404,5 @@ export const TrackingStandards = () => (
     </div>
   </>
 );
+
+<TrackingStandards/>
