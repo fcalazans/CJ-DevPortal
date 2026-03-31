@@ -5,7 +5,7 @@ export const GetTestLink = () => (
   <div style={{ fontFamily: "'IBM Plex Sans', sans-serif", padding: "0 0 2rem" }}>
 
     <style>{`
-      @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+      @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap');
 
       .gtl-wrap {
         background: #f8fafc;
