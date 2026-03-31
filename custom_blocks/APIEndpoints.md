@@ -2,7 +2,7 @@
 name: APIEndpoints
 ---
 export const APIEndpoints = () => (
-  <div style={{ fontFamily: "'IBM Plex Sans', sans-serif", color: "#1e293b", padding: "0 0 2rem" }}>
+  <div style={{ fontFamily: "'DM Sans', sans-serif", color: "#1e293b", padding: "0 0 2rem" }}>
 
     <style>{`
       @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap');
@@ -115,7 +115,7 @@ export const APIEndpoints = () => (
         overflow: hidden;
       }
       .ae-endpoint-method {
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 10px;
         font-weight: 600;
         letter-spacing: 0.06em;
@@ -124,7 +124,7 @@ export const APIEndpoints = () => (
         white-space: nowrap;
       }
       .ae-endpoint-url {
-        font-family: 'IBM Plex Mono', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 11px;
         font-weight: 500;
         padding: 7px 12px;
