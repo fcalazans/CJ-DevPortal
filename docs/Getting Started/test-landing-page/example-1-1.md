@@ -6,5 +6,5 @@ icon: fad fa-hand-wave
 metadata:
   robots: index
 ---
-<br />
+<LandingPage/>
 
