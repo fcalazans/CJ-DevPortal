@@ -26,105 +26,185 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
   });
 
   return (
-    <div style={{
-      fontFamily: "DM Mono, monospace",
-      background: "#0f172a",
-      borderRadius: "8px",
-      padding: "20px",
-      border: "1px solid rgba(51, 65, 85, 0.5)",
-    }}>
-      <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <>
+      <style>{`
+        @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap');
 
-      <div style={{
-        display: "flex",
-        alignItems: "center",
-        gap: "12px",
-        marginBottom: "16px",
-        fontFamily: "DM Sans, sans-serif",
-      }}>
-        <span style={{ fontSize: "14px", fontWeight: 600, color: "#e2e8f0", letterSpacing: "-0.01em" }}>
-          {title}
-        </span>
-        <div style={{ flex: 1, height: "1px", background: "linear-gradient(to right, #334155, transparent)" }} />
-        <span style={{ fontSize: "11px", color: "#64748b", fontFamily: "DM Mono, monospace" }}>
-          {steps.length} {steps.length === 1 ? "step" : "steps"}
-        </span>
-      </div>
+        .is-wrapper {
+          font-family: DM Mono, monospace;
+          background: #f8fafc;
+          border-radius: 8px;
+          padding: 20px;
+          border: 1px solid #e2e8f0;
+        }
+        html[data-color-mode="dark"] .is-wrapper {
+          background: #0f172a;
+          border-color: rgba(51, 65, 85, 0.5);
+        }
 
-      <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
-        {steps.map((step, index) => {
-          const isHovered = hoveredStep === index;
-          const Tag = step.href ? "a" : "div";
-          return (
-            <Tag
-              key={step.number}
-              href={step.href || undefined}
-              target={step.href ? "_blank" : undefined}
-              rel={step.href ? "noopener noreferrer" : undefined}
-              onMouseEnter={() => setHoveredStep(index)}
-              onMouseLeave={() => setHoveredStep(null)}
-              style={{
-                display: "grid",
-                gridTemplateColumns: "32px 1fr auto",
-                alignItems: "center",
-                gap: "16px",
-                padding: "10px 14px",
-                borderRadius: "6px",
-                background: isHovered ? "rgba(51, 65, 85, 0.4)" : "transparent",
-                border: "1px solid",
-                borderColor: isHovered ? "rgba(100, 116, 139, 0.3)" : "transparent",
-                cursor: step.href ? "pointer" : "default",
-                transition: "all 0.15s ease",
-                textDecoration: "none",
-              }}
-            >
-              <span style={{
-                fontSize: "11px",
-                fontWeight: 600,
-                color: isHovered ? "#34d399" : "#475569",
-                fontFamily: "DM Mono, monospace",
-                transition: "color 0.15s ease",
-              }}>
-                {step.number}
-              </span>
-              <div style={{ display: "flex", flexDirection: "column", gap: "2px", minWidth: 0 }}>
-                <span style={{
-                  fontSize: "13px",
-                  fontWeight: 500,
-                  color: "#e2e8f0",
-                  fontFamily: "DM Sans, sans-serif",
-                }}>
-                  {step.title}
+        .is-header {
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          margin-bottom: 16px;
+          font-family: DM Sans, sans-serif;
+        }
+
+        .is-title {
+          font-size: 14px;
+          font-weight: 600;
+          color: #0f172a;
+          letter-spacing: -0.01em;
+        }
+        html[data-color-mode="dark"] .is-title {
+          color: #e2e8f0;
+        }
+
+        .is-divider {
+          flex: 1;
+          height: 1px;
+          background: linear-gradient(to right, #e2e8f0, transparent);
+        }
+        html[data-color-mode="dark"] .is-divider {
+          background: linear-gradient(to right, #334155, transparent);
+        }
+
+        .is-count {
+          font-size: 11px;
+          color: #94a3b8;
+          font-family: DM Mono, monospace;
+        }
+        html[data-color-mode="dark"] .is-count {
+          color: #64748b;
+        }
+
+        .is-steps {
+          display: flex;
+          flex-direction: column;
+          gap: 2px;
+        }
+
+        .is-step {
+          display: grid;
+          grid-template-columns: 32px 1fr auto;
+          align-items: center;
+          gap: 16px;
+          padding: 10px 14px;
+          border-radius: 6px;
+          background: transparent;
+          border: 1px solid transparent;
+          transition: all 0.15s ease;
+          text-decoration: none;
+        }
+        .is-step[href] {
+          cursor: pointer;
+        }
+        .is-step:hover {
+          background: rgba(226, 232, 240, 0.5);
+          border-color: rgba(203, 213, 225, 0.5);
+        }
+        html[data-color-mode="dark"] .is-step:hover {
+          background: rgba(51, 65, 85, 0.4);
+          border-color: rgba(100, 116, 139, 0.3);
+        }
+
+        .is-step-number {
+          font-size: 11px;
+          font-weight: 600;
+          color: #94a3b8;
+          font-family: DM Mono, monospace;
+          transition: color 0.15s ease;
+        }
+        .is-step:hover .is-step-number {
+          color: #025450;
+        }
+        html[data-color-mode="dark"] .is-step-number {
+          color: #475569;
+        }
+        html[data-color-mode="dark"] .is-step:hover .is-step-number {
+          color: #34d399;
+        }
+
+        .is-step-content {
+          display: flex;
+          flex-direction: column;
+          gap: 2px;
+          min-width: 0;
+        }
+
+        .is-step-title {
+          font-size: 13px;
+          font-weight: 500;
+          color: #0f172a;
+          font-family: DM Sans, sans-serif;
+        }
+        html[data-color-mode="dark"] .is-step-title {
+          color: #e2e8f0;
+        }
+
+        .is-step-desc {
+          font-size: 12px;
+          color: #64748b;
+          line-height: 1.5;
+          font-family: IBM Plex Sans, sans-serif;
+          font-weight: 400;
+        }
+        html[data-color-mode="dark"] .is-step-desc {
+          color: #94a3b8;
+        }
+
+        .is-badge {
+          font-size: 10px;
+          font-weight: 500;
+          padding: 2px 8px;
+          border-radius: 3px;
+          font-family: DM Mono, monospace;
+          text-transform: uppercase;
+          letter-spacing: 0.05em;
+          white-space: nowrap;
+        }
+      `}</style>
+
+      <div className="is-wrapper">
+        <div className="is-header">
+          <span className="is-title">{title}</span>
+          <div className="is-divider" />
+          <span className="is-count">
+            {steps.length} {steps.length === 1 ? "step" : "steps"}
+          </span>
+        </div>
+
+        <div className="is-steps">
+          {steps.map((step, index) => {
+            const Tag = step.href ? "a" : "div";
+            return (
+              <Tag
+                key={step.number}
+                className="is-step"
+                href={step.href || undefined}
+                target={step.href ? "_blank" : undefined}
+                rel={step.href ? "noopener noreferrer" : undefined}
+              >
+                <span className="is-step-number">{step.number}</span>
+                <div className="is-step-content">
+                  <span className="is-step-title">{step.title}</span>
+                  <span className="is-step-desc">{step.description}</span>
+                </div>
+                <span
+                  className="is-badge"
+                  style={{
+                    color: step.badgeColor,
+                    background: `${step.badgeColor}15`,
+                  }}
+                >
+                  {step.badge}
                 </span>
-                <span style={{
-                  fontSize: "12px",
-                  color: "#94a3b8",
-                  lineHeight: "1.5",
-                  fontFamily: "'IBM Plex Sans', sans-serif",
-                  fontWeight: 400,
-                }}>
-                  {step.description}
-                </span>
-              </div>
-              <span style={{
-                fontSize: "10px",
-                fontWeight: 500,
-                color: step.badgeColor,
-                background: `${step.badgeColor}15`,
-                padding: "2px 8px",
-                borderRadius: "3px",
-                fontFamily: "DM Mono, monospace",
-                textTransform: "uppercase",
-                letterSpacing: "0.05em",
-                whiteSpace: "nowrap",
-              }}>
-                {step.badge}
-              </span>
-            </Tag>
-          );
-        })}
+              </Tag>
+            );
+          })}
+        </div>
       </div>
-    </div>
+    </>
   );
 };
 
