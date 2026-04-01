@@ -38,19 +38,9 @@ next:
 
 <APIEndpoints />
 
-# Integration Steps
+# Getting started with the CJ API
 
-<IntegrationSteps title="Getting Started with the New Orders API">
-  <Step title="Authenticate" description="Generate a Personal Access Token in CJ Account Manager and include it as a Bearer token in all API requests." href="https://developers.cj.com/authentication/overview" />
-
-  <Step title="Capture CJEVENT" description="Set either a HTTP cookie or reverse proxy solution to capture CJ's click-id (cjevent) on landing." href="https://docs.cj.com/docs/http-cookie" />
-
-  <Step title="Implement newOrders API" description="Submit your first createOrders mutation to the test endpoint to validate your integration without affecting production data." href="https://docs.cj.com/docs/neworders-api-implementation" badge="Required" />
-
-  <Step title="Validate API Response" description="Check the response for a `submissionId` to confirm CJ received your order. A valid ID means the request passed initial validation" href="https://developers.cj.com/graphql/reference/Commission%20Detail" />
-
-  <Step title="Add Restatements & Cancellations" description="Implement restateOrders and cancelOrders to manage the full order lifecycle." badge="Recommended" badgeColor="#fbbf24" href="https://docs.cj.com/docs/api-restatements" />
-</IntegrationSteps>
+<ApiSetup />
 
 # Open-Ended Lifecycle
 
@@ -61,5 +51,3 @@ next:
 
   > ⚠️ **Important:** Cancellations sent with a status field will not process for non-open-ended actions.
 </SectionWhite>
-
-<ApiSetup />
