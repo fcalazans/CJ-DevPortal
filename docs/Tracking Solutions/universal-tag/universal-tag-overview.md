@@ -45,7 +45,7 @@ next:
 
     <FeatureWhite icon="🛡️" title="Privacy Compliance" description="Automatically handles GDPR and other regulations via the cjdata URL parameter. No additional effort from your team required." href="https://www.cj.com/legal/privacy" />
 
-    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Run browser-based and server-side tracking in parallel to maintain full measurement integrity despite ad blockers and cookie deprecation." href="https://docs.cj.com/docs/concurrent-overview" />
+    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Run browser-based and server-side tracking in parallel to maintain full measurement integrity despite ad blockers and cookie deprecation." href="https://docs.cj.com/docs/concurrent-tracking-overview" />
   </FeatureGrid>
 </SectionWhite>
 
