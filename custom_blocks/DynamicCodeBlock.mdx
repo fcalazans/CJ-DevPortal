@@ -16,34 +16,43 @@ export const DynamicCodeBlock = (props) => {
   useEffect(() => {
     if (typeof window === 'undefined') return;
 
-    const PRISM_JS  = 'https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js';
-    const PRISM_CSS = 'https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css';
+    const PRISM_JS = 'https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js';
 
-    if (!document.querySelector('link[href="' + PRISM_CSS + '"]')) {
-      const link = document.createElement('link');
-      link.rel = 'stylesheet';
-      link.href = PRISM_CSS;
-      document.head.appendChild(link);
-    }
-
-    // Scoped One Dark-style token overrides — only apply inside .dcb-pre
     if (!document.querySelector('style[data-dcb]')) {
       const style = document.createElement('style');
       style.setAttribute('data-dcb', 'true');
-      style.textContent =
-        '.dcb-pre, .dcb-pre code { background: #1e2330 !important; color: #abb2bf !important; }' +
-        '.dcb-pre .token.keyword     { color: #c678dd !important; }' +
-        '.dcb-pre .token.string      { color: #98c379 !important; }' +
-        '.dcb-pre .token.number      { color: #d19a66 !important; }' +
-        '.dcb-pre .token.boolean     { color: #d19a66 !important; }' +
-        '.dcb-pre .token.property    { color: #e06c75 !important; }' +
-        '.dcb-pre .token.operator    { color: #56b6c2 !important; }' +
-        '.dcb-pre .token.punctuation { color: #636d83 !important; }' +
-        '.dcb-pre .token.comment     { color: #5c6370 !important; font-style: italic; }' +
-        '.dcb-pre .token.function    { color: #61afef !important; }' +
-        '.dcb-pre .token.tag         { color: #e06c75 !important; }' +
-        '.dcb-pre .token.attr-name   { color: #d19a66 !important; }' +
-        '.dcb-pre .token.attr-value  { color: #98c379 !important; }';
+      style.textContent = `
+        /* Light mode token colors */
+        .dcb-pre, .dcb-pre code { background: #f8fafc !important; color: #334155 !important; }
+        .dcb-pre .token.keyword     { color: #8b5cf6 !important; }
+        .dcb-pre .token.string      { color: #16a34a !important; }
+        .dcb-pre .token.number      { color: #d97706 !important; }
+        .dcb-pre .token.boolean     { color: #d97706 !important; }
+        .dcb-pre .token.property    { color: #dc2626 !important; }
+        .dcb-pre .token.operator    { color: #0891b2 !important; }
+        .dcb-pre .token.punctuation { color: #64748b !important; }
+        .dcb-pre .token.comment     { color: #94a3b8 !important; font-style: italic; }
+        .dcb-pre .token.function    { color: #2563eb !important; }
+        .dcb-pre .token.tag         { color: #dc2626 !important; }
+        .dcb-pre .token.attr-name   { color: #d97706 !important; }
+        .dcb-pre .token.attr-value  { color: #16a34a !important; }
+
+        /* Dark mode token colors */
+        html[data-color-mode="dark"] .dcb-pre, 
+        html[data-color-mode="dark"] .dcb-pre code { background: #1e2330 !important; color: #abb2bf !important; }
+        html[data-color-mode="dark"] .dcb-pre .token.keyword     { color: #c678dd !important; }
+        html[data-color-mode="dark"] .dcb-pre .token.string      { color: #98c379 !important; }
+        html[data-color-mode="dark"] .dcb-pre .token.number      { color: #d19a66 !important; }
+        html[data-color-mode="dark"] .dcb-pre .token.boolean     { color: #d19a66 !important; }
+        html[data-color-mode="dark"] .dcb-pre .token.property    { color: #e06c75 !important; }
+        html[data-color-mode="dark"] .dcb-pre .token.operator    { color: #56b6c2 !important; }
+        html[data-color-mode="dark"] .dcb-pre .token.punctuation { color: #636d83 !important; }
+        html[data-color-mode="dark"] .dcb-pre .token.comment     { color: #5c6370 !important; font-style: italic; }
+        html[data-color-mode="dark"] .dcb-pre .token.function    { color: #61afef !important; }
+        html[data-color-mode="dark"] .dcb-pre .token.tag         { color: #e06c75 !important; }
+        html[data-color-mode="dark"] .dcb-pre .token.attr-name   { color: #d19a66 !important; }
+        html[data-color-mode="dark"] .dcb-pre .token.attr-value  { color: #98c379 !important; }
+      `;
       document.head.appendChild(style);
     }
 
@@ -78,18 +87,88 @@ export const DynamicCodeBlock = (props) => {
   }, [resolved, prismReady]);
 
   return (
-    <div style={{ borderRadius: '8px', overflow: 'hidden', fontFamily: "DM Mono, monospace", fontSize: '13px', lineHeight: '1.7', marginBottom: '16px', boxShadow: '0 2px 8px rgba(0,0,0,0.18)' }}>
-      <div style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '8px 14px', background: '#161b27', borderBottom: '1px solid #252c3d' }}>
-        <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#025450', display: 'inline-block' }} />
-        <span style={{ fontSize: '11px', fontWeight: '600', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#636d83' }}>{label}</span>
-      </div>
-      <pre className="dcb-pre" style={{ margin: 0, padding: '16px 18px', background: '#1e2330', overflowX: 'auto', whiteSpace: 'pre-wrap', wordBreak: 'break-all' }}>
-        {highlighted
-          ? <code dangerouslySetInnerHTML={{ __html: highlighted }} />
-          : <code style={{ color: '#abb2bf' }}>{resolved}</code>
+    <>
+      <style>{`
+        .dcb-wrapper {
+          border-radius: 8px;
+          overflow: hidden;
+          font-family: DM Mono, monospace;
+          font-size: 13px;
+          line-height: 1.7;
+          margin-bottom: 16px;
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+          border: 1px solid #e2e8f0;
         }
-      </pre>
-    </div>
+        html[data-color-mode="dark"] .dcb-wrapper {
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+          border-color: #252c3d;
+        }
+
+        .dcb-header {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          padding: 8px 14px;
+          background: #f1f5f9;
+          border-bottom: 1px solid #e2e8f0;
+        }
+        html[data-color-mode="dark"] .dcb-header {
+          background: #161b27;
+          border-bottom-color: #252c3d;
+        }
+
+        .dcb-dot {
+          width: 8px;
+          height: 8px;
+          border-radius: 50%;
+          background: #025450;
+          display: inline-block;
+        }
+
+        .dcb-label {
+          font-size: 11px;
+          font-weight: 600;
+          letter-spacing: 0.08em;
+          text-transform: uppercase;
+          color: #64748b;
+        }
+        html[data-color-mode="dark"] .dcb-label {
+          color: #636d83;
+        }
+
+        .dcb-pre {
+          margin: 0;
+          padding: 16px 18px;
+          background: #f8fafc;
+          overflow-x: auto;
+          white-space: pre-wrap;
+          word-break: break-all;
+        }
+        html[data-color-mode="dark"] .dcb-pre {
+          background: #1e2330;
+        }
+
+        .dcb-code {
+          color: #334155;
+        }
+        html[data-color-mode="dark"] .dcb-code {
+          color: #abb2bf;
+        }
+      `}</style>
+
+      <div className="dcb-wrapper">
+        <div className="dcb-header">
+          <span className="dcb-dot" />
+          <span className="dcb-label">{label}</span>
+        </div>
+        <pre className="dcb-pre">
+          {highlighted
+            ? <code dangerouslySetInnerHTML={{ __html: highlighted }} />
+            : <code className="dcb-code">{resolved}</code>
+          }
+        </pre>
+      </div>
+    </>
   );
 };
 
