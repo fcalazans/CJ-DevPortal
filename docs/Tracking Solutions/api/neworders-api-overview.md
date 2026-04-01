@@ -40,7 +40,7 @@ next:
   <FeatureGrid>
     <FeatureWhite icon="⚡" title="Real-Time Attribution" description="Submit orders programmatically the moment a transaction completes — no batch delays or file uploads required." />
 
-    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Run alongside the Universal Tag for full measurement redundancy. Capture conversions even when browser-based tracking is blocked." href="https://docs.cj.com/docs/concurrent-overview" />
+    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Run alongside the Universal Tag for full measurement redundancy. Capture conversions even when browser-based tracking is blocked." href="https://docs.cj.com/docs/concurrent-tracking-overview" />
 
     <FeatureWhite icon="🎯" title="Situational Commissioning" description="Pass item-level SKU, price, quantity, and discount data to enable dynamic, rules-based commission structures." href="https://docs.cj.com/docs/additional-vertical-parameters" />
 
