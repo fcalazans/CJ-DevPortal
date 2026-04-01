@@ -2,27 +2,78 @@
 name: PreflightNote
 ---
 export const PreflightNote = ({ items }) => (
-  <div className="preflight">
-    <div className="preflight__header">
-      <span className="preflight__icon">📋</span>
-      <span className="preflight__title">Before You Implement</span>
+  <>
+    <style>{`
+      .preflight {
+        border: 1px solid #d4e8ff;
+        border-left: 3px solid #4361ee;
+        border-radius: 6px;
+        background-color: #f5f9ff;
+        padding: 10px 14px;
+        margin-bottom: 24px;
+      }
+      html[data-color-mode="dark"] .preflight {
+        background-color: rgba(67, 97, 238, 0.1);
+        border-color: rgba(67, 97, 238, 0.3);
+        border-left-color: #4361ee;
+      }
+
+      .preflight__header {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        margin-bottom: 6px;
+      }
+
+      .preflight__icon {
+        font-size: 12px;
+      }
+
+      .preflight__title {
+        font-size: 11px;
+        font-weight: 600;
+        color: #1e40af;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        font-family: DM Sans, sans-serif;
+      }
+      html[data-color-mode="dark"] .preflight__title {
+        color: #93c5fd;
+      }
+
+      .preflight__list {
+        margin: 0;
+        padding-left: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .preflight__item {
+        font-size: 12px;
+        color: #555555;
+        line-height: 1.5;
+        font-family: DM Sans, sans-serif;
+      }
+      html[data-color-mode="dark"] .preflight__item {
+        color: #94a3b8;
+      }
+    `}</style>
+
+    <div className="preflight">
+      <div className="preflight__header">
+        <span className="preflight__icon">📋</span>
+        <span className="preflight__title">Before You Implement</span>
+      </div>
+      <ul className="preflight__list">
+        {items.map((item, index) => (
+          <li className="preflight__item" key={index}>{item}</li>
+        ))}
+      </ul>
     </div>
-    <ul className="preflight__list">
-      {items.map((item, index) => (
-        <li className="preflight__item" key={index}>{item}</li>
-      ))}
-    </ul>
-  </div>
+  </>
 );
 
-<PreflightNote
-  items={[
-    "Place the Site Tag Data script before the CJ Tag Script, as high on the page as possible and ideally within the <head> tags.",
-    "Replace all placeholder values with your actual data. Brackets are for illustration only and should not appear in your final code.",
-    "Your enterpriseId will be provided by your CJ Client Integration team, who will also verify your final tag configuration.",
-    "Code examples are provided for reference only and may not be compatible with all shopping carts or platforms. CJ does not guarantee their accuracy for your specific setup."
-  ]}
-/>
 <PreflightNote
   items={[
     "Place the Site Tag Data script before the CJ Tag Script, as high on the page as possible and ideally within the <head> tags.",
