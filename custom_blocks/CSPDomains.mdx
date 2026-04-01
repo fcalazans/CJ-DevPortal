@@ -2,20 +2,59 @@
 name: CSPDomains
 ---
 export const CSPDomains = ({ domains }) => (
-  <div style={{
-    background: "#0f172a", borderRadius: "8px", padding: "16px 20px",
-    border: "1px solid rgba(51, 65, 85, 0.5)", fontFamily: "'IBM Plex Mono', monospace",
-  }}>
-    <div style={{ fontSize: "11px", color: "#64748b", textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: "12px" }}>
-      Allowlist Domains
+  <>
+    <style>{`
+      .csp-wrapper {
+        background: #f8fafc;
+        border-radius: 8px;
+        padding: 16px 20px;
+        border: 1px solid #e2e8f0;
+        font-family: IBM Plex Mono, monospace;
+      }
+      html[data-color-mode="dark"] .csp-wrapper {
+        background: #0f172a;
+        border-color: rgba(51, 65, 85, 0.5);
+      }
+
+      .csp-label {
+        font-size: 11px;
+        color: #64748b;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin-bottom: 12px;
+      }
+      html[data-color-mode="dark"] .csp-label {
+        color: #64748b;
+      }
+
+      .csp-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .csp-domain {
+        font-size: 12px;
+        color: #0369a1;
+        background: rgba(14, 165, 233, 0.08);
+        padding: 4px 10px;
+        border-radius: 4px;
+        border: 1px solid rgba(14, 165, 233, 0.2);
+      }
+      html[data-color-mode="dark"] .csp-domain {
+        color: #38bdf8;
+        background: rgba(56, 189, 248, 0.08);
+        border-color: rgba(56, 189, 248, 0.12);
+      }
+    `}</style>
+
+    <div className="csp-wrapper">
+      <div className="csp-label">Allowlist Domains</div>
+      <div className="csp-list">
+        {domains.map((d) => (
+          <code key={d} className="csp-domain">{d}</code>
+        ))}
+      </div>
     </div>
-    <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
-      {domains.map((d) => (
-        <code key={d} style={{
-          fontSize: "12px", color: "#38bdf8", background: "rgba(56, 189, 248, 0.08)",
-          padding: "4px 10px", borderRadius: "4px", border: "1px solid rgba(56, 189, 248, 0.12)",
-        }}>{d}</code>
-      ))}
-    </div>
-  </div>
+  </>
 );
