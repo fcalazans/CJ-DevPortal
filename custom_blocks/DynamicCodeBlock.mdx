@@ -22,8 +22,8 @@ export const DynamicCodeBlock = (props) => {
       const style = document.createElement('style');
       style.setAttribute('data-dcb', 'true');
       style.textContent = `
-        /* Light mode token colors */
-        .dcb-pre, .dcb-pre code { background: #f8fafc !important; color: #334155 !important; }
+  			/* Light mode token colors */
+  			.dcb-pre code { color: #334155 !important; }
         .dcb-pre .token.keyword     { color: #8b5cf6 !important; }
         .dcb-pre .token.string      { color: #16a34a !important; }
         .dcb-pre .token.number      { color: #d97706 !important; }
@@ -38,8 +38,7 @@ export const DynamicCodeBlock = (props) => {
         .dcb-pre .token.attr-value  { color: #16a34a !important; }
 
         /* Dark mode token colors */
-        html[data-color-mode="dark"] .dcb-pre, 
-        html[data-color-mode="dark"] .dcb-pre code { background: #1e2330 !important; color: #abb2bf !important; }
+        html[data-color-mode="dark"] .dcb-pre code { color: #abb2bf !important; }
         html[data-color-mode="dark"] .dcb-pre .token.keyword     { color: #c678dd !important; }
         html[data-color-mode="dark"] .dcb-pre .token.string      { color: #98c379 !important; }
         html[data-color-mode="dark"] .dcb-pre .token.number      { color: #d19a66 !important; }
