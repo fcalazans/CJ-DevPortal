@@ -77,7 +77,3 @@ next:
 </SectionWhite>
 
 <ApiSetup />
-
-<GetTestLink />
-
-<br />
