@@ -44,7 +44,7 @@ next:
 
     <FeatureWhite icon="🎯" title="Situational Commissioning" description="Pass item-level SKU, price, quantity, and discount data to enable dynamic, rules-based commission structures." href="https://docs.cj.com/docs/additional-vertical-parameters" />
 
-    <FeatureWhite icon="🛡️" title="Full Lifecycle Control" description="Manage the complete order lifecycle — create, restate, and cancel orders — through a single deterministic API." href="https://docs.cj.com/docs/neworders-api-implementation" />
+    <FeatureWhite icon="🛡️" title="Full Lifecycle Control" description="Manage the complete order lifecycle — create, restate, and cancel orders — through a single deterministic API." href="" />
   </FeatureGrid>
 </SectionWhite>
 
