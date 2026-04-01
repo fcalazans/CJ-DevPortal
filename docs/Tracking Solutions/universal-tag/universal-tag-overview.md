@@ -54,9 +54,9 @@ next:
 <IntegrationSteps>
   <Step title="Server-Side Cookie" description="Capture CJ's click ID (cjevent) from affiliate link URLs and store it in a server-side cje cookie with a 13-month duration." href="https://docs.cj.com/docs/http-cookie" />
 
-  <Step title="Page Visit Tags" description="Add the CJ page visit tag to all pages but the confirmation page to track browsing activity." href="https://docs.cj.com/docs/ut-implementation#site-page-tag" />
+  <Step title="Page Visit Tags" description="Add the CJ page visit tag to all pages but the confirmation page to track browsing activity." href="https://docs.cj.com/docs/universal-tag-implementation#site-page-tag" />
 
-  <Step title="Conversion Tag" description="Add the CJ conversion tag to your order confirmation page to report completed transactions." href="https://docs.cj.com/docs/ut-implementation#conversion-page-tag" />
+  <Step title="Conversion Tag" description="Add the CJ conversion tag to your order confirmation page to report completed transactions." href="https://docs.cj.com/docs/universal-tag-implementation#conversion-page-tag" />
 
   <Step title="Concurrent Tracking" description="Set up a server-side tracking method (GraphQL API, Data File Import, or S2S Postback) to run alongside the Universal Tag." badge="Recommended" badgeColor="#fbbf24" href="https://docs.cj.com/docs/concurrent-overview" />
 
