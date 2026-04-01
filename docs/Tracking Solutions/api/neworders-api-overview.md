@@ -48,7 +48,7 @@ next:
   </FeatureGrid>
 </SectionWhite>
 
-<br />
+# API Endpoints
 
 <APIEndpoints />
 
