@@ -24,222 +24,323 @@ export const FilterableParamTable = ({ columns, filters = [], rows, searchKeys, 
     return matchesFilters && matchesSearch;
   });
 
-  const s = {
-    wrapper: {
-      fontFamily: "DM Sans, sans-serif",
-      maxWidth: "100%",
-    },
-    controls: {
-      display: "flex",
-      flexDirection: "column",
-      gap: "12px",
-      marginBottom: "16px",
-    },
-    searchWrap: {
-      position: "relative",
-      maxWidth: "320px",
-    },
-    searchInput: {
-      width: "100%",
-      padding: "8px 12px 8px 34px",
-      border: "1px solid #d1e8e5",
-      borderRadius: "8px",
-      fontSize: "13px",
-      color: "#2d3748",
-      background: "#fff",
-      outline: "none",
-      boxShadow: "0 1px 2px rgba(0,0,0,0.04)",
-      boxSizing: "border-box",
-    },
-    searchIcon: {
-      position: "absolute",
-      left: "10px",
-      top: "50%",
-      transform: "translateY(-50%)",
-      pointerEvents: "none",
-      color: "#a0aec0",
-    },
-    filterGroup: {
-      display: "flex",
-      alignItems: "center",
-      gap: "8px",
-      flexWrap: "wrap",
-    },
-    filterLabel: {
-      fontSize: "11px",
-      fontWeight: "700",
-      letterSpacing: "0.08em",
-      textTransform: "uppercase",
-      color: "#a0aec0",
-      marginRight: "2px",
-      whiteSpace: "nowrap",
-    },
-    tab: (active) => ({
-      padding: "4px 12px",
-      borderRadius: "20px",
-      fontSize: "12px",
-      fontWeight: "600",
-      cursor: "pointer",
-      border: `1px solid ${active ? "#025450" : "#e2e8f0"}`,
-      background: active ? "#025450" : "#fff",
-      color: active ? "#fff" : "#718096",
-      transition: "all 0.15s ease",
-      letterSpacing: "0.02em",
-    }),
-    meta: {
-      fontSize: "12px",
-      color: "#a0aec0",
-      marginBottom: "10px",
-    },
-    table: {
-      width: "100%",
-      borderCollapse: "collapse",
-      borderSpacing: 0,
-    },
-    th: {
-      padding: "10px 16px",
-      textAlign: "left",
-      fontSize: "11px",
-      fontWeight: "600",
-      letterSpacing: "0.08em",
-      textTransform: "uppercase",
-      background: "#025450",
-      color: "#fff",
-      whiteSpace: "nowrap",
-    },
-    lastColTh: {
-      padding: "10px 16px",
-      textAlign: "left",
-      fontSize: "11px",
-      fontWeight: "600",
-      letterSpacing: "0.08em",
-      textTransform: "uppercase",
-      background: "#025450",
-      color: "#fff",
-      whiteSpace: "nowrap",
-      borderRight: "1px solid #e2e8f0",
-    },
-    td: {
-      padding: "10px 16px",
-      borderTop: "1px solid #edf2f7",
-      fontSize: "13px",
-      color: "#4a5568",
-      verticalAlign: "middle",
-    },
-    lastColTd: {
-      padding: "10px 16px",
-      borderTop: "1px solid #edf2f7",
-      borderRight: "1px solid #e2e8f0",
-      fontSize: "13px",
-      color: "#4a5568",
-      verticalAlign: "middle",
-    },
-    empty: {
-      textAlign: "center",
-      padding: "32px",
-      color: "#a0aec0",
-      fontSize: "13px",
-    },
-    defaultCode: {
-      fontFamily: "DM Mono, monospace",
-      fontSize: "12px",
-      background: "#e8f4f3",
-      color: "#025450",
-      padding: "3px 8px",
-      borderRadius: "4px",
-      border: "1px solid #b2d8d6",
-    },
-  };
-
   return (
-    <div style={s.wrapper}>
-      <div style={s.controls}>
-        <div style={s.searchWrap}>
-          <span style={s.searchIcon}>
-            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-              <circle cx="6" cy="6" r="4.5" stroke="#a0aec0" strokeWidth="1.4" />
-              <path d="M9.5 9.5L12 12" stroke="#a0aec0" strokeWidth="1.4" strokeLinecap="round" />
-            </svg>
-          </span>
-          <input
-            style={s.searchInput}
-            placeholder={`Search ${columns[0]?.label?.toLowerCase() || "values"}...`}
-            value={search}
-            onChange={(e) => setSearch(e.target.value)}
-          />
-        </div>
-        {filters.map((f) => (
-          <div key={f.key} style={s.filterGroup}>
-            <span style={s.filterLabel}>{f.label}:</span>
-            {["All", ...f.options].map((opt) => (
-              <button
-                key={opt}
-                style={s.tab(activeFilters[f.key] === opt)}
-                onClick={() =>
-                  setActiveFilters((prev) => ({ ...prev, [f.key]: opt }))
-                }
-              >
-                {opt}
-              </button>
-            ))}
-          </div>
-        ))}
-      </div>
+    <>
+      <style>{`
+        .fpt-wrapper {
+          font-family: DM Sans, sans-serif;
+          max-width: 100%;
+        }
 
-      <div style={s.meta}>
-        Showing {filtered.length} of {rows.length} values
-        {filters.some((f) => activeFilters[f.key] !== "All")
-          ? ` · ${filters
-              .filter((f) => activeFilters[f.key] !== "All")
-              .map((f) => `${f.label}: ${activeFilters[f.key]}`)
-              .join(", ")}`
-          : ""}
-        {search ? ` · matching "${search}"` : ""}
-      </div>
-				{description && (
-  				<p style={{
-    				fontSize: "13px",
-    				color: "#718096",
-   	 				marginBottom: "12px",
-  	  			lineHeight: "1.6",
-          }}>
-          {description}
-					</p>)}
-      <table style={s.table}>
-        <thead>
-          <tr>
-            {columns.map((col, i) => (
-              <th key={col.key} style={i === columns.length - 1 ? s.lastColTh : s.th}>
-                {col.label}
-              </th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {filtered.length === 0 ? (
+        .fpt-controls {
+          display: flex;
+          flex-direction: column;
+          gap: 12px;
+          margin-bottom: 16px;
+        }
+
+        .fpt-search-wrap {
+          position: relative;
+          max-width: 320px;
+        }
+
+        .fpt-search-input {
+          width: 100%;
+          padding: 8px 12px 8px 34px;
+          border: 1px solid #d1e8e5;
+          border-radius: 8px;
+          font-size: 13px;
+          color: #2d3748;
+          background: #fff;
+          outline: none;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+          box-sizing: border-box;
+        }
+        html[data-color-mode="dark"] .fpt-search-input {
+          background: #1e293b;
+          border-color: rgba(51, 65, 85, 0.5);
+          color: #e2e8f0;
+          box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+        }
+        .fpt-search-input::placeholder {
+          color: #a0aec0;
+        }
+        html[data-color-mode="dark"] .fpt-search-input::placeholder {
+          color: #64748b;
+        }
+
+        .fpt-search-icon {
+          position: absolute;
+          left: 10px;
+          top: 50%;
+          transform: translateY(-50%);
+          pointer-events: none;
+          color: #a0aec0;
+        }
+        html[data-color-mode="dark"] .fpt-search-icon {
+          color: #64748b;
+        }
+
+        .fpt-filter-group {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          flex-wrap: wrap;
+        }
+
+        .fpt-filter-label {
+          font-size: 11px;
+          font-weight: 700;
+          letter-spacing: 0.08em;
+          text-transform: uppercase;
+          color: #a0aec0;
+          margin-right: 2px;
+          white-space: nowrap;
+        }
+        html[data-color-mode="dark"] .fpt-filter-label {
+          color: #64748b;
+        }
+
+        .fpt-tab {
+          padding: 4px 12px;
+          border-radius: 20px;
+          font-size: 12px;
+          font-weight: 600;
+          cursor: pointer;
+          border: 1px solid #e2e8f0;
+          background: #fff;
+          color: #718096;
+          transition: all 0.15s ease;
+          letter-spacing: 0.02em;
+        }
+        .fpt-tab:hover {
+          border-color: #cbd5e1;
+          background: #f8fafc;
+        }
+        .fpt-tab.is-active {
+          border-color: #025450;
+          background: #025450;
+          color: #fff;
+        }
+        html[data-color-mode="dark"] .fpt-tab {
+          background: #1e293b;
+          border-color: rgba(51, 65, 85, 0.5);
+          color: #94a3b8;
+        }
+        html[data-color-mode="dark"] .fpt-tab:hover {
+          background: #334155;
+          border-color: rgba(71, 85, 105, 0.6);
+        }
+        html[data-color-mode="dark"] .fpt-tab.is-active {
+          background: #5eead4;
+          border-color: #5eead4;
+          color: #0f172a;
+        }
+
+        .fpt-meta {
+          font-size: 12px;
+          color: #a0aec0;
+          margin-bottom: 10px;
+        }
+        html[data-color-mode="dark"] .fpt-meta {
+          color: #64748b;
+        }
+
+        .fpt-description {
+          font-size: 13px;
+          color: #718096;
+          margin-bottom: 12px;
+          line-height: 1.6;
+        }
+        html[data-color-mode="dark"] .fpt-description {
+          color: #94a3b8;
+        }
+
+        .fpt-table {
+          width: 100%;
+          border-collapse: collapse;
+          border-spacing: 0;
+        }
+
+        .fpt-th {
+          padding: 10px 16px;
+          text-align: left;
+          font-size: 11px;
+          font-weight: 600;
+          letter-spacing: 0.08em;
+          text-transform: uppercase;
+          background: #025450;
+          color: #fff;
+          white-space: nowrap;
+        }
+
+        .fpt-th-last {
+          padding: 10px 16px;
+          text-align: left;
+          font-size: 11px;
+          font-weight: 600;
+          letter-spacing: 0.08em;
+          text-transform: uppercase;
+          background: #025450;
+          color: #fff;
+          white-space: nowrap;
+          border-right: 1px solid #e2e8f0;
+        }
+        html[data-color-mode="dark"] .fpt-th-last {
+          border-right-color: rgba(51, 65, 85, 0.5);
+        }
+
+        .fpt-td {
+          padding: 10px 16px;
+          border-top: 1px solid #edf2f7;
+          font-size: 13px;
+          color: #4a5568;
+          vertical-align: middle;
+        }
+        html[data-color-mode="dark"] .fpt-td {
+          border-top-color: rgba(51, 65, 85, 0.5);
+          color: #94a3b8;
+        }
+
+        .fpt-td-last {
+          padding: 10px 16px;
+          border-top: 1px solid #edf2f7;
+          border-right: 1px solid #e2e8f0;
+          font-size: 13px;
+          color: #4a5568;
+          vertical-align: middle;
+        }
+        html[data-color-mode="dark"] .fpt-td-last {
+          border-top-color: rgba(51, 65, 85, 0.5);
+          border-right-color: rgba(51, 65, 85, 0.5);
+          color: #94a3b8;
+        }
+
+        .fpt-row-even {
+          background: #fff;
+        }
+        html[data-color-mode="dark"] .fpt-row-even {
+          background: #0f172a;
+        }
+
+        .fpt-row-odd {
+          background: #f9fafb;
+        }
+        html[data-color-mode="dark"] .fpt-row-odd {
+          background: #1e293b;
+        }
+
+        .fpt-empty {
+          text-align: center;
+          padding: 32px;
+          color: #a0aec0;
+          font-size: 13px;
+        }
+        html[data-color-mode="dark"] .fpt-empty {
+          color: #64748b;
+        }
+
+        .fpt-code {
+          font-family: DM Mono, monospace;
+          font-size: 12px;
+          background: #e8f4f3;
+          color: #025450;
+          padding: 3px 8px;
+          border-radius: 4px;
+          border: 1px solid #b2d8d6;
+        }
+        html[data-color-mode="dark"] .fpt-code {
+          background: rgba(2, 84, 80, 0.2);
+          color: #5eead4;
+          border-color: rgba(94, 234, 212, 0.3);
+        }
+      `}</style>
+
+      <div className="fpt-wrapper">
+        <div className="fpt-controls">
+          <div className="fpt-search-wrap">
+            <span className="fpt-search-icon">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                <circle cx="6" cy="6" r="4.5" stroke="currentColor" strokeWidth="1.4" />
+                <path d="M9.5 9.5L12 12" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
+              </svg>
+            </span>
+            <input
+              className="fpt-search-input"
+              placeholder={`Search ${columns[0]?.label?.toLowerCase() || "values"}...`}
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+            />
+          </div>
+          {filters.map((f) => (
+            <div key={f.key} className="fpt-filter-group">
+              <span className="fpt-filter-label">{f.label}:</span>
+              {["All", ...f.options].map((opt) => (
+                <button
+                  key={opt}
+                  className={`fpt-tab ${activeFilters[f.key] === opt ? 'is-active' : ''}`}
+                  onClick={() =>
+                    setActiveFilters((prev) => ({ ...prev, [f.key]: opt }))
+                  }
+                >
+                  {opt}
+                </button>
+              ))}
+            </div>
+          ))}
+        </div>
+
+        <div className="fpt-meta">
+          Showing {filtered.length} of {rows.length} values
+          {filters.some((f) => activeFilters[f.key] !== "All")
+            ? ` · ${filters
+                .filter((f) => activeFilters[f.key] !== "All")
+                .map((f) => `${f.label}: ${activeFilters[f.key]}`)
+                .join(", ")}`
+            : ""}
+          {search ? ` · matching "${search}"` : ""}
+        </div>
+
+        {description && (
+          <p className="fpt-description">{description}</p>
+        )}
+
+        <table className="fpt-table">
+          <thead>
             <tr>
-              <td colSpan={columns.length} style={s.empty}>
-                No results match your filter.
-              </td>
+              {columns.map((col, i) => (
+                <th key={col.key} className={i === columns.length - 1 ? 'fpt-th-last' : 'fpt-th'}>
+                  {col.label}
+                </th>
+              ))}
             </tr>
-          ) : (
-            filtered.map((row, i) => (
-              <tr key={i} style={{ background: i % 2 === 0 ? "#fff" : "#f9fafb" }}>
-                {columns.map((col, j) => (
-                  <td key={col.key} style={j === columns.length - 1 ? s.lastColTd : s.td}>
-                    {col.render
-                      ? col.render(row[col.key], row)
-                      : col.isCode
-                      ? <code style={s.defaultCode}>{row[col.key]}</code>
-                      : row[col.key]}
-                  </td>
-                ))}
+          </thead>
+          <tbody>
+            {filtered.length === 0 ? (
+              <tr>
+                <td colSpan={columns.length} className="fpt-empty">
+                  No results match your filter.
+                </td>
               </tr>
-            ))
-          )}
-        </tbody>
-      </table>
-    </div>
+            ) : (
+              filtered.map((row, i) => (
+                <tr key={i} className={i % 2 === 0 ? 'fpt-row-even' : 'fpt-row-odd'}>
+                  {columns.map((col, j) => (
+                    <td key={col.key} className={j === columns.length - 1 ? 'fpt-td-last' : 'fpt-td'}>
+                      {col.render
+                        ? col.render(row[col.key], row)
+                        : col.isCode
+                        ? <code className="fpt-code">{row[col.key]}</code>
+                        : row[col.key]}
+                    </td>
+                  ))}
+                </tr>
+              ))
+            )}
+          </tbody>
+        </table>
+      </div>
+    </>
   );
 };
 
