@@ -11,283 +11,426 @@ export const ExpandableParamTable = ({ params }) => {
 
   const hasAnyDetails = params.some((p) => p.details);
 
-  // ─── Shared style objects ──────────────────────────────────────────────────
-
-  const styles = {
-    wrapper: {
-      fontFamily: "DM Sans, sans-serif",
-      border: '1px solid #e2e8f0',
-      borderRadius: '10px',
-      overflow: 'hidden',
-      background: '#fff',
-      boxShadow: '0 1px 4px rgba(0,0,0,0.06)',
-      marginBottom: '24px',
-    },
-    hint: {
-      display: 'flex',
-      alignItems: 'center',
-      gap: '6px',
-      padding: '8px 16px',
-      background: '#f0f7f6',
-      borderBottom: '1px solid #d1e8e5',
-      fontSize: '12px',
-      color: '#025450',
-      fontWeight: '500',
-    },
-    header: {
-      display: 'grid',
-      gridTemplateColumns: '200px 1fr 220px 32px',
-      background: '#025450',
-      color: '#fff',
-      fontSize: '11px',
-      fontWeight: '600',
-      letterSpacing: '0.08em',
-      textTransform: 'uppercase',
-    },
-    headerCell: {
-      padding: '10px 16px',
-      display: 'flex',
-      alignItems: 'center',
-    },
-    row: {
-      borderTop: '1px solid #edf2f7',
-      cursor: 'pointer',
-      background: '#fff',
-    },
-    rowNoClick: {
-      borderTop: '1px solid #edf2f7',
-      background: '#fff',
-    },
-    summary: {
-      display: 'grid',
-      gridTemplateColumns: '200px 1fr 220px 32px',
-      alignItems: 'stretch',
-    },
-    paramCell: (isOpen) => ({
-      display: 'flex',
-      alignItems: 'center',
-      padding: '12px 16px',
-      background: isOpen ? '#d4ecea' : '#e8f4f3',
-      transition: 'background 0.15s ease',
-    }),
-    paramName: {
-      fontFamily: "DM Mono, monospace",
-      fontSize: '13px',
-      fontWeight: '500',
-      color: '#025450',
-      display: 'inline-block',
-    },
-    otherCells: {
-      display: 'flex',
-      alignItems: 'center',
-      padding: '12px 16px',
-    },
-    description: {
-      fontSize: '13.5px',
-      color: '#4a5568',
-      lineHeight: '1.5',
-    },
-    badge: (type) => {
-      const base = {
-        display: 'inline-flex',
-        alignItems: 'center',
-        padding: '3px 9px',
-        borderRadius: '20px',
-        fontSize: '11px',
-        fontWeight: '600',
-        letterSpacing: '0.03em',
-        whiteSpace: 'nowrap',
-      };
-      if (type === 'required') return { ...base, background: '#dcfce7', color: '#166534', border: '1px solid #86efac' };
-      if (type === 'recommended') return { ...base, background: '#fef3c7', color: '#92400e', border: '1px solid #fcd34d' };
-      return { ...base, background: '#f1f5f9', color: '#64748b', border: '1px solid #cbd5e1' };
-    },
-    chevron: (isOpen) => ({
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center',
-      color: isOpen ? '#025450' : '#a0aec0',
-      transform: isOpen ? 'rotate(180deg)' : 'rotate(0deg)',
-      transition: 'transform 0.22s ease, color 0.15s ease',
-    }),
-    detailsPanel: (isOpen) => ({
-      overflow: 'hidden',
-      maxHeight: isOpen ? '600px' : '0px',
-      opacity: isOpen ? 1 : 0,
-      transition: 'max-height 0.3s ease, opacity 0.25s ease',
-    }),
-    detailsInner: {
-      padding: '12px 16px 16px 220px',
-      borderTop: '1px dashed #d1e8e5',
-    },
-    detailsTypeRow: {
-      display: 'flex',
-      gap: '16px',
-      fontSize: '12.5px',
-      color: '#4a5568',
-      marginBottom: '8px',
-    },
-    detailsLabel: {
-      fontSize: '10px',
-      fontWeight: '700',
-      letterSpacing: '0.1em',
-      textTransform: 'uppercase',
-      color: '#718096',
-      margin: '10px 0 6px',
-    },
-    detailsGrid: {
-      display: 'grid',
-      gridTemplateColumns: 'repeat(auto-fill, minmax(200px, 1fr))',
-      gap: '8px',
-    },
-    chip: {
-      fontFamily: "DM Mono, monospace",
-      fontSize: '12px',
-      background: '#fff',
-      border: '1px solid #d1e8e5',
-      borderLeft: '3px solid #025450',
-      padding: '5px 10px',
-      borderRadius: '4px',
-      color: '#2d3748',
-      display: 'flex',
-      flexDirection: 'column',
-      gap: '2px',
-    },
-    chipLabel: {
-      fontFamily: "DM Sans, sans-serif",
-      fontSize: '10px',
-      fontWeight: '600',
-      textTransform: 'uppercase',
-      letterSpacing: '0.06em',
-      color: '#718096',
-    },
-    note: {
-      fontSize: '12.5px',
-      color: '#4a5568',
-      lineHeight: '1.6',
-      background: '#fffbeb',
-      border: '1px solid #f6e05e',
-      borderRadius: '6px',
-      padding: '8px 12px',
-      marginTop: '10px',
-    },
-  };
-
-  // ─── Badge type helper ─────────────────────────────────────────────────────
-
   const getBadgeType = (required) => {
     if (required === 'Required') return 'required';
     if (required === 'Recommended') return 'recommended';
     return 'optional';
   };
 
-  // ─── Render ────────────────────────────────────────────────────────────────
-
   return (
-    <div style={styles.wrapper}>
+    <>
+      <style>{`
+        .ept-wrapper {
+          font-family: DM Sans, sans-serif;
+          border: 1px solid #e2e8f0;
+          border-radius: 10px;
+          overflow: hidden;
+          background: #fff;
+          box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+          margin-bottom: 24px;
+        }
+        html[data-color-mode="dark"] .ept-wrapper {
+          background: #0f172a;
+          border-color: rgba(51, 65, 85, 0.5);
+          box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+        }
 
-      {hasAnyDetails && (
-        <div style={styles.hint}>
-          <svg width="13" height="13" viewBox="0 0 13 13" fill="none" style={{ flexShrink: 0 }}>
-            <circle cx="6.5" cy="6.5" r="6" stroke="#025450" strokeWidth="1.2" />
-            <path d="M6.5 5.5V9.5M6.5 3.5V4.5" stroke="#025450" strokeWidth="1.4" strokeLinecap="round" />
-          </svg>
-          Click any row to see type, format, and value examples.
+        .ept-hint {
+          display: flex;
+          align-items: center;
+          gap: 6px;
+          padding: 8px 16px;
+          background: #f0f7f6;
+          border-bottom: 1px solid #d1e8e5;
+          font-size: 12px;
+          color: #025450;
+          font-weight: 500;
+        }
+        html[data-color-mode="dark"] .ept-hint {
+          background: rgba(2, 84, 80, 0.15);
+          border-bottom-color: rgba(2, 84, 80, 0.3);
+          color: #5eead4;
+        }
+
+        .ept-hint-icon {
+          flex-shrink: 0;
+        }
+        .ept-hint-icon circle,
+        .ept-hint-icon path {
+          stroke: #025450;
+        }
+        html[data-color-mode="dark"] .ept-hint-icon circle,
+        html[data-color-mode="dark"] .ept-hint-icon path {
+          stroke: #5eead4;
+        }
+
+        .ept-header {
+          display: grid;
+          grid-template-columns: 200px 1fr 220px 32px;
+          background: #025450;
+          color: #fff;
+          font-size: 11px;
+          font-weight: 600;
+          letter-spacing: 0.08em;
+          text-transform: uppercase;
+        }
+
+        .ept-header-cell {
+          padding: 10px 16px;
+          display: flex;
+          align-items: center;
+        }
+
+        .ept-row {
+          border-top: 1px solid #edf2f7;
+          cursor: pointer;
+          background: #fff;
+          transition: background 0.15s ease;
+        }
+        .ept-row:hover {
+          background: #f8fafc;
+        }
+        html[data-color-mode="dark"] .ept-row {
+          border-top-color: rgba(51, 65, 85, 0.5);
+          background: #0f172a;
+        }
+        html[data-color-mode="dark"] .ept-row:hover {
+          background: #1e293b;
+        }
+
+        .ept-row-no-click {
+          border-top: 1px solid #edf2f7;
+          background: #fff;
+        }
+        html[data-color-mode="dark"] .ept-row-no-click {
+          border-top-color: rgba(51, 65, 85, 0.5);
+          background: #0f172a;
+        }
+
+        .ept-summary {
+          display: grid;
+          grid-template-columns: 200px 1fr 220px 32px;
+          align-items: stretch;
+        }
+
+        .ept-param-cell {
+          display: flex;
+          align-items: center;
+          padding: 12px 16px;
+          background: #e8f4f3;
+          transition: background 0.15s ease;
+        }
+        .ept-param-cell.is-open {
+          background: #d4ecea;
+        }
+        html[data-color-mode="dark"] .ept-param-cell {
+          background: rgba(2, 84, 80, 0.2);
+        }
+        html[data-color-mode="dark"] .ept-param-cell.is-open {
+          background: rgba(2, 84, 80, 0.35);
+        }
+
+        .ept-param-name {
+          font-family: DM Mono, monospace;
+          font-size: 13px;
+          font-weight: 500;
+          color: #025450;
+          display: inline-block;
+        }
+        html[data-color-mode="dark"] .ept-param-name {
+          color: #5eead4;
+        }
+
+        .ept-cell {
+          display: flex;
+          align-items: center;
+          padding: 12px 16px;
+        }
+
+        .ept-description {
+          font-size: 13.5px;
+          color: #4a5568;
+          line-height: 1.5;
+        }
+        html[data-color-mode="dark"] .ept-description {
+          color: #94a3b8;
+        }
+
+        .ept-badge {
+          display: inline-flex;
+          align-items: center;
+          padding: 3px 9px;
+          border-radius: 20px;
+          font-size: 11px;
+          font-weight: 600;
+          letter-spacing: 0.03em;
+          white-space: nowrap;
+        }
+        .ept-badge-required {
+          background: #dcfce7;
+          color: #166534;
+          border: 1px solid #86efac;
+        }
+        html[data-color-mode="dark"] .ept-badge-required {
+          background: rgba(22, 101, 52, 0.25);
+          color: #4ade80;
+          border-color: rgba(74, 222, 128, 0.3);
+        }
+        .ept-badge-recommended {
+          background: #fef3c7;
+          color: #92400e;
+          border: 1px solid #fcd34d;
+        }
+        html[data-color-mode="dark"] .ept-badge-recommended {
+          background: rgba(146, 64, 14, 0.25);
+          color: #fbbf24;
+          border-color: rgba(251, 191, 36, 0.3);
+        }
+        .ept-badge-optional {
+          background: #f1f5f9;
+          color: #64748b;
+          border: 1px solid #cbd5e1;
+        }
+        html[data-color-mode="dark"] .ept-badge-optional {
+          background: rgba(71, 85, 105, 0.3);
+          color: #94a3b8;
+          border-color: rgba(148, 163, 184, 0.3);
+        }
+
+        .ept-chevron {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: #a0aec0;
+          transform: rotate(0deg);
+          transition: transform 0.22s ease, color 0.15s ease;
+        }
+        .ept-chevron.is-open {
+          color: #025450;
+          transform: rotate(180deg);
+        }
+        html[data-color-mode="dark"] .ept-chevron {
+          color: #64748b;
+        }
+        html[data-color-mode="dark"] .ept-chevron.is-open {
+          color: #5eead4;
+        }
+
+        .ept-details-panel {
+          overflow: hidden;
+          max-height: 0px;
+          opacity: 0;
+          transition: max-height 0.3s ease, opacity 0.25s ease;
+        }
+        .ept-details-panel.is-open {
+          max-height: 600px;
+          opacity: 1;
+        }
+
+        .ept-details-inner {
+          padding: 12px 16px 16px 220px;
+          border-top: 1px dashed #d1e8e5;
+        }
+        html[data-color-mode="dark"] .ept-details-inner {
+          border-top-color: rgba(51, 65, 85, 0.5);
+        }
+
+        .ept-details-type-row {
+          display: flex;
+          gap: 16px;
+          font-size: 12.5px;
+          color: #4a5568;
+          margin-bottom: 8px;
+        }
+        html[data-color-mode="dark"] .ept-details-type-row {
+          color: #94a3b8;
+        }
+        .ept-details-type-row strong {
+          color: #1e293b;
+        }
+        html[data-color-mode="dark"] .ept-details-type-row strong {
+          color: #e2e8f0;
+        }
+
+        .ept-details-label {
+          font-size: 10px;
+          font-weight: 700;
+          letter-spacing: 0.1em;
+          text-transform: uppercase;
+          color: #718096;
+          margin: 10px 0 6px;
+        }
+        html[data-color-mode="dark"] .ept-details-label {
+          color: #64748b;
+        }
+
+        .ept-details-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+          gap: 8px;
+        }
+
+        .ept-chip {
+          font-family: DM Mono, monospace;
+          font-size: 12px;
+          background: #fff;
+          border: 1px solid #d1e8e5;
+          border-left: 3px solid #025450;
+          padding: 5px 10px;
+          border-radius: 4px;
+          color: #2d3748;
+          display: flex;
+          flex-direction: column;
+          gap: 2px;
+        }
+        html[data-color-mode="dark"] .ept-chip {
+          background: #1e293b;
+          border-color: rgba(51, 65, 85, 0.5);
+          border-left-color: #5eead4;
+          color: #e2e8f0;
+        }
+
+        .ept-chip-label {
+          font-family: DM Sans, sans-serif;
+          font-size: 10px;
+          font-weight: 600;
+          text-transform: uppercase;
+          letter-spacing: 0.06em;
+          color: #718096;
+        }
+        html[data-color-mode="dark"] .ept-chip-label {
+          color: #64748b;
+        }
+
+        .ept-note {
+          font-size: 12.5px;
+          color: #4a5568;
+          line-height: 1.6;
+          background: #fffbeb;
+          border: 1px solid #f6e05e;
+          border-radius: 6px;
+          padding: 8px 12px;
+          margin-top: 10px;
+        }
+        html[data-color-mode="dark"] .ept-note {
+          background: rgba(245, 158, 11, 0.1);
+          border-color: rgba(245, 158, 11, 0.3);
+          color: #fbbf24;
+        }
+        .ept-note strong {
+          color: #92400e;
+        }
+        html[data-color-mode="dark"] .ept-note strong {
+          color: #fcd34d;
+        }
+      `}</style>
+
+      <div className="ept-wrapper">
+
+        {hasAnyDetails && (
+          <div className="ept-hint">
+            <svg className="ept-hint-icon" width="13" height="13" viewBox="0 0 13 13" fill="none">
+              <circle cx="6.5" cy="6.5" r="6" strokeWidth="1.2" />
+              <path d="M6.5 5.5V9.5M6.5 3.5V4.5" strokeWidth="1.4" strokeLinecap="round" />
+            </svg>
+            Click any row to see type, format, and value examples.
+          </div>
+        )}
+
+        <div className="ept-header">
+          <div className="ept-header-cell">Parameter</div>
+          <div className="ept-header-cell">Description</div>
+          <div className="ept-header-cell">Required</div>
+          <div className="ept-header-cell" />
         </div>
-      )}
 
-      <div style={styles.header}>
-        <div style={styles.headerCell}>Parameter</div>
-        <div style={styles.headerCell}>Description</div>
-        <div style={styles.headerCell}>Required</div>
-        <div style={styles.headerCell} />
-      </div>
+        {params.map(({ name, description, required, details, expandable = true }) => {
+          const isOpen = expandedRow === name;
+          const hasDetails = Boolean(details) && expandable;
+          const badgeType = getBadgeType(required);
 
-      {params.map(({ name, description, required, details, expandable = true }) => {
-        const isOpen = expandedRow === name;
-        const hasDetails = Boolean(details) && expandable; 
-
-        return (
-          <div
-            key={name}
-            style={hasDetails ? styles.row : styles.rowNoClick}
-            onClick={hasDetails ? () => toggle(name) : undefined}
-          >
-            <div style={styles.summary}>
-              <div style={styles.paramCell(isOpen)}>
-                <code style={styles.paramName}>{name}</code>
-              </div>
-              <div style={styles.otherCells}>
-                <span style={styles.description}>{description}</span>
-              </div>
-              <div style={styles.otherCells}>
-                <span style={styles.badge(getBadgeType(required))}>{required}</span>
-              </div>
-              {hasDetails ? (
-                <div style={{ ...styles.otherCells, padding: '12px 8px' }}>
-                  <span style={styles.chevron(isOpen)}>
-                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-                      <path d="M3 5L7 9L11 5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  </span>
+          return (
+            <div
+              key={name}
+              className={hasDetails ? "ept-row" : "ept-row-no-click"}
+              onClick={hasDetails ? () => toggle(name) : undefined}
+            >
+              <div className="ept-summary">
+                <div className={`ept-param-cell ${isOpen ? 'is-open' : ''}`}>
+                  <code className="ept-param-name">{name}</code>
                 </div>
-              ) : (
-                <span />
+                <div className="ept-cell">
+                  <span className="ept-description">{description}</span>
+                </div>
+                <div className="ept-cell">
+                  <span className={`ept-badge ept-badge-${badgeType}`}>{required}</span>
+                </div>
+                {hasDetails ? (
+                  <div className="ept-cell" style={{ padding: '12px 8px' }}>
+                    <span className={`ept-chevron ${isOpen ? 'is-open' : ''}`}>
+                      <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                        <path d="M3 5L7 9L11 5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    </span>
+                  </div>
+                ) : (
+                  <span />
+                )}
+              </div>
+
+              {hasDetails && (
+                <div className={`ept-details-panel ${isOpen ? 'is-open' : ''}`}>
+                  <div className="ept-details-inner">
+
+                    {(details.type || details.format) && (
+                      <div className="ept-details-type-row">
+                        {details.type && <span><strong>Type:</strong> {details.type}</span>}
+                        {details.format && <span><strong>Format:</strong> {details.format}</span>}
+                      </div>
+                    )}
+
+                    {details.examples && details.examples.length > 0 && (
+                      <div>
+                        <div className="ept-details-label">Examples</div>
+                        <div className="ept-details-grid">
+                          {details.examples.map(({ value }) => (
+                            <div className="ept-chip" key={value}>
+                              <span>{value}</span>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+
+                    {details.allowedValues && details.allowedValues.length > 0 && (
+                      <div>
+                        <div className="ept-details-label">Allowed Values</div>
+                        <div className="ept-details-grid">
+                          {details.allowedValues.map(({ label, value }) => (
+                            <div className="ept-chip" key={value}>
+                              {label && <span className="ept-chip-label">{label}</span>}
+                              <span>{value}</span>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+
+                    {details.note && (
+                      <div className="ept-note">
+                        <strong>Note:</strong> {details.note}
+                      </div>
+                    )}
+
+                  </div>
+                </div>
               )}
             </div>
+          );
+        })}
 
-            {hasDetails && (
-              <div style={styles.detailsPanel(isOpen)}>
-                <div style={styles.detailsInner}>
-
-                  {(details.type || details.format) && (
-                    <div style={styles.detailsTypeRow}>
-                      {details.type && <span><strong>Type:</strong> {details.type}</span>}
-                      {details.format && <span><strong>Format:</strong> {details.format}</span>}
-                    </div>
-                  )}
-
-                  {details.examples && details.examples.length > 0 && (
-                    <div>
-                      <div style={styles.detailsLabel}>Examples</div>
-                      <div style={styles.detailsGrid}>
-                        {details.examples.map(({ value }) => (
-                          <div style={styles.chip} key={value}>
-                            <span>{value}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-
-                  {details.allowedValues && details.allowedValues.length > 0 && (
-                    <div>
-                      <div style={styles.detailsLabel}>Allowed Values</div>
-                      <div style={styles.detailsGrid}>
-                        {details.allowedValues.map(({ label, value }) => (
-                          <div style={styles.chip} key={value}>
-                            {label && <span style={styles.chipLabel}>{label}</span>}
-                            <span>{value}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-
-                  {details.note && (
-                    <div style={styles.note}>
-                      <strong>Note:</strong> {details.note}
-                    </div>
-                  )}
-
-                </div>
-              </div>
-            )}
-          </div>
-        );
-      })}
-
-    </div>
+      </div>
+    </>
   );
 };
 
