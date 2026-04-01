@@ -26,18 +26,18 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap');
-
         .is-wrapper {
-          font-family: DM Mono, monospace;
-          background: #f8fafc;
-          border-radius: 8px;
+          font-family: DM Sans, sans-serif;
+          background: #ffffff;
+          border-radius: 10px;
           padding: 20px;
           border: 1px solid #e2e8f0;
+          box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
         }
         html[data-color-mode="dark"] .is-wrapper {
-          background: #0f172a;
-          border-color: rgba(51, 65, 85, 0.5);
+          background: #1e293b;
+          border-color: rgba(51, 65, 85, 0.6);
+          box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
         }
 
         .is-header {
@@ -45,7 +45,6 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
           align-items: center;
           gap: 12px;
           margin-bottom: 16px;
-          font-family: DM Sans, sans-serif;
         }
 
         .is-title {
@@ -55,7 +54,7 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
           letter-spacing: -0.01em;
         }
         html[data-color-mode="dark"] .is-title {
-          color: #e2e8f0;
+          color: #f1f5f9;
         }
 
         .is-divider {
@@ -64,73 +63,80 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
           background: linear-gradient(to right, #e2e8f0, transparent);
         }
         html[data-color-mode="dark"] .is-divider {
-          background: linear-gradient(to right, #334155, transparent);
+          background: linear-gradient(to right, #475569, transparent);
         }
 
         .is-count {
           font-size: 11px;
-          color: #94a3b8;
+          color: #64748b;
           font-family: DM Mono, monospace;
         }
         html[data-color-mode="dark"] .is-count {
-          color: #64748b;
+          color: #94a3b8;
         }
 
         .is-steps {
           display: flex;
           flex-direction: column;
-          gap: 2px;
+          gap: 4px;
         }
 
-        a.is-step,
-        a.is-step:link,
-        a.is-step:visited,
-        a.is-step:hover,
-        a.is-step:active,
         .is-step {
           display: grid;
-          grid-template-columns: 32px 1fr auto;
+          grid-template-columns: 36px 1fr auto;
           align-items: center;
-          gap: 16px;
-          padding: 10px 14px;
-          border-radius: 6px;
-          background: transparent;
-          border: 1px solid transparent;
+          gap: 14px;
+          padding: 12px 14px;
+          border-radius: 8px;
+          background: #f8fafc;
+          border: 1px solid #f1f5f9;
           transition: all 0.15s ease;
           text-decoration: none !important;
+          cursor: default;
         }
         .is-step[href] {
           cursor: pointer;
         }
         .is-step:hover {
-          background: rgba(226, 232, 240, 0.5);
-          border-color: rgba(203, 213, 225, 0.5);
+          background: #f1f5f9;
+          border-color: #e2e8f0;
+          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+        }
+        html[data-color-mode="dark"] .is-step {
+          background: #0f172a;
+          border-color: rgba(51, 65, 85, 0.4);
         }
         html[data-color-mode="dark"] .is-step:hover {
-          background: rgba(51, 65, 85, 0.4);
-          border-color: rgba(100, 116, 139, 0.3);
+          background: #334155;
+          border-color: rgba(71, 85, 105, 0.6);
+          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
         }
 
-        a.is-step .is-step-number,
-        a.is-step:link .is-step-number,
-        a.is-step:visited .is-step-number,
-        a.is-step:hover .is-step-number,
         .is-step-number {
           font-size: 11px;
           font-weight: 600;
           color: #94a3b8;
           font-family: DM Mono, monospace;
-          transition: color 0.15s ease;
           text-decoration: none !important;
+          background: #e2e8f0;
+          width: 28px;
+          height: 28px;
+          border-radius: 6px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
         }
         .is-step:hover .is-step-number {
-          color: #025450;
+          background: #025450;
+          color: #ffffff;
         }
         html[data-color-mode="dark"] .is-step-number {
-          color: #475569;
+          background: rgba(51, 65, 85, 0.6);
+          color: #94a3b8;
         }
         html[data-color-mode="dark"] .is-step:hover .is-step-number {
-          color: #34d399;
+          background: #5eead4;
+          color: #0f172a;
         }
 
         .is-step-content {
@@ -140,42 +146,40 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
           min-width: 0;
         }
 
-        a.is-step .is-step-title,
-        a.is-step:link .is-step-title,
-        a.is-step:visited .is-step-title,
         .is-step-title {
           font-size: 13px;
           font-weight: 600;
-          color: #025450 !important;
+          color: #0f172a;
           font-family: DM Sans, sans-serif;
+          text-decoration: none !important;
+          transition: color 0.15s ease;
+        }
+        .is-step[href] .is-step-title {
+          color: #025450;
+        }
+        .is-step[href]:hover .is-step-title {
+          color: #013d3a;
           text-decoration: underline !important;
           text-decoration-color: #025450 !important;
           text-underline-offset: 2px;
-          transition: text-decoration-color 0.15s ease, color 0.15s ease;
-        }
-        a.is-step:hover .is-step-title,
-        .is-step:hover .is-step-title {
-          text-decoration-color: #025450 !important;
-          color: #025450;
         }
         html[data-color-mode="dark"] .is-step-title {
-          color: #22d3ee !important;
-          text-decoration-color: #22d3ee !important;
+          color: #f1f5f9;
         }
-        html[data-color-mode="dark"] .is-step:hover .is-step-title {
-  				text-decoration-color: #5eead4 !important;
-  				color: #5eead4;
-				}
+        html[data-color-mode="dark"] .is-step[href] .is-step-title {
+          color: #5eead4;
+        }
+        html[data-color-mode="dark"] .is-step[href]:hover .is-step-title {
+          color: #99f6e4;
+          text-decoration: underline !important;
+          text-decoration-color: #5eead4 !important;
+        }
 
-        a.is-step .is-step-desc,
-        a.is-step:link .is-step-desc,
-        a.is-step:visited .is-step-desc,
-        a.is-step:hover .is-step-desc,
         .is-step-desc {
           font-size: 12px;
           color: #64748b;
           line-height: 1.5;
-          font-family: IBM Plex Sans, sans-serif;
+          font-family: DM Sans, sans-serif;
           font-weight: 400;
           text-decoration: none !important;
         }
@@ -183,44 +187,46 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
           color: #94a3b8;
         }
 
-        a.is-step .is-badge,
-        a.is-step:link .is-badge,
-        a.is-step:visited .is-badge,
-        a.is-step:hover .is-badge,
         .is-badge {
           font-size: 10px;
           font-weight: 600;
-          padding: 3px 10px;
-          border-radius: 4px;
+          padding: 4px 10px;
+          border-radius: 20px;
           font-family: DM Mono, monospace;
           text-transform: uppercase;
-          letter-spacing: 0.05em;
+          letter-spacing: 0.04em;
           white-space: nowrap;
           text-decoration: none !important;
         }
         .is-badge-required {
           color: #166534;
           background: #dcfce7;
+          border: 1px solid #bbf7d0;
         }
         html[data-color-mode="dark"] .is-badge-required {
           color: #4ade80;
-          background: rgba(22, 101, 52, 0.25);
+          background: rgba(22, 101, 52, 0.2);
+          border-color: rgba(74, 222, 128, 0.25);
         }
         .is-badge-recommended {
           color: #92400e;
           background: #fef3c7;
+          border: 1px solid #fde68a;
         }
         html[data-color-mode="dark"] .is-badge-recommended {
           color: #fbbf24;
-          background: rgba(146, 64, 14, 0.25);
+          background: rgba(146, 64, 14, 0.2);
+          border-color: rgba(251, 191, 36, 0.25);
         }
         .is-badge-optional {
           color: #475569;
           background: #f1f5f9;
+          border: 1px solid #e2e8f0;
         }
         html[data-color-mode="dark"] .is-badge-optional {
           color: #94a3b8;
-          background: rgba(71, 85, 105, 0.3);
+          background: rgba(71, 85, 105, 0.25);
+          border-color: rgba(148, 163, 184, 0.2);
         }
       `}</style>
 
@@ -256,17 +262,7 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
               >
                 <span className="is-step-number">{step.number}</span>
                 <div className="is-step-content">
-                  <span 
-                    className="is-step-title" 
-                    style={{ 
-                    color: 'inherit',
-                    textDecoration: 'underline',
-                    textDecorationColor: 'currentColor',
-                    textUnderlineOffset: '2px'
-                }}
-                >
-                {step.title}
-                </span>
+                  <span className="is-step-title">{step.title}</span>
                   <span className="is-step-desc">{step.description}</span>
                 </div>
                 <span className={badgeClass}>{step.badge}</span>
