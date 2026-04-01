@@ -43,6 +43,9 @@ export const APIEndpoints = () => (
         margin: 0 0 24px;
         max-width: 640px;
       }
+      html[data-color-mode="dark"] .ae-sub {
+        color: #94a3b8;
+      }
       .ae-section-label {
         font-size: 11px;
         font-weight: 600;
@@ -66,11 +69,13 @@ export const APIEndpoints = () => (
       @media (max-width: 580px) {
         .ae-grid { grid-template-columns: 1fr; }
       }
-
       .ae-card {
         border: 1px solid #e2e8f0;
         border-radius: 12px;
         overflow: hidden;
+      }
+      html[data-color-mode="dark"] .ae-card {
+        border-color: rgba(51, 65, 85, 0.5);
       }
       .ae-card-header {
         display: flex;
@@ -79,6 +84,10 @@ export const APIEndpoints = () => (
         padding: 14px 16px;
         border-bottom: 1px solid #e2e8f0;
         background: #f8fafc;
+      }
+      html[data-color-mode="dark"] .ae-card-header {
+        background: #1e293b;
+        border-bottom-color: rgba(51, 65, 85, 0.5);
       }
       .ae-card-dot {
         width: 8px; height: 8px;
@@ -90,12 +99,18 @@ export const APIEndpoints = () => (
         font-weight: 600;
         color: #0f172a;
       }
+      html[data-color-mode="dark"] .ae-card-title {
+        color: #f1f5f9;
+      }
       .ae-card-body {
         padding: 14px 16px;
         display: flex;
         flex-direction: column;
         gap: 10px;
         background: #ffffff;
+      }
+      html[data-color-mode="dark"] .ae-card-body {
+        background: #0f172a;
       }
       .ae-card-desc {
         font-size: 12px;
@@ -104,7 +119,9 @@ export const APIEndpoints = () => (
         margin: 0;
         min-height: 54px;
       }
-
+      html[data-color-mode="dark"] .ae-card-desc {
+        color: #94a3b8;
+      }
       .ae-endpoint {
         display: flex;
         align-items: center;
@@ -132,7 +149,6 @@ export const APIEndpoints = () => (
         overflow: hidden;
         text-overflow: ellipsis;
       }
-
       .ae-caveat {
         display: flex;
         align-items: flex-start;
@@ -145,6 +161,11 @@ export const APIEndpoints = () => (
         color: #78350f;
         line-height: 1.6;
       }
+      html[data-color-mode="dark"] .ae-caveat {
+        background: rgba(245, 158, 11, 0.1);
+        border-color: rgba(245, 158, 11, 0.3);
+        color: #fbbf24;
+      }
       .ae-success {
         display: flex;
         align-items: flex-start;
@@ -156,6 +177,11 @@ export const APIEndpoints = () => (
         font-size: 11px;
         color: #166534;
         line-height: 1.6;
+      }
+      html[data-color-mode="dark"] .ae-success {
+        background: rgba(34, 197, 94, 0.1);
+        border-color: rgba(34, 197, 94, 0.3);
+        color: #4ade80;
       }
     `}</style>
 
