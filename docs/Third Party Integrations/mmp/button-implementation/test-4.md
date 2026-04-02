@@ -29,10 +29,6 @@ Button integration enables mobile tracking for CJ advertisers, redirecting traff
   <Step number="01" title="In-App Action Tracking (Reach)" description="Set up iOS and Android action tracking via Button's Reach integration." badge="Optional" badgeColor="#34d399" />
 
   <Step number="02" title="SMS Integration" description="Re-engage customers who visit but don't convert with follow-up SMS via CJ links." badge="Optional" badgeColor="#34d399" />
-
-  <Step number="03" title="Configure Button Link Structure" description="Set up endpoint URL parameters to route traffic through r.bttn.io correctly." badge="Required" badgeColor="#f59e0b" />
-
-  <Step number="04" title="Test Your Integration" description="Verify redirection and deep linking with standard and advanced test flows." badge="Required" badgeColor="#f59e0b" />
 </IntegrationSteps>
 
 ***
