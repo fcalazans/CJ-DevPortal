@@ -296,7 +296,7 @@ Item-level data is required for Advanced Sale Actions (item-based commissions). 
 
 # Example Data Files
 
-<NewOrdersDataFile />
+
 
 <br />
 
