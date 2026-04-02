@@ -77,7 +77,7 @@ Button's SMS integration re-engages customers who visit your site but don't imme
 
 ***
 
-## Step 3 — Button Link Structure
+## Button Link Structure
 
 ### How Button Redirection Works
 
@@ -168,19 +168,7 @@ Follow Steps 1–2 from the Standard Redirection Test above, then continue:
   ]}
 />
 
-***
-
-## Step 5 — Next Steps
-
-After completing your Button integration setup:
-
-<FeatureGrid>
-  <FeatureWhite icon="📱" title="Reach Integration" description="Implementing in-app tracking? Contact your CJ Client Integration Engineer for detailed Reach setup instructions." />
-
-  <FeatureWhite icon="💬" title="SMS Integration" description="Implementing SMS campaigns? Contact your CJ Client Integration Engineer for configuration steps." />
-
-  <FeatureWhite icon="🎫" title="Submit a Support Ticket" description="Open a CJ support ticket to configure data transmission between your platform and Button." />
-</FeatureGrid>
+<br />
 
 <Callout icon="🔧" theme="default">
   ### **Need Help?**
