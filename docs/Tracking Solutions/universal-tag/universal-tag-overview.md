@@ -58,7 +58,7 @@ next:
 
   <Step title="Conversion Tag" description="Add the CJ conversion tag to your order confirmation page to report completed transactions." href="https://docs.cj.com/docs/universal-tag-implementation#conversion-page-tag" />
 
-  <Step title="Concurrent Tracking" description="Set up a server-side tracking method (GraphQL API, Data File Import, or S2S Postback) to run alongside the Universal Tag." badge="Recommended" badgeColor="#fbbf24" href="https://docs.cj.com/docs/concurrent-overview" />
+  <Step title="Concurrent Tracking" description="Set up a server-side tracking method (GraphQL API, Data File Import, or S2S Postback) to run alongside the Universal Tag." badge="Required" badgeColor="#fbbf24" href="https://docs.cj.com/docs/concurrent-overview" />
 
   <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate." href="https://docs.cj.com/docs/how-to-validate-universal-tag" />
 </IntegrationSteps>
