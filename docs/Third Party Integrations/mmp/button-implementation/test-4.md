@@ -33,7 +33,7 @@ Button integration enables mobile tracking for CJ advertisers, redirecting traff
 
 ***
 
-## Step 1 — In-App Action Tracking (Reach)
+## In-App Action Tracking (Reach)
 
 Button supports in-app action tracking through the Reach integration, enabling tracking of sales and installs for both iOS and Android applications.
 
