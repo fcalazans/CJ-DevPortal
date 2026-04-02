@@ -3,7 +3,7 @@ name: NewOrdersDataFile
 ---
 import { useState } from "react";
 
-export const DataFilePreview = ({ verticals, title = "Orders Data File - Sample CSV", meta = "UTF-8 · comma-delimited" }) => {
+export const OrdersDataFilePreview = ({ verticals, title = "Orders Data File - Sample CSV", meta = "UTF-8 · comma-delimited" }) => {
   const verticalKeys = Object.keys(verticals);
   const [activeVertical, setActiveVertical] = useState(verticalKeys[0]);
   const [hoveredCol, setHoveredCol] = useState(null);
@@ -474,3 +474,113 @@ export const DataFilePreview = ({ verticals, title = "Orders Data File - Sample 
     </>
   );
 };
+
+<OrdersDataFilePreview
+  title="Orders Data File - Sample CSV"
+  meta="UTF-8 · comma-delimited"
+  verticals={{
+    Retail: {
+      description: "Standard e-commerce order with line items, quantities, and subtotals.",
+      fields: [
+        { key: "eventDate", note: "ISO 8601 UTC timestamp of the order event." },
+        { key: "orderId", note: "Your internal unique order identifier." },
+        { key: "enterpriseId", note: "Your CJ Enterprise ID." },
+        { key: "actionTrackerId", note: "CJ Action Tracker ID for this transaction type." },
+        { key: "cjevent", note: "CJ click ID captured from the affiliate URL parameter." },
+        { key: "orderSubtotal", note: "Order subtotal excluding tax and shipping." },
+        { key: "currency", note: "ISO 4217 currency code." },
+        { key: "itemId", note: "Your product SKU or catalog ID." },
+        { key: "itemSku", note: "Manufacturer or retailer SKU." },
+        { key: "itemQty", note: "Integer quantity of units ordered." },
+        { key: "itemPrice", note: "Unit price at time of purchase." },
+        { key: "itemDiscount", note: "Per-unit discount applied. Use 0.00 if none." },
+        { key: "couponCode", note: "Promotional code applied at checkout, if any." },
+      ],
+      rows: [
+        {
+          eventDate: "2025-06-15T14:22:00Z",
+          orderId: "ORD-100421",
+          enterpriseId: "1234567",
+          actionTrackerId: "398210",
+          cjevent: "abc123def456",
+          orderSubtotal: "149.98",
+          currency: "USD",
+          itemId: "ITEM-001",
+          itemSku: "SKU-BLK-LG",
+          itemQty: "2",
+          itemPrice: "74.99",
+          itemDiscount: "0.00",
+          couponCode: "SUMMER10",
+        },
+      ],
+    },
+    Travel: {
+      description: "Booking confirmation for flights, hotels, or packages.",
+      fields: [
+        { key: "eventDate", note: "ISO 8601 UTC timestamp of booking confirmation." },
+        { key: "orderId", note: "Your internal unique booking or reservation ID." },
+        { key: "enterpriseId", note: "Your CJ Enterprise ID." },
+        { key: "actionTrackerId", note: "CJ Action Tracker ID for this transaction type." },
+        { key: "cjevent", note: "CJ click ID captured from the affiliate URL parameter." },
+        { key: "orderSubtotal", note: "Total booking value before taxes and fees." },
+        { key: "currency", note: "ISO 4217 currency code." },
+        { key: "destinationId", note: "IATA airport code, hotel chain code, or custom destination ID." },
+        { key: "checkInDate", note: "ISO 8601 date of arrival or check-in (YYYY-MM-DD)." },
+        { key: "checkOutDate", note: "ISO 8601 date of departure or check-out (YYYY-MM-DD)." },
+        { key: "numTravelers", note: "Total number of travelers or guests on the booking." },
+        { key: "bookingClass", note: "Service tier: economy, business, first, standard, premium." },
+        { key: "couponCode", note: "Promotional code applied at checkout, if any." },
+      ],
+      rows: [
+        {
+          eventDate: "2025-06-15T09:10:00Z",
+          orderId: "BKG-55021",
+          enterpriseId: "1234567",
+          actionTrackerId: "441820",
+          cjevent: "trvl001abc",
+          orderSubtotal: "1284.00",
+          currency: "USD",
+          destinationId: "LHR",
+          checkInDate: "2025-08-10",
+          checkOutDate: "2025-08-17",
+          numTravelers: "2",
+          bookingClass: "economy",
+          couponCode: "",
+        },
+      ],
+    },
+    Finance: {
+      description: "Account opening or loan application approval with product and term details.",
+      fields: [
+        { key: "eventDate", note: "ISO 8601 UTC timestamp of account open or approval." },
+        { key: "orderId", note: "Your internal unique application or account ID." },
+        { key: "enterpriseId", note: "Your CJ Enterprise ID." },
+        { key: "actionTrackerId", note: "CJ Action Tracker ID for this transaction type." },
+        { key: "cjevent", note: "CJ click ID captured from the affiliate URL parameter." },
+        { key: "approvedAmount", note: "Approved credit limit or loan amount in the stated currency." },
+        { key: "currency", note: "ISO 4217 currency code." },
+        { key: "productType", note: "Accepted values: credit-card, personal-loan, savings, mortgage." },
+        { key: "termMonths", note: "Loan or promotional term length in months." },
+        { key: "apr", note: "Annual percentage rate as a decimal string (e.g. 0.1999 = 19.99%)." },
+        { key: "referringChannel", note: "Traffic source: affiliate, partner, direct." },
+        { key: "couponCode", note: "Offer or promo code associated with the application, if any." },
+      ],
+      rows: [
+        {
+          eventDate: "2025-06-15T08:05:00Z",
+          orderId: "APP-20091",
+          enterpriseId: "1234567",
+          actionTrackerId: "512930",
+          cjevent: "fin001abc",
+          approvedAmount: "10000.00",
+          currency: "USD",
+          productType: "credit-card",
+          termMonths: "12",
+          apr: "0.1999",
+          referringChannel: "affiliate",
+          couponCode: "INTRO0APR",
+        },
+      ],
+    },
+  }}
+/>
