@@ -85,16 +85,9 @@ Custom Parameters can be included by prefixing any custom field name with `cp.` 
 
 ## Sample CSV File
 
-KEVIN!!!
+<br />
 
-REVIEW ↓
-
-<NewOrdersDataFile />
-
-```
-enterpriseId,companyId,subscriptionId,actionTrackerId,orderId,updateTime,status,itemSku,itemUnitPrice,itemQuantity,itemDiscount,currency,correctionReason,cp.customerType
-1113122,5566789,264255,155,ABC123,2021-05-12T03:04:05.6-07:00,Pending,sku123,19.99,1,3.23,USD,InvalidCreditCard,Returning
-```
+<br />
 
 ## Required Fields
 
