@@ -33,13 +33,13 @@ metadata:
   robots: index
 next:
   pages:
-    - slug: new-orders-api-testing-validation
+    - slug: neworders-api-testing-and-validation
       title: New Orders API - Testing & Validation
       type: basic
-    - slug: server-to-server-testing-validation
+    - slug: s2s-testing-and-validation
       title: Server-to-Server - Testing & Validation
       type: basic
-    - slug: new-orders-data-file-testing-validation
+    - slug: neworders-datafile-testing-and-validation
       title: New Orders Data File - Testing & Validation
       type: basic
 ---
