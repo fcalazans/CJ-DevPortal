@@ -26,4 +26,12 @@ This guide walks through integrating CJ tracking with Singular's mobile measurem
 
 Scope limitation: Singular currently supports only simple sale and simple lead actions for CJ. Complex event structures and custom event parameters are not supported in this template.
 
+## Step 1 - Configure partner settings in Singular
+
+Log into your Singular dashboard and navigate to Settings › Partner Configuration. Search for CJ Affiliate and click Configure Postbacks.
+
+## Step 2 — Create S2S postback templates
+
+<br />
+
 <br />
