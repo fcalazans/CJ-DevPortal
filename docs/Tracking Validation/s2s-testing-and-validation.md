@@ -2,7 +2,7 @@
 title: Server-to-Server - Testing & Validation
 deprecated: false
 hidden: true
-icon: far fa-cart-circle-check
+icon: far fa-server
 metadata:
   title: Testing & Validating S2S Tracking | CJ Integration Docs
   description: >-
