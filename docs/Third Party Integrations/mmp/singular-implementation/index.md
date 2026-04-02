@@ -19,9 +19,11 @@ This guide walks through integrating CJ tracking with Singular's mobile measurem
 
 ## Supported Event Types
 
-* **App Downloads**
-* **Membership Sign-ups**
-* **Membership Auth**
-* **Purchase Events**
+* **App Downloads**- New app installations from affiliate-driven traffic.
+* **Membership Sign-ups** - New user registrations post-install.
+* **Membership Auth** - Existing user logins and re-engagement.
+* **Purchase Events** - In-app transactions with revenue tracking.
+
+Scope limitation: Singular currently supports only simple sale and simple lead actions for CJ. Complex event structures and custom event parameters are not supported in this template.
 
 <br />
