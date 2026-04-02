@@ -23,7 +23,7 @@ metadata:
   <h2 className="heading heading-2 header-scroll">
     <div className="heading-anchor anchor waypoint" id="prerequisites" />
 
-    <div className="heading-text">Prerequisites</div>
+    #Prerequisites
 
     <a aria-label="Skip link to Prerequisites" className="heading-anchor-icon fa fa-regular fa-anchor" href="#prerequisites" />
   </h2>
