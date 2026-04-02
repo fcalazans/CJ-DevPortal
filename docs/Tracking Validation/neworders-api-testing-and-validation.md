@@ -984,8 +984,6 @@ The request succeeds after retry or after the service issue is resolved.
 
 <APIEndpoints />
 
-<br />
-
 **Best Practices**
 
 * Validate all new integrations in test mode first
