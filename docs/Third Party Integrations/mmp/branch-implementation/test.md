@@ -5,6 +5,10 @@ hidden: true
 metadata:
   robots: index
 ---
+<br />
+
+# Prerequisites
+
 <div>
   {/* ── INTEGRATION AT A GLANCE ──────────────────────────────────────────── */}
 
@@ -19,14 +23,6 @@ metadata:
   <hr />
 
   {/* ── PREREQUISITES ────────────────────────────────────────────────────── */}
-
-  <h2 className="heading heading-2 header-scroll">
-    <div className="heading-anchor anchor waypoint" id="prerequisites" />
-
-    #Prerequisites
-
-    <a aria-label="Skip link to Prerequisites" className="heading-anchor-icon fa fa-regular fa-anchor" href="#prerequisites" />
-  </h2>
 
   <p>Before you begin, confirm you have the following from your CJ Client Integration Engineer (CIE):</p>
 
