@@ -982,21 +982,9 @@ The request succeeds after retry or after the service issue is resolved.
 
 # Test Mode vs Production
 
-## Using Test Mode
+<APIEndpoints />
 
-Test mode runs requests through the full validation flow but does **not** post transactions to production reporting.
-
-**Test endpoint**
-
-```text
-https://tracking-test.api.cj.com/graphql
-```
-
-**Production endpoint**
-
-```text
-https://tracking.api.cj.com/graphql
-```
+<br />
 
 **Best Practices**
 
