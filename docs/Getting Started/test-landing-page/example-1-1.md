@@ -6,5 +6,6 @@ icon: fad fa-hand-wave
 metadata:
   robots: index
 ---
-<LandingPage/>
+Make Advertiser and Publisher side by side. Rearrange the sections. 
 
+<LandingPage />
