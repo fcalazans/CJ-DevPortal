@@ -54,7 +54,7 @@ Button supports in-app action tracking through the Reach integration, enabling t
 
 ***
 
-## Step 2 — SMS Integration
+## &#x20;SMS Integration
 
 Button's SMS integration re-engages customers who visit your site but don't immediately convert.
 
