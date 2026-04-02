@@ -29,7 +29,7 @@ metadata:
   ]}
 />
 
-<Image align="center" border={true} src="https://files.readme.io/2710dc233f78be2cb3918970d0b40552198e2f20803f18dbeedf9e0c7bcf8a3c-AppsFlyer_8.jpg" />
+<Image align="center" border={true} width="75% " src="https://files.readme.io/2710dc233f78be2cb3918970d0b40552198e2f20803f18dbeedf9e0c7bcf8a3c-AppsFlyer_8.jpg" className="border" />
 
 # Step 2 — Configure Postback Settings
 
@@ -46,7 +46,7 @@ CJ's integration does not currently support Advanced Privacy for iOS 14.5+ users
   ]}
 />
 
-<Image align="center" border={true} src="https://files.readme.io/957f9e0d381d017950ff137f2bf17c05824572cd0c6de49c332ba09c6447e4e3-AppsFlyer_2.jpg" />
+<Image align="center" border={true} src="https://files.readme.io/957f9e0d381d017950ff137f2bf17c05824572cd0c6de49c332ba09c6447e4e3-AppsFlyer_2.jpg" className="border" />
 
 <div
   style={{
@@ -57,10 +57,12 @@ CJ's integration does not currently support Advanced Privacy for iOS 14.5+ users
   }}
 >
   <span style={{ fontSize: "20px", flexShrink: 0, marginTop: "1px" }}>⚠️</span>
+
   <div>
     <div style={{ fontSize: "11px", fontWeight: 700, color: "#b45309", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
       Advanced Privacy Warning
     </div>
+
     <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.65, margin: 0 }}>
       With Advanced Privacy <strong>ON</strong>, user-level data and fraud reports will not be available for non-consenting iOS users. This will impact CJ's ability to attribute and report on affiliate-driven installs from iOS traffic.
     </p>
@@ -129,9 +131,9 @@ CJ's integration does not currently support Advanced Privacy for iOS 14.5+ users
   ]}
 />
 
-<Image align="center" src="https://files.readme.io/ef2147b7f3c0adbe0cf174aaf82f5b7cfd0ce1383d0ccf5e953bc0d30541c945-AppsFlyer4.jpg" />
+<Image align="center" width="55% " src="https://files.readme.io/ef2147b7f3c0adbe0cf174aaf82f5b7cfd0ce1383d0ccf5e953bc0d30541c945-AppsFlyer4.jpg" />
 
-<Image align="center" src="https://files.readme.io/6419a0f3dd178e8df80a224646044712c58a7d682505e8b3a3ecdce90898dba1-AppsFlyer5.jpg" />
+<Image align="center" width="75% " src="https://files.readme.io/6419a0f3dd178e8df80a224646044712c58a7d682505e8b3a3ecdce90898dba1-AppsFlyer5.jpg" />
 
 ## In-App Event Configuration
 
@@ -223,10 +225,12 @@ CJ's integration does not currently support Advanced Privacy for iOS 14.5+ users
   }}
 >
   <span style={{ fontSize: "20px", flexShrink: 0, marginTop: "1px" }}>📱</span>
+
   <div>
     <div style={{ fontSize: "11px", fontWeight: 700, color: "#025450", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
       About OneLink
     </div>
+
     <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.65, margin: 0 }}>
       OneLink automatically routes users to the correct destination — desktop web, in-app, or the App Store / Google Play — based on the user's device and context. Do not substitute a standard deep link or direct store URL.
     </p>
@@ -256,10 +260,12 @@ Before activating live affiliate traffic, work with your CJ Integration team to 
   }}
 >
   <span style={{ fontSize: "20px", flexShrink: 0, marginTop: "1px" }}>🎉</span>
+
   <div>
     <div style={{ fontSize: "11px", fontWeight: 700, color: "#047857", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
       Integration Complete
     </div>
+
     <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.65, margin: 0 }}>
       Once your <strong>CJ Integration Engineering team</strong> confirms postback receipt, your AppsFlyer–CJ integration is ready for live traffic. Remember to retest after any updates to your app or AppsFlyer configuration.
     </p>
