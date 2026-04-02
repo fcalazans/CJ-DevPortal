@@ -19,10 +19,9 @@ This guide walks through integrating CJ tracking with Singular's mobile measurem
 
 ## Supported Event Types
 
-<br />
-
-* **Active Singular account**
-* **CJ advertiser credentials**
-* **App with Singular SDK**
+* **App Downloads**
+* **Membership Sign-ups**
+* **Membership Auth**
+* **Purchase Events**
 
 <br />
