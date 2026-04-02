@@ -37,7 +37,10 @@ metadata:
 
   {/* ── PREREQUISITES ────────────────────────────────────────────────────── */}
 
-  <h2>Prerequisites</h2>
+  <h2>
+    <div className="heading-anchor anchor waypoint" id="prerequisites" />
+    Prerequisites
+  </h2>
 
   <p>Before you begin, confirm you have the following from your CJ Client Integration Engineer (CIE):</p>
 
@@ -76,7 +79,10 @@ metadata:
 
   {/* ── STEP 1: AFFILIATE TEMPLATE ───────────────────────────────────────── */}
 
-  <h2>Step 1: Select CJ's Affiliate Template</h2>
+  <h2>
+    <div className="heading-anchor anchor waypoint" id="step-1--select-cjs-affiliate-template" />
+    Step 1: Select CJ's Affiliate Template
+  </h2>
 
   <p>In Branch, navigate to <strong>Ads → Partner Management</strong> and search for <strong>CJ Affiliate</strong>.</p>
 
@@ -107,7 +113,10 @@ metadata:
 
   {/* ── STEP 2: POSTBACK EVENTS ───────────────────────────────────────────── */}
 
-  <h2>Step 2: Configure Postback Events</h2>
+  <h2>
+    <div className="heading-anchor anchor waypoint" id="step-2--configure-postback-events" />
+    Step 2: Configure Postback Events
+  </h2>
 
   <p>Postbacks tell Branch which conversion events to report back to CJ via S2S. Each event requires a unique CIE-provided <strong>Action ID</strong>.</p>
 
@@ -145,7 +154,10 @@ metadata:
 
   {/* ── STEP 3: TRACKING LINKS ───────────────────────────────────────────── */}
 
-  <h2>Step 3: Create Affiliate Tracking Links</h2>
+  <h2>
+    <div className="heading-anchor anchor waypoint" id="step-3--create-affiliate-tracking-links" />
+    Step 3: Create Affiliate Tracking Links
+  </h2>
 
   <p>Generate Branch tracking links with CJ Affiliate as the ad partner. Provide these links to CJ for distribution through your publisher network.</p>
 
@@ -191,7 +203,10 @@ metadata:
 
   {/* ── TESTING ──────────────────────────────────────────────────────────── */}
 
-  <h2>Testing Your Integration</h2>
+  <h2>
+    <div className="heading-anchor anchor waypoint" id="testing-your-integration" />
+    Testing Your Integration
+  </h2>
 
   <p>Once setup is complete, work with your CJ CIE team to validate the full data flow.</p>
 
