@@ -23,8 +23,8 @@ metadata:
   robots: index
 next:
   pages:
-    - slug: copy-of-testing-validation
-      title: Testing & Validation
+    - slug: neworders-api-testing-and-validation
+      title: New Orders API - Testing & Validation
       type: basic
 ---
 # createOrders Mutation
