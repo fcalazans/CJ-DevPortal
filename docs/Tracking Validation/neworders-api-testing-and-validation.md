@@ -2,7 +2,7 @@
 title: New Orders API - Testing & Validation
 deprecated: false
 hidden: true
-icon: far fa-cart-circle-check
+icon: far fa-bolt-lightning
 metadata:
   title: 'Troubleshooting & Common Errors: CJ Tracking API | CJ Developer Portal'
   description: >-
