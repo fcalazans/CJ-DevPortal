@@ -11,6 +11,16 @@ metadata:
 
 This guide walks through integrating CJ tracking with Singular's mobile measurement platform (MMP). After completing this integration, you'll be able to track customer app installs and in-app events through CJ's affiliate network using Singular's deep linking and attribution capabilities.
 
+<br />
+
+<PreflightNote
+  items={[
+    "Active cjevent tracking must be configured for attribution before starting.",
+    "Standard integration setup is required — custom or complex configurations require additional review with CJ support.",
+    "AID/PID/SID attribution methods are NOT compatible with Button integration.",
+  ]}
+/>
+
 ## Prerequisites
 
 * **Active Singular account**
