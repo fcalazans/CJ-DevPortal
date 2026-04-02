@@ -2,7 +2,7 @@
 title: New Orders Data File - Testing & Validation
 deprecated: false
 hidden: true
-icon: far fa-cart-circle-check
+icon: far fa-file-csv
 metadata:
   title: New Orders Data File Testing & Validation Guide | CJ Developer Portal
   description: >-
