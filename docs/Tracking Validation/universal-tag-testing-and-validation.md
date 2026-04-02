@@ -5,7 +5,7 @@ excerpt: >-
   place test order 4. Checking cookies. 
 deprecated: false
 hidden: true
-icon: far fa-cart-circle-check
+icon: far fa-rocket
 metadata:
   title: >-
     How to Validate CJ Universal Tag: Verify tag.js, pageInfo, and seteventid
