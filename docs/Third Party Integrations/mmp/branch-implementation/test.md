@@ -37,9 +37,10 @@ metadata:
 
   {/* ── PREREQUISITES ────────────────────────────────────────────────────── */}
 
-  <h2>
+  <h2 className="heading heading-2 header-scroll">
     <div className="heading-anchor anchor waypoint" id="prerequisites" />
-    Prerequisites
+    <div className="heading-text">Prerequisites</div>
+    <a aria-label="Skip link to Prerequisites" className="heading-anchor-icon fa fa-regular fa-anchor" href="#prerequisites" />
   </h2>
 
   <p>Before you begin, confirm you have the following from your CJ Client Integration Engineer (CIE):</p>
@@ -77,11 +78,12 @@ metadata:
 
   <hr />
 
-  {/* ── STEP 1: AFFILIATE TEMPLATE ───────────────────────────────────────── */}
+  {/* ── STEP 1 ───────────────────────────────────────────────────────────── */}
 
-  <h2>
+  <h2 className="heading heading-2 header-scroll">
     <div className="heading-anchor anchor waypoint" id="step-1--select-cjs-affiliate-template" />
-    Step 1: Select CJ's Affiliate Template
+    <div className="heading-text">Step 1 — Select CJ's Affiliate Template</div>
+    <a aria-label="Skip link to Step 1 — Select CJ's Affiliate Template" className="heading-anchor-icon fa fa-regular fa-anchor" href="#step-1--select-cjs-affiliate-template" />
   </h2>
 
   <p>In Branch, navigate to <strong>Ads → Partner Management</strong> and search for <strong>CJ Affiliate</strong>.</p>
@@ -111,11 +113,12 @@ metadata:
 
   <hr />
 
-  {/* ── STEP 2: POSTBACK EVENTS ───────────────────────────────────────────── */}
+  {/* ── STEP 2 ───────────────────────────────────────────────────────────── */}
 
-  <h2>
+  <h2 className="heading heading-2 header-scroll">
     <div className="heading-anchor anchor waypoint" id="step-2--configure-postback-events" />
-    Step 2: Configure Postback Events
+    <div className="heading-text">Step 2 — Configure Postback Events</div>
+    <a aria-label="Skip link to Step 2 — Configure Postback Events" className="heading-anchor-icon fa fa-regular fa-anchor" href="#step-2--configure-postback-events" />
   </h2>
 
   <p>Postbacks tell Branch which conversion events to report back to CJ via S2S. Each event requires a unique CIE-provided <strong>Action ID</strong>.</p>
@@ -152,11 +155,12 @@ metadata:
 
   <hr />
 
-  {/* ── STEP 3: TRACKING LINKS ───────────────────────────────────────────── */}
+  {/* ── STEP 3 ───────────────────────────────────────────────────────────── */}
 
-  <h2>
+  <h2 className="heading heading-2 header-scroll">
     <div className="heading-anchor anchor waypoint" id="step-3--create-affiliate-tracking-links" />
-    Step 3: Create Affiliate Tracking Links
+    <div className="heading-text">Step 3 — Create Affiliate Tracking Links</div>
+    <a aria-label="Skip link to Step 3 — Create Affiliate Tracking Links" className="heading-anchor-icon fa fa-regular fa-anchor" href="#step-3--create-affiliate-tracking-links" />
   </h2>
 
   <p>Generate Branch tracking links with CJ Affiliate as the ad partner. Provide these links to CJ for distribution through your publisher network.</p>
@@ -203,9 +207,10 @@ metadata:
 
   {/* ── TESTING ──────────────────────────────────────────────────────────── */}
 
-  <h2>
+  <h2 className="heading heading-2 header-scroll">
     <div className="heading-anchor anchor waypoint" id="testing-your-integration" />
-    Testing Your Integration
+    <div className="heading-text">Testing Your Integration</div>
+    <a aria-label="Skip link to Testing Your Integration" className="heading-anchor-icon fa fa-regular fa-anchor" href="#testing-your-integration" />
   </h2>
 
   <p>Once setup is complete, work with your CJ CIE team to validate the full data flow.</p>
