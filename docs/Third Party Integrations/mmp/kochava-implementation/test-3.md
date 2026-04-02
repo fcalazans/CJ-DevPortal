@@ -9,7 +9,7 @@ metadata:
 
 # CJ In-App Event Tracking via Kochava
 
-This guide walks developers through configuring CJ (Commission Junction) in-app event tracking using the Kochava platform. By the end, you'll have postback URLs configured to attribute in-app conversions, iOS ATT compliance handled, and SmartLinks set up for app install attribution.
+This guide walks developers through configuring CJ in-app event tracking using the Kochava platform. By the end, you'll have postback URLs configured to attribute in-app conversions, iOS ATT compliance handled, and SmartLinks set up for app install attribution.
 
 <IntegrationSteps title="Integration at a Glance">
   <Step number="01" title="Configure Postback URLs" description="Set up CJ postback templates in the Kochava console to forward conversion events to CJ's tracking system." badge="Required" badgeColor="#34d399" />
@@ -28,12 +28,13 @@ This guide walks developers through configuring CJ (Commission Junction) in-app 
 <PreflightNote
   items={[
     "You must have an active Kochava account with your app already configured in the console.",
-    "You will need your CJ CID (Campaign ID), event TYPE identifiers, and the Signature authentication token provided by your CJ account representative.",
+    "You will need your CJ CID (Account ID), event TYPE identifiers (action IDs), and the Signature authentication token provided by your CJ account representative.",
     "The Kochava SDK must be integrated in your app before postbacks can fire. If using server-to-server (S2S) integration, ensure your S2S pipeline is operational.",
     "For iOS, ensure your app is requesting ATT authorization using Apple's AppTrackingTransparency framework before any tracking begins.",
-    "Code examples are provided for reference only. CJ does not guarantee their accuracy for your specific platform or setup."
   ]}
-/>
+  />
+!  "Code examples are provided for reference only. CJ does not guarantee their accuracy for your specific platform or setup."
+
 
 ***
 
@@ -60,15 +61,10 @@ When a user completes an in-app action (such as a purchase), Kochava fires a pos
     { n: "3", body: <>Select <strong>Event Configuration</strong> &gt; <strong>Postbacks</strong>.</> },
     { n: "4", body: <>Click <strong>Add Postback</strong> or <strong>New Postback Template</strong>.</> },
     { n: "5", body: <>Select <strong>CJ (Commission Junction)</strong> from the network dropdown.</> },
-    { n: "6", body: <>Enter your <strong>CID</strong>, specify the <strong>TYPE</strong> for the event, and input the <strong>Signature</strong> value provided by CJ.</> },
-    { n: "7", body: <>Map the Kochava event to the postback — for example, your <strong>Purchase</strong> event maps to the CJ <code>sale</code> postback type.</> },
-    { n: "8", body: <>Click <strong>Save</strong>.</> },
+    { n: "6", body: <>Enter your <strong>CID</strong>, specify the <strong>TYPE</strong> (action ID) for the event, and input the <strong>Signature</strong> value. These values are provided to you by your CJ integration engineer.</> },
+    { n: "7", body: <>Click <strong>Save</strong>.</> },
   ]}
 />
-
-<Callout icon="📸" theme="default">
-  ### **Suggested screenshot:** The Kochava postback configuration form with CID, TYPE, and Signature fields filled in for a CJ integration.
-</Callout>
 
 ## Postback Parameters
 
@@ -90,17 +86,16 @@ When a user completes an in-app action (such as a purchase), Kochava fires a pos
     },
     {
       name: "TYPE",
-      description: "The event type you are tracking. Must match the action tracker configured in CJ.",
+      description: "The event type you are tracking. Must match the action tracker ID configured in CJ.",
       required: "Required",
       expandable: true,
       details: {
         type: "String",
-        allowedValues: [
-          { label: "Purchase", value: "sale" },
-          { label: "Form Submission", value: "lead" },
-          { label: "Account Creation", value: "registration" },
+        format: "Numeric string",
+        examples: [
+          { value: "456354" },
         ],
-        note: "The TYPE value must correspond to an active action tracker in your CJ advertiser account.",
+        note: "Your TYPE is tied to a specific action ID on your CJ account.",
       },
     },
     {
@@ -136,7 +131,7 @@ When a user completes an in-app action (such as a purchase), Kochava fires a pos
   kochava_event_name: "Purchase",
   cj_postback: {
     CID:       "{{cid}}",
-    TYPE:      "sale",
+    TYPE:      "000000",
     Signature: "{{signature}}",
     value:     "{revenue}"   // Kochava dynamic macro
   }
@@ -266,10 +261,6 @@ When using S2S integration, privacy profile rules **do not apply automatically**
   ]}
 />
 
-<Callout icon="📸" theme="default">
-  ### **Suggested diagram:** A flowchart showing the three ATT decision paths (authorized / denied / not determined) and the resulting data collection and attribution behavior for each.
-</Callout>
-
 ## Customize Privacy Profiles (Optional)
 
 <StepList
@@ -336,10 +327,6 @@ SmartLinks are intelligent deep links that route users to the correct app store 
   ]}
 />
 
-<Callout icon="📸" theme="default">
-  ### **Suggested screenshot/diagram:** A SmartLink QR code with annotations showing how iOS, Android, and unknown devices are routed to different destinations.
-</Callout>
-
 <Callout icon="💡" theme="default">
   ### **Tip:** Default SmartLinks for iOS and Android are created automatically when you configure a new app in Kochava — check these before creating new ones.
 </Callout>
@@ -357,44 +344,12 @@ Before enabling live traffic, verify that events are reaching Kochava correctly 
   steps={[
     { n: "1", body: <>Trigger a test event in your app using a test device or Kochava's built-in test mode.</> },
     { n: "2", body: <>In the Kochava console, navigate to <strong>Real-Time Reports</strong> and confirm the event appears with the correct parameters.</> },
-    { n: "3", body: <>Check CJ's reporting interface to confirm the conversion was received and attributed to the correct campaign.</> },
+    { n: "3", body: <>Send the postback information to your CJ integration engineer to validate that CJ receieved the call and that all parameters were formatted properly.</> },
     { n: "4", body: <>Repeat for each event type you have configured (e.g., <code>sale</code>, <code>lead</code>).</> },
   ]}
 />
 
-## Test Scenarios
-
-<ExpandableParamTable
-  params={[
-    {
-      name: "Opted-In User Purchase",
-      description: "User authorizes ATT, then completes a purchase. Full attribution data should appear in the CJ postback.",
-      required: "Test this",
-      expandable: true,
-      details: {
-        note: "Expected result: CJ postback fires with complete attribution data including IDFA and revenue value. Verify in Kochava Real-Time Reports and CJ reporting.",
-      },
-    },
-    {
-      name: "Opted-Out User Purchase",
-      description: "User denies ATT, then completes a purchase. Postback should fire with limited data per your active privacy profile.",
-      required: "Test this",
-      expandable: true,
-      details: {
-        note: "Expected result: Postback fires without IDFA. Attribution is handled via SKAdNetwork. Verify that your privacy profile is not blocking the postback entirely.",
-      },
-    },
-    {
-      name: "SmartLink Click-Through Install",
-      description: "User clicks a SmartLink in an email or QR code, installs the app from the store, and launches the app.",
-      required: "Test this",
-      expandable: true,
-      details: {
-        note: "Expected result: App install is attributed to the SmartLink campaign in Kochava. Verify the install appears in campaign reporting with the correct channel.",
-      },
-    },
-  ]}
-/>
+<br />
 
 ***
 
@@ -405,7 +360,6 @@ Before enabling live traffic, verify that events are reaching Kochava correctly 
     {
       name: "Postbacks not firing",
       description: "Events are arriving in Kochava but CJ is not receiving postbacks.",
-      required: "Check",
       expandable: true,
       details: {
         note: "Verify that event names in your app match exactly what is configured in Kochava. Confirm CID, TYPE, and Signature values are correct. Review the postback queue status in Kochava for error messages.",
@@ -414,7 +368,6 @@ Before enabling live traffic, verify that events are reaching Kochava correctly 
     {
       name: "Missing attribution data",
       description: "Postbacks are firing but conversion data is incomplete or attribution is missing.",
-      required: "Check",
       expandable: true,
       details: {
         note: "For S2S integrations: confirm you are passing the att parameter and applying data redaction before sending to Kochava. For SDK integrations: confirm ATT authorization is requested before tracking begins.",
@@ -423,7 +376,6 @@ Before enabling live traffic, verify that events are reaching Kochava correctly 
     {
       name: "SmartLink not redirecting correctly",
       description: "Users are landing on the wrong destination or the catch-all URL instead of the app store.",
-      required: "Check",
       expandable: true,
       details: {
         note: "Test the SmartLink on each target platform (iOS, Android). Verify that App Store and Play Store URLs are correctly formatted and that the correct apps are configured in SmartLink settings.",
@@ -432,7 +384,6 @@ Before enabling live traffic, verify that events are reaching Kochava correctly 
     {
       name: "S2S events failing ATT compliance check",
       description: "S2S payloads are being rejected or returning privacy-related errors.",
-      required: "Check",
       expandable: true,
       details: {
         note: "Ensure you are only including the idfa field when att is set to 3 (authorized). For all other ATT states, omit the IDFA from the payload and apply server-side redaction before submitting.",
