@@ -39,8 +39,6 @@ Button supports in-app action tracking through the Reach integration, enabling t
 
 Button's SMS integration re-engages customers who visit your site but don't immediately convert.
 
-<br />
-
 <Callout icon="🔔" theme="default">
   If you have a CJ account representative ask them to open a ticket on your behalf. A dedicated client integration engineer will be assigned to the case and provide you your unique required account ID and action ID values to populate the Button template. Otherwise you may submit a case using our <Anchor label="Support Center " target="_blank" href="https://cjaffiliate.my.site.com/advertiser/s/contactsupport">Support Center </Anchor>
 </Callout>
