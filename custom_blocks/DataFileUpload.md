@@ -325,7 +325,7 @@ export const DataFileUpload = () => (
           <div className="dfu-sftp-title">Watch for confirmation emails</div>
           <p className="dfu-sftp-desc">If processed successfully, CJ will send two emails — one confirming receipt and a second with the processing status.</p>
           <span className="dfu-sftp-tag">Email 1: receipt confirmation &nbsp;·&nbsp; Email 2: processing status</span>
-          <a className="dfu-sftp-link" href="https://docs.cj.com/docs/how-to-valdiate-new-orders-batch-data-file" target="_blank" rel="noopener noreferrer">How to validate your processing status email →</a>
+          <a className="dfu-sftp-link" href="https://docs.cj.com/docs/error-report" target="_blank" rel="noopener noreferrer">How to validate your processing status email →</a>
         </div>
       </div>
 
