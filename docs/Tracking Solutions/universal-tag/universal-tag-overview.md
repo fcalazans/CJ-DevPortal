@@ -21,7 +21,7 @@ metadata:
   robots: index
 next:
   pages:
-    - slug: ut-implementation
+    - slug: universal-tag-implementation
       title: Implementation
       type: basic
 ---
