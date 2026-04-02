@@ -34,8 +34,8 @@ metadata:
   robots: index
 next:
   pages:
-    - slug: new-orders-data-file-validation
-      title: Testing & Validation
+    - slug: neworders-datafile-testing-and-validation
+      title: New Orders Data File - Testing & Validation
       type: basic
 ---
 <PreflightNote
