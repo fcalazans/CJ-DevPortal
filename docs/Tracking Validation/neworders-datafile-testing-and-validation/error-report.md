@@ -1,5 +1,5 @@
 ---
-title: Error Report
+title: Data File Error Report
 deprecated: false
 hidden: true
 icon: far fa-file-csv
