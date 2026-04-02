@@ -3,160 +3,14 @@ name: NewOrdersDataFile
 ---
 import { useState } from "react";
 
-export default function OrdersDataFilePreview() {
-
-  // ── Data ─────────────────────────────────────────────────────────────────────
-  const verticals = {
-    Retail: {
-      description: "Standard e-commerce order with line items, quantities, and subtotals.",
-      fields: [
-        { key: "eventDate",        note: "ISO 8601 UTC timestamp of the order event." },
-        { key: "orderId",          note: "Your internal unique order identifier." },
-        { key: "enterpriseId",     note: "Your CJ Enterprise ID." },
-        { key: "actionTrackerId",  note: "CJ Action Tracker ID for this transaction type." },
-        { key: "cjEvent",          note: "CJ click ID captured from the affiliate URL parameter." },
-        { key: "amount",    note: "Order subtotal excluding tax and shipping." },
-        { key: "currency",         note: "ISO 4217 currency code." },
-        { key: "itemSku",          note: "Manufacturer or retailer SKU." },
-        { key: "itemQty",          note: "Integer quantity of units ordered." },
-        { key: "itemUnitPrice",        note: "Unit price at time of purchase." },
-        { key: "itemDiscount",     note: "Per-unit discount applied. Use 0.00 if none." },
-        { key: "coupon",       note: "Promotional code applied at checkout, if any." },
-      ],
-      rows: [
-        {
-          eventDate:       "2025-06-15T14:22:00Z",
-          orderId:         "ORD-100421",
-          enterpriseId:    "1234567",
-          actionTrackerId: "398210",
-          cjEvent:         "abc123def456",
-          amount:   "149.98",
-          currency:        "USD",
-          itemSku:         "SKU-BLK-LG",
-          itemQty:         "2",
-          itemPrice:       "74.99",
-          itemDiscount:    "0.00",
-          coupon:      "SUMMER10",
-        },
-        {
-          eventDate:       "2025-06-15T16:45:00Z",
-          orderId:         "ORD-100422",
-          enterpriseId:    "1234567",
-          actionTrackerId: "398210",
-          cjEvent:         "xyz789ghi012",
-          amount:   	"59.95",
-          currency:        "USD",
-          itemSku:         "SKU-RED-SM",
-          itemQty:         "1",
-          itemPrice:       "59.95",
-          itemDiscount:    "0.00",
-          coupon:      "",
-        },
-      ],
-    },
-
-    Travel: {
-      description: "Booking confirmation for flights, hotels, or packages with stay or travel dates.",
-      fields: [
-        { key: "eventDate",        note: "ISO 8601 UTC timestamp of booking confirmation." },
-        { key: "orderId",          note: "Your internal unique booking or reservation ID." },
-        { key: "enterpriseId",     note: "Your CJ Enterprise ID." },
-        { key: "actionTrackerId",  note: "CJ Action Tracker ID for this transaction type." },
-        { key: "cjEvent",          note: "CJ click ID captured from the affiliate URL parameter." },
-        { key: "amount",    note: "Total booking value before taxes and fees." },
-        { key: "currency",         note: "ISO 4217 currency code." },
-        { key: "destinationCountry",  note: "Customer service destination country code, per ISO 3166-1 alpha 3 country code (USA, GBR, SWE, etc...)." },
-        { key: "startDateTime",      note: "Start of item duration (check-out date/time, departure date/time, contract end date/time, etc)." },
-        { key: "endDateTime",     note: "End of item duration (check-out date/time, departure date/time, contract end date/time, etc)." },
-        { key: "guests",     note: "Number of guests." },
-        { key: "class",     note: "Booking itinerary id." },
-      ],
-      rows: [
-        {
-          eventDate:       "2025-06-15T09:10:00Z",
-          orderId:         "BKG-55021",
-          enterpriseId:    "1234567",
-          actionTrackerId: "441820",
-          cjEvent:         "trvl001abc",
-          amount:   "1284.00",
-          currency:        "USD",
-          destinationCountry:   "GBR",
-          endDateTime:     "2025-08-10",
-          startDateTime:    "2025-08-17",
-          guests:    "2",
-          class:    "economy",
-        },
-        {
-          eventDate:       "2025-06-15T11:30:00Z",
-          orderId:         "BKG-55022",
-          enterpriseId:    "1234567",
-          actionTrackerId: "441820",
-          cjEvent:         "trvl002xyz",
-          amount:   "3450.00",
-          currency:        "USD",
-          destinationCountry:   "SWE",
-          checkInDate:     "2025-09-01",
-          checkOutDate:    "2025-09-08",
-          guests:    "1",
-          class:    "business",
-        },
-      ],
-    },
-
-    Finance: {
-      description: "Account opening or loan application approval with product and term details.",
-      fields: [
-        { key: "eventDate",        note: "ISO 8601 UTC timestamp of account open or approval." },
-        { key: "orderId",          note: "Your internal unique application or account ID." },
-        { key: "enterpriseId",     note: "Your CJ Enterprise ID." },
-        { key: "actionTrackerId",  note: "CJ Action Tracker ID for this transaction type." },
-        { key: "cjEvent",          note: "CJ click ID captured from the affiliate URL parameter." },
-        { key: "fundedAmount",   note: "ndicates the amount of funding added to the account at the time of transaction." },
-        { key: "currency",         note: "ISO 4217 currency code." },
-        { key: "applicationStatus",      note: "Identifies the status of the application at the time the transaction is sent to CJ." },
-        { key: "contractLength",       note: "Loan or promotional term length in months." },
-        { key: "apr",              note: "Annual percentage rate as a decimal string (e.g. 0.1999 = 19.99%)." },
-        { key: "prequalify", note: "Indicates if the applicant was pre-qualified for the card." },
-      ],
-      rows: [
-        {
-          eventDate:        "2025-06-15T08:05:00Z",
-          orderId:          "APP-20091",
-          enterpriseId:     "1234567",
-          actionTrackerId:  "512930",
-          cjEvent:          "fin001abc",
-          fundedAmount:   "10000",
-          currency:         "USD",
-          applicationStatus:      "approved",
-          contractLength:       "12",
-          apr:              "0.1999",
-          prequalify: "no",
-        },
-        {
-          eventDate:        "2025-06-15T13:22:00Z",
-          orderId:          "APP-20092",
-          enterpriseId:     "1234567",
-          actionTrackerId:  "512930",
-          cjEvent:          "fin002xyz",
-          fundedAmount:   "25000",
-          currency:         "USD",
-          applicationStatus:      "instant-approved",
-          contractLength:       "36",
-          apr:              "0.0799",
-          prequalify: "yes",
-        },
-      ],
-    },
-  };
-
-  // ── State ─────────────────────────────────────────────────────────────────────
+export const DataFilePreview = ({ verticals, title = "Orders Data File - Sample CSV", meta = "UTF-8 · comma-delimited" }) => {
   const verticalKeys = Object.keys(verticals);
   const [activeVertical, setActiveVertical] = useState(verticalKeys[0]);
   const [hoveredCol, setHoveredCol] = useState(null);
+  const [hoveredPill, setHoveredPill] = useState(null);
 
   const { description, fields, rows } = verticals[activeVertical];
 
-  // ── Helpers ───────────────────────────────────────────────────────────────────
   function toCSVString(f, r) {
     const header = f.map((col) => col.key).join(",");
     const dataRows = r.map((row) =>
@@ -171,300 +25,452 @@ export default function OrdersDataFilePreview() {
   }
 
   const csvString = toCSVString(fields, rows);
+  const rowCount = rows.length;
 
-  // ── Sub-components ────────────────────────────────────────────────────────────
-  function VerticalTab({ label, active, onClick }) {
-    return (
-      <button
-        onClick={onClick}
-        style={{
-          padding: "7px 18px",
-          borderRadius: "6px",
-          fontSize: "12px",
-          fontWeight: 600,
-          fontFamily: "'IBM Plex Sans', sans-serif",
-          cursor: "pointer",
-          border: active ? "1px solid #025450" : "1px solid rgba(255,255,255,0.2)",
-          background: active ? "#fff" : "transparent",
-          color: active ? "#025450" : "rgba(255,255,255,0.75)",
-          transition: "all 0.15s ease",
-          letterSpacing: "0.02em",
-        }}
-      >
-        {label}
-      </button>
-    );
-  }
+  return (
+    <>
+      <style>{`
+        .odfp-wrapper {
+          font-family: IBM Plex Sans, sans-serif;
+          border: 1px solid #e2e8f0;
+          border-radius: 12px;
+          overflow: hidden;
+          background: #fff;
+          box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+          margin-bottom: 24px;
+        }
+        html[data-color-mode="dark"] .odfp-wrapper {
+          background: #0f172a;
+          border-color: rgba(51, 65, 85, 0.5);
+          box-shadow: 0 1px 6px rgba(0,0,0,0.2);
+        }
 
-  function FieldPill({ fieldKey, note, highlighted }) {
-    const [hovered, setHovered] = useState(false);
-    return (
-      <div style={{ position: "relative", display: "inline-block" }}>
-        <div
-          onMouseEnter={() => setHovered(true)}
-          onMouseLeave={() => setHovered(false)}
-          style={{
-            fontFamily: "'IBM Plex Mono', monospace",
-            fontSize: "11px",
-            padding: "3px 8px",
-            borderRadius: "4px",
-            background: highlighted ? "#d4ecea" : "#f1f5f9",
-            color: highlighted ? "#025450" : "#475569",
-            border: highlighted ? "1px solid #a7d4d1" : "1px solid #e2e8f0",
-            cursor: "default",
-            whiteSpace: "nowrap",
-            transition: "all 0.15s ease",
-            userSelect: "none",
-          }}
-        >
-          {fieldKey}
+        .odfp-header {
+          background: #025450;
+          padding: 16px 20px;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 12px;
+          flex-wrap: wrap;
+        }
+
+        .odfp-header-title {
+          font-size: 13px;
+          font-weight: 600;
+          color: #fff;
+          letter-spacing: 0.01em;
+          margin-bottom: 2px;
+        }
+
+        .odfp-header-meta {
+          font-size: 11px;
+          color: #7ececa;
+          font-family: IBM Plex Mono, monospace;
+        }
+
+        .odfp-tabs {
+          display: flex;
+          gap: 6px;
+          flex-wrap: wrap;
+        }
+
+        .odfp-tab {
+          padding: 7px 18px;
+          border-radius: 6px;
+          font-size: 12px;
+          font-weight: 600;
+          font-family: IBM Plex Sans, sans-serif;
+          cursor: pointer;
+          border: 1px solid rgba(255,255,255,0.2);
+          background: transparent;
+          color: rgba(255,255,255,0.75);
+          transition: all 0.15s ease;
+          letter-spacing: 0.02em;
+        }
+        .odfp-tab:hover {
+          border-color: rgba(255,255,255,0.4);
+          color: #fff;
+        }
+        .odfp-tab.is-active {
+          border-color: #025450;
+          background: #fff;
+          color: #025450;
+        }
+        html[data-color-mode="dark"] .odfp-tab.is-active {
+          background: #5eead4;
+          border-color: #5eead4;
+          color: #0f172a;
+        }
+
+        .odfp-desc {
+          padding: 10px 20px;
+          background: #f0f7f6;
+          border-bottom: 1px solid #d1e8e5;
+          font-size: 12px;
+          color: #025450;
+          display: flex;
+          align-items: center;
+          gap: 8px;
+        }
+        html[data-color-mode="dark"] .odfp-desc {
+          background: rgba(2, 84, 80, 0.15);
+          border-bottom-color: rgba(2, 84, 80, 0.3);
+          color: #5eead4;
+        }
+
+        .odfp-desc-icon {
+          flex-shrink: 0;
+          stroke: #025450;
+        }
+        html[data-color-mode="dark"] .odfp-desc-icon {
+          stroke: #5eead4;
+        }
+
+        .odfp-fields {
+          padding: 12px 20px;
+          border-bottom: 1px solid #edf2f7;
+          display: flex;
+          flex-wrap: wrap;
+          gap: 6px;
+          align-items: center;
+        }
+        html[data-color-mode="dark"] .odfp-fields {
+          border-bottom-color: rgba(51, 65, 85, 0.5);
+        }
+
+        .odfp-fields-label {
+          font-size: 10px;
+          font-weight: 700;
+          letter-spacing: 0.1em;
+          text-transform: uppercase;
+          color: #94a3b8;
+          margin-right: 4px;
+          white-space: nowrap;
+        }
+        html[data-color-mode="dark"] .odfp-fields-label {
+          color: #64748b;
+        }
+
+        .odfp-pill {
+          font-family: IBM Plex Mono, monospace;
+          font-size: 11px;
+          padding: 3px 8px;
+          border-radius: 4px;
+          background: #f1f5f9;
+          color: #475569;
+          border: 1px solid #e2e8f0;
+          cursor: default;
+          white-space: nowrap;
+          transition: all 0.15s ease;
+          user-select: none;
+          position: relative;
+        }
+        .odfp-pill.is-highlighted {
+          background: #d4ecea;
+          color: #025450;
+          border-color: #a7d4d1;
+        }
+        html[data-color-mode="dark"] .odfp-pill {
+          background: rgba(51, 65, 85, 0.4);
+          color: #94a3b8;
+          border-color: rgba(71, 85, 105, 0.5);
+        }
+        html[data-color-mode="dark"] .odfp-pill.is-highlighted {
+          background: rgba(2, 84, 80, 0.3);
+          color: #5eead4;
+          border-color: rgba(94, 234, 212, 0.4);
+        }
+
+        .odfp-tooltip {
+          position: absolute;
+          bottom: calc(100% + 6px);
+          left: 50%;
+          transform: translateX(-50%);
+          background: #0f172a;
+          color: #e2e8f0;
+          font-size: 11px;
+          font-family: IBM Plex Sans, sans-serif;
+          line-height: 1.5;
+          padding: 6px 10px;
+          border-radius: 6px;
+          width: 200px;
+          white-space: normal;
+          z-index: 20;
+          pointer-events: none;
+          box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        html[data-color-mode="dark"] .odfp-tooltip {
+          background: #1e293b;
+          border: 1px solid rgba(51, 65, 85, 0.5);
+        }
+
+        .odfp-tooltip-arrow {
+          position: absolute;
+          top: 100%;
+          left: 50%;
+          transform: translateX(-50%);
+          border-width: 5px;
+          border-style: solid;
+          border-color: #0f172a transparent transparent transparent;
+        }
+        html[data-color-mode="dark"] .odfp-tooltip-arrow {
+          border-color: #1e293b transparent transparent transparent;
+        }
+
+        .odfp-table-wrap {
+          overflow-x: auto;
+        }
+
+        .odfp-table {
+          width: 100%;
+          border-collapse: collapse;
+          font-size: 12px;
+          font-family: IBM Plex Mono, monospace;
+        }
+
+        .odfp-th {
+          padding: 8px 14px;
+          text-align: left;
+          background: #f8fafc;
+          color: #64748b;
+          font-weight: 600;
+          font-size: 11px;
+          border-bottom: 2px solid #e2e8f0;
+          border-right: 1px solid #edf2f7;
+          white-space: nowrap;
+          cursor: default;
+          transition: background 0.15s ease, color 0.15s ease;
+          user-select: none;
+        }
+        .odfp-th.is-highlighted {
+          background: #d4ecea;
+          color: #025450;
+        }
+        html[data-color-mode="dark"] .odfp-th {
+          background: #1e293b;
+          color: #94a3b8;
+          border-bottom-color: rgba(51, 65, 85, 0.5);
+          border-right-color: rgba(51, 65, 85, 0.3);
+        }
+        html[data-color-mode="dark"] .odfp-th.is-highlighted {
+          background: rgba(2, 84, 80, 0.3);
+          color: #5eead4;
+        }
+
+        .odfp-row-even {
+          background: #fff;
+        }
+        .odfp-row-odd {
+          background: #fafcfc;
+        }
+        html[data-color-mode="dark"] .odfp-row-even {
+          background: #0f172a;
+        }
+        html[data-color-mode="dark"] .odfp-row-odd {
+          background: #1e293b;
+        }
+
+        .odfp-td {
+          padding: 8px 14px;
+          border-bottom: 1px solid #edf2f7;
+          border-right: 1px solid #edf2f7;
+          color: #1e293b;
+          white-space: nowrap;
+          transition: background 0.15s ease;
+          font-size: 12px;
+        }
+        .odfp-td.is-empty {
+          color: #cbd5e1;
+          font-style: italic;
+        }
+        .odfp-td.is-highlighted {
+          background: #f0f7f6;
+        }
+        .odfp-td.is-highlighted-alt {
+          background: #e8f4f3;
+        }
+        html[data-color-mode="dark"] .odfp-td {
+          color: #e2e8f0;
+          border-bottom-color: rgba(51, 65, 85, 0.5);
+          border-right-color: rgba(51, 65, 85, 0.3);
+        }
+        html[data-color-mode="dark"] .odfp-td.is-empty {
+          color: #475569;
+        }
+        html[data-color-mode="dark"] .odfp-td.is-highlighted {
+          background: rgba(2, 84, 80, 0.15);
+        }
+        html[data-color-mode="dark"] .odfp-td.is-highlighted-alt {
+          background: rgba(2, 84, 80, 0.25);
+        }
+
+        .odfp-details {
+          border-top: 1px solid #e2e8f0;
+        }
+        html[data-color-mode="dark"] .odfp-details {
+          border-top-color: rgba(51, 65, 85, 0.5);
+        }
+
+        .odfp-summary {
+          padding: 10px 20px;
+          font-size: 12px;
+          font-weight: 600;
+          color: #475569;
+          background: #f8fafc;
+          cursor: pointer;
+          list-style: none;
+          display: flex;
+          align-items: center;
+          gap: 6px;
+          user-select: none;
+        }
+        html[data-color-mode="dark"] .odfp-summary {
+          background: #1e293b;
+          color: #94a3b8;
+        }
+
+        .odfp-summary-icon {
+          stroke: #94a3b8;
+        }
+        html[data-color-mode="dark"] .odfp-summary-icon {
+          stroke: #64748b;
+        }
+
+        .odfp-raw {
+          margin: 0;
+          padding: 16px 20px;
+          background: #1e2330;
+          color: #a8b4c8;
+          font-size: 11px;
+          font-family: IBM Plex Mono, monospace;
+          line-height: 1.7;
+          overflow-x: auto;
+          white-space: pre;
+          border-top: 1px solid #2d3748;
+        }
+
+        .odfp-raw-header {
+          color: #7ececa;
+          font-weight: 600;
+        }
+
+        .odfp-raw-row {
+          color: #a8b4c8;
+          font-weight: 400;
+        }
+      `}</style>
+
+      <div className="odfp-wrapper">
+
+        <div className="odfp-header">
+          <div>
+            <div className="odfp-header-title">{title}</div>
+            <div className="odfp-header-meta">{meta} · {rowCount} sample {rowCount === 1 ? 'row' : 'rows'}</div>
+          </div>
+          {verticalKeys.length > 1 && (
+            <div className="odfp-tabs">
+              {verticalKeys.map((v) => (
+                <button
+                  key={v}
+                  className={`odfp-tab ${activeVertical === v ? 'is-active' : ''}`}
+                  onClick={() => setActiveVertical(v)}
+                >
+                  {v}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
-        {hovered && note && (
-          <div
-            style={{
-              position: "absolute",
-              bottom: "calc(100% + 6px)",
-              left: "50%",
-              transform: "translateX(-50%)",
-              background: "#0f172a",
-              color: "#e2e8f0",
-              fontSize: "11px",
-              fontFamily: "'IBM Plex Sans', sans-serif",
-              lineHeight: 1.5,
-              padding: "6px 10px",
-              borderRadius: "6px",
-              width: "200px",
-              whiteSpace: "normal",
-              zIndex: 20,
-              pointerEvents: "none",
-              boxShadow: "0 4px 12px rgba(0,0,0,0.2)",
-            }}
-          >
-            {note}
-            <div
-              style={{
-                position: "absolute",
-                top: "100%",
-                left: "50%",
-                transform: "translateX(-50%)",
-                borderWidth: "5px",
-                borderStyle: "solid",
-                borderColor: "#0f172a transparent transparent transparent",
-              }}
-            />
+
+        {description && (
+          <div className="odfp-desc">
+            <svg className="odfp-desc-icon" width="13" height="13" viewBox="0 0 13 13" fill="none">
+              <circle cx="6.5" cy="6.5" r="6" strokeWidth="1.2" />
+              <path d="M6.5 5.5V9.5M6.5 3.5V4.5" strokeWidth="1.4" strokeLinecap="round" />
+            </svg>
+            {description}
           </div>
         )}
-      </div>
-    );
-  }
 
-  // ── Render ────────────────────────────────────────────────────────────────────
-  return (
-    <div
-      style={{
-        fontFamily: "'IBM Plex Sans', sans-serif",
-        border: "1px solid #e2e8f0",
-        borderRadius: "12px",
-        overflow: "hidden",
-        background: "#fff",
-        boxShadow: "0 1px 6px rgba(0,0,0,0.06)",
-        marginBottom: "24px",
-      }}
-    >
-
-      {/* Header */}
-      <div
-        style={{
-          background: "#025450",
-          padding: "16px 20px",
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "space-between",
-          gap: "12px",
-          flexWrap: "wrap",
-        }}
-      >
-        <div>
-          <div style={{ fontSize: "13px", fontWeight: 600, color: "#fff", letterSpacing: "0.01em", marginBottom: "2px" }}>
-            Orders Data File - Sample CSV
-          </div>
-          <div style={{ fontSize: "11px", color: "#7ececa", fontFamily: "'IBM Plex Mono', monospace" }}>
-            UTF-8 · comma-delimited · 2 sample rows
-          </div>
-        </div>
-        <div style={{ display: "flex", gap: "6px", flexWrap: "wrap" }}>
-          {verticalKeys.map((v) => (
-            <VerticalTab
-              key={v}
-              label={v}
-              active={activeVertical === v}
-              onClick={() => setActiveVertical(v)}
-            />
-          ))}
-        </div>
-      </div>
-
-      {/* Vertical description */}
-      {description && (
-        <div
-          style={{
-            padding: "10px 20px",
-            background: "#f0f7f6",
-            borderBottom: "1px solid #d1e8e5",
-            fontSize: "12px",
-            color: "#025450",
-            display: "flex",
-            alignItems: "center",
-            gap: "8px",
-          }}
-        >
-          <svg width="13" height="13" viewBox="0 0 13 13" fill="none" style={{ flexShrink: 0 }}>
-            <circle cx="6.5" cy="6.5" r="6" stroke="#025450" strokeWidth="1.2" />
-            <path d="M6.5 5.5V9.5M6.5 3.5V4.5" stroke="#025450" strokeWidth="1.4" strokeLinecap="round" />
-          </svg>
-          {description}
-        </div>
-      )}
-
-      {/* Field index */}
-      <div
-        style={{
-          padding: "12px 20px",
-          borderBottom: "1px solid #edf2f7",
-          display: "flex",
-          flexWrap: "wrap",
-          gap: "6px",
-          alignItems: "center",
-        }}
-      >
-        <span
-          style={{
-            fontSize: "10px",
-            fontWeight: 700,
-            letterSpacing: "0.1em",
-            textTransform: "uppercase",
-            color: "#94a3b8",
-            marginRight: "4px",
-            whiteSpace: "nowrap",
-          }}
-        >
-          Fields - hover for details
-        </span>
-        {fields.map((f) => (
-          <FieldPill
-            key={f.key}
-            fieldKey={f.key}
-            note={f.note}
-            highlighted={hoveredCol === f.key}
-          />
-        ))}
-      </div>
-
-      {/* CSV table */}
-      <div style={{ overflowX: "auto" }}>
-        <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "12px", fontFamily: "'IBM Plex Mono', monospace" }}>
-          <thead>
-            <tr>
-              {fields.map((f) => (
-                <th
-                  key={f.key}
-                  onMouseEnter={() => setHoveredCol(f.key)}
-                  onMouseLeave={() => setHoveredCol(null)}
-                  style={{
-                    padding: "8px 14px",
-                    textAlign: "left",
-                    background: hoveredCol === f.key ? "#d4ecea" : "#f8fafc",
-                    color: hoveredCol === f.key ? "#025450" : "#64748b",
-                    fontWeight: 600,
-                    fontSize: "11px",
-                    borderBottom: "2px solid #e2e8f0",
-                    borderRight: "1px solid #edf2f7",
-                    whiteSpace: "nowrap",
-                    cursor: "default",
-                    transition: "background 0.15s ease, color 0.15s ease",
-                    userSelect: "none",
-                  }}
-                >
-                  {f.key}
-                </th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((row, rowIdx) => (
-              <tr key={rowIdx} style={{ background: rowIdx % 2 === 0 ? "#fff" : "#fafcfc" }}>
-                {fields.map((f) => (
-                  <td
-                    key={f.key}
-                    onMouseEnter={() => setHoveredCol(f.key)}
-                    onMouseLeave={() => setHoveredCol(null)}
-                    style={{
-                      padding: "8px 14px",
-                      borderBottom: "1px solid #edf2f7",
-                      borderRight: "1px solid #edf2f7",
-                      color: row[f.key] ? "#1e293b" : "#cbd5e1",
-                      background: hoveredCol === f.key
-                        ? rowIdx % 2 === 0 ? "#f0f7f6" : "#e8f4f3"
-                        : "transparent",
-                      whiteSpace: "nowrap",
-                      transition: "background 0.15s ease",
-                      fontStyle: row[f.key] ? "normal" : "italic",
-                      fontSize: "12px",
-                    }}
-                  >
-                    {row[f.key] || "-"}
-                  </td>
-                ))}
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-
-      {/* Raw CSV drawer */}
-      <details>
-        <summary
-          style={{
-            padding: "10px 20px",
-            fontSize: "12px",
-            fontWeight: 600,
-            color: "#475569",
-            background: "#f8fafc",
-            borderTop: "1px solid #e2e8f0",
-            cursor: "pointer",
-            listStyle: "none",
-            display: "flex",
-            alignItems: "center",
-            gap: "6px",
-            userSelect: "none",
-          }}
-        >
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-            <path d="M2 4L6 8L10 4" stroke="#94a3b8" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
-          View raw CSV
-        </summary>
-        <pre
-          style={{
-            margin: 0,
-            padding: "16px 20px",
-            background: "#1e2330",
-            color: "#a8b4c8",
-            fontSize: "11px",
-            fontFamily: "'IBM Plex Mono', monospace",
-            lineHeight: 1.7,
-            overflowX: "auto",
-            whiteSpace: "pre",
-            borderTop: "1px solid #2d3748",
-          }}
-        >
-          {csvString.split("\n").map((line, i) => (
-            <div key={i} style={{ color: i === 0 ? "#7ececa" : "#a8b4c8", fontWeight: i === 0 ? 600 : 400 }}>
-              {line}
+        <div className="odfp-fields">
+          <span className="odfp-fields-label">Fields - hover for details</span>
+          {fields.map((f) => (
+            <div
+              key={f.key}
+              className={`odfp-pill ${hoveredCol === f.key || hoveredPill === f.key ? 'is-highlighted' : ''}`}
+              onMouseEnter={() => setHoveredPill(f.key)}
+              onMouseLeave={() => setHoveredPill(null)}
+            >
+              {f.key}
+              {hoveredPill === f.key && f.note && (
+                <div className="odfp-tooltip">
+                  {f.note}
+                  <div className="odfp-tooltip-arrow" />
+                </div>
+              )}
             </div>
           ))}
-        </pre>
-      </details>
-    </div>
+        </div>
+
+        <div className="odfp-table-wrap">
+          <table className="odfp-table">
+            <thead>
+              <tr>
+                {fields.map((f) => (
+                  <th
+                    key={f.key}
+                    className={`odfp-th ${hoveredCol === f.key || hoveredPill === f.key ? 'is-highlighted' : ''}`}
+                    onMouseEnter={() => setHoveredCol(f.key)}
+                    onMouseLeave={() => setHoveredCol(null)}
+                  >
+                    {f.key}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((row, rowIdx) => (
+                <tr key={rowIdx} className={rowIdx % 2 === 0 ? 'odfp-row-even' : 'odfp-row-odd'}>
+                  {fields.map((f) => {
+                    const isEmpty = !row[f.key];
+                    const isHighlighted = hoveredCol === f.key || hoveredPill === f.key;
+                    let tdClass = 'odfp-td';
+                    if (isEmpty) tdClass += ' is-empty';
+                    if (isHighlighted) tdClass += rowIdx % 2 === 0 ? ' is-highlighted' : ' is-highlighted-alt';
+                    return (
+                      <td
+                        key={f.key}
+                        className={tdClass}
+                        onMouseEnter={() => setHoveredCol(f.key)}
+                        onMouseLeave={() => setHoveredCol(null)}
+                      >
+                        {row[f.key] || "-"}
+                      </td>
+                    );
+                  })}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <details className="odfp-details">
+          <summary className="odfp-summary">
+            <svg className="odfp-summary-icon" width="12" height="12" viewBox="0 0 12 12" fill="none">
+              <path d="M2 4L6 8L10 4" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+            View raw CSV
+          </summary>
+          <pre className="odfp-raw">
+            {csvString.split("\n").map((line, i) => (
+              <div key={i} className={i === 0 ? 'odfp-raw-header' : 'odfp-raw-row'}>
+                {line}
+              </div>
+            ))}
+          </pre>
+        </details>
+      </div>
+    </>
   );
-}
+};
