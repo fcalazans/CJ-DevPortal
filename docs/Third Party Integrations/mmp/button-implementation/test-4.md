@@ -49,7 +49,7 @@ Button supports in-app action tracking through the Reach integration, enabling t
 <Callout icon="🔔" theme="default">
   ### **Note**
 
-  For detailed implementation steps, contact your CJ Client Integration Engineer.
+  Ask your CJ account representative to open a ticket on your behalf.
 </Callout>
 
 ***
@@ -72,7 +72,7 @@ Button's SMS integration re-engages customers who visit your site but don't imme
 <Callout icon="🔔" theme="default">
   ### **Note**
 
-  For detailed implementation steps, contact your CJ Client Integration Engineer.
+  Ask your CJ account representative to open a ticket on your behalf.
 </Callout>
 
 ***
