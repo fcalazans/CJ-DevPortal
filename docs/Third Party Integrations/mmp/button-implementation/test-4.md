@@ -41,7 +41,7 @@ Button supports in-app action tracking through the Reach integration, enabling t
 <Callout icon="🔔" theme="default">
   ### **Note**
 
-  Ask your CJ account representative to open a ticket on your behalf.
+  Ask your CJ account representative to open a ticket on your behalf. A dedicated client integration engineer will be assigned to the case and provide you your unique required account ID and action ID values.
 </Callout>
 
 ***
