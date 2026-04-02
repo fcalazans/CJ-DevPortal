@@ -37,7 +37,7 @@ Button integration enables mobile tracking for CJ advertisers, redirecting traff
 
 Button supports in-app action tracking through the Reach integration, enabling tracking of sales and installs for both iOS and Android applications.
 
-**Setup Requirements:**
+**Getting Started**
 
 <StepList
   color="#025450"
@@ -58,7 +58,9 @@ Button supports in-app action tracking through the Reach integration, enabling t
 
 Button's SMS integration re-engages customers who visit your site but don't immediately convert.
 
-**Customer Journey:**
+***
+
+### Getting Started
 
 <StepList
   color="#293990"
@@ -66,8 +68,6 @@ Button's SMS integration re-engages customers who visit your site but don't imme
     { n: "1", body: <>Ask your account representative to open a ticket on your behalf</> },
   ]}
 />
-
-**Setup Requirements:** Data transmission setup from your platform to Button via a CJ support ticket.
 
 <Callout icon="🔔" theme="default">
   ### **Note**
