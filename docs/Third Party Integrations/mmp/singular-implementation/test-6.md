@@ -1,5 +1,5 @@
 ---
-title: ' #Singular S2S In-App Event Tracking for CJ'
+title: ' Singular S2S In-App Event Tracking for CJ'
 deprecated: false
 hidden: true
 metadata:
