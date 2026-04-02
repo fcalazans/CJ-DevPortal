@@ -46,9 +46,7 @@ Button supports in-app action tracking through the Reach integration, enabling t
 <StepList
   color="#025450"
   steps={[
-    { n: "1", body: <>Complete standard iOS and Android action creation in your CJ account.</> },
-    { n: "2", body: <>Configure direct data transmission from your platform to Button.</> },
-    { n: "3", body: <>Submit a CJ support ticket to finalize configuration.</> },
+    { n: "1", body: <>Ask your account representative to open a ticket on your behalf</> },
   ]}
 />
 
@@ -69,12 +67,7 @@ Button's SMS integration re-engages customers who visit your site but don't imme
 <StepList
   color="#293990"
   steps={[
-    { n: "1", body: <>Customer clicks a CJ link and redirects to Button.</> },
-    { n: "2", body: <>Button requests SMS consent from the customer.</> },
-    { n: "3", body: <>Customer redirects to your website (not app).</> },
-    { n: "4", body: <>If the customer doesn't convert, Button sends a follow-up SMS containing a CJ link.</> },
-    { n: "5", body: <>Customer completes purchase through the SMS link.</> },
-    { n: "6", body: <>CJ shares mobile customer data with Button to prevent duplicate engagement.</> },
+    { n: "1", body: <>Ask your account representative to open a ticket on your behalf</> },
   ]}
 />
 
