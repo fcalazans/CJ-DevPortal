@@ -296,9 +296,147 @@ Item-level data is required for Advanced Sale Actions (item-based commissions). 
 
 # Example Data Files
 
-
-
-<br />
+<DataFileExample
+  title="Orders Data File - Sample CSV"
+  meta="UTF-8 · comma-delimited"
+  verticals={{
+    Retail: {
+      description: "Standard e-commerce order with line items, quantities, and subtotals.",
+      fields: [
+        { key: "enterpriseId", note: "Your CJ Enterprise ID." },
+        { key: "actionTrackerId", note: "CJ Action Tracker ID for this transaction type." },
+        { key: "orderId", note: "Your internal unique order identifier." },
+        { key: "cjEvent", note: "CJ click ID captured from the affiliate URL parameter." },
+        { key: "eventDate", note: "ISO 8601 UTC timestamp of the order event." },
+        { key: "amount", note: "Order subtotal excluding tax and shipping." },
+        { key: "currency", note: "ISO 4217 currency code." },
+        { key: "itemSku", note: "Manufacturer or retailer SKU." },
+        { key: "itemQty", note: "Integer quantity of units ordered." },
+        { key: "itemUnitPrice", note: "Unit price at time of purchase." },
+        { key: "itemDiscount", note: "Per-unit discount applied. Use 0.00 if none." },
+        { key: "coupon", note: "Promotional code applied at checkout, if any." },
+      ],
+      rows: [
+        {
+          enterpriseId: "1234567",
+          actionTrackerId: "398210",
+          orderId: "ORD-100421",
+          cjEvent: "abc123def456",
+          eventDate: "2025-06-15T14:22:00Z",
+          amount: "149.98",
+          currency: "USD",
+          itemSku: "SKU-BLK-LG",
+          itemQty: "2",
+          itemUnitPrice: "74.99",
+          itemDiscount: "0.00",
+          coupon: "SUMMER10",
+        },
+        {
+          enterpriseId: "1234567",
+          actionTrackerId: "398210",
+          orderId: "ORD-204532",
+          cjEvent: "abc123def456",
+          eventDate: "2025-06-14T19:11:00Z",
+          amount: "51",
+          currency: "USD",
+          itemSku: "SKU-GRN-SM",
+          itemQty: "4",
+          itemUnitPrice: "24.99",
+          itemDiscount: "20.00",
+          coupon: "SUMMER10",
+        },
+      ],
+    },
+    Travel: {
+      description: "Booking confirmation for flights, hotels, or packages.",
+      fields: [
+        { key: "enterpriseId", note: "Your CJ Enterprise ID." },
+        { key: "actionTrackerId", note: "CJ Action Tracker ID for this transaction type." },
+        { key: "orderId", note: "Your internal unique booking or reservation ID." },
+        { key: "cjEvent", note: "CJ click ID captured from the affiliate URL parameter." },
+        { key: "eventDate", note: "ISO 8601 UTC timestamp of booking confirmation." },
+        { key: "amount", note: "Total booking value before taxes and fees." },
+        { key: "currency", note: "ISO 4217 currency code." },
+        { key: "destinationCountry", note: "Customer service destination country code, per ISO 3166-1 alpha 3 country code (USA, GBR, etc...)." },
+        { key: "startDateTime", note: "Start of item duration (check-out date/time, departure date/time, contract end date/time, etc)." },
+        { key: "endDateTime", note: "End of item duration (check-out date/time, departure date/time, contract end date/time, etc)." },
+        { key: "guests", note: "Total number of travelers or guests on the booking." },
+        { key: "class", note: "Service tier: economy, business, first, standard, premium." },
+      ],
+    rows: [
+      {
+        enterpriseId: "1234567",
+        actionTrackerId: "441820",
+        orderId: "BKG-55021",
+        cjevent: "trvl001abc",
+        eventDate: "2025-06-15T09:10:00Z",
+        amount: "1284.00",
+        currency: "USD",
+        destinationCountry: "GBR",
+        startDateTime: "2025-07-25T00:00:00Z",
+        endDateTime: "2025-08-04T00:00:00Z",
+        guests: "2",
+        class: "economy",
+      },
+      {
+        enterpriseId: "1234567",
+        actionTrackerId: "441820",
+        orderId: "BKG-55022",
+        cjevent: "trvl002xyz",
+        eventDate: "2025-06-15T14:45:00Z",
+        amount: "3450.00",
+        currency: "USD",
+        destinationCountry: "FRA",
+        startDateTime: "2025-09-01T00:00:00Z",
+        endDateTime: "2025-09-08T00:00:00Z",
+        guests: "1",
+        class: "business",
+      },
+    ],
+    },
+    Finance: {
+      description: "Account opening or loan application approval with product and term details.",
+      fields: [
+        { key: "enterpriseId", note: "Your CJ Enterprise ID." },
+        { key: "actionTrackerId", note: "CJ Action Tracker ID for this transaction type." },
+        { key: "orderId", note: "Your internal unique application or account ID." },
+        { key: "cjEvent", note: "CJ click ID captured from the affiliate URL parameter." },
+        { key: "eventDate", note: "ISO 8601 UTC timestamp of account open or approval." },
+        { key: "fundedAmount", note: "Approved credit limit or loan amount in the stated currency." },
+        { key: "currency", note: "ISO 4217 currency code." },
+        { key: "applicationStatus", note: "Accepted values: credit-card, personal-loan, savings, mortgage." },
+        { key: "contractLength", note: "Loan or promotional term length in months." },
+        { key: "apr", note: "Annual percentage rate as a decimal string (e.g. 0.1999 = 19.99%)." },
+      ],
+    rows: [
+      {
+        enterpriseId: "1234567",
+        actionTrackerId: "512930",
+        orderId: "APP-20091",
+        cjevent: "fin001abc",
+        eventDate: "2025-06-15T08:05:00Z",
+        fundedAmount: "10000.00",
+        currency: "USD",
+        applicationStatus: "approved",
+        contractLength: "12",
+        apr: "0.1999",
+      },
+      {
+        enterpriseId: "1234567",
+        actionTrackerId: "512930",
+        orderId: "APP-20092",
+        cjevent: "fin002def",
+        eventDate: "2025-06-15T11:32:00Z",
+        fundedAmount: "25000.00",
+        currency: "USD",
+        applicationStatus: "approved",
+        contractLength: "36",
+        apr: "0.0849",
+      },
+    ],
+    },
+  }}
+/>
 
 <br />
 
