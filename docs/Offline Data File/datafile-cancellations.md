@@ -76,7 +76,9 @@ Bulk file upload is the right choice when you:
   ]}
 />
 
-<NewOrdersDataFile />
+# Example Cancellation Data File
+
+<br />
 
 # File Format Requirements
 
