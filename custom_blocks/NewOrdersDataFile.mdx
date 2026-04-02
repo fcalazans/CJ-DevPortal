@@ -1,9 +1,9 @@
 ---
-name: NewOrdersDataFile
+name: DataFileExample
 ---
 import { useState } from "react";
 
-export const DataFilePreview = ({ verticals, title = "Orders Data File - Sample CSV", meta = "UTF-8 · comma-delimited" }) => {
+export const DataFileExample = ({ verticals, title = "Orders Data File - Sample CSV", meta = "UTF-8 · comma-delimited" }) => {
   const verticalKeys = Object.keys(verticals);
   const [activeVertical, setActiveVertical] = useState(verticalKeys[0]);
   const [hoveredCol, setHoveredCol] = useState(null);
@@ -475,7 +475,7 @@ export const DataFilePreview = ({ verticals, title = "Orders Data File - Sample 
   );
 };
 
-<DataFilePreview
+<DataFileExample
   title="Orders Data File - Sample CSV"
   meta="UTF-8 · comma-delimited"
   verticals={{
