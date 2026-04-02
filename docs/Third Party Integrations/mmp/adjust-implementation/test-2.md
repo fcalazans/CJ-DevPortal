@@ -20,7 +20,7 @@ Enable the native CJ Affiliate Module in Adjust for a simplified, no-encode affi
 
 ***
 
-## CJ Affiliate Module (2025)
+## CJ Affiliate Module in Adjust
 
 Adjust's CJ-specific module simplifies integration by eliminating manual S2S callback encoding.
 
