@@ -25,14 +25,6 @@ Enable mobile tracking for CJ advertisers via Button redirection — supporting 
 
 Button integration enables mobile tracking for CJ advertisers, redirecting traffic through Button's endpoint for enhanced mobile experiences. This integration supports in-app action tracking and SMS campaigns while maintaining standard CJ attribution through `cjevent`.
 
-<IntegrationSteps title="Integration at a Glance">
-  <Step number="01" title="In-App Action Tracking (Reach)" description="Set up iOS and Android action tracking via Button's Reach integration." badgeColor="#34d399" />
-
-  <Step number="02" title="SMS Integration" description="Re-engage customers who visit but don't convert with follow-up SMS via CJ links." badgeColor="#34d399" />
-</IntegrationSteps>
-
-***
-
 ## In-App Action Tracking (Reach)
 
 Button supports in-app action tracking through the Reach integration, enabling tracking of sales and installs for both iOS and Android applications.
