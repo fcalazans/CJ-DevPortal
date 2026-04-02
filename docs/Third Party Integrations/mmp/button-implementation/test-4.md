@@ -29,19 +29,12 @@ Button integration enables mobile tracking for CJ advertisers, redirecting traff
 
 Button supports in-app action tracking through the Reach integration, enabling tracking of sales and installs for both iOS and Android applications.
 
-**Getting Started**
 
-<StepList
-  color="#025450"
-  steps={[
-    { n: "1", body: <>Ask your account representative to open a ticket on your behalf</> },
-  ]}
-/>
 
 <Callout icon="🔔" theme="default">
   ### **Note**
 
-  Ask your CJ account representative to open a ticket on your behalf. A dedicated client integration engineer will be assigned to the case and provide you your unique required account ID and action ID values.
+  Ask your CJ account representative to open a ticket on your behalf. A dedicated client integration engineer will be assigned to the case and provide you your unique required account ID and action ID values to populate the Button template.
 </Callout>
 
 ***
@@ -64,7 +57,7 @@ Button's SMS integration re-engages customers who visit your site but don't imme
 <Callout icon="🔔" theme="default">
   ### **Note**
 
-  Ask your CJ account representative to open a ticket on your behalf.
+  Ask your CJ account representative to open a ticket on your behalf. A dedicated client integration engineer will be assigned to the case and provide you your unique required account ID and action ID values to populate the Button template.
 </Callout>
 
 ***
