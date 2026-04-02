@@ -37,8 +37,6 @@ Button supports in-app action tracking through the Reach integration, enabling t
   If you have a CJ account representative ask them to open a ticket on your behalf. A dedicated client integration engineer will be assigned to the case and provide you your unique required account ID and action ID values to populate the Button template. Otherwise you may submit a case using our <Anchor label="Support Center " target="_blank" href="https://cjaffiliate.my.site.com/advertiser/s/contactsupport">Support Center </Anchor>
 </Callout>
 
-Submit a ticket here - 
-
 ## &#x20;SMS Integration
 
 Button's SMS integration re-engages customers who visit your site but don't immediately convert.
@@ -46,7 +44,7 @@ Button's SMS integration re-engages customers who visit your site but don't imme
 ### **Note**
 
 <Callout icon="🔔" theme="default">
-  Ask your CJ account representative to open a ticket on your behalf. A dedicated client integration engineer will be assigned to the case and provide you your unique required account ID and action ID values to populate the Button template.
+  If you have a CJ account representative ask them to open a ticket on your behalf. A dedicated client integration engineer will be assigned to the case and provide you your unique required account ID and action ID values to populate the Button template. Otherwise you may submit a case using our <Anchor label="Support Center " target="_blank" href="https://cjaffiliate.my.site.com/advertiser/s/contactsupport">Support Center </Anchor>
 </Callout>
 
 ***
@@ -64,8 +62,6 @@ Button's SMS integration re-engages customers who visit your site but don't imme
   ]}
 />
 
-<br />
-
 ### Required URL Parameters
 
 <AdvancedTable
@@ -78,8 +74,6 @@ Button's SMS integration re-engages customers who visit your site but don't imme
     { parameter: "btn_cj_sid",      description: "SID tracking for SMS advertisers",                               example: "{url(sid)}" },
   ]}
 />
-
-<br />
 
 <Callout icon="🔧" theme="default">
   ### **Need Help?**
