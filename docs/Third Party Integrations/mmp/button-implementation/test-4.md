@@ -25,6 +25,8 @@ Enable mobile tracking for CJ advertisers via Button redirection — supporting 
 
 Button integration enables mobile tracking for CJ advertisers, redirecting traffic through Button's endpoint for enhanced mobile experiences. This integration supports in-app action tracking and SMS campaigns while maintaining standard CJ attribution through `cjevent`.
 
+Button tracking is not impacted by Apple's App Tracking Transparency policy or IDFA loss, as Button does not require IDFA or use it for attribution.
+
 ## In-App Action Tracking (Reach)
 
 Button supports in-app action tracking through the Reach integration, enabling tracking of sales and installs for both iOS and Android applications.
