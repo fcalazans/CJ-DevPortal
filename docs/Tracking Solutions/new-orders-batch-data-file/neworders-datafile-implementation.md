@@ -429,7 +429,7 @@ Item-level data is required for Advanced Sale Actions (item-based commissions). 
         eventDate: "2025-06-15T11:32:00Z",
         fundedAmount: "25000.00",
         currency: "USD",
-        applicationStatus: "approved",
+        applicationStatus: "instant_approved",
         contractLength: "36",
         apr: "0.0849",
       },
