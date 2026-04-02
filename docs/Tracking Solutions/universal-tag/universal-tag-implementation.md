@@ -22,8 +22,8 @@ metadata:
   robots: index
 next:
   pages:
-    - slug: how-to-validate-universal-tag
-      title: Testing & Validation
+    - slug: universal-tag-testing-and-validation
+      title: Universal Tag - Testing & Validation
       type: basic
 ---
 # Site Page Tag
