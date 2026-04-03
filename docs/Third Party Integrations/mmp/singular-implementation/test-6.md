@@ -39,19 +39,25 @@ Singular's S2S template supports the following in-app event types for CJ:
 
 ***
 
-Setup Instructions
+### Setup Instructions
 
-Step 1 — Configure Partner Settings in Singular
+#### Step 1 — Configure Partner Settings in Singular
+
+
 Log into your Singular dashboard and navigate to Settings > Partner Configuration. Search for CJ Affiliate and click Configure Postbacks.
 
-Step 2 — Create S2S Postback Templates
+#### Step 2 — Create S2S Postback Templates
+
+
 In the postback configuration screen, click Add New Postback, select the event type you want to track, and configure the postback URL using CJ's endpoint and the required parameters below.
 
 Postback URL structure:
 
 `https://www.emjcd.com/u?CID=[YOUR_CID]&TYPE=[EVENT_TYPE]&OID={transaction_id}&AMOUNT={revenue}&CURRENCY={currency_code}`
 
-Step 3 — Configure Tracking Links
+#### Step 3 — Configure Tracking Links
+
+
 Singular tracking links work across iOS and Android from a single URL. Desktop visitors are redirected to a configurable web fallback.
 
 <StepList
@@ -62,7 +68,8 @@ Singular tracking links work across iOS and Android from a single URL. Desktop v
     { n: "3", body: <span>Set a <strong>web fallback URL</strong> for desktop traffic — typically your homepage. Deep linking is not supported on desktop.</span> },
     { n: "4", body: <span>Save and generate the tracking link. Test it before use.</span> },
   ]}
-  />
+/>
+
 > **Important:** Singular tracking links are designed for mobile traffic only. Always configure a desktop fallback URL to prevent dead-ends for non-mobile visitors.
 
 ***
@@ -104,14 +111,12 @@ If your issue is not listed above, refer to Singular's [Partner Settings Configu
 
 ## Resources
 
-- [Singular: Postback Macros Reference](https://support.singular.net/hc/en-us/articles/115004063323-Postback-Macros-and-Passthrough-Parameters-for-Ad-Networks)
-- [Singular: Partner Configuration Guide](https://support.singular.net/hc/en-us/articles/360053018851-How-to-Configure-Partner-Settings-and-Postbacks)
+* [Singular: Postback Macros Reference](https://support.singular.net/hc/en-us/articles/115004063323-Postback-Macros-and-Passthrough-Parameters-for-Ad-Networks)
+* [Singular: Partner Configuration Guide](https://support.singular.net/hc/en-us/articles/360053018851-How-to-Configure-Partner-Settings-and-Postbacks)
 
 <Callout icon="🔧" theme="default">
   **Need Help?**
   Contact your CJ Client Integration Engineer for assistance with postback configuration, parameter mapping, or credential questions. You can also submit a request via our <Anchor label="Support Center" target="_blank" href="https://cjaffiliate.my.site.com/advertiser/s/contactsupport">Support Center</Anchor>.
 </Callout>
-
-
 
 <br />
