@@ -24,7 +24,18 @@ Scope: Singular supports simple sale and simple lead actions only. Complex event
 
 ## What You Can Track
 
+<br />
 
+Singular's S2S template supports the following in-app event types for CJ:
+
+<AdvancedTable
+  data={[
+{ "Event Type": "App Downloads",             "Action Type": "Simple Sale", "Use Case": "Track acquisition campaigns driven by publisher traffic" },
+{ "Event Type": "Membership Sign-ups",        "Action Type": "Simple Lead", "Use Case": "Measure conversion from install to registration" },
+{ "Event Type": "Membership Authentication",  "Action Type": "Simple Lead", "Use Case": "Track returning user logins and re-engagement" },
+{ "Event Type": "Purchase Events",            "Action Type": "Simple Sale", "Use Case": "Monitor in-app revenue and ROI per publisher" },
+]}
+/>
 
 ***
 
