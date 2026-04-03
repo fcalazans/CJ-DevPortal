@@ -39,4 +39,17 @@ Singular's S2S template supports the following in-app event types for CJ:
 
 ***
 
-<br />
+Setup Instructions
+
+
+
+Step 1 — Configure Partner Settings in Singular
+Log into your Singular dashboard and navigate to Settings > Partner Configuration. Search for CJ Affiliate and click Configure Postbacks.
+
+
+Step 2 — Create S2S Postback Templates
+In the postback configuration screen, click Add New Postback, select the event type you want to track, and configure the postback URL using CJ's endpoint and the required parameters below.
+
+Postback URL structure:
+
+https://www.emjcd.com/u?CID=[YOUR_CID]&TYPE=[EVENT_TYPE]&OID={transaction_id}&AMOUNT={revenue}&CURRENCY={currency_code}
