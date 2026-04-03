@@ -62,6 +62,56 @@ Singular tracking links work across iOS and Android from a single URL. Desktop v
     { n: "3", body: <span>Set a <strong>web fallback URL</strong> for desktop traffic — typically your homepage. Deep linking is not supported on desktop.</span> },
     { n: "4", body: <span>Save and generate the tracking link. Test it before use.</span> },
   ]}
+  />
+> **Important:** Singular tracking links are designed for mobile traffic only. Always configure a desktop fallback URL to prevent dead-ends for non-mobile visitors.
+
+***
+
+## Testing Your Integration
+
+Before going live, complete all steps below and verify each item in the validation checklist.
+
+### Test Procedure
+
+<StepList
+  color="#025450"
+  steps={[
+    { n: "1", body: <span>Install your app on a test device.</span> },
+    { n: "2", body: <span>Complete the tracked action (sign-up, purchase, etc.).</span> },
+    { n: "3", body: <span>Check <strong>Singular's Events Log</strong> (Dashboard &gt; Events) within 5–10 minutes and confirm the event appears.</span> },
+    { n: "4", body: <span>Verify the postback status is <code>200</code> in the postback log.</span> },
+    { n: "5", body: <span>Confirm the event appears in CJ reporting within 24 hours.</span> },
+  ]}
 />
+
+***
+
+## Troubleshooting
+
+<AdvancedTable
+  data={[
+    { "Issue": "Events not appearing in Singular",          "Possible Cause": "SDK not properly initialized",          "Solution": "Verify SDK integration and confirm your API key is correct" },
+    { "Issue": "Postbacks failing (400/500 errors)",        "Possible Cause": "Incorrect parameter mapping",           "Solution": "Review postback URL configuration and parameter syntax" },
+    { "Issue": "Events in Singular but not in CJ",          "Possible Cause": "Postback template misconfigured",       "Solution": "Check CJ endpoint URL and all required parameters" },
+    { "Issue": "Revenue tracking inaccurate",               "Possible Cause": "Currency mismatch",                     "Solution": "Ensure currency_code matches the transaction currency" },
+    { "Issue": "Desktop users not redirecting correctly",   "Possible Cause": "No fallback URL configured",            "Solution": "Set a web fallback URL in Singular's link settings" },
+  ]}
+/>
+
+If your issue is not listed above, refer to Singular's [Partner Settings Configuration Guide](https://support.singular.net/hc/en-us/articles/360053018851-How-to-Configure-Partner-Settings-and-Postbacks) or contact support below.
+
+***
+
+## Resources
+
+- [Singular: Postback Macros Reference](https://support.singular.net/hc/en-us/articles/115004063323-Postback-Macros-and-Passthrough-Parameters-for-Ad-Networks)
+- [Singular: Partner Configuration Guide](https://support.singular.net/hc/en-us/articles/360053018851-How-to-Configure-Partner-Settings-and-Postbacks)
+
+<Callout icon="🔧" theme="default">
+  **Need Help?**
+  Contact your CJ Client Integration Engineer for assistance with postback configuration, parameter mapping, or credential questions. You can also submit a request via our <Anchor label="Support Center" target="_blank" href="https://cjaffiliate.my.site.com/advertiser/s/contactsupport">Support Center</Anchor>.
+</Callout>
+
+
 
 <br />
