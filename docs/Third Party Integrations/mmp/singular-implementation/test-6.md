@@ -7,8 +7,15 @@ metadata:
 ---
 Set up server-to-server postback tracking for CJ through Singular to track in-app events including app downloads, sign-ups, logins, and purchases.
 
- 
-**Prerequisites:** Active Singular account with admin access, CJ advertiser credentials, app integrated with Singular SDK
+<br />
+
+<PreflightNote
+  items={[
+"You must have an active Singular account with admin access before starting.",
+"Your app must already be integrated with the Singular SDK.",
+"You will need your CJ advertiser account credentials to configure postback endpoints.",
+]}
+/>
 
 ***
 
