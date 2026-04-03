@@ -24,8 +24,6 @@ Scope: Singular supports simple sale and simple lead actions only. Complex event
 
 ## What You Can Track
 
-<br />
-
 Singular's S2S template supports the following in-app event types for CJ:
 
 <AdvancedTable
@@ -41,13 +39,11 @@ Singular's S2S template supports the following in-app event types for CJ:
 
 ### Setup Instructions
 
-#### Step 1 — Configure Partner Settings in Singular
-
+**Step 1 — Configure Partner Settings in Singular**
 
 Log into your Singular dashboard and navigate to Settings > Partner Configuration. Search for CJ Affiliate and click Configure Postbacks.
 
-#### Step 2 — Create S2S Postback Templates
-
+**Step 2 — Create S2S Postback Templates**
 
 In the postback configuration screen, click Add New Postback, select the event type you want to track, and configure the postback URL using CJ's endpoint and the required parameters below.
 
@@ -55,8 +51,7 @@ Postback URL structure:
 
 `https://www.emjcd.com/u?CID=[YOUR_CID]&TYPE=[EVENT_TYPE]&OID={transaction_id}&AMOUNT={revenue}&CURRENCY={currency_code}`
 
-#### Step 3 — Configure Tracking Links
-
+**Step 3 — Configure Tracking Links**
 
 Singular tracking links work across iOS and Android from a single URL. Desktop visitors are redirected to a configurable web fallback.
 
