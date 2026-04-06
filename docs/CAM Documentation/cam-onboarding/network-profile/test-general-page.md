@@ -79,7 +79,7 @@ Welcome to your **Network Profile** setup. This page walks you through each requ
   rows={[
     {
       field: "Logo",
-      description: "Upload a 150×40 JPG or GIF file. A logo must be uploaded before you can save any other changes to Program Settings. You may use a temporary image initially — just replace it with your official company logo before requesting Activation.",
+      description: "Upload a 150×40 JPG, PNG, or GIF file. A logo must be uploaded before you can save any other changes to Program Settings.",
       required: "Required"
     },
     {
