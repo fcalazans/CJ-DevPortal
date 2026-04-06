@@ -43,7 +43,7 @@ next:
       title: Clone Terms
       type: basic
 ---
-## Network Profile
+# Network Profile
 
 Welcome to your **Network Profile** setup. This page walks you through each required section needed to complete before requesting Activation.
 
@@ -131,23 +131,9 @@ Welcome to your **Network Profile** setup. This page walks you through each requ
   searchKeys={["field", "description"]}
 />
 
-***
+<br />
 
-## Keywords
 
-<SectionWhite>
-  Keywords are words and phrases that **publishers use to search for your program in the CJ network.**
-
-  **Guidelines:**
-
-  * Enter as many keywords and phrases as needed within a **400 character limit**
-  * Separate each keyword or phrase with a comma (e.g., `marketing, business to business marketing, global`)
-  * Keywords must contain **two or more consonants** — for example, `mp3` is valid, whereas `moo` is not
-  * Always **include your company name** as a keyword
-  * Include nicknames for your brand, popular product categories, and terms potential publishers might associate with you
-
-  > **Important:** As a general rule, you may not use another company's trademark (e.g., their company name) as a keyword without their permission. CJ prohibits the use of any company name other than your own. Advertisers violating this policy risk deactivation from the CJ network.
-</SectionWhite>
 
 <Callout theme="default">
   Once all Program Settings fields are complete, refer to the [Program Settings article](https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099) for full details on saving and updating your configuration.
