@@ -1,5 +1,5 @@
 ---
-title: New Advertiser Onboarding Guide
+title: New Advertiser - Onboarding Guide
 deprecated: false
 hidden: true
 metadata:
