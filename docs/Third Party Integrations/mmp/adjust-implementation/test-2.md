@@ -83,5 +83,8 @@ Review Adjust's ATT documentation to understand how this impacts your integratio
     <span style={{ fontSize: "11px", fontWeight: 700, color: "#025450", textTransform: "uppercase", letterSpacing: "0.08em" }}>Need Help?</span>
   </div>
 
-  <div style={{ fontSize: "14px", color: "#374151", lineHeight: 1.7 }}>Contact your <strong>CJ Client Integration Engineer</strong> for assistance with callback construction, placeholder mapping, or end-to-end testing. You can also reach the integrations team at <a href="mailto:integrationsupport@cj.com">[integrationsupport@cj.com](mailto:integrationsupport@cj.com)</a>.</div>
+<Callout icon="🔧" theme="default">
+  **Need Help?**
+  Contact your CJ Client Integration Engineer for assistance with postback configuration, parameter mapping, or credential questions. You can also submit a request via our <Anchor label="Support Center" target="_blank" href="https://cjaffiliate.my.site.com/advertiser/s/contactsupport">Support Center</Anchor>.
+  </Callout>
 </div>
