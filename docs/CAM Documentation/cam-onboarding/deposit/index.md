@@ -53,7 +53,7 @@ next:
 
 <br />
 
-### Currency-Specific Remittance Information
+## Currency-Specific Remittance Information
 
 <SectionWhite>
   **US Advertisers Accepted Payment Methods:**
