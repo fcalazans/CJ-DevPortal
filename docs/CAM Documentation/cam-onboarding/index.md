@@ -37,7 +37,7 @@ next:
       title: Branded Signup Pages
       type: basic
 ---
-### Your CJ Onboarding Team
+**Your CJ Onboarding Team**
 
 <SectionWhite>
   When you begin setting up your new Advertiser Account on CJ, you'll be assigned a dedicated Onboarding Team to guide you through the integration and setup process. Your team includes two key specialists:
@@ -70,9 +70,9 @@ next:
 **Getting Started**
 
 <SectionWhite>
-You may begin working on, and uploading, materials to your CJ account. Follow the links below for details, examples, and best practices.
-  
-Don't hesitate to reach out to your Onboarding Team with any questions or concerns during your setup process. They're here to ensure your successful launch on the CJ network.
+  You may begin working on, and uploading, materials to your CJ account. Follow the links below for details, examples, and best practices.
+
+  Don't hesitate to reach out to your Onboarding Team with any questions or concerns during your setup process. They're here to ensure your successful launch on the CJ network.
 
   # [Deposit](https://docs.cj.com/docs/deposit)
 
