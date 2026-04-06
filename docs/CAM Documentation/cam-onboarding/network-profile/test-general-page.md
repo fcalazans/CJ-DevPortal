@@ -45,14 +45,14 @@ next:
 ---
 ## Network Profile
 
-Welcome to your **Network Profile** setup. This page walks you through each required section needed to complete before requesting Activation. 
+Welcome to your **Network Profile** setup. This page walks you through each required section needed to complete before requesting Activation.
 
 ***
 
 ## Before You Begin
 
 <SectionWhite>
-  Your Network Profile is the first thing publishers see when evaluating your program. A complete, accurate profile increases your visibility and helps you recruit the right partners. The fields below are organized in the order you'll encounter them in the **Program Settings** area.
+  Your Network Profile is the first thing publishers see when evaluating your program. A complete and accurate profile helps you recruit the right partners.
 
   To access your Network Profile, navigate to: **Settings (Gear icon, top right) → Network Profile**
 </SectionWhite>
