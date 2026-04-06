@@ -211,7 +211,7 @@ export const adjustLogo = (
     items={[
       {
         name: "Kochava",
-        icon: kochavaLogo,
+        //icon: kochavaLogo,
         content: kochavaContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/kochava",
@@ -220,7 +220,7 @@ export const adjustLogo = (
       },
       {
         name: "Branch",
-        icon: branchLogo,
+        //icon: branchLogo,
         content: branchContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/branch",
@@ -229,7 +229,7 @@ export const adjustLogo = (
       },
       {
         name: "Adjust",
-        icon: adjustLogo,
+        //icon: adjustLogo,
         content: adjustContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/adjust",
@@ -238,7 +238,7 @@ export const adjustLogo = (
       },
       {
         name: "AppsFlyer",
-        icon: appsflyerLogo,
+        //icon: appsflyerLogo,
         content: appsflyerContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/appsflyer",
@@ -247,7 +247,7 @@ export const adjustLogo = (
       },
       {
         name: "Button",
-        icon: buttonLogo,
+        //icon: buttonLogo,
         content: buttonContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/button",
@@ -256,7 +256,7 @@ export const adjustLogo = (
       },
 			{
         name: "Tune",
-        icon: tuneLogo,
+        //icon: tuneLogo,
         content: tuneContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/tune",
@@ -265,7 +265,7 @@ export const adjustLogo = (
       },
       {
         name: "Singular",
-        icon: singularLogo,
+        //icon: singularLogo,
         content: singularContent,
         primaryLabel: "View Integration Guide →",
         primaryUrl: "https://docs.cj.com/docs/singular",
