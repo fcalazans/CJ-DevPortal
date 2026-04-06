@@ -149,6 +149,7 @@ Welcome to your **Network Profile** setup. This page walks you through each requ
   * **About your company** — a brief overview (your website's "About Us" section works well)
   * **Commission structure** — clearly state the rate you're offering
   * **AOV** — Good for publihsers to understand
+* **Target Demographic** - lets publishers understand what type of customers you're trying to reach. 
   * **Product feed availability** — let publishers know if you offer a product feed and how often it is updated
 
   Navigate to your Program Description via: **Settings (Gear icon) → Network Profile → Program Description**
