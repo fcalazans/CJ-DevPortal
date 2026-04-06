@@ -148,10 +148,8 @@ Welcome to your **Network Profile** setup. This page walks you through each requ
 
   * **About your company** — a brief overview (your website's "About Us" section works well)
   * **Commission structure** — clearly state the rate you're offering
-  * **Special terms and conditions** — any restrictions publishers should know about
-  * **Tiered commission structure** — if applicable, outline your tiers
-  * **Bonuses or performance incentives** — highlight any extra earning opportunities
-  * **Product feed availability** — let publishers know if you offer a product feed
+  * **AOV** — Good for publihsers to understand
+  * **Product feed availability** — let publishers know if you offer a product feed and how often it is updated
 
   Navigate to your Program Description via: **Settings (Gear icon) → Network Profile → Program Description**
 </SectionWhite>
