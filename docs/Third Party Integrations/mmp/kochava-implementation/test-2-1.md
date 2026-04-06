@@ -3,6 +3,19 @@ title: Test 2
 deprecated: false
 hidden: true
 metadata:
+  title: Test
+  description: >-
+    How to set up Kochava configurations to tracking in CJ, and how to utilize
+    Kochava Smartlinks.
+  keywords:
+    - kochava
+    - smartlinks
+    - postback
+    - vertical parameters
+    - ATT
+    - SDK
+    - smartlink
+    - smartlinks
   robots: index
 ---
 <br />
