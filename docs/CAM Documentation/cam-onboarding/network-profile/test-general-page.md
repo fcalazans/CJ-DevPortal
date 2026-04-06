@@ -133,8 +133,6 @@ Welcome to your **Network Profile** setup. This page walks you through each requ
 
 <br />
 
-
-
 <Callout theme="default">
   Once all Program Settings fields are complete, refer to the [Program Settings article](https://cjaffiliate.my.site.com/advertiser/s/article/Changing-Your-Program-Settings-4777099) for full details on saving and updating your configuration.
 </Callout>
@@ -149,7 +147,7 @@ Welcome to your **Network Profile** setup. This page walks you through each requ
   A strong description should include:
 
   * **About your company** — a brief overview (your website's "About Us" section works well)
-  * **Commission rate** — clearly state the rate you're offering
+  * **Commission structure** — clearly state the rate you're offering
   * **Special terms and conditions** — any restrictions publishers should know about
   * **Tiered commission structure** — if applicable, outline your tiers
   * **Bonuses or performance incentives** — highlight any extra earning opportunities
