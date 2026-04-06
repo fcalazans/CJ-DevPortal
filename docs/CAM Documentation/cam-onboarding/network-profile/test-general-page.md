@@ -88,9 +88,9 @@ Welcome to your **Network Profile** setup. This page walks you through each requ
       required: "Required"
     },
     {
-      field: "Website Info URL",
-      description: "A URL to a page on your site that describes your CJ Affiliate program. Great for promoting the affiliate channel to customers with blogs. If you don't have a dedicated affiliate page, enter your main website URL.",
-      required: "Optional"
+      field: "Publisher Info Website",
+      description: "A URL to a page on your site that describes your CJ program. If you don't have a dedicated affiliate page, enter your main website URL.",
+      required: "Required"
     },
     {
       field: "Primary Language",
@@ -104,12 +104,12 @@ Welcome to your **Network Profile** setup. This page walks you through each requ
     },
     {
       field: "Social Media Presence",
-      description: "Your company's X (Twitter), Facebook, Blog, or LinkedIn pages. These help publishers learn more about your brand before joining your program.",
+      description: "Your company's X, Facebook, Blog, or LinkedIn pages. These help publishers learn more about your brand before joining your program. If your Company has other Social Media platforms that are not included in CJ, you may still add in place of available platform fields",
       required: "Optional"
     },
     {
       field: "Keywords",
-      description: "Words and phrases publishers use to find your program. Up to 400 characters, comma-separated. Include your brand name, nicknames, and popular product categories. You may not use another company's trademarked name as a keyword.",
+      description: "Words and phrases publishers use to find your program within CJ. Up to 400 characters, comma-separated. Include your brand name, nicknames, and popular product categories. You may not use another company's trademarked name as a keyword.",
       required: "Required"
     },
     {
