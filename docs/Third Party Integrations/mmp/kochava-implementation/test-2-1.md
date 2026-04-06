@@ -84,9 +84,7 @@ Create actions in CJ as you would for pixel tracking — the same action setup p
     { n: "7", body: <>Enter your <strong>CID</strong>, specify the <strong>TYPE</strong> (action ID) for the event, and input the <strong>Signature</strong> value. These values are provided by your CJ integration engineer.</> },
     { n: "8", body: <>Click <strong>Save</strong>. Repeat for each in-app event you want to track.</> },
   ]}
-/>
-
-> <img src="https://wiki.cnvrmedia.net/download/attachments/225746582/kochava_1.png?version=1&modificationDate=1774900711621&api=v2"/>
+  />
 
 ## Postback Parameters
 
@@ -559,8 +557,6 @@ When using S2S integration, privacy profile rules **do not apply automatically**
     },
   ]}
 />
-
-> **📸 Visual:** Flowchart showing the ATT decision tree — opted-in path (full IDFA, standard tracking) vs. opted-out path (no IDFA, SKAdNetwork, privacy profile rules).
 
 ## Customize Privacy Profiles (Optional)
 
