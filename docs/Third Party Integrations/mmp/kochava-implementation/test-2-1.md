@@ -86,7 +86,7 @@ Create actions in CJ as you would for pixel tracking — the same action setup p
   ]}
 />
 
-> **📸 Visual:** Screenshot of the Kochava postback configuration form with CJ Affiliate selected and CID/TYPE/Signature fields populated.
+> <img src="https://wiki.cnvrmedia.net/download/attachments/225746582/kochava_1.png?version=1&modificationDate=1774900711621&api=v2"/>
 
 ## Postback Parameters
 
