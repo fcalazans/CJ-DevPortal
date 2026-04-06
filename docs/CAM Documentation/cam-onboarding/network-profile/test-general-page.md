@@ -45,7 +45,7 @@ next:
 ---
 ## Network Profile
 
-Welcome to your **Network Profile** setup. This page walks you through every section you'll need to complete before requesting Activation on the CJ Affiliate network. Work through each section below — once all fields are filled out, you'll be ready to go live.
+Welcome to your **Network Profile** setup. This page walks you through each required section needed to complete before requesting Activation. 
 
 ***
 
