@@ -13,193 +13,269 @@ metadata:
     postbacks, test appsflyer cj, troubleshoot cj integration
   robots: index
 ---
-# AppsFlyer-CJ Integration Guide
-
-&#x20;&#x20;
-
-## Overview
-
-This guide walks through integrating CJ tracking with AppsFlyer's mobile measurement platform (MMP). After completing this integration, you'll be able to track customer app installs and in-app events through CJ's affiliate network.
-
-## Prerequisites
-
-Before starting the integration:
-
-* **AppsFlyer Account**: Ensure you have admin access to your AppsFlyer dashboard
-* **CJ Network Account**: Active CJ advertiser account
-* **Mobile App**: iOS and/or Android app with AppsFlyer SDK installed
-* **Commission Structure**: Defined commission rates for installs and in-app events
-
-## Step 1: Request Integration IDs from CJ
-
-Contact CJ Support Center with the following information:
-
-**Events for Commission**
-
-* App installs
-* Specific in-app events (e.g., purchases, registrations, subscriptions)
-
-**Attribution Confirmation**
-
-* Confirm you'll pay commissions for events from users with existing app installations
-* Note: AppsFlyer defaults to new customer acquisition only unless `is_retargeting=true` is included
-
-CJ will provide:
-
-* CID (Company ID)
-* Signature (Optional)
-* Action IDs for each event type
-
-## Step 2: Enable CJ Integration in AppsFlyer
-
-### Access Partner Marketplace
-
-1. Navigate to **Collaboration > Partner Marketplace** in AppsFlyer
-2. Search using CJ's PID: `cj_int`
-3. Select the CJ integration
-
-### Activate the Integration
-
-For each app (iOS and Android):
-
-1. Go to the **Integration** tab
-2. Toggle **Activate partner** to ON
-3. Navigate to **Active Integrations** and find CJ
-4. Under **Permissions** tab, toggle **Ad network permissions** to ON
-
-![](https://files.readme.io/2710dc233f78be2cb3918970d0b40552198e2f20803f18dbeedf9e0c7bcf8a3c-AppsFlyer_8.jpg)
-
-To add permissions to a specific user, use the [integrations@cj.com](mailto:integrations@cj.com)  email.
-
-**💡 Tip**: Enabling view permissions allows CJ to assist with troubleshooting and optimization. For more details on partner permissions, see AppsFlyer's Help Center article [Set up an integrated partner](https://support.appsflyer.com/hc/en-us/articles/4410395957521-Set-up-an-integrated-partner#permissions-tab)
-
-## Step 3: Configure Postback Settings
-
-### Important: Disable Advanced Privacy
-
-CJ's integration currently doesn't support Advanced Privacy for iOS 14.5+ users. Follow these instructions for disabling Advanced Privacy:
-
-1. Locate **Advanced Privacy** settings
-2. Toggle to **OFF**
-3. To toggle Advanced Privacy off, the App Settings must have Aggregated Advanced Privacy off. Contact your AppsFlyer account administrator if you lack permissions.
-
-   ![](https://files.readme.io/957f9e0d381d017950ff137f2bf17c05824572cd0c6de49c332ba09c6447e4e3-AppsFlyer_2.jpg)
-
-   **⚠️ Warning**: With Advanced Privacy ON, user-level data and fraud reports won't be available for non-consenting iOS users. Learn more about [Aggregated Advanced Privacy framework](https://support.appsflyer.com/hc/en-us/articles/360018515798-Aggregated-Advanced-Privacy-framework#controlling-aap)
-
-   <br />
-
-### General Settings Configuration
-
-| Field                | Value                            | Description                                   |
-| -------------------- | -------------------------------- | --------------------------------------------- |
-| **CID**              | \[CJ-provided value]             | Your unique CJ Company ID                     |
-| **Action ID (Type)** | \[CJ-provided Install Action ID] | Identifies app install events, provided by CJ |
-| **Signature**        | \[CJ-provided value - Optional]  | Additional security parameter provided by CJ  |
-| **Event Name**       | Install                          | Keep as default                               |
-| **Sending Option**   | This partner only                | Keep as default                               |
-
-<Image align="center" src="https://files.readme.io/ef2147b7f3c0adbe0cf174aaf82f5b7cfd0ce1383d0ccf5e953bc0d30541c945-AppsFlyer4.jpg" />
-
-![](https://files.readme.io/6419a0f3dd178e8df80a224646044712c58a7d682505e8b3a3ecdce90898dba1-AppsFlyer5.jpg)
-
-<br />
-
-### In-App Event Configuration
-
-1. **Add CJ IDs**: Enter the same CID and Signature (if applicable)
-2. **Enable Postbacks**:
-   * Toggle **In-app event postback** to ON
-   * Set postback window ≥ your CJ Program Terms' Action Referral Period\
-     **Best Practice**: Use a longer window in AppsFlyer and control the actual referral period in CJ Program Terms
-3. **Add Events**: Click **Add Event** for each in-app event:
-
-| Field                       | Configuration                             |
-| --------------------------- | ----------------------------------------- |
-| **AppsFlyer event**         | Select from dropdown (e.g., af\_purchase) |
-| **Mapped to partner event** | Enter CJ-provided Action ID               |
-| **For users from**          | This partner only                         |
-| **Including**               | Values & revenue                          |
-
-4. Click **Save Integration**
-
-![](https://files.readme.io/738db435ceb5b7beb81e731e60cc44a0f731508a0c58a2afd43c8bb67fcf065e-AppsFlyer7.jpg)
-
-<br />
-
-## Step 4: Generate Attribution Link
-
-### Create OneLink
-
-1. Navigate to the **Attribution link** tab
-2. Select **Use OneLink** under attribution link type
-3. Copy the URL from **Click attribution link** field
-4. Send this URL to your CJ Integration team
-
-The CJ team will:
-
-* Add necessary attribution parameters
-* Include retargeting parameters if needed
-* Provide test links for validation
-
-**📱 Note**: OneLink ensures proper routing to desktop web, in-app, or app stores based on user context. For detailed information, see [Attribution link structure and parameters](https://support.appsflyer.com/hc/en-us/articles/207447163-Attribution-link-structure-and-parameters)
-
-## Step 5: Test Your Integration
-
-### Testing Checklist
-
-Perform these tests for both iOS and Android:
-
-1. **Install Test**
-
-* Use the CJ-provided test link
-* Complete a fresh app install
-* Verify postback receipt with CJ team
-
-2. **In-App Event Tests**
-
-* Trigger each configured event
-* Confirm revenue values pass correctly
-* Validate attribution windows
-
-### Verification Process
-
-1. Complete all test scenarios
-2. Document test results including:
-   * Device types used
-   * Event timestamps
-   * Any error messages
-3. Notify CJ Integration team
-4. CJ confirms postback receipt from AppsFlyer
-
-**📖 Note**: For comprehensive testing guidance, see AppsFlyer's article on [testing integrated partners](https://support.appsflyer.com/hc/en-us/articles/4410395957521-Set-up-an-integrated-partner#test-the-integration)
-
-## Troubleshooting
-
-### Common Issues and Solutions
-
-| Issue                         | Solution                                 |
-| ----------------------------- | ---------------------------------------- |
-| **No postbacks received**     | Verify Advanced Privacy is OFF           |
-|                               | Check CID and Action IDs are correct     |
-|                               | Confirm integration is activated         |
-| **Missing revenue data**      | Ensure "Values & revenue" is selected    |
-|                               | Verify SDK is passing revenue parameters |
-| **Attribution window errors** | Check CJ Program Terms referral period   |
-|                               | Ensure AppsFlyer window ≥ CJ window      |
-| **iOS tracking issues**       | Confirm Advanced Privacy is disabled     |
-|                               | Check iOS SDK implementation             |
-
-### Optimization Tips
-
-1. **Event Selection**: Focus on high-value events that align with your business goals
-2. **Attribution Windows**: Start with standard 30-day windows and adjust based on user behavior
-3. **Revenue Tracking**: Always include revenue data for accurate ROI calculation
-4. **Regular Testing**: Test the integration after making any updates to your app or settings to ensure everything continues working as expected
-
-## Additional Resources
-
-* [AppsFlyer: Set up an integrated partner](https://support.appsflyer.com/hc/en-us/articles/4410395957521-Set-up-an-integrated-partner)
-* [AppsFlyer: Attribution link structure and parameters](https://support.appsflyer.com/hc/en-us/articles/207447163-Attribution-link-structure-and-parameters)
-* [AppsFlyer: Aggregated Advanced Privacy framework](https://support.appsflyer.com/hc/en-us/articles/360018515798-Aggregated-Advanced-Privacy-framework)
-* [CJ Support Center](https://support.cj.com/)
+# Pre-requisites
+
+<PreflightNote
+  items={[
+    "Ensure you have admin access to your AppsFlyer dashboard and an active CJ advertiser account.",
+    "Your mobile app (iOS and/or Android) must have the AppsFlyer SDK installed before proceeding.",
+    "Contact CJ Support to obtain your CID (Company ID), Signature (optional), and Action IDs for each event type you intend to track.",
+    "Code examples are provided for reference only. CJ does not guarantee their accuracy for your specific setup."
+  ]}
+/>
+
+# Step 1 — Enable CJ Integration in AppsFlyer
+
+<StepList
+  color="#025450"
+  steps={[
+    { n: "1", body: <>In AppsFlyer, navigate to <strong>Collaboration &gt; Partner Marketplace</strong>.</> },
+    { n: "2", body: <>Search for CJ using the PID: <code>cj_int</code> and select the CJ integration.</> },
+    { n: "3", body: <>For each app (iOS and Android), open the <strong>Integration</strong> tab and toggle <strong>Activate partner</strong> to <strong>ON</strong>.</> },
+    { n: "4", body: <>Navigate to <strong>Active Integrations</strong>, find CJ, and under the <strong>Permissions</strong> tab toggle <strong>Ad network permissions</strong> to <strong>ON</strong>.</> },
+    { n: "5", body: <>To grant permissions to a specific user, add <strong>integrations@cj.com</strong>. Enabling view permissions allows CJ to assist with troubleshooting and optimisation.</> },
+  ]}
+/>
+
+<Image align="center" border={true} width="75% " src="https://files.readme.io/2710dc233f78be2cb3918970d0b40552198e2f20803f18dbeedf9e0c7bcf8a3c-AppsFlyer_8.jpg" className="border" />
+
+# Step 2 — Configure Postback Settings
+
+## Disable Advanced Privacy
+
+CJ's integration does not currently support Advanced Privacy for iOS 14.5+ users. Advanced Privacy must be turned off before configuring postbacks.
+
+<StepList
+  color="#b45309"
+  steps={[
+    { n: "1", body: <>Locate the <strong>Advanced Privacy</strong> settings within the integration.</> },
+    { n: "2", body: <>Toggle <strong>Advanced Privacy</strong> to <strong>OFF</strong>.</> },
+    { n: "3", body: <>If the toggle is unavailable, Aggregated Advanced Privacy must first be disabled at the App Settings level. Contact your AppsFlyer account administrator if you lack the required permissions.</> },
+  ]}
+/>
+
+<Image align="center" border={true} src="https://files.readme.io/957f9e0d381d017950ff137f2bf17c05824572cd0c6de49c332ba09c6447e4e3-AppsFlyer_2.jpg" className="border" />
+
+<div
+  style={{
+    background: "rgba(180,83,9,0.06)", border: "1px solid rgba(251,191,36,0.25)",
+    borderLeft: "3px solid #b45309", borderRadius: "6px",
+    padding: "14px 16px", margin: "8px 0 36px",
+    display: "flex", gap: "12px", alignItems: "flex-start",
+  }}
+>
+  <span style={{ fontSize: "20px", flexShrink: 0, marginTop: "1px" }}>⚠️</span>
+
+  <div>
+    <div style={{ fontSize: "11px", fontWeight: 700, color: "#b45309", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
+      Advanced Privacy Warning
+    </div>
+
+    <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.65, margin: 0 }}>
+      With Advanced Privacy <strong>ON</strong>, user-level data and fraud reports will not be available for non-consenting iOS users. This will impact CJ's ability to attribute and report on affiliate-driven installs from iOS traffic.
+    </p>
+  </div>
+</div>
+
+## General Settings
+
+<StepList
+  color="#293990"
+  steps={[
+    { n: "1", body: <>Within the integration, open the <strong>Integration</strong> tab and locate <strong>General Settings</strong>.</> },
+    { n: "2", body: <>Enter your CJ-provided IDs and configure the fields as described in the table below.</> },
+    { n: "3", body: <>Leave <strong>Event Name</strong> as <code>Install</code> and <strong>Sending Option</strong> as <code>This partner only</code> unless otherwise advised by your CJ team.</> },
+    { n: "4", body: <>Click <strong>Save Integration</strong>.</> },
+  ]}
+/>
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "CID",
+      description: "Your unique CJ Company ID. A static value provided by CJ.",
+      required: "Required",
+      expandable: false,
+    },
+    {
+      name: "Action ID (Type)",
+      description: "Identifies app install events. A static value provided by CJ — one Action ID is issued per event type.",
+      required: "Required",
+      expandable: false,
+    },
+    {
+      name: "Signature",
+      description: "An additional security parameter provided by CJ. Not required for all accounts.",
+      required: "Optional",
+      expandable: false,
+    },
+    {
+      name: "Event Name",
+      description: "The name of the event being tracked. Leave as the default value unless instructed otherwise by CJ.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        allowedValues: [
+          { value: "Install" },
+        ],
+        note: "Keep as default. Changing this value may cause postbacks to be unrecognised by CJ.",
+      },
+    },
+    {
+      name: "Sending Option",
+      description: "Controls which traffic sources send postbacks to CJ.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Enum",
+        allowedValues: [
+          { value: "This partner only" },
+          { value: "All media sources, including organic" },
+        ],
+        note: "Use 'This partner only' as the default. Only change to 'All media sources' if explicitly required by your CJ programme setup.",
+      },
+    },
+  ]}
+/>
+
+<Image align="center" width="55% " src="https://files.readme.io/ef2147b7f3c0adbe0cf174aaf82f5b7cfd0ce1383d0ccf5e953bc0d30541c945-AppsFlyer4.jpg" />
+
+<Image align="center" width="75% " src="https://files.readme.io/6419a0f3dd178e8df80a224646044712c58a7d682505e8b3a3ecdce90898dba1-AppsFlyer5.jpg" />
+
+## In-App Event Configuration
+
+<StepList
+  color="#293990"
+  steps={[
+    { n: "1", body: <>Enter the same <strong>CID</strong> and <strong>Signature</strong> (if applicable) used in General Settings.</> },
+    { n: "2", body: <>Toggle <strong>In-app event postback</strong> to <strong>ON</strong>.</> },
+    { n: "3", body: <>Set the postback window to be <strong>equal to or greater than</strong> the Action Referral Period defined in your CJ Programme Terms. Best practice is to set a longer window in AppsFlyer and control the actual referral period within CJ.</> },
+    { n: "4", body: <>Click <strong>Add Event</strong> for each in-app event you wish to track and configure the fields as described in the table below.</> },
+    { n: "5", body: <>Click <strong>Save Integration</strong>.</> },
+  ]}
+/>
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "AppsFlyer Event",
+      description: "The in-app event as defined in your AppsFlyer SDK implementation. Select from the dropdown.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Enum",
+        allowedValues: [
+          { value: "af_purchase" },
+          { value: "af_complete_registration" },
+          { value: "af_subscribe" },
+        ],
+        note: "The dropdown is populated from events your SDK has already sent to AppsFlyer. If an event is missing, ensure the SDK has fired it at least once.",
+      },
+    },
+    {
+      name: "Mapped to Partner Event",
+      description: "The CJ Action ID that corresponds to this in-app event. Provided by CJ — one Action ID per event type.",
+      required: "Required",
+      expandable: false,
+    },
+    {
+      name: "For Users From",
+      description: "Determines which attributed users trigger a postback to CJ.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Enum",
+        allowedValues: [
+          { value: "This partner only" },
+          { value: "All media sources, including organic" },
+        ],
+        note: "Set to 'This partner only' unless your programme requires broader attribution reporting.",
+      },
+    },
+    {
+      name: "Including",
+      description: "Controls whether revenue and event values are included in the postback sent to CJ.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Enum",
+        allowedValues: [
+          { value: "Values & revenue" },
+          { value: "No values" },
+        ],
+        note: "Always select 'Values & revenue' to ensure accurate commission calculation and ROI reporting in CJ.",
+      },
+    },
+  ]}
+/>
+
+<Image align="center" src="https://files.readme.io/738db435ceb5b7beb81e731e60cc44a0f731508a0c58a2afd43c8bb67fcf065e-AppsFlyer7.jpg" />
+
+# Step 3 — Generate Attribution Link
+
+<StepList
+  color="#025450"
+  steps={[
+    { n: "1", body: <>Within the integration, navigate to the <strong>Attribution link</strong> tab.</> },
+    { n: "2", body: <>Under attribution link type, select <strong>Use OneLink</strong>.</> },
+    { n: "3", body: <>Copy the URL from the <strong>Click attribution link</strong> field.</> },
+    { n: "4", body: <>Send this URL to your <strong>CJ Integration team</strong>. They will append the necessary attribution and retargeting parameters and return test links for validation.</> },
+  ]}
+/>
+
+<div
+  style={{
+    background: "rgba(2,84,80,0.05)", border: "1px solid rgba(2,84,80,0.15)",
+    borderLeft: "3px solid #025450", borderRadius: "6px",
+    padding: "14px 16px", margin: "8px 0 36px",
+    display: "flex", gap: "12px", alignItems: "flex-start",
+  }}
+>
+  <span style={{ fontSize: "20px", flexShrink: 0, marginTop: "1px" }}>📱</span>
+
+  <div>
+    <div style={{ fontSize: "11px", fontWeight: 700, color: "#025450", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
+      About OneLink
+    </div>
+
+    <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.65, margin: 0 }}>
+      OneLink automatically routes users to the correct destination — desktop web, in-app, or the App Store / Google Play — based on the user's device and context. Do not substitute a standard deep link or direct store URL.
+    </p>
+  </div>
+</div>
+
+# Step 4 — Test the Integration
+
+Before activating live affiliate traffic, work with your CJ Integration team to validate postback receipt end-to-end. Perform all tests on both iOS and Android.
+
+<StepList
+  color="#047857"
+  steps={[
+    { n: "1", body: <>Use the CJ-provided test link to perform a <strong>fresh app install</strong> on a test device.</> },
+    { n: "2", body: <>Trigger each <strong>in-app event</strong> configured in Step 2 and confirm revenue values are passing correctly.</> },
+    { n: "3", body: <>Document your test results including device types used, event timestamps, and any error messages encountered.</> },
+    { n: "4", body: <>Share results with your <strong>CJ Integration team</strong> and await confirmation that postbacks have been received from AppsFlyer.</> },
+  ]}
+/>
+
+<div
+  style={{
+    background: "rgba(4,120,87,0.06)", border: "1px solid rgba(52,211,153,0.2)",
+    borderLeft: "3px solid #047857", borderRadius: "6px",
+    padding: "14px 16px", margin: "8px 0 36px",
+    display: "flex", gap: "12px", alignItems: "flex-start",
+  }}
+>
+  <span style={{ fontSize: "20px", flexShrink: 0, marginTop: "1px" }}>🎉</span>
+
+  <div>
+    <div style={{ fontSize: "11px", fontWeight: 700, color: "#047857", textTransform: "uppercase", letterSpacing: "0.07em", marginBottom: "5px" }}>
+      Integration Complete
+    </div>
+
+    <p style={{ fontSize: "13px", color: "#0f172a", lineHeight: 1.65, margin: 0 }}>
+      Once your <strong>CJ Integration Engineering team</strong> confirms postback receipt, your AppsFlyer–CJ integration is ready for live traffic. Remember to retest after any updates to your app or AppsFlyer configuration.
+    </p>
+  </div>
+</div>
