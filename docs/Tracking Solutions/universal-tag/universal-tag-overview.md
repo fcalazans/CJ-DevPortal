@@ -27,13 +27,11 @@ next:
 ---
 # What is the Universal Tag?
 
+The Universal Tag is a lightweight JavaScript tag placed on your website pages. It serves two functions:
 
-  The Universal Tag is a lightweight JavaScript tag placed on your website pages. It serves two functions:
+**Site Page Tracking** — Placed on all pages from the homepage through to the shopping cart, the page visit tag captures browsing activity and enables CJ to understand how affiliate-referred customers navigate your site.
 
-  **Site Page Tracking** — Placed on all pages from the homepage through to the shopping cart, the page visit tag captures browsing activity and enables CJ to understand how affiliate-referred customers navigate your site.
-
-  **Conversion Tracking** — Placed on your order confirmation page, the conversion tag reports completed transactions back to CJ so that affiliate partners are accurately commissioned.
-
+**Conversion Tracking** — Placed on your order confirmation page, the conversion tag reports completed transactions back to CJ so that affiliate partners are accurately commissioned.
 
 # Why Use the Universal Tag?
 
@@ -65,7 +63,9 @@ next:
 
 # Concurrent Tracking
 
-Concurrent tracking runs a server-side backup method alongside the Universal Tag to capture conversions that would otherwise be lost. Ad blockers, browser restrictions, and technical outages can prevent client-side tags from firing — a secondary method fills these gaps and ensures accurate attribution. Choose one of the three options below based on your technical setup.
+Concurrent tracking runs a server-side backup method alongside the Universal Tag to capture conversions that would otherwise be lost. Ad blockers, browser restrictions, and technical outages can prevent client-side tags from firing — a secondary method fills these gaps and ensures accurate attribution. 
+
+Choose one of the three options below based on your technical setup.
 
 <ConcurrentTracking />
 
