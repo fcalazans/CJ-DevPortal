@@ -1,6 +1,5 @@
 ---
 title: Branded Signup Pages
-excerpt: Gear Icon in Top Right>Branded Signup
 deprecated: false
 hidden: true
 metadata:
