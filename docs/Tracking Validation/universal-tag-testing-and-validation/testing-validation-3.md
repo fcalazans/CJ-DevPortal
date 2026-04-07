@@ -51,7 +51,7 @@ The `tag.js` call loads the CJ tracking script on the page. It fires on every pa
   The request URL will be different if you are utilizing the <Anchor label="reverse proxy" target="_blank" href="https://docs.cj.com/docs/reverse-proxy">reverse proxy</Anchor> solution.
 </Callout>
 
-<Image align="center" width="90% " src="https://files.readme.io/96be77369ef777eed2e6717897d682eb6d16cc8e95c287b03e4464374493c04a-Screenshot_2026-04-07_at_5.33.45_AM.png" />
+<Image align="center" border={true} width="90% " src="https://files.readme.io/96be77369ef777eed2e6717897d682eb6d16cc8e95c287b03e4464374493c04a-Screenshot_2026-04-07_at_5.33.45_AM.png" className="border" />
 
 ### Step 2: Verify pageInfo
 
@@ -63,16 +63,7 @@ The `pageInfo` call sends page visit data to CJ. It carries the payload from you
    * **Payload**: response contains data
    * **Enterprise ID**: appears in the payload
 
-**Expected payload:**
-
-```json
-{
-  "sitePage": {
-    "pageType": "homepage",
-    "enterpriseId": "1567039"
-  }
-}
-```
+<Image align="center" border={true} width="90% " src="https://files.readme.io/2319d092eb5c36f54ff052a9e90c92965e5d09a5d631d3cf4ba5bee88e112b22-Screenshot_2026-04-07_at_5.55.45_AM.png" className="border" />
 
 ### Step 3: Verify seteventid
 
@@ -83,30 +74,20 @@ The `seteventid` call stores the `cjevent` cookie from the affiliate click.
    * **Status Code**: `200`
    * This call only fires when a `cjevent` value is present in the URL
 
+<Image align="center" border={true} width="90% " src="https://files.readme.io/9685333e53ba3b7e6afa93ec457d6dc3954a5740fd23cbacb594ad9e475c38be-Screenshot_2026-04-07_at_6.04.49_AM.png" className="border" />
+
 ### Step 4: Verify the Conversion Tag
 
 Navigate to an order confirmation or thank-you page while your test session is active.
 
-1. Clear the filter and type `mczbf`
+1. Clear the filter and type `emjcd`
 2. Confirm the following:
    * A second `pageInfo` call fires for the confirmation page
    * **pageType**: `conversionConfirmation`
    * **orderId**, **amount**, and **cjeventOrder** are present in the payload
 
-**Expected payload:**
-
-```json
-{
-  "order": {
-    "enterpriseId": "1567039",
-    "actionTrackerId": "494152",
-    "orderId": "ORD-2024-001234",
-    "pageType": "conversionConfirmation",
-    "amount": "89.97",
-    "currency": "USD",
-    "cjeventOrder": "7166ddf3b35b11eb834200a10a1eb972"
-  }
-}
-```
+<Image align="center" border={true} width="90% " src="https://files.readme.io/65bd389ea26bfb99f0f7c86671217c0c4ea38bba34bdd8d0eb33ec0e1aac486b-Screenshot_2026-04-07_at_6.11.56_AM.png" className="border" />
 
 ***
+
+<br />
