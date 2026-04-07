@@ -64,7 +64,7 @@ _**To create the Branded Signup page, you must first have the default program te
 <SectionWhite>
   **Signup Page Name** - Name for your Branded Signup Page.
 
-  **Program Terms** - Under Program Terms, you'll find the option to select your Default Program Terms (recommended), which apply to all new partners by default. If you've created additional program terms, they will also be available here.
+  **Program Terms** - You are able to assign the Branded Signup page to specific Program Terms. For the first Branded Signup page we reccomend to select the Default Program Terms option in the dropdown. This will funnell all new partners to the default terms. Additional program terms you create will also be available in the dropdown if needed.
 
   **Publisher Group** - Under Publisher Group, you'll find three default options: Network Recruited Publishers, Your Recruited Publishers, and Your Recruited Influencers. Additionally, if you've created more publisher groups, they will also appear here. This setting lets you choose which group new partners will be added to when they sign up using your branded Signup Link.
 </SectionWhite>
