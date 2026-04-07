@@ -87,7 +87,7 @@ Navigate to an order confirmation or thank-you page while your test session is a
    * **amount**: Subtotal of order
    * **cjeventOrder**: CJ's click-id, present in **cje** cookie
    * If returning Item-Level details, **item**, **quantity**, **amt** are present 
-   * Confirm additional **vertical parameters** are returning, if required
+   * Confirm additional <Anchor label="**vertical parameters**" target="_blank" href="https://docs.cj.com/docs/additional-vertical-parameters">**vertical parameters**</Anchor> are returning, if required
 
 <Image align="center" border={true} width="90% " src="https://files.readme.io/e4316dd79e33959685a07f83a93a11ed21bc0d19bb6eb2d90c27e4de1e4463d6-Screenshot_2026-04-07_at_6.25.14_AM.png" className="border" />
 
