@@ -6,7 +6,7 @@ import React, { useState } from 'react';
 export const LandingPage = () => (
   <>
     <style>{`
-      @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400&display=swap');
+      @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap');
 
       .lp { font-family: DM Sans, sans-serif; max-width: 880px; padding-bottom: 3rem; }
 
@@ -277,4 +277,4 @@ export const LandingPage = () => (
   </>
 );
 
-<LandingPage/>
+<LandingPage />
