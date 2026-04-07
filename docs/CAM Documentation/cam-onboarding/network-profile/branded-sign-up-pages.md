@@ -103,7 +103,7 @@ _**To create the Branded Signup page, you must first have the default program te
 <SectionWhite>
   Once you've finished customizing your Branded Signup page, click the Save Page button in the top right corner to save your changes.
 
-  You have now created a branded signup page. Next, click on Preview Page to see how your page looks visually before sharing it with partners.
+  You have now created a Branded Signup page. Next, click on Preview Page to see how your page looks visually before sharing it with partners.
 
   <Image align="center" src="https://files.readme.io/c307be01af0b15c948adf07a3a585a521b6e8322b033c5a6602d24df46679bfa-BSU_4.png" />
 
