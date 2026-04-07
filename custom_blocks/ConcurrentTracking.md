@@ -4,29 +4,40 @@ name: ConcurrentTracking
 import React from 'react';
 
 export const ConcurrentTracking = () => (
-  <div style={{ fontFamily: "DM Sans, sans-serif", display: "flex", border: "1px solid #e2e8f0", borderRadius: "10px", overflow: "hidden" }}>
-    <a href="https://docs.cj.com/docs/neworders-api-overview" style={{ flex: 1, display: "flex", alignItems: "center", gap: "12px", padding: "14px 18px", textDecoration: "none", borderRight: "1px solid #e2e8f0", background: "#ffffff" }}>
-      <span style={{ fontSize: "20px" }}>⚡</span>
-      <div>
-        <p style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: 0 }}>GraphQL API</p>
-        <p style={{ fontSize: "11px", color: "#64748b", margin: 0 }}>Submit conversions via API</p>
-      </div>
-    </a>
-    <a href="https://docs.cj.com/docs/neworders-datafile-overview" style={{ flex: 1, display: "flex", alignItems: "center", gap: "12px", padding: "14px 18px", textDecoration: "none", borderRight: "1px solid #e2e8f0", background: "#ffffff" }}>
-      <span style={{ fontSize: "20px" }}>📁</span>
-      <div>
-        <p style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: 0 }}>Data File Import</p>
-        <p style={{ fontSize: "11px", color: "#64748b", margin: 0 }}>Upload batch files to CJ</p>
-      </div>
-    </a>
-    <a href="https://docs.cj.com/docs/s2s-overview" style={{ flex: 1, display: "flex", alignItems: "center", gap: "12px", padding: "14px 18px", textDecoration: "none", background: "#ffffff" }}>
-      <span style={{ fontSize: "20px" }}>🔗</span>
-      <div>
-        <p style={{ fontSize: "13px", fontWeight: 600, color: "#0f172a", margin: 0 }}>S2S Postback</p>
-        <p style={{ fontSize: "11px", color: "#64748b", margin: 0 }}>Server-to-server requests</p>
-      </div>
-    </a>
-  </div>
+  <>
+    <style>{`
+      .ct-bar { font-family: DM Sans, sans-serif; display: flex; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden; }
+      .ct-item { flex: 1; display: flex; align-items: center; gap: 12px; padding: 14px 18px; text-decoration: none; background: #ffffff; border-right: 1px solid #e2e8f0; transition: background 0.15s ease; }
+      .ct-item:last-child { border-right: none; }
+      .ct-item:hover { background: #f1f5f9; }
+      .ct-icon { font-size: 20px; }
+      .ct-title { font-size: 13px; font-weight: 600; color: #0f172a; margin: 0; }
+      .ct-desc { font-size: 11px; color: #64748b; margin: 0; }
+    `}</style>
+    <div className="ct-bar">
+      <a className="ct-item" href="https://docs.cj.com/docs/neworders-api-overview">
+        <span className="ct-icon">⚡</span>
+        <div>
+          <p className="ct-title">GraphQL API</p>
+          <p className="ct-desc">Submit conversions via API</p>
+        </div>
+      </a>
+      <a className="ct-item" href="https://docs.cj.com/docs/neworders-datafile-overview">
+        <span className="ct-icon">📁</span>
+        <div>
+          <p className="ct-title">Data File Import</p>
+          <p className="ct-desc">Upload batch files to CJ</p>
+        </div>
+      </a>
+      <a className="ct-item" href="https://docs.cj.com/docs/s2s-overview">
+        <span className="ct-icon">🔗</span>
+        <div>
+          <p className="ct-title">S2S Postback</p>
+          <p className="ct-desc">Server-to-server requests</p>
+        </div>
+      </a>
+    </div>
+  </>
 );
 
 <ConcurrentTracking />
