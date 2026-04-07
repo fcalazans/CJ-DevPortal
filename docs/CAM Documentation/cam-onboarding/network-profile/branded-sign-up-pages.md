@@ -69,7 +69,7 @@ _**To create the Branded Signup page, you must first have the default program te
   **Publisher Group** - Simialrly, you will assign a Branded Signup page to a specific Partner Group. CJ automatically creates three default options: Network Recruited Publishers, Your Recruited Publishers, and Your Recruited Influencers. Any additioanl groups you've created will also show in this dropdown. Select which group new partners will be added to when they sign up using your branded Signup Link.
 </SectionWhite>
 
-### Step 3: Customize Signup Page
+### Step 3: How to Customize the Signup Page Content
 
 <SectionWhite>
   On this page, you can add and customize the content for your branded signup page to align with your brand's look and feel. On the right-hand side, you'll find customization options where you can upload your logo, banner, choose colors, and more to create a visually consistent experience for your partners.
