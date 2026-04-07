@@ -26,12 +26,10 @@ metadata:
     - troubleshoot CJ cancellation errors
   robots: index
 ---
-<br />
-
 # Overview
 
 <SectionWhite anchor="overview">
-  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", margin: 0 }}>
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'DM Sans', sans-serif", margin: 0 }}>
     The Cancellation API enables advertisers to cancel existing orders programmatically,
     ensuring no commission or fees are charged for cancelled transactions. This functionality
     is equivalent to the traditional "full correction" process available through batch corrections.
@@ -53,12 +51,12 @@ metadata:
 ## Authentication
 
 <SectionWhite anchor="authentication">
-  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", margin: "0 0 8px" }}>
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'DM Sans', sans-serif", margin: "0 0 8px" }}>
     You'll need a <strong>Personal Access Token</strong> to authenticate your API requests.
     If you don't have one yet, you can generate a Personal Access Token in your CJ Developer account.
   </p>
 
-  <p style={{ fontSize: "13px", color: "#64748b", lineHeight: 1.6, fontFamily: "'IBM Plex Sans', sans-serif", margin: 0 }}>
+  <p style={{ fontSize: "13px", color: "#64748b", lineHeight: 1.6, fontFamily: "'DM Sans', sans-serif", margin: 0 }}>
     <strong>Note for developers:</strong> To access the CJ Developer Portal, your email address
     must first be added to the CJ Account Manager by your account SuperUser (administrator).
   </p>
@@ -77,17 +75,17 @@ metadata:
 ## How Order Cancellations Work
 
 <SectionWhite anchor="how-it-works">
-  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", marginBottom: "12px" }}>
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'DM Sans', sans-serif", marginBottom: "12px" }}>
     When you cancel an order through the <code>cancelOrders</code> mutation, CJ's system identifies
     the specified order and sets all financial values to zero: sale amount → $0, item quantities → 0,
     publisher commission → $0, and CJ fee → $0.
   </p>
 
-  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", margin: "0 0 12px" }}>
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'DM Sans', sans-serif", margin: "0 0 12px" }}>
     The cancellation appears as a new line item in Commission Detail reporting.
   </p>
 
-  <div style={{ background: "#fffbeb", border: "1px solid #f6e05e", borderRadius: "8px", padding: "12px 16px", fontSize: "13px", color: "#4a5568", lineHeight: 1.6, fontFamily: "'IBM Plex Sans', sans-serif" }}>
+  <div style={{ background: "#fffbeb", border: "1px solid #f6e05e", borderRadius: "8px", padding: "12px 16px", fontSize: "13px", color: "#4a5568", lineHeight: 1.6, fontFamily: "'DM Sans', sans-serif" }}>
     <strong>⚠️ Important:</strong> Cancellations cannot modify order attributes. To change order
     details before cancelling, use the <code>restateOrders</code> mutation first.
   </div>
@@ -108,7 +106,7 @@ metadata:
 ## Programs with Open-ended Locking Cycles
 
 <SectionWhite anchor="open-ended-locking">
-  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", margin: 0 }}>
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'DM Sans', sans-serif", margin: 0 }}>
     Programs using open-ended locking (pending actions) have additional requirements for order cancellations. Review specific
     parameters and implementation details at: <a href="URL:XXX" style={{ color: "#025450" }}>URL:XXX</a>.
   </p>
@@ -250,15 +248,15 @@ metadata:
 ## Commission Detail Reporting
 
 <SectionWhite anchor="verifying">
-  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", marginBottom: "8px" }}>
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'DM Sans', sans-serif", marginBottom: "8px" }}>
     Successful cancellations create one new record in Commission Detail.
   </p>
 
-  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", marginBottom: "8px" }}>
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'DM Sans', sans-serif", marginBottom: "8px" }}>
     <strong>Processing Time:</strong> Up to 2 hours.
   </p>
 
-  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", margin: 0 }}>
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'DM Sans', sans-serif", margin: 0 }}>
     <strong>Verification Methods:</strong> Commission Detail API · Commission Detail Report in CJ Account Manager · Contact CJ support for details on failed processing.
   </p>
 </SectionWhite>
@@ -288,17 +286,17 @@ metadata:
 ## Getting Help
 
 <SectionWhite anchor="getting-help">
-  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif", marginBottom: "8px" }}>
+  <p style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'DM Sans', sans-serif", marginBottom: "8px" }}>
     If cancellations fail to process after a successful submission:
   </p>
 
   <ul style={{ margin: "0 0 12px", paddingLeft: "20px", display: "flex", flexDirection: "column", gap: "4px" }}>
-    <li style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif" }}>Check Commission Detail reports for error indicators.</li>
-    <li style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif" }}>Verify all required fields were included.</li>
-    <li style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'IBM Plex Sans', sans-serif" }}>Contact CJ by logging into the Support Center to update an existing case or open a new one.</li>
+    <li style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'DM Sans', sans-serif" }}>Check Commission Detail reports for error indicators.</li>
+    <li style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'DM Sans', sans-serif" }}>Verify all required fields were included.</li>
+    <li style={{ fontSize: "14px", color: "#475569", lineHeight: 1.7, fontFamily: "'DM Sans', sans-serif" }}>Contact CJ by logging into the Support Center to update an existing case or open a new one.</li>
   </ul>
 
-  <p style={{ fontSize: "13px", color: "#64748b", lineHeight: 1.6, fontFamily: "'IBM Plex Sans', sans-serif", margin: 0 }}>
+  <p style={{ fontSize: "13px", color: "#64748b", lineHeight: 1.6, fontFamily: "'DM Sans', sans-serif", margin: 0 }}>
     Include with your support request: Submission ID · API mutation details · Time of request.
   </p>
 </SectionWhite>
