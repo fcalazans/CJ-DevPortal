@@ -35,6 +35,8 @@ next:
       title: Implementation
       type: basic
 ---
+# What is the New Orders Data File?
+
 <SectionWhite anchor="what">
   The **New Orders Data File** is a batch-based method for submitting affiliate order data to CJ on a scheduled basis. Upload a CSV file containing your order records and CJ will process and attribute them to the correct publishers.
 
@@ -70,17 +72,15 @@ next:
 <SectionWhite anchor="concurrent">
   The Data File Import can run alongside any of CJ's other tracking methods. Use it to supplement browser-based or server-side tracking, or as a standalone solution for batch order pipelines.
 
-  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "12px" }}>
+  <FeatureGrid>
     <TrackingMethod icon="🏷️" title="Universal Tag" description="Browser-based JavaScript tag for real-time page visit and conversion tracking. Pairs well with Data File Import for concurrent coverage." href="https://docs.cj.com/docs/universal-tag-overview" />
 
     <TrackingMethod icon="⚡" title="GraphQL API" description="Submit individual orders programmatically in real time via CJ's Tracking API. Best for low-latency, event-driven architectures." href="https://docs.cj.com/docs/neworders-api-overview" />
 
     <TrackingMethod icon="🔗" title="S2S Postback" description="Send real-time server-to-server postback requests to CJ upon conversion. No browser dependency required." href="https://docs.cj.com/docs/s2s-overview" />
-  </div>
+  </FeatureGrid>
 </SectionWhite>
 
 # How To Upload
 
 <DataFileUpload />
-
-<br />
