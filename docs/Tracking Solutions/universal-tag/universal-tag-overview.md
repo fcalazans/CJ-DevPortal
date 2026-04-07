@@ -63,13 +63,11 @@ The Universal Tag is a lightweight JavaScript tag placed on your website pages. 
 
 # Concurrent Tracking
 
-Concurrent tracking runs a server-side backup method alongside the Universal Tag to capture conversions that would otherwise be lost. Ad blockers, browser restrictions, and technical outages can prevent client-side tags from firing — a secondary method fills these gaps and ensures accurate attribution. 
+Concurrent tracking runs a server-side backup method alongside the Universal Tag to capture conversions that would otherwise be lost. Ad blockers, browser restrictions, and technical outages can prevent client-side tags from firing — a secondary method fills these gaps and ensures accurate attribution.
 
 Choose one of the three options below based on your technical setup.
 
 <ConcurrentTracking />
-
-<br />
 
 # CSP Whitelist
 
@@ -78,3 +76,5 @@ Choose one of the three options below based on your technical setup.
 
   <CSPDomains domains={["mczbf.com", "sjwoe.com", "cj.dotomi.com", "emjcd.com", "idsync.rlcdn.com", ".cj.com"]} />
 </SectionWhite>
+
+<br />
