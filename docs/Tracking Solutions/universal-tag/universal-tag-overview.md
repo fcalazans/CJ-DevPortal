@@ -65,6 +65,8 @@ next:
 
 # Concurrent Tracking
 
+Concurrent tracking runs a server-side backup method alongside the Universal Tag to capture conversions that would otherwise be lost. Ad blockers, browser restrictions, and technical outages can prevent client-side tags from firing — a secondary method fills these gaps and ensures accurate attribution. Choose one of the three options below based on your technical setup.
+
 <ConcurrentTracking />
 
 <br />
