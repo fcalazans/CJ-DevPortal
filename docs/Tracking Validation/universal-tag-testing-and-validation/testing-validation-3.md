@@ -90,4 +90,6 @@ Navigate to an order confirmation or thank-you page while your test session is a
 
 ***
 
+<NeedHelp />
+
 <br />
