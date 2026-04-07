@@ -223,7 +223,7 @@ export const CommissionableSubtotal = () => (
         line-height: 1.65;
       }
       .cs-note code {
-        font-family: 'DM Sans', monospace;
+        font-family: 'DM Mono', monospace;
         font-size: 11px;
         background: rgba(120,53,15,0.08);
         padding: 1px 5px;
@@ -345,3 +345,5 @@ export const CommissionableSubtotal = () => (
 );
 
 <CommissionableSubtotal />
+
+<br />
