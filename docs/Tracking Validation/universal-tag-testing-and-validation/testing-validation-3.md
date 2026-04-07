@@ -51,11 +51,11 @@ The `tag.js` call loads the CJ tracking script on the page. It fires on every pa
   The request URL will be different if you are utilizing the <Anchor label="reverse proxy" target="_blank" href="https://docs.cj.com/docs/reverse-proxy">reverse proxy</Anchor> solution.
 </Callout>
 
-<Image align="center" src="https://files.readme.io/96be77369ef777eed2e6717897d682eb6d16cc8e95c287b03e4464374493c04a-Screenshot_2026-04-07_at_5.33.45_AM.png" />
+<Image align="center" width="90% " src="https://files.readme.io/96be77369ef777eed2e6717897d682eb6d16cc8e95c287b03e4464374493c04a-Screenshot_2026-04-07_at_5.33.45_AM.png" />
 
 ### Step 2: Verify pageInfo
 
-The `pageInfo` call sends page visit data to CJ. It carries the payload from your `window.cj` object.
+The `pageInfo` call sends page visit data to CJ. It carries the payload from your `cj.sitePage` object.
 
 1. Clear the filter and type `pageInfo`
 2. Confirm the following:
