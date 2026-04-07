@@ -107,5 +107,5 @@ _**To create the Branded Signup page, you must first have the default program te
 
   <Image align="center" src="https://files.readme.io/c307be01af0b15c948adf07a3a585a521b6e8322b033c5a6602d24df46679bfa-BSU_4.png" />
 
-  Using the above process, you can create multiple branded signup pages tailored to different partner groups, program terms, or campaigns!
+  Using the above process, you can create multiple Branded Signup pages tailored to different partner groups, program terms, or campaigns!
 </SectionWhite>
