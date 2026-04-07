@@ -62,7 +62,7 @@ _**To create the Branded Signup page, you must first have the default program te
 <Image align="center" border={true} width="550px" src="https://files.readme.io/e686072fe1f903c29e6049027ff89c557fd2ab072c2b6f20a26f4685f49d44ce-BSU_2.png" className="border" />
 
 <SectionWhite>
-  **Signup Page Name** - Write a name for your Branded Signup Page.
+  **Signup Page Name** - Name for your Branded Signup Page.
 
   **Program Terms** - Under Program Terms, you'll find the option to select your Default Program Terms (recommended), which apply to all new partners by default. If you've created additional program terms, they will also be available here.
 
