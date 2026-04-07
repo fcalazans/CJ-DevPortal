@@ -130,14 +130,14 @@ export const singularContent = (
 export const tuneLogo = (
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="32" height="32">
     <circle cx="20" cy="20" r="20" fill="#FF6B35"/>
-    <text x="50%" y="55%" dominantBaseline="middle" textAnchor="middle" fill="#ffffff" fontSize="14" fontWeight="700" fontFamily="'IBM Plex Sans', sans-serif">T</text>
+    <text x="50%" y="55%" dominantBaseline="middle" textAnchor="middle" fill="#ffffff" fontSize="14" fontWeight="700" fontFamily="'DM Sans', sans-serif">T</text>
   </svg>
 );
 
 export const singularLogo = (
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="32" height="32">
     <circle cx="20" cy="20" r="20" fill="#6C47FF"/>
-    <text x="50%" y="55%" dominantBaseline="middle" textAnchor="middle" fill="#ffffff" fontSize="14" fontWeight="700" fontFamily="'IBM Plex Sans', sans-serif">S</text>
+    <text x="50%" y="55%" dominantBaseline="middle" textAnchor="middle" fill="#ffffff" fontSize="14" fontWeight="700" fontFamily="'DM Sans', sans-serif">S</text>
   </svg>
 );
 export const branchLogo = (
@@ -327,9 +327,3 @@ export const adjustLogo = (
 
   Your MMP sends only the specific conversion data you configure — such as anonymous device identifiers, event names and timestamps, order values and item details, and any custom parameters you define. Personal identifying information (PII) should never be passed to CJ.
 </SectionWhite>
-
-<br />
-
-<br />
-
-<br />
