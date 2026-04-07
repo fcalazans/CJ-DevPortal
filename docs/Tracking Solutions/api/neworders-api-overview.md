@@ -34,6 +34,20 @@ next:
   This API is part of CJ's full transaction lifecycle suite, which also includes <a href="https://docs.cj.com/docs/api-restatements" target="_blank" rel="noopener noreferrer">restateOrders</a> for modifications and <a href="https://docs.cj.com/docs/api-cancellations" target="_blank" rel="noopener noreferrer">cancelOrder</a> for cancellations.
 </SectionWhite>
 
+# Why Use the New Orders API?
+
+<SectionWhite anchor="why">
+  <FeatureGrid>
+    <FeatureWhite icon="⚡" title="Real-Time Server-Side Tracking" description="Submit conversions directly from your server at the moment they occur — no browser, no tag, no delays." />
+
+    <FeatureWhite icon="🎯" title="Situational Commissioning" description="Pass item-level SKU, price, and quantity data to enable dynamic, rules-based commission structures across your product catalog." />
+
+    <FeatureWhite icon="🔁" title="Full Transaction Lifecycle" description="Manage the complete order lifecycle with createOrders, restateOrders, and cancelOrder mutations in a single API." href="https://docs.cj.com/docs/api-restatements" />
+
+    <FeatureWhite icon="📊" title="Enhanced Reporting" description="Unlock richer Insights reporting by passing structured item and order data directly through the GraphQL API." />
+  </FeatureGrid>
+</SectionWhite>
+
 # API Endpoints
 
 <APIEndpoints />
