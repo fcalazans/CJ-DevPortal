@@ -77,7 +77,7 @@ _**To create the Branded Signup page, you must first have the default program te
 
 <Image align="center" border={true} src="https://files.readme.io/402ed62a34de10a5b2f1767a4f89e76e6e009a090a07e44fb0edc0245cde3b69-BSU_3.png" className="border" />
 
-### Page Content
+### Example Branded Signup Page Content
 
 <SectionWhite>
   **Example Template:**\
