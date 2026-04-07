@@ -91,10 +91,4 @@ export const ConcurrentTracking = ({ children }) => {
 
 export const Option = () => null;
 
-<ConcurrentTracking>
-  <Option icon="⚡" title="GraphQL API" description="Submit conversions programmatically via CJ's Advertiser Tracking API." href="/docs/api" />
-
-  <Option icon="📁" title="Data File Import" description="Upload batch files of conversion data to CJ on a scheduled basis." href="/docs/new-orders-batch-data-file" />
-
-  <Option icon="🔗" title="S2S Postback" description="Send real-time postback requests from your server upon conversion." href="/docs/server-to-server-s2s" />
-</ConcurrentTracking>
+<ConcurrentTracking/>
