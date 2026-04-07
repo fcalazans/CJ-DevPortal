@@ -46,13 +46,13 @@ This section covers the `createOrders` mutation — the request and response sam
   createOrders(newOrders: [{
     enterpriseId: {{enterpriseId}},
     actionTrackerId: {{actionTrackerId}},
-    eventTime: {eventTime},
-    orderId: {orderId},
-    cjEvent: {cjeventOrder},
-    amount: {amount},
-    discount: {cartDiscount},
-    coupon: {coupon},
-    currency: {currency},
+    eventTime: "2026-04-07T18:08:36.089Z",
+    orderId: "CJ-123",
+    cjEvent: {cje cookie},
+    amount: 75.48,
+    discount: 10,
+    coupon: "CJ-Coupon",
+    currency: "USD",
     items: [
       { sku: "SKU-001", unitPrice: 29.99, quantity: 2, discount: 5.00 },
       { sku: "SKU-002", unitPrice: 15.50, quantity: 1, discount: 0.00 }
