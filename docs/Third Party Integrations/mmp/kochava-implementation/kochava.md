@@ -18,8 +18,6 @@ metadata:
     - smartlinks
   robots: index
 ---
-<br />
-
 # CJ In-App Event Tracking via Kochava
 
 This guide walks developers through configuring CJ in-app event tracking using the Kochava platform. By the end, you'll have postback URLs configured to attribute in-app conversions, iOS ATT compliance handled, and SmartLinks set up for app install attribution.
@@ -97,7 +95,7 @@ Create actions in CJ as you would for pixel tracking — the same action setup p
     { n: "7", body: <>Enter your <strong>CID</strong>, specify the <strong>TYPE</strong> (action ID) for the event, and input the <strong>Signature</strong> value. These values are provided by your CJ integration engineer.</> },
     { n: "8", body: <>Click <strong>Save</strong>. Repeat for each in-app event you want to track.</> },
   ]}
-  />
+/>
 
 ## Postback Parameters
 
