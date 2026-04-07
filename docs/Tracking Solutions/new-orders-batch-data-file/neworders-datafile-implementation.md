@@ -1,9 +1,5 @@
 ---
 title: Implementation
-excerpt: >-
-  Format and submit new affiliate order records to CJ using a structured CSV
-  file, with support for item-level data, custom parameters, and both manual and
-  SFTP upload methods.
 deprecated: false
 hidden: true
 metadata:
