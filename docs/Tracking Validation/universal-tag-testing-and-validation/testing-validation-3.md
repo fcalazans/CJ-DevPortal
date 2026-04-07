@@ -48,7 +48,7 @@ The `tag.js` call loads the CJ tracking script on the page. It fires on every pa
    * **Request URL**: matches `https://www.mczbf.com/tags/{tagId}/tag.js`
 
 <Callout icon="🚧">
-  The request URL will be different if you are utilizing the reverse proxy solution.
+  The request URL will be different if you are utilizing the <Anchor label="reverse proxy" target="_blank" href="https://docs.cj.com/docs/reverse-proxy">reverse proxy</Anchor> solution.
 </Callout>
 
 [add note stating request URL will be different if using Reverse Proxy]
