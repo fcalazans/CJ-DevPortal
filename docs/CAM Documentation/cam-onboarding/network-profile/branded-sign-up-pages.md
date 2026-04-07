@@ -48,7 +48,7 @@ next:
 Navigate to _**Gear Icon in Top Right>Branded Signup**_
 
 <SectionWhite>
-  Your Branded Sign-up page is an application page that enables a publisher to sign up with CJ and join your program simultaneously. You can link this page from your Affiliate Information Page, which you host on your website to promote your affiliate program. You can customize the look and feel of the form to match your website using the options below.
+  Your Branded Sign-up page is an application page that enables a publisher to sign up with CJ and join your program simultaneously. You can link this page from your Affiliate Information Page (aka Publisher Info Website), which you host on your website to promote your affiliate program. You can customize the look and feel of the form to match your website using the options below.
 </SectionWhite>
 
 _**To create branded signup pages, you must first have at least the default program terms set up in your CJ account. These terms define the basic structure of your affiliate program and are required before customizing the signup experience.**_
