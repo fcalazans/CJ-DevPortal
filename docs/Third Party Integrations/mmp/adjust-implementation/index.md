@@ -5,8 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 Enable the native CJ Affiliate Module in Adjust for a simplified, no-encode affiliate tracking setup.
 
 <PreflightNote
