@@ -1,5 +1,5 @@
 ---
-title: Mobile Measurement Partner (MMP) Overview
+title: Overview
 deprecated: false
 hidden: true
 metadata:
