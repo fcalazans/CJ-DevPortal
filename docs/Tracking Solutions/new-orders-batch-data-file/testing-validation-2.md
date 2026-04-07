@@ -1,5 +1,5 @@
 ---
-title: Testing & Validation
+title: Validation
 deprecated: false
 hidden: true
 metadata:
