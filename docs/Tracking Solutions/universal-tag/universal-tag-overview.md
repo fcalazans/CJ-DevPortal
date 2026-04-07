@@ -65,6 +65,8 @@ next:
 
 # Concurrent Tracking
 
+<ConcurrentTracking />
+
 <br />
 
 # CSP Whitelist
