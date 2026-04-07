@@ -88,8 +88,6 @@ Navigate to an order confirmation or thank-you page while your test session is a
 
 <Image align="center" border={true} width="90% " src="https://files.readme.io/65bd389ea26bfb99f0f7c86671217c0c4ea38bba34bdd8d0eb33ec0e1aac486b-Screenshot_2026-04-07_at_6.11.56_AM.png" className="border" />
 
-***
-
 <NeedHelp />
 
 <br />
