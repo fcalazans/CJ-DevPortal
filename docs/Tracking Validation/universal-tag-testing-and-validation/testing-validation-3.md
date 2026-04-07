@@ -6,8 +6,6 @@ icon: far fa-rocket
 metadata:
   robots: index
 ---
-# Universal Tag - Testing & Validation
-
 This guide walks you through validating that the CJ Universal Tag is firing correctly on your site using browser developer tools.
 
 ***
@@ -35,8 +33,8 @@ Before you begin testing, you'll need a CJ test link. Clicking the test link app
 
 Open your browser's developer tools before navigating to your site:
 
-- **macOS**: Option + ⌘ + J
-- **Windows / Linux**: Shift + Ctrl + J
+* **macOS**: Option + ⌘ + J
+* **Windows / Linux**: Shift + Ctrl + J
 
 Click on the **Network** tab, then click your test link to load your site.
 
@@ -46,8 +44,8 @@ The `tag.js` call loads the CJ tracking script on the page. It fires on every pa
 
 1. Type `tag.js` into the Network tab's search filter
 2. Confirm the following:
-   - **Status Code**: `200`
-   - **Request URL**: matches `https://www.mczbf.com/tags/{tagId}/tag.js`
+   * **Status Code**: `200`
+   * **Request URL**: matches `https://www.mczbf.com/tags/{tagId}/tag.js`
 
 [add note stating request URL will be different if using Reverse Proxy]
 
@@ -59,9 +57,9 @@ The `pageInfo` call sends page visit data to CJ. It carries the payload from you
 
 1. Clear the filter and type `pageInfo`
 2. Confirm the following:
-   - **Status Code**: `200`
-   - **Payload**: response contains data
-   - **Enterprise ID**: appears in the payload
+   * **Status Code**: `200`
+   * **Payload**: response contains data
+   * **Enterprise ID**: appears in the payload
 
 **Expected payload:**
 
@@ -80,8 +78,8 @@ The `seteventid` call stores the `cjevent` cookie from the affiliate click.
 
 1. Clear the filter and type `seteventid`
 2. Confirm the following:
-   - **Status Code**: `200`
-   - This call only fires when a `cjevent` value is present in the URL
+   * **Status Code**: `200`
+   * This call only fires when a `cjevent` value is present in the URL
 
 ### Step 4: Verify the Conversion Tag
 
@@ -89,9 +87,9 @@ Navigate to an order confirmation or thank-you page while your test session is a
 
 1. Clear the filter and type `mczbf`
 2. Confirm the following:
-   - A second `pageInfo` call fires for the confirmation page
-   - **pageType**: `conversionConfirmation`
-   - **orderId**, **amount**, and **cjeventOrder** are present in the payload
+   * A second `pageInfo` call fires for the confirmation page
+   * **pageType**: `conversionConfirmation`
+   * **orderId**, **amount**, and **cjeventOrder** are present in the payload
 
 **Expected payload:**
 
@@ -110,4 +108,3 @@ Navigate to an order confirmation or thank-you page while your test session is a
 ```
 
 ***
-
