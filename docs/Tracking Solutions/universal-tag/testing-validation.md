@@ -81,10 +81,8 @@ Navigate to an order confirmation or thank-you page while your test session is a
 
 1. Clear the filter and type `emjcd`
 2. Confirm the following:
-   * A second `pageInfo` call fires for the confirmation page
-   * **pageType**: `conversionConfirmation`
-   * **orderId**, **amount**, and **cjeventOrder** are present in the payload
+   * **orderId**, **amount**, and **cjeventOrder** are present in the payload. 
 
-<Image align="center" border={true} width="90% " src="https://files.readme.io/65bd389ea26bfb99f0f7c86671217c0c4ea38bba34bdd8d0eb33ec0e1aac486b-Screenshot_2026-04-07_at_6.11.56_AM.png" className="border" />
+<Image align="center" border={true} width="90% " src="https://files.readme.io/e4316dd79e33959685a07f83a93a11ed21bc0d19bb6eb2d90c27e4de1e4463d6-Screenshot_2026-04-07_at_6.25.14_AM.png" className="border" />
 
 <NeedHelp />
