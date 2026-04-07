@@ -20,53 +20,65 @@ export const ConcurrentTracking = ({ children }) => {
   return (
     <>
       <style>{`
-        .ct-wrapper {
+        .ct-bar {
           font-family: DM Sans, sans-serif;
-        }
-        .ct-grid {
-          display: grid;
-          grid-template-columns: repeat(3, 1fr);
-          gap: 10px;
-        }
-        .ct-card {
-          display: block;
-          text-decoration: none;
-          background: #f8fafc;
+          display: flex;
           border: 1px solid #e2e8f0;
-          border-radius: 8px;
-          padding: 16px;
-          text-align: center;
-          transition: border-color 0.15s, background 0.15s;
-        }
-        .ct-card:hover {
+          border-radius: 10px;
+          overflow: hidden;
           background: #ffffff;
-          border-color: #cbd5e1;
         }
-        html[data-color-mode="dark"] .ct-card {
+        html[data-color-mode="dark"] .ct-bar {
           background: #1e293b;
           border-color: rgba(51, 65, 85, 0.6);
         }
-        html[data-color-mode="dark"] .ct-card:hover {
+        .ct-item {
+          flex: 1;
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          padding: 14px 18px;
+          text-decoration: none;
+          border-right: 1px solid #e2e8f0;
+          background: #ffffff;
+          cursor: pointer;
+          transition: background 0.15s;
+        }
+        .ct-item:last-child {
+          border-right: none;
+        }
+        .ct-item:hover {
+          background: #f1f5f9;
+        }
+        html[data-color-mode="dark"] .ct-item {
+          background: #1e293b;
+          border-right-color: rgba(51, 65, 85, 0.6);
+        }
+        html[data-color-mode="dark"] .ct-item:hover {
           background: #273548;
-          border-color: rgba(71, 85, 105, 0.8);
         }
         .ct-icon {
-          font-size: 22px;
-          margin-bottom: 8px;
+          font-size: 20px;
+          flex-shrink: 0;
+        }
+        .ct-content {
+          display: flex;
+          flex-direction: column;
+          gap: 2px;
         }
         .ct-title {
           font-size: 13px;
           font-weight: 600;
           color: #0f172a;
-          margin: 0 0 4px;
+          margin: 0;
         }
         html[data-color-mode="dark"] .ct-title {
           color: #e2e8f0;
         }
         .ct-desc {
-          font-size: 12px;
+          font-size: 11px;
           color: #64748b;
-          line-height: 1.5;
+          line-height: 1.4;
           margin: 0;
         }
         html[data-color-mode="dark"] .ct-desc {
@@ -74,16 +86,16 @@ export const ConcurrentTracking = ({ children }) => {
         }
       `}</style>
 
-      <div className="ct-wrapper">
-        <div className="ct-grid">
-          {cards.map((card, i) => (
-            <a key={i} className="ct-card" href={card.href}>
-              <div className="ct-icon">{card.icon}</div>
+      <div className="ct-bar">
+        {cards.map((card, i) => (
+          <a key={i} className="ct-item" href={card.href}>
+            <div className="ct-icon">{card.icon}</div>
+            <div className="ct-content">
               <p className="ct-title">{card.title}</p>
               <p className="ct-desc">{card.description}</p>
-            </a>
-          ))}
-        </div>
+            </div>
+          </a>
+        ))}
       </div>
     </>
   );
@@ -91,4 +103,23 @@ export const ConcurrentTracking = ({ children }) => {
 
 export const Option = () => null;
 
-<ConcurrentTracking/>
+<ConcurrentTracking>
+  <Option
+    icon="⚡"
+    title="GraphQL API"
+    description="Submit conversions via API"
+    href="/docs/api"
+  />
+  <Option
+    icon="📁"
+    title="Data File Import"
+    description="Upload batch files to CJ"
+    href="/docs/new-orders-batch-data-file"
+  />
+  <Option
+    icon="🔗"
+    title="S2S Postback"
+    description="Server-to-server requests"
+    href="/docs/server-to-server-s2s"
+  />
+</ConcurrentTracking>
