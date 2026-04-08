@@ -53,12 +53,12 @@ next:
 
 ### Recommended Banner Sizes
 
-| Size    | Size    |
-| ------- | ------- |
-| 234x60  | 320x50  |
-| 250x250 | 300x250 |
-| 300x100 | 120x600 |
-| 468x60  | 728x90  |
+| Size            | Size            |
+| --------------- | --------------- |
+| 234x60 (mobile) | 320x50 (mobile) |
+| 250x250         | 300x250         |
+| 300x100         | 120x600         |
+| 468x60          | 728x90          |
 
 <SectionWhite>
   **Pro Tip**: Be sure to use the "Clone" feature to easily add additional text links and banners.
