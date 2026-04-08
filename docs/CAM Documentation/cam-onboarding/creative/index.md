@@ -46,9 +46,7 @@ next:
 ### Banners and Text Links
 
 <SectionWhite>
-  Creative Links Banners and Text Links will be used by publishers and hosted on their sites to showcase your brand, products, and services. Plan on providing both evergreen links as well as seasonal or promotional creative with strong calls to action.
-
-  It's best to offer both always-on (evergreen) creatives and limited-time or seasonal promotions with clear call to action. The more flexible and engaging your assets, the more effective they'll be at reaching and converting audiences. A diverse set of assets helps publishers tailor their approach and deliver better performance.
+  Banners and Text Links will be used by publishers and hosted on their sites to showcase your brand, products, and services. Plan on providing both evergreen links as well as seasonal or promotional creative with strong calls to action.
 </SectionWhite>
 
 ### Adding Creative Links
