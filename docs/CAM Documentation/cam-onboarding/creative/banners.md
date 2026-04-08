@@ -43,7 +43,7 @@ next:
       title: Clone Terms
       type: basic
 ---
-## Banner Setup
+### Banner Setup
 
 <SectionWhite>
   • **File Size**: For optimal performance, use images smaller than 65k in file size (200k is the maximum size allowed). The larger the image, the longer it may take to render due to user's connection speeds. Also, some publishers may be hesitant to run creative that may increase their page load time.
@@ -51,21 +51,21 @@ next:
   • **Format**: The CJ Account Manager accepts .jpg, .png, and .gif image formats of all dimensions, but **the file size must be less than 200kb**
 </SectionWhite>
 
-## Recommended Banner Sizes
+### Recommended Banner Sizes
 
-| Size    | Description                     | Size    | Description                               |
-| ------- | ------------------------------- | ------- | ----------------------------------------- |
-| 88x31   | Micro Bar (logo only, Mobile)   | 250x250 | Square                                    |
-| 120x20  | MM A Small Leaderboard (Mobile) | 320x50  | MM A XX-Large Leaderboard (Mobile)        |
-| 125x125 | Square button                   | 300x250 | Medium Rectangle (Both Standard & Mobile) |
-| 216x36  | MM A Large Leaderboard (Mobile) | 120x600 | Skyscraper                                |
-| 234x60  | Half Banner                     | 728x90  | Banner Leaderboard                        |
+| Size    | Size    |
+| ------- | ------- |
+| 88x31   | 250x250 |
+| 120x20  | 320x50  |
+| 125x125 | 300x250 |
+| 216x36  | 120x600 |
+| 234x60  | 728x90  |
 
 <SectionWhite>
   **Pro Tip**: Be sure to use the "Clone" feature to easily add additional text links and banners.
 </SectionWhite>
 
-## Banner Examples
+### Banner Examples
 
 Sample Banners with Strong Calls To Action:
 
