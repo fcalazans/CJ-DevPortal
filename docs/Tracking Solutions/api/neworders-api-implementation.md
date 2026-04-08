@@ -422,7 +422,7 @@ mutation {
     eventTime: "2026-02-02T18:00:00.000Z",
     orderId: "HT-2208",
     cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
-    amount: 603.94,
+    amount: 347.29,
     discount: 0,
     currency: "USD",
     verticalParameters: {
@@ -494,7 +494,6 @@ mutation {
         {
           "submissionId": "19fdbe99-9220-11ea-8141-00000a00011b",
           "orderId": "BOOKING-YN25890C",
-          "amount": 603.94,
           "verticalParameters": {
             "flightType": "round_trip",
             "iata": "LAX,SEA",
@@ -509,21 +508,18 @@ mutation {
   }
 }
 ```
-```graphql Travel - Hotels
+```json Travel - Hotels
 {
   "data": {
     "createOrders": {
       "orders": [
         {
-          "submissionId": "19fdbe99-9220-11ea-8141-00000a00011b",
-          "orderId": "BOOKING-YN25890C",
-          "amount": 603.94,
+          "submissionId": "ab3d0d38-339f-11f1-92fa-99dbecce353f",
+          "orderId": "HT-2208",
+          "amount": 347.29,
           "verticalParameters": {
-            "flightType": "round_trip",
-            "iata": "LAX,SEA",
-            "originCity": "Los Angeles",
-            "destinationCity": "Seattle",
-						"endDateTime": "2026-05-15T10:00:00.000Z"
+            "brand": "hotel-name",
+						"endDateTime: "2026-06-10T00:00:00.000Z"
           }
         }
       ],
