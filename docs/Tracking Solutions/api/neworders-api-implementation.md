@@ -364,6 +364,11 @@ mutation {
     discount: 10.00,
     coupon: "SAVE10",
     currency: "USD",
+    verticalParameters: {
+      customerStatus: New,
+      brand: CJ,
+      loyaltyStatus: Yes
+    },
     items: [
       { sku: "SKU-001", unitPrice: 29.99, quantity: 2, discount: 5.00 },
       { sku: "SKU-002", unitPrice: 15.50, quantity: 1, discount: 0.00 }
@@ -434,10 +439,10 @@ mutation {
       "orders": [
         {
           "submissionId": "19fdbe99-9220-11ea-8141-00000a00011b",
-          "orderReceivedTime": "2024-01-15T14:43:31.018Z",
-          "advertiser": { "enterpriseId": "1588519" },
-          "actionTracker": { "id": "494152" },
-          "eventTime": "2024-01-15T18:08:36.089Z",
+          "orderReceivedTime": "2026-01-18T11:02:00.000Z",
+          "advertiser": { "enterpriseId": "1234567" },
+          "actionTracker": { "id": "123456" },
+          "eventTime": "2026-01-18T11:00:00.000Z",
           "orderId": "ORD2024-001234",
           "cjEvent": "7166ddf3b35b11eb834200a10a1eb972",
           "amount": 89.97,
