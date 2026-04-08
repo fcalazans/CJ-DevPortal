@@ -133,7 +133,7 @@ This section covers the `createOrders` mutation — the request and response sam
     {
       name: "eventTime",
       description: "The date and time the order was placed. Must not be in the future.",
-      required: "Recommended",
+      required: "Required",
       expandable: true,
       details: {
         type: "String",
