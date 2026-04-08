@@ -320,7 +320,7 @@ When `cjEvent` is not available, you may optionally provide an Ad ID (AID) and P
     {
       name: "adId",
       description: "Link ID that is passed in the click-through to your site.",
-      required: "Optional",
+      required: "Required",
       expandable: true,
       details: {
         type: "Integer",
@@ -330,7 +330,7 @@ When `cjEvent` is not available, you may optionally provide an Ad ID (AID) and P
     {
       name: "promotionalPropertyId",
       description: "Promotional Property ID. Referring Publisher promotional Id value that is passed in the click-through to your site.",
-      required: "Optional",
+      required: "Required",
       expandable: true,
       details: {
         type: "Integer",
