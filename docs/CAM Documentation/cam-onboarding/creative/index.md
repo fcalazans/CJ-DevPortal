@@ -1,5 +1,5 @@
 ---
-title: 'Creative '
+title: Creative Assets
 deprecated: false
 hidden: true
 metadata:
