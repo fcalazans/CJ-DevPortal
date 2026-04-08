@@ -352,7 +352,7 @@ When `cjEvent` is not available, you may optionally provide an Ad ID (AID) and P
 
 ## Example Requests
 
-```graphql Retail w/ Item-Level Details
+```graphql Retail
 mutation {
   createOrders(newOrders: [{
     enterpriseId: 1234567,
@@ -381,39 +381,70 @@ mutation {
   }
 }
 ```
-```graphql Travel w/ Vertical Parameters & Item-Level
+```graphql Travel - Flights
 mutation {
   createOrders(newOrders: [{
     enterpriseId: 1234567,
     actionTrackerId: 123456,
-    eventTime: "2026-02-0218:00:00.000Z",
+    eventTime: "2026-02-02T18:00:00.000Z",
     orderId: "BOOKING-YN25890C",
     cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
-    amount: 200.75,
-    discount: 50.50,
+    amount: 603.94,
+    discount: 0,
     currency: "USD",
     verticalParameters: {
-      advertiserVertical: Travel,
-      confirmationNumber: "YN25890C",
+      flightType: "round_trip",
+			iata: "LAX,SEA",
       originCity: "Los Angeles",
-      originState: "California",
+      originState: "CA",
       destinationCity: "Seattle",
-      destinationState: "Washington",
-      noCancellation: "true"
+      destinationState: "WA",
+      startDateTime: "2026-05-15T00:00:00.000Z",
+			endDateTime: "2026-05-15T10:00:00.000Z"
     },
     items: [
-      { sku: "FLIGHT-001", unitPrice: 100.75, quantity: 1, discount: 50.50 },
+      { sku: "FLIGHT-001", unitPrice: 578.94, quantity: 1, discount: 0.00 },
       { sku: "SEAT-UPG", unitPrice: 25.00, quantity: 1, discount: 0.00 }
     ]
   }]) {
     orders { submissionId, orderId,
-             verticalParameters { advertiserVertical, confirmationNumber, originCity, originState },
+             verticalParameters { flightType, iata, originCity, destinationCity, endDateTime }
     }
     errors { message, fields }
   }
 }
 ```
-```graphql Finance w/o Item-Level
+```graphql Travel - Hotels
+mutation {
+  createOrders(newOrders: [{
+    enterpriseId: 1234567,
+    actionTrackerId: 123456,
+    eventTime: "2026-02-02T18:00:00.000Z",
+    orderId: "HT-2208",
+    cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
+    amount: 603.94,
+    discount: 0,
+    currency: "USD",
+    verticalParameters: {
+      guests: "3",
+      roomType: "standard",
+      rooms: "1",	
+      brand: "hotel-name",
+			startDateTime: "2026-06-02T00:00:00.000Z",
+			endDateTime: "2026-06-10T00:00:00.000Z"
+    },
+    items: [
+      { sku: "HOTEL-001", unitPrice: 347.29, quantity: 1, discount: 0.00 }
+    ]
+  }]) {
+    orders { submissionId, orderId, amount,
+             verticalParameters { brand, endDateTime }
+    }
+    errors { message, fields }
+  }
+}
+```
+```graphql Finance - Account Open
 mutation {
   createOrders(newOrders: [{
     enterpriseId: 1234567,
@@ -429,10 +460,12 @@ mutation {
   }
 }
 ```
+```Text Network Services
+```
 
 ## Example Responses
 
-```json Retail w/ Item-Level Details
+```json Retail
 {
   "data": {
     "createOrders": {
@@ -453,9 +486,74 @@ mutation {
   }
 }
 ```
-```json Travel w/ Vertical Parameters & Item-Level
+```json Travel - Flights
+{
+  "data": {
+    "createOrders": {
+      "orders": [
+        {
+          "submissionId": "19fdbe99-9220-11ea-8141-00000a00011b",
+          "orderId": "BOOKING-YN25890C",
+          "amount": 603.94,
+          "verticalParameters": {
+            "flightType": "round_trip",
+            "iata": "LAX,SEA",
+            "originCity": "Los Angeles",
+            "destinationCity": "Seattle",
+						"endDateTime": "2026-05-15T10:00:00.000Z"
+          }
+        }
+      ],
+      "errors": null
+    }
+  }
+}
 ```
-```json Finance w/o Item-Level
+```graphql Travel - Hotels
+{
+  "data": {
+    "createOrders": {
+      "orders": [
+        {
+          "submissionId": "19fdbe99-9220-11ea-8141-00000a00011b",
+          "orderId": "BOOKING-YN25890C",
+          "amount": 603.94,
+          "verticalParameters": {
+            "flightType": "round_trip",
+            "iata": "LAX,SEA",
+            "originCity": "Los Angeles",
+            "destinationCity": "Seattle",
+						"endDateTime": "2026-05-15T10:00:00.000Z"
+          }
+        }
+      ],
+      "errors": null
+    }
+  }
+}
+```
+```json Finance - Checking Account
+{
+  "data": {
+    "createOrders": {
+      "orders": [
+        {
+          "submissionId": "19fdbe99-9220-11ea-8141-00000a00011b",
+          "orderId": "BOOKING-YN25890C",
+          "amount": 603.94,
+          "verticalParameters": {
+            "flightType": "round_trip",
+            "iata": "LAX,SEA",
+            "originCity": "Los Angeles",
+            "destinationCity": "Seattle",
+						"endDateTime": "2026-05-15T10:00:00.000Z"
+          }
+        }
+      ],
+      "errors": null
+    }
+  }
+}
 ```
 ```Text Validation Error
 {
