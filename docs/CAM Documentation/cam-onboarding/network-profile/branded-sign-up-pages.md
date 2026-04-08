@@ -43,12 +43,12 @@ next:
       title: Clone Terms
       type: basic
 ---
-### Please feel free to view and use the <Anchor label="Example Template" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/Onboarding+Guide+Branded+Sign-Up+Setting.docx">Example Template</Anchor> as needed
-
-Navigate to _**Gear Icon in Top Right>Branded Signup**_
+### Navigate to _**Gear Icon in Top Right>Branded Signup**_
 
 <SectionWhite>
   Your Branded Signup page is an application page that enables a publisher to sign up with CJ and join your program simultaneously. You can link this page from your Affiliate Information Page (aka Publisher Info Website), which you host on your website to promote your affiliate program. You can customize the look and feel of the form to match your website using the options below.
+  
+Please feel free to view and use the <Anchor label="Example Template" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/Onboarding+Guide+Branded+Sign-Up+Setting.docx">Example Template</Anchor> as needed
 </SectionWhite>
 
 _**To create the Branded Signup page, you must first have the default program terms created in your CJ account.**_
