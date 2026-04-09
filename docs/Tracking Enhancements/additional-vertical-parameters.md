@@ -46,14 +46,9 @@ Situational Commissioning leverages vertical parameters to enable flexible, attr
 
 [Learn more about Situational Commissioning Best Practices →](https://members.cj.com/member/contactSupport.cj?id=Advertiser-Situational-Commissioning-Best-Practices)
 
-### Data Quality Requirements
-
-* **Accuracy**: Ensure parameter values are accurate and consistent
-* **Completeness**: Include all relevant parameters for each transaction
-* **Format Compliance**: Follow specified data formats (ISO standards, numeric values, etc.)
-* **Encoding**: Use proper character encoding for international characters
-
-> ⚠️ **Important**: Vertical parameters are only available at the **Order Level**. Item-level vertical parameters are not currently supported.
+<Callout icon="⚠️" theme="warn">
+  **Important**: Vertical parameters are only available at the **Order Level**. Item-level vertical parameters are not currently supported.
+</Callout>
 
 # All Verticals Parameters
 
