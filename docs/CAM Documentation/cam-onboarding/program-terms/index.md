@@ -60,11 +60,11 @@ For more info and best practices, please review the video below:
 ### Default Program Terms
 
 <SectionWhite>
-  **Program Term Name:** Use a name that shows this is your Default Terms. Example: Brand Name Default X% Terms  
+  **Program Term Name:** Use a name that shows this is your Default Terms. Example: Brand Name Default X% Terms
 
   **Default Commission Rate:** Use % based rates or flat $ amount payout models
 
-  **Referral Period (cookie window):** The amount of time after a click occurs, that a commission will still be awarded.  The recommended duration is 45 days but can be as long as 120 days. 
+  **Referral Period (cookie window):** The amount of time after a click occurs, that a commission will still be awarded.  The recommended duration is 45 days but can be as long as 120 days.
 
   **# of Referrals (within the referral period, per customer):** Can be unlimited, or set to a maximum. For *lead-based* programs, setting this limit to one may be appropriate since commissions are generally only paid once per lead. Programs paying on *sales* generally have this set as unlimited.
 </SectionWhite>
@@ -111,6 +111,20 @@ For more info and best practices, please review the video below:
 </SectionWhite>
 
 ### Website
+
+<Columns layout="auto">
+  <Column>
+    Neque porro quisquam est qui dolorem ipsum quia
+  </Column>
+
+  <Column>
+    *Lorem ipsum dolor sit amet, consectetur adipiscing elit*
+  </Column>
+
+  <Column>
+    > Ut enim ad minim veniam, quis nostrud ullamco
+  </Column>
+</Columns>
 
 <SectionWhite>
   **Web Site - Prohibited Web Site Domain Keywords**\
