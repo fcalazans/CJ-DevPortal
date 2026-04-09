@@ -168,14 +168,15 @@ For more info and best practices, please review the video below:
 #### **Website:** Acceptable sites, allowable content, use of trademarks.
 
 <SectionWhite>
-  #### Website: Acceptable sites, allowable content, use of trademarks.
 
-  |    |    |    |
-  | :- | :- | :- |
-  |    |    |    |
-  |    |    |    |
+| Policy Name | Explanation |
+| :---------- | :---------- |
+|             |             |
+|             |             |
 
-  <br />
+<br />
+
+
 
   **Web Site - Prohibited Web Site Domain Keywords**\
   Keywords that publishers are prohibited from using in the top-level domain of their Web site
