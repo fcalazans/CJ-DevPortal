@@ -58,7 +58,7 @@ The Universal Tag is a lightweight JavaScript tag placed on your website pages. 
 
   <Step title="Concurrent Tracking" description="Set up a server-side tracking method (GraphQL API, Data File Import, or S2S Postback) to run alongside the Universal Tag." badge="Required" badgeColor="#fbbf24" href="https://docs.cj.com/docs/concurrent-tracking-overview" />
 
-  <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate." href="https://docs.cj.com/update/docs/universal-tag-testing-and-validation" />
+  <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate." href="https://docs.cj.com/docs/testing-validation" />
 </IntegrationSteps>
 
 # Concurrent Tracking
