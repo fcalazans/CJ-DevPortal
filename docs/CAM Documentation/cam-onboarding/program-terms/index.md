@@ -129,7 +129,7 @@ For more info and best practices, please review the video below:
 
   | Lifecycle           | Explanation                                                                                                                                                                                                                |
   | :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-  | **Standard:**       | Actions will lock on the 10th of the following month and are then closed for payment to publishers, unless the transaction locking is extended (must be logged in on CJ for link to work) by one month, prior to the 10th. |
+  | **Standard:**       | Actions will lock on the 10th of the following calendar month, at which point they are locked for payment to publishers. Standard Lifecycle does allow to extend transaction one month/cycle when needed. Extensions must be made prior to transactions locking on the 10th. |
   | **Custom Locking:** | Select between 7-60 days, if you would like your actions to automatically lock at an earlier or later date than the "Standard" option. The "Custom" option cannot be extended.                                             |
 
   <br />
@@ -189,12 +189,9 @@ For more info and best practices, please review the video below:
 #### **Miscellaneous**
 
 <SectionWhite>
-
-| Policy Name                       | Explanation                                                                                      |
-| :-------------------------------- | :----------------------------------------------------------------------------------------------- |
-| **Coupons and Promotional Codes** | Can publishers use coupons and promotional codes and if so, how?                                 |
-| **Non-Commissionable Items**      | Products or services that will not qualify for publisher commissions (gift cards, gift wrapping) |
-| **Special Instructions**          | Additional usage instructions or limitations for publishers                                      |
-
-
+  | Policy Name                       | Explanation                                                                                      |
+  | :-------------------------------- | :----------------------------------------------------------------------------------------------- |
+  | **Coupons and Promotional Codes** | Can publishers use coupons and promotional codes and if so, how?                                 |
+  | **Non-Commissionable Items**      | Products or services that will not qualify for publisher commissions (gift cards, gift wrapping) |
+  | **Special Instructions**          | Additional usage instructions or limitations for publishers                                      |
 </SectionWhite>
