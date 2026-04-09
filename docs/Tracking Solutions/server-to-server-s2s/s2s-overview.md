@@ -52,5 +52,5 @@ When a qualifying conversion happens, your server fires a request to CJ's tracki
 
   <Step title="Automate Postback fires" description="Ensure CJ referred transactions will fire this postback request automatically." />
 
-  <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that the postback is firing correctly and dynamic values are accurate." badge="Final Step" badgeColor="#60a5fa" />
+  <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that the postback is firing correctly and dynamic values are accurate." href="https://docs.cj.com/docs/validation" />
 </IntegrationSteps>
