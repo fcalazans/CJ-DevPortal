@@ -61,8 +61,6 @@ For more info and best practices, please review the video below:
 
 ### Default Program Terms
 
-<br />
-
 #### **Action Terms:**
 
 <SectionWhite>
