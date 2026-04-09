@@ -1,5 +1,5 @@
 ---
-title: Advertiser Product Feed API
+title: Product Feed Import (Mutation)
 deprecated: false
 hidden: true
 icon: far fa-box
