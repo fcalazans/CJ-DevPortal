@@ -39,7 +39,7 @@ When a qualifying conversion happens, your server fires a request to CJ's tracki
 
     <FeatureWhite icon="⚡" title="Real-Time Attribution" description="Fire the postback immediately upon order confirmation on your server — no waiting for a page to render or a tag to execute." />
 
-    <FeatureWhite icon="🔁" title="Concurrent Tracking" description="Run S2S alongside the Universal Tag or Data File Import for redundant coverage without replacing your existing setup." href="https://docs.cj.com/docs/concurrent-overview" />
+    <FeatureWhite icon="🔁" title="Concurrent Tracking" description="Run S2S alongside the Universal Tag or Data File Import for redundant coverage without replacing your existing setup." href="https://docs.cj.com/docs/concurrent-tracking-overview" />
   </FeatureGrid>
 </SectionWhite>
 
