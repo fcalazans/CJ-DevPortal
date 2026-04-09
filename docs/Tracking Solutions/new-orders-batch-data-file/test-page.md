@@ -256,3 +256,7 @@ Item-level data is required for Advanced Sale Actions (item-based commissions). 
     },
   ]}
 />
+
+<Callout icon="📘" theme="info">
+  Track additional order details by prefixing any custom column name with `cp.` — for example, `cp.customer_preference` or `cp.campaign_status`. Custom parameters can be added to any vertical and will be passed through alongside your standard fields.
+</Callout>
