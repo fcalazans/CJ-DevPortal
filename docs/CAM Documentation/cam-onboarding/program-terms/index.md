@@ -161,7 +161,9 @@ For more info and best practices, please review the video below:
   <br />
 </SectionWhite>
 
-### Website
+<SectionWhite>
+
+#### Website: Acceptable sites, allowable content, use of trademarks.
 
 |    |    |    |
 | :- | :- | :- |
@@ -185,7 +187,7 @@ For more info and best practices, please review the video below:
   </Column>
 </Columns>
 
-<SectionWhite>
+
   **Web Site - Prohibited Web Site Domain Keywords**\
   Keywords that publishers are prohibited from using in the top-level domain of their Web site
 
