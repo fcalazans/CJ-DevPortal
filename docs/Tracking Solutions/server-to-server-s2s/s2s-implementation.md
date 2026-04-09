@@ -96,7 +96,7 @@ next:
     {
       name: "EVENTTIME",
       description: "The date and time the conversion occurred. Allows you to specify an event timestamp rather than relying on CJ's receipt time.",
-      required: "Optional",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "String",
