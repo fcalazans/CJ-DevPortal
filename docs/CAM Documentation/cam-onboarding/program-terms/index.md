@@ -51,7 +51,7 @@ next:
   **Note:** When navigating to the Program Terms page (Account >> Program Terms) and selecting "Create Programs Terms" you will have 2 choices, Advanced Program Terms and Classic Program Terms. **We advise using Advanced Program Terms**
 </SectionWhite>
 
-For more info and best practices, please review the video below:
+For more information and best practices, please review the video below:
 
 <Embed typeOfEmbed="youtube" url="https://www.youtube.com/watch?v=CjtjC-2rQKc" html="%3Ciframe%20class%3D%22embedly-embed%22%20src%3D%22%2F%2Fcdn.embedly.com%2Fwidgets%2Fmedia.html%3Fsrc%3Dhttps%253A%252F%252Fwww.youtube.com%252Fembed%252FCjtjC-2rQKc%253Ffeature%253Doembed%26display_name%3DYouTube%26url%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DCjtjC-2rQKc%26image%3Dhttps%253A%252F%252Fi.ytimg.com%252Fvi%252FCjtjC-2rQKc%252Fhqdefault.jpg%26type%3Dtext%252Fhtml%26schema%3Dyoutube%22%20width%3D%22854%22%20height%3D%22480%22%20scrolling%3D%22no%22%20title%3D%22YouTube%20embed%22%20frameborder%3D%220%22%20allow%3D%22autoplay%3B%20fullscreen%3B%20encrypted-media%3B%20picture-in-picture%3B%22%20allowfullscreen%3D%22true%22%3E%3C%2Fiframe%3E" href="https://www.youtube.com/watch?v=CjtjC-2rQKc" providerUrl="https://www.youtube.com/" providerName="YouTube" />
 
@@ -178,7 +178,7 @@ For more info and best practices, please review the video below:
 #### **Additional Promotional Methods**
 
 <SectionWhite>
-  Confirm which promotional methods are allowed in the program and/or which is not allowed. 
+  Confirm which promotional methods are allowed in the program and/or which is not allowed.
 
   | Policy Name              | Explanation                                                                                                                                                                                                                                                                                         |
   | :----------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
