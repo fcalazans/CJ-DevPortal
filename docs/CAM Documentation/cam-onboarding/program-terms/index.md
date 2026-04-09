@@ -137,8 +137,6 @@ For more info and best practices, please review the video below:
 
 #### **Policies:**
 
-#### **Search Campaign:** Is paid search allowed and, if so, state which tactics are approved.
-
 <SectionWhite>
   There are several Policy Sections shown below. Include policies that are unique to your program goals, as well as approved marketing tactics for your partners.
 
@@ -147,7 +145,7 @@ For more info and best practices, please review the video below:
   * **Miscellaneous** -- Notable or custom policies covering coupon usage or non-commissionable items.
 </SectionWhite>
 
-##### **Search Campaign:** Is paid search allowed and, if so, state which tactics are approved.
+#### **Search Campaign:** Is paid search allowed and, if so, state which tactics are approved.
 
 <SectionWhite>
   | Policy Name                                               | Explanation                                                                                                                                                                                                                                                                                                                    |
