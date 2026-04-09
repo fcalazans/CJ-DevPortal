@@ -13,3 +13,5 @@ This feature is currently allowed for Shopping and Finance feeds only. It allows
     "CompanyId: You need CJ generated CompanyId. This will ensure you have the permission to query on behalf of that company."
   ]}
 />
+
+## Create Shopping Products
