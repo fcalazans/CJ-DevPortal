@@ -178,7 +178,7 @@ For more info and best practices, please review the video below:
 #### **Additional Promotional Methods**
 
 <SectionWhite>
-  Confirm which promotional methods are allowed in the program and/or what is not allowed. 
+  Confirm which promotional methods are allowed in the program and/or which is not allowed. 
 
   | Policy Name              | Explanation                                                                                                                                                                                                                                                                                         |
   | :----------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
