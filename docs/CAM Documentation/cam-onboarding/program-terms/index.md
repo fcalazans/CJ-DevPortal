@@ -59,6 +59,65 @@ For more info and best practices, please review the video below:
 
 ### Default Program Terms
 
+<Table align={["left","left"]}>
+  <thead>
+    <tr>
+      <th>
+        Field Name
+      </th>
+
+      <th>
+        Explanation
+      </th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        **Program Term Name**
+      </td>
+
+      <td>
+        Use a name that shows this is your Default Term. **Example:** _Brand Name Default X% Terms_
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        **Default Commission Rate:**
+      </td>
+
+      <td>
+        Use % based rates or flat $ amount payout models
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        **Referral Period (cookie window):**
+      </td>
+
+      <td>
+        The amount of time after a click occurs, that a commission will still be awarded.  The recommended duration is 45 days but can be as long as 120 days.
+      </td>
+    </tr>
+
+    <tr>
+      <td>
+        **# of Referrals (within the referral period, per customer):**
+      </td>
+
+      <td>
+        Can be unlimited, or set to a maximum.   
+        For _lead-based_ programs, setting this limit to one (1) may be appropriate since commissions are generally only paid once per lead. Programs paying on _sales_ generally have this set as unlimited.
+      </td>
+    </tr>
+  </tbody>
+</Table>
+
+<br />
+
 <SectionWhite>
   **Program Term Name:** Use a name that shows this is your Default Terms. Example: Brand Name Default X% Terms
 
