@@ -39,4 +39,20 @@ curl 'https://ads.api.cj.com/query' \
   -d '{ subscription(companyId: "999") { id, adId, description } }'
 ```
 
+### Sample Subscription Response
+
+```json
+{
+  "data": {
+    "shoppingProductCatalog": [
+      {
+        "id": "123456",
+        "adId": "12345678",
+        "description": "The description of the product"
+      }
+    ]
+  }
+}
+```
+
 <br />
