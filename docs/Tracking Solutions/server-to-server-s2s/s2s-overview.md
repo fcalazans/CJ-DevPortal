@@ -57,41 +57,24 @@ When a qualifying conversion happens, your server fires a request to CJ's tracki
 
 # Concurrent Tracking
 
-<SectionWhite anchor="concurrent">
-  The Data File Import can run alongside any of CJ's other tracking methods. Use it to supplement browser-based or server-side tracking, or as a standalone solution for batch order pipelines.
+<MethodPicker
+  methods={[
+    {
+      title: "Advertiser Tracking API (GraphQL)",
+      fit: "You have an API-first stack and need to submit conversion events in real time.",
+      href: "https://docs.cj.com/docs/neworders-api-overview"
+    },
+    {
+      title: "New Orders Data File Import",
+      fit: "You prefer scheduled batch processing over real-time API calls.",
+      href: "https://docs.cj.com/docs/neworders-datafile-overview"
+    },
+    {
+      title: "Server to Server Post Back",
+      fit: "You already have a server-side event pipeline and want direct server-to-server delivery.",
+      href: "https://docs.cj.com/docs/s2s-overview"
+    }
+  ]}
+/>
 
-  <FeatureGrid>
-    <TrackingMethod icon="🏷️" title="Universal Tag" description="Browser-based JavaScript tag for real-time page visit and conversion tracking. Pairs well with Data File Import for concurrent coverage." href="https://docs.cj.com/docs/universal-tag-overview" />
-
-    <TrackingMethod icon="⚡" title="New Orders API" description="Submit individual orders programmatically in real time via CJ's Tracking API. Best for low-latency, event-driven architectures." href="https://docs.cj.com/docs/neworders-api-overview" />
-
-    <TrackingMethod icon="🔗" title="New Orders Data File" description="Send a data file with the required CJ IDs and conversion data." href="https://docs.cj.com/docs/neworders-datafile-overview" />
-  </FeatureGrid>
-</SectionWhite>
-
-<FeatureGrid>
-<MethodCard
-    icon="🔗"
-    title="Advertiser Tracking API (GraphQL)"
-    description="Submit referred action events server-side via CJ's GraphQL API in real time."
-    tags={["Real-time", "GraphQL"]}
-    bestFor="High-volume, API-first stacks that need real-time event submission."
-    href="https://docs.cj.com/docs/neworders-api-overview"
-  />
-  <MethodCard
-    icon="📂"
-    title="New Orders Data File Import"
-    description="Batch import order data directly into CJ's platform on a scheduled basis."
-    tags={["Scheduled", "CSV"]}
-    bestFor="Teams that prefer batch reconciliation over real-time processing."
-    href="https://docs.cj.com/docs/neworders-datafile-overview"
-  />
-  <MethodCard
-    icon="🔁"
-    title="Server to Server Post Back"
-    description="Send action event data from your server directly to CJ's servers in real time."
-    tags={["Real-time", "HTTP POST"]}
-    bestFor="Stacks with an existing server-side event pipeline."
-    href="https://docs.cj.com/docs/s2s-overview"
-    />
-</FeatureGrid>
+<br />
