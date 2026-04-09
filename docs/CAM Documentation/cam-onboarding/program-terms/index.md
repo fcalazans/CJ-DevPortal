@@ -48,8 +48,7 @@ next:
 
   Your default program term is visible to all publishers in the network. If there are publishers and/or publisher groups to whom you'd like to offer special commission structures or policies, you can create additional program terms for those publishers.
 
-**Note:** When navigating to the Program Terms page (Account >> Program Terms) and select "Create Programs Terms" you will have 2 choices, Advanced Program Terms and Classic Program Terms. We advise using the Advanced Program Terms when able.  
-
+  **Note:** When navigating to the Program Terms page (Account >> Program Terms) and selecting "Create Programs Terms" you will have 2 choices, Advanced Program Terms and Classic Program Terms. **We advise using the Advanced Program Terms when able.**
 </SectionWhite>
 
 For more info and best practices, please review the video below:
