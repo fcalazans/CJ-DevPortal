@@ -140,7 +140,6 @@ For more info and best practices, please review the video below:
 <SectionWhite>
   There are several Policy Sections shown below. Include policies that are unique to your program goals, as well as approved marketing tactics for your partners.
 
-  * **Website** -- Acceptable sites, allowable content, use of trademarks.
   * **Additional Promotional Methods** -- Confirming that you allow or don't allow unique promotional models and tactics in the program.
   * **Miscellaneous** -- Notable or custom policies covering coupon usage or non-commissionable items.
 </SectionWhite>
@@ -163,26 +162,29 @@ For more info and best practices, please review the video below:
   <br />
 </SectionWhite>
 
-<br />
-
 #### **Website:** Acceptable sites, allowable content, use of trademarks.
 
 <SectionWhite>
-
-| Policy Name                                             | Explanation                                                                                                       |
-| :------------------------------------------------------ | :---------------------------------------------------------------------------------------------------------------- |
-| **Web Site - Prohibited Web Site Domain Keywords**      | Keywords that publishers are prohibited from using in the top-level domain of their Web site                      |
-| **Web Site - Prohibited Web Site URL Keywords**         | Keywords that publishers are prohibited from using in any part of the URLs of their Web site                      |
-| **Web Site - Prohibited Web Site Content**              | Keywords or types of content that publishers are prohibited from using in Web site content or meta data           |
-| **Web Site - Unacceptable Web Sites**                   | Types of Web site content that will not be accepted into the affiliated program                                   |
-| **Web Site - Use of Logos and Trademarks in Web sites** | Usage guidelines as they relate to the use of advertisers trademarks and/or logos in ad copy and Web site content |
-
-
+  | Policy Name                                             | Explanation                                                                                                       |
+  | :------------------------------------------------------ | :---------------------------------------------------------------------------------------------------------------- |
+  | **Web Site - Prohibited Web Site Domain Keywords**      | Keywords that publishers are prohibited from using in the top-level domain of their Web site                      |
+  | **Web Site - Prohibited Web Site URL Keywords**         | Keywords that publishers are prohibited from using in any part of the URLs of their Web site                      |
+  | **Web Site - Prohibited Web Site Content**              | Keywords or types of content that publishers are prohibited from using in Web site content or meta data           |
+  | **Web Site - Unacceptable Web Sites**                   | Types of Web site content that will not be accepted into the affiliated program                                   |
+  | **Web Site - Use of Logos and Trademarks in Web sites** | Usage guidelines as they relate to the use of advertisers trademarks and/or logos in ad copy and Web site content |
 </SectionWhite>
 
-### Additional Promotional Methods
+#### **Additional Promotional Methods**
 
 <SectionWhite>
+
+| Policy Name | Explanation |
+| :---------- | :---------- |
+|             |             |
+|             |             |
+
+<br />
+
   **Incentivized Traffic**
 
   Publishers offer visitors compensations (cash back, membership points, miles, access to content or software) for purchase or advertiser offer completion.
