@@ -132,9 +132,6 @@ For more info and best practices, please review the video below:
 
   <br />
 
-  * **Standard:** Actions will lock on the 10th of the following month and are then closed for payment to publishers, unless the transaction locking is extended (must be logged in on CJ for link to work) by one month, prior to the 10th.
-
-  * **Custom Locking:** Select between 7-60 days, if you would like your actions to automatically lock at an earlier or later date than the "Standard" option. The "Custom" option cannot be extended.
 </SectionWhite>
 
 <SectionWhite>
