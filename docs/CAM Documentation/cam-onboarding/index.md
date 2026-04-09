@@ -82,5 +82,3 @@ next:
 
   # [Program Terms](https://docs.cj.com/docs/program-terms)
 </SectionWhite>
-
-<br />
