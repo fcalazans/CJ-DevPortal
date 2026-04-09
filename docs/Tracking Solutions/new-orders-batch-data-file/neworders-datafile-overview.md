@@ -62,7 +62,7 @@ This is one of three methods in CJ's Data Import System, which also supports <An
 
   <Step title="Submit Your File" description="Upload the file to CJ via the Data Import System. You will receive an email confirmation upon receipt." href="/docs/data-imports/new-orders-data" href="https://docs.cj.com/docs/neworders-datafile-overview#how-to-upload" />
 
-  <Step title="Monitor Processing Results" description="Review the processing result email for Success, Partial Failure, or Failure status. Investigate any failed records using the details provided." href="https://docs.cj.com/docs/new-orders-data-file-validation" />
+  <Step title="Monitor Processing Results" description="Review the processing result email for Success, Partial Failure, or Failure status. Investigate any failed records using the details provided." href="https://docs.cj.com/update/docs/neworders-datafile-validation" />
 </IntegrationSteps>
 
 # Concurrent Tracking Methods
