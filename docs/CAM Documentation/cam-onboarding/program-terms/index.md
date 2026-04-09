@@ -64,6 +64,7 @@ For more info and best practices, please review the video below:
 #### **Action Terms:** If you have multiple actions, include them all in the Terms. Each action will need to be added individually
 
 <SectionWhite>
+#### **Action Terms:** If you have multiple actions, include them all in the Terms. Each action will need to be added individually
   <Table align={["left","left"]}>
     <thead>
       <tr>
@@ -133,11 +134,9 @@ For more info and best practices, please review the video below:
   <br />
 </SectionWhite>
 
+#### **Policies:** Include policies that are unique to your program goals, and approved marketing tactics for your partners
 
-####**Policies:** Include policies that are unique to your program goals, and approved marketing tactics for your partners
-  
 <SectionWhite>
-  
   * **Search Campaign** -- Is paid search allowed and, if so, state which tactics are approved.
   * **Website** -- Acceptable sites, allowable content, use of trademarks.
   * **Additional Promotional Methods** -- Confirming that you allow or don't allow unique promotional models and tactics in the program.
