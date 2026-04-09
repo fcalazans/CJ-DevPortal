@@ -29,7 +29,6 @@ next:
   items={[
     "Obtain your Company ID (CID) and Action Tracker ID (TYPE) from your CJ Client Integration Engineer before starting. These are static values that can be hard-coded.",
     "Parameter order doesn't matter — you can arrange query string parameters in any order.",
-    "Do not remove or modify any existing CJ tracking while integrating S2S unless explicitly instructed to by your CJ Client Integration Engineer.",
     "Replace all placeholder values with your actual data. Brackets are for illustration only and should not appear in your final code."
   ]}
 />
