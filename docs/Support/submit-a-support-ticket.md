@@ -2,6 +2,7 @@
 title: Submit a Support Ticket
 deprecated: false
 hidden: true
+icon: far fa-money-check-pen
 metadata:
   robots: index
 ---
