@@ -209,7 +209,7 @@ Item-level parameters use an indexed naming pattern — `ITEM1`, `AMT1`, `QTY1` 
     {
       name: "ITEMx",
       description: "The SKU or product identifier for the line item. Must have a corresponding AMTx and QTYx with the same index number.",
-      required: "Required per item",
+      required: "Required",
       expandable: true,
       details: {
         type: "String",
@@ -224,7 +224,7 @@ Item-level parameters use an indexed naming pattern — `ITEM1`, `AMT1`, `QTY1` 
     {
       name: "AMTx",
       description: "The pre-tax, pre-shipping unit price for the corresponding ITEMx. CJ multiplies this value by QTYx to calculate the total for that line item.",
-      required: "Required per item",
+      required: "Required",
       expandable: true,
       details: {
         type: "Decimal",
@@ -239,7 +239,7 @@ Item-level parameters use an indexed naming pattern — `ITEM1`, `AMT1`, `QTY1` 
     {
       name: "QTYx",
       description: "The quantity purchased for the corresponding ITEMx. Must be a positive whole number.",
-      required: "Required per item",
+      required: "Required",
       expandable: true,
       details: {
         type: "Integer",
@@ -254,7 +254,7 @@ Item-level parameters use an indexed naming pattern — `ITEM1`, `AMT1`, `QTY1` 
     {
       name: "DCNTx",
       description: "Item-level discount applied to the corresponding ITEMx line. Applies to the total for that line item across all units.",
-      required: "Optional",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "Decimal",
