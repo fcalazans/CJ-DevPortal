@@ -4,7 +4,6 @@ name: MethodPicker
 import React from 'react';
 
 export const MethodPicker = ({ methods }) => {
-  const numbers = ['01', '02', '03'];
 
   return (
     <>
@@ -73,16 +72,9 @@ export const MethodPicker = ({ methods }) => {
           box-shadow: 0 4px 16px rgba(94, 234, 212, 0.1);
         }
 
-        .mp-number {
-          font-family: DM Mono, monospace;
-          font-size: 38px;
-          font-weight: 700;
-          color: #d4ecea;
-          line-height: 1;
+        .mp-icon {
+          font-size: 26px;
           margin-bottom: 12px;
-        }
-        html[data-color-mode="dark"] .mp-number {
-          color: rgba(94, 234, 212, 0.2);
         }
 
         .mp-title {
@@ -143,7 +135,7 @@ export const MethodPicker = ({ methods }) => {
               className="mp-card-link"
             >
               <div className="mp-card">
-                <div className="mp-number">{numbers[i] ?? String(i + 1).padStart(2, '0')}</div>
+                {method.icon && <div className="mp-icon">{method.icon}</div>}
                 <div className="mp-title">{method.title}</div>
                 <div className="mp-divider" />
                 <div className="mp-fit">{method.fit}</div>
@@ -156,6 +148,7 @@ export const MethodPicker = ({ methods }) => {
     </>
   );
 };
+
 
 <MethodPicker
   methods={[
