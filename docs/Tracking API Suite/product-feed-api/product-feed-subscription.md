@@ -18,3 +18,25 @@ You can only extract one Product Feed at a time.
 "adId: You need to specify the Product Feed's identifier using this attribute to receive the subscription for the feed."
   ]}
 />
+
+## Code Samples for Product Feed Subscription
+
+### Sample Subscription Query
+
+```graphql
+subscription {
+    shoppingProductCatalog(companyId: 999, adId: 12345678) {
+        id
+        adId
+        description
+    }
+}
+```
+```curl cURL
+curl 'https://ads.api.cj.com/query' \
+  -X POST \
+  -H 'Authorization: Bearer <your-personal-access-token>' \
+  -d '{ subscription(companyId: "999") { id, adId, description } }'
+```
+
+<br />
