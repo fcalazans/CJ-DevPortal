@@ -47,7 +47,7 @@ next:
 ## How to Clone a Program Term
 
 <SectionWhite>
-  If you need to make a slight change to a program term, the easiest way to do that is to clone a program term. This gives you the option to edit certain settings in the program term (commission rate, search policy, etc.) and keep the rest of the settings, so you don't have to start from scratch.
+  If you need to make a slight change to a program term, the easiest way to do that is to clone an existing program term. This gives you the option to edit certain settings in the program term (commission rate, search policy, etc.) while keeping the rest of the settings as is, so you don't have to start from scratch.
 </SectionWhite>
 
 <SectionWhite>
