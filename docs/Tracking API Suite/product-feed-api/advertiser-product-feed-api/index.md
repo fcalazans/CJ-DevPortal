@@ -5,7 +5,9 @@ hidden: true
 metadata:
   robots: index
 ---
-This feature is currently allowed for Shopping and Finance feeds only. It allows Advertisers to import product feed data into CJ. Advertisers can perform mutations to create new products, modify existing products, remove products from their CJ Product Feed via the API. This is especially useful for advertisers who make frequent updates to their product catalogs in smaller volumes and can avoid sending full product feeds.
+This feature is currently allowed for **Shopping** and **Finance** feeds only. 
+
+It allows Advertisers to import product feed data into CJ. Advertisers can perform mutations to create new products, modify existing products, remove products from their CJ Product Feed via the API. This is especially useful for advertisers who make frequent updates to their product catalogs in smaller volumes and can avoid sending full product feeds.
 
 <PreflightNote
   items={[
@@ -14,4 +16,345 @@ This feature is currently allowed for Shopping and Finance feeds only. It allows
   ]}
 />
 
-## Create Shopping Products
+## Retail Vertical
+
+### GraphQL Mutations
+
+```graphql createShoppingProducts
+mutation {
+  createShoppingProducts(
+    adId: "12345678"
+    shoppingProducts: [
+      {
+        id: "P11"
+        title: "New Earpods"
+        description: "Noise cancellation enabled earpods"
+        price: {
+          amount: "111.5"
+          currency: "USD"
+        }
+        availability: "in stock"
+        condition: "Used"
+        link: "https://test.cj.com"
+      }
+    ]
+  ) {
+    response {
+      id
+      title
+      price { amount }
+    }
+    errors {
+      id
+      field
+      messages
+      warnings
+      originalValue
+    }
+  }
+}
+```
+```graphql updateShoppingProducts
+mutation {
+  updateShoppingProducts(
+    adId: "12345678"
+    shoppingProducts: [
+      {
+        id: "P12"
+        title: "Green earpods"
+        description: "Noise cancellation enabled"
+        price: {
+          amount: "100"
+          currency: "USD"
+        }
+      }
+    ]
+  ) {
+    response {
+      id
+      title
+      description
+      price { amount currency }
+    }
+    errors { id field messages warnings }
+  }
+}
+```
+```graphql deleteProducts
+mutation {
+    deleteProducts(
+        adId: 12345678, 
+        ids: ["20245", "20192"]
+    ) {
+        deleteProductsResponse {
+            id
+            messages
+        }
+        errors {
+            id
+            field
+            messages
+            warnings
+            originalValue
+        }
+    }
+}
+```
+
+### cURL requests
+
+```curl createShoppingProducts
+curl 'https://ads.api.cj.com/query' \
+  -X POST \
+  -H 'Authorization: Bearer <your-personal-access-token>' \
+  -d '{"query":"mutation { createShoppingProducts(adId: \"12345678\", shoppingProducts: [{id: \"P11\", title: \"New Earpods\", description: \"Noise cancellation enabled earpods\", price: {amount: \"111.5\", currency: \"USD\"}, availability: \"in stock\", condition: \"Used\", link: \"http://test.cj.com\"}]) { response { id title price{ amount } } errors { id field messages warnings originalValue } } } "}'
+```
+```curl updateShoppingProducts
+curl 'https://ads.api.cj.com/query' \
+  -X POST \
+  -H 'Authorization: Bearer <your-personal-access-token>' \
+  -d '{"query":"mutation {updateShoppingProducts ( adId: \"12345678\", shoppingProducts:[{id: \"P12\", title:\"Green earpods\", description:\"Noise cancellation enabled\" price: { amount:\"100\", currency:\"USD\" }}]) { response { price { amount currency } id description title } errors { id field messages warnings }}}"}'
+```
+```curl deleteProducts
+curl 'https://ads.api.cj.com/query' \
+  -X POST \
+  -H 'Authorization: Bearer <your-personal-access-token>' \
+  -d '{"query":"mutation { deleteProducts(adId:12345678,ids:[\"20245\",\"20192\",\"jahsdjk\"]){ deleteProductsResponse{ id messages } errors{ id field messages warnings originalValue }}}" }'
+```
+
+### JSON responses
+
+```json createShoppingProducts
+{
+  "data": {
+    "createShoppingProducts": {
+      "response": [
+        { "id": "P11", "title": "New Earpods", "price": { "amount": "111.5" } }
+      ],
+      "errors": []
+    }
+  }
+}
+```
+```json updateShoppingProducts
+{
+  "data":
+  {
+    "updateShoppingProducts": {
+      "response": [
+      {
+        "description":"Noise cancellation enabled", 
+        "price":{
+          "amount":"100",
+          "currency":"USD"
+        },
+        "id":"P12",
+        "title":"Green earpods"
+      }
+    ], 
+      "errors":[]
+    }
+  }
+}
+```
+```json deleteProducts
+{
+  "data": {
+    "deleteProducts": {
+      "deleteProductsResponse": [
+        {
+          "id": [
+            "20245"
+          ],
+          "messages": [
+            "Successfully deleted"
+          ]
+        },
+        {
+          "id": [
+            "20192"
+          ],
+          "messages": [
+            "Successfully deleted"
+          ]
+        }
+      ],
+      "errors": [ ]
+    }
+  }
+}
+```
+
+## Finance Vertical
+
+### GraphQL Mutations
+
+```graphql createCreditCardProducts
+mutation {
+  createCreditCardProducts(
+    adId: "12345678"
+    creditCardProducts: [
+      {
+        id: "A1"
+        title: "CJ Rate Advantage Master Platinum Card"
+        imageLink: "https://cj.com"
+        description: "CJ Rate Advantage Master Platinum Card"
+        destinationUrl: "https://cj.com"
+        creditRating: "Good - Excellent"
+        processingNetwork: "Visa"
+        availableApplications: "Internet, Mobile"
+        nonIntroPurchAPR: {
+          aprValue: ["25.40"]
+          aprType: FIXED
+          aprDescription: "25.40% Fixed"
+        }
+        nonIntroTransAPR: {
+          aprValue: ["9.40", "22.40"]
+          aprType: VARIABLE
+          aprDescription: "9.40% - 22.40% Variable"
+        }
+        balanceTransFee: {
+          feeValueAmount: { amount: "10.0", currency: "USD" }
+          feeDescription: "$10 balance transfers and cash advances"
+        }
+      }
+    ]
+  ) {
+    response { id title }
+    errors { id field warnings messages }
+  }
+}
+```
+```graphql updateCreditCardProducts
+mutation {
+  updateCreditCardProducts(
+    adId: "12345678"
+    creditCardProducts: [
+      {
+        id: "A1"
+        nonIntroPurchAPR: {
+          aprValue: ["13.40"]
+          aprType: FIXED
+          aprDescription: "26.40% Fixed"
+        }
+        nonIntroTransAPR: {
+          aprValue: ["10", "20"]
+          aprType: VARIABLE
+          aprDescription: "9.40% - 22.40% Variable"
+        }
+      }
+    ]
+  ) {
+    response {
+      id
+      nonIntroPurchAPR { aprValue }
+      nonIntroTransAPR { aprValue }
+    }
+    errors { id field warnings messages }
+  }
+}
+```
+```graphql deleteProducts
+mutation {
+  deleteProducts(
+    adId: 12345678
+    ids: ["20245", "20192"]
+  ) {
+    deleteProductsResponse { id messages }
+    errors { id field messages warnings originalValue }
+  }
+}
+```
+
+### cURL requests
+
+```curl createCreditCardProducts
+curl 'https://ads.api.cj.com/query' \
+ -X POST \
+ -H 'Authorization: Bearer <your-personal-access-token>' \
+ -d '{"query":"mutation { createCreditCardProducts( adId: \"12345678\" creditCardProducts: [ { id: \"A1\" title: \"CJ&reg; Rate Advantage Master Visa Platinum&reg; Card\" imageLink: \"https://cj.com\" description: \"CJ Rate Advantage Master Visa Platinum&reg; Cardⓒ\" destinationUrl: \"https://cj.com\" creditRating: \"Good - Excellent\" processingNetwork: \"Visa\" marketingCopy: \"&#8226; Enjoy CJ'\''s lowest rate card &#8226; No annual fee, no penalty APR &#8226; CJ membership is available to active and former military and their eligible family membersⓒ\" availableApplications: \"Internet, Mobile\" nonIntroPurchAPR: { aprValue: [\"25.40\"] aprType: FIXED aprDescription: \"25.40% Fixed\" } nonIntroTransAPR: { aprValue: [\"9.40\", \"22.40\"] aprType: VARIABLE aprDescription: \"9.40% - 22.40% Variable\" } balanceTransFee: { feeValueAmount: { amount: \"10.0\", currency: \"USD\" } feeDescription: \"$10 balance transfers and cash advances\" } } ] ) { response { id title } errors { id field warnings messages } } }"}'
+
+```
+```curl updateCreditCardProducts
+curl 'https://ads.api.cj.com/query' \
+  -X POST \
+  -H 'Authorization: Bearer <your-personal-access-token>' \
+  -d '{"query":"mutation { updateCreditCardProducts( adId: \"12345678\" creditCardProducts: [ { id: \"A1\" nonIntroPurchAPR: { aprValue: [\"13.40\"] aprType: FIXED aprDescription: \"26.40% Fixed\" } nonIntroTransAPR: { aprValue: [\"10\", \"20\"] aprType: VARIABLE aprDescription: \"9.40% - 22.40% Variable\" } } ] ) { response { id nonIntroTransAPR{ aprValue } nonIntroPurchAPR{ aprValue } } errors { id field warnings messages } } }"}'
+```
+```curl deleteProducts
+curl 'https://ads.api.cj.com/query' \
+  -X POST \
+  -H 'Authorization: Bearer <your-personal-access-token>' \
+  -d '{"query":"mutation { deleteProducts(adId:12345678,ids:[\"20245\",\"20192\",\"jahsdjk\"]){ deleteProductsResponse{ id messages } errors{ id field messages warnings originalValue }}}" }'
+```
+
+### JSON responses
+
+```json createCreditCardProducts
+{
+  "data": {
+    "createCreditCardProducts": {
+      "response": [
+        {
+          "id": "A1",
+          "title": "CJ&reg; Rate Advantage Master Platinum&reg; Card"
+        }
+      ],
+      "errors": []
+    }
+  }
+}
+```
+```json updateCreditCardProducts
+{
+  "data": {
+    "updateCreditCardProducts": {
+      "response": [
+        {
+          "id": "2",
+          "nonIntroTransAPR": {
+            "aprValue": [
+              "[10, 20]"
+            ]
+          },
+          "nonIntroPurchAPR": {
+            "aprValue": [
+              "[13.40]"
+            ]
+          }
+        }
+      ],
+      "errors": []
+    }
+  }
+}
+```
+```json deleteProducts
+{
+  "data": {
+    "deleteProducts": {
+      "deleteProductsResponse": [
+        {
+          "id": [
+            "20245"
+          ],
+          "messages": [
+            "Successfully deleted"
+          ]
+        },
+        {
+          "id": [
+            "20192"
+          ],
+          "messages": [
+            "Successfully deleted"
+          ]
+        }
+      ],
+      "errors": [ ]
+    }
+  }
+}
+```
+
+<br />
