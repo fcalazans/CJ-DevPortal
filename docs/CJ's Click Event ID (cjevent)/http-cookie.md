@@ -30,7 +30,7 @@ metadata:
 Set the following attributes when writing the `cje` cookie. All
 attributes are required unless noted.
 
-* **name** — Must be cje. Required by Google Tag Manager.
+* **name** — Must be **cje**.
 * **value** — The Click ID value from the cjevent URL parameter.
 * **expires** — Set to 13 months (33696000 seconds) to cover the full CJ attribution window.
 * **domain** — Your root domain with a leading dot (e.g., .yoursite.com) so the cookie is available across all subdomains. Omitting the leading dot restricts the cookie to the exact subdomain only.
