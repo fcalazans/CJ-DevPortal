@@ -146,7 +146,7 @@ For more info and best practices, please review the video below:
   * **Additional Promotional Methods** -- Confirming that you allow or don't allow unique promotional models and tactics in the program.
   * **Miscellaneous** -- Notable or custom policies covering coupon usage or non-commissionable items.
 
-  **Search Campaign:** Is paid search allowed and, if so, state which tactics are approved.
+  ### **Search Campaign:** Is paid search allowed and, if so, state which tactics are approved.
 
   | Policy Name                                               | Explanation                                                                                                                                                                                                                                                                                                                    |
   | :-------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -161,8 +161,6 @@ For more info and best practices, please review the video below:
   | **Special Instructions for Search Marketing Publishers:** | Any additional usage instructions or limitations for search marketing. This includes rules for broad, exact, phrase or negative matching. If there are any sections of the Special Terms and Conditions that you would like publishers to be aware of, you may reference any relevant sections in the content for this policy. |
 
   <br />
-
-
 </SectionWhite>
 
 ### Website
