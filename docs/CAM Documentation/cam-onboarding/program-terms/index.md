@@ -162,25 +162,7 @@ For more info and best practices, please review the video below:
 
   <br />
 
-  **Protected SEM Bidding keywords:** Keywords that publishers are prohibited from bidding on for search marketing campaigns.
 
-  **Negative Matching for Protected Keywords:** You can use negative match to filter out irrelevant searches and thus prevent unwanted clicks. Your ad won't show if a search query contains the keyword term you define as negative keywords. Specify if publishers are required to negative match your keywords.
-
-  **Non-compete SEM Bidding keywords:** Keywords on which publishers are prohibited from outranking you in their search marketing campaigns.
-
-  **Recommended SEM Bidding keywords:** High-performing keywords that publishers are permitted to bid on for their search marketing campaigns
-
-  **Prohibited SEM Display URL Content:** Content that publishers are prohibited from using in the display URLs of search marketing campaigns
-
-  **Limited Use SEM Display URL Content:** Content that publishers are permitted to use in the display URL of search marketing campaigns
-
-  **Prohibited SEM Ad Copy Content:** Content that publishers are prohibited from using in the ad copy of their search marketing campaigns
-
-  **Limited use SEM Ad Copy Content:** Content that publishers are permitted to use in the ad copy of their search marketing campaigns.
-
-  **Direct Linking:** Are publishers allowed to link directly to my Web site from search marketing campaigns?
-
-  **Special Instructions for Search Marketing Publishers:** Any additional usage instructions or limitations for search marketing. This includes rules for broad, exact, phrase or negative matching. If there are any sections of the Special Terms and Conditions that you would like publishers to be aware of, you may reference any relevant sections in the content for this policy.
 </SectionWhite>
 
 ### Website
