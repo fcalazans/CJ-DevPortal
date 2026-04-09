@@ -301,3 +301,47 @@ Repeat this by incrementing offset by the limit until all records are retrieved.
 * `totalCount`: Total number of records matching the query.
 * `limit`: Number of records requested.
 * `count`: Number of records returned in the current page.
+
+### Pagination for >10,000 Records
+
+#### Option 1: Products Search API
+
+To fetch more than 10,000 results, the offset parameter is not used. Instead, use the page and limit parameters:
+
+##### Step 1: First request (up to 10,000 records):
+
+```json example
+{
+  "limit": 10000
+}
+```
+
+##### Step 2: Next request (get the next 10,000 using page from the previous response):
+
+```json example
+{
+  "limit": 10000,
+  "page": "<nextPageTokenFromPreviousResponse>"
+}
+```
+
+* `offset` should not be specified in this mode.
+* Repeat using the page token provided in each response to continue paginating.
+
+#### Option 2: Subscription Query (Full Product Feed)
+
+If you want to retrieve all records from an advertiser without paging through the API manually:
+
+* Use the Subscription Query to request the full product feed directly.
+
+## Search Errors
+
+* Authentication/Authorization Errors
+  * Please make sure you are including your valid Personal Access Token.
+  * Please make sure you have included the correct companyId argument, and that you have permission to query on behalf of that company.
+  * If you are a publisher and are searching for Link Code, please make sure you are using a valid PID that is owned by the company specified in the companyId field.
+  * If you are a publisher , you can use only one PID per request.
+* Query Parsing Errors
+  * Feel free to use the GraphiQL App to test out your queries
+  * Just go to [https://ads.api.cj.com](https://ads.api.cj.com) in your browser.
+  * Don't forget your Personal Access Token in the top left corner.
