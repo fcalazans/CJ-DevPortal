@@ -70,11 +70,6 @@ All parameters listed below can be utilized regardless of your account's vertica
       label: "Situational Commissioning",
       options: ["Yes", "No"],
     },
-    {
-      key: "CommonlyIntegrated",
-      label: "Commonly Integrated",
-      options: ["Yes", "No"],
-    },
 		{
       key: "Vertical",
       label: "Vertical",
