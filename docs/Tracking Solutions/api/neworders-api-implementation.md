@@ -450,17 +450,47 @@ mutation {
     enterpriseId: 1234567,
     actionTrackerId: 123456,
     eventTime: "2026-03-15T18:00:00.000Z",
-    orderId: "BNK-123",
+    orderId: "CHK00482231",
     cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
-    amount: 89.97,
+    amount: 0,
     currency: "USD"
+    verticalParameters: {
+      applicationStatus: "approved",
+      fundedAmount: 2000,
+    }
   }]) {
-    orders { submissionId, orderId, cjEvent, amount }
+    orders { submissionId, orderId }
     errors { message, fields }
   }
 }
 ```
-```Text Network Services
+```graphql Network Services
+mutation {
+  createOrders(newOrders: [{
+    enterpriseId: 1234567,
+    actionTrackerId: 123456,
+    eventTime: "2026-01-18T11:00:00.000Z",
+    orderId: "23992123",
+    cjEvent: "7166ddf3b35b11eb834200a10a1eb972",
+    amount: 89.98,
+    discount: 10.00,
+    currency: "USD",
+    verticalParameters: {
+      annualFee: 9.99,
+      contractLength: 12,
+      contractType: "fios"
+    },
+    items: [
+      { sku: "internet-fios", unitPrice: 59.99, quantity: 1, discount: 0 },
+      { sku: "tv-bundle", unitPrice: 29.99, quantity: 1, discount: 0 }
+    ]
+  }]) {
+    orders { submissionId, orderId, amount, cjEvent, currency
+             items { sku, unitPrice, quantity, discount }
+    }
+    errors { message, fields }
+  }
+}
 ```
 
 ## Example Responses
@@ -471,7 +501,7 @@ mutation {
     "createOrders": {
       "orders": [
         {
-          "submissionId": "19fdbe99-9220-11ea-8141-00000a00011b",
+          "submissionId": "7c2a7e50-92a4-11ea-bb37-0242ac130002",
           "orderReceivedTime": "2026-01-18T11:02:00.000Z",
           "orderId": "ORD2024-001234",
           "amount": 89.97,
@@ -528,22 +558,14 @@ mutation {
   }
 }
 ```
-```json Finance - Checking Account
+```json Finance - Account Open
 {
   "data": {
     "createOrders": {
       "orders": [
         {
-          "submissionId": "19fdbe99-9220-11ea-8141-00000a00011b",
-          "orderId": "BOOKING-YN25890C",
-          "amount": 603.94,
-          "verticalParameters": {
-            "flightType": "round_trip",
-            "iata": "LAX,SEA",
-            "originCity": "Los Angeles",
-            "destinationCity": "Seattle",
-						"endDateTime": "2026-05-15T10:00:00.000Z"
-          }
+          "submissionId": "4f8e3120-c651-11ee-864c-00155d011f08",
+          "orderId": "CHK00482231"
         }
       ],
       "errors": null
@@ -551,17 +573,24 @@ mutation {
   }
 }
 ```
-```Text Validation Error
+```json Network Services
 {
   "data": {
     "createOrders": {
-      "orders": [],
-      "errors": [
+      "orders": [
         {
-          "message": "Order may not have a eventTime in the future",
-          "fields": ["eventTime"]
+          "submissionId": "b27a6c40-153b-11ef-92e1-325096b39f47",
+          "orderId": "23992123",
+          "amount": 89.98,
+          "cjEvent": "7166ddf3b35b11eb834200a10a1eb972",
+					"currency": "USD",
+          "items": [
+            { sku: "internet-fios", unitPrice: 59.99, quantity: 1, discount: 0 },
+            { sku: "tv-bundle", unitPrice: 29.99, quantity: 1, discount: 0 }	
+          ]
         }
-      ]
+      ],
+      "errors": null
     }
   }
 }
