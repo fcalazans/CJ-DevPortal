@@ -22,8 +22,6 @@ The first row of your file must contain the field names you intend to submit. On
 
 ## Header Fields
 
-<br />
-
 <ExpandableParamTable
   params={[
     {
