@@ -152,7 +152,7 @@ cj.order = {
   orderId: 'TEST-APP-001',
   currency: 'USD',
   amount: '0.00',
-applicationStatus: "Pending",
+  applicationStatus: "Pending",
   pageType: 'conversionConfirmation',
   cjeventOrder: getCookieValue('cje')
 };
