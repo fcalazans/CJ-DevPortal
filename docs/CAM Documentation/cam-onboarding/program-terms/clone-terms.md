@@ -1,6 +1,5 @@
 ---
 title: Clone Terms
-excerpt: How to Clone new Terms
 deprecated: false
 hidden: true
 metadata:
