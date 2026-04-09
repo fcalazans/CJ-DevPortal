@@ -22,6 +22,38 @@ metadata:
     - affiliate product data feed
   robots: index
 ---
+# Overview
+
+This documentation provides technical specifications for CJ's GraphQL Product API, that enables you to access specific product information from an advertiser's product feed (catalog).
+
+This API has 3 parts – Mutations, Query & Subscription.
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
 # Product Feed API
 
 **Base URL:** `https://ads.api.cj.com/query`
