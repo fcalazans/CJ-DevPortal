@@ -221,7 +221,7 @@ cj.order = {
 
 **Account Declined** — fire on the declined confirmation page (if your program commissions declined leads):
 
-```javascript New Orders Data File
+```javascript New Orders Data File !!
 cj.order = {
   enterpriseId: 'YOUR_ENTERPRISE_ID',
   actionTrackerId: 'YOUR_DECLINED_ACTION_TRACKER_ID',
@@ -232,9 +232,9 @@ cj.order = {
   cjeventOrder: getCookieValue('cje')
 };
 ```
-```Text API
+```Text API Example !!
 ```
-```Text S2S
+```Text S2S Example !!
 ```
 
 **Verify:**
