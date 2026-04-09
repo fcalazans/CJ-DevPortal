@@ -177,21 +177,24 @@ For more info and best practices, please review the video below:
 #### **Additional Promotional Methods**
 
 <SectionWhite>
-
-| Policy Name              | Explanation                                                                                                                                                                                                                                                                                         |
-| :----------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Incentivized Traffic** | Publishers offer visitors compensations (cash back, membership points, miles, access to content or software) for purchase or advertiser offer completion.                                                                                                                                           |
-| **Email**                | Publishers use email marketing to drive links to your website.                                                                                                                                                                                                                                      |
-| **Software**             | Publishers develop a browser extension for consumers that display alerts via toolbar or popups, and may (depending on the distribution model) provide a link for the consumer to click, or redirects the browser through affiliate links when visiting a site where affiliate offers are available. |
-| **Sub-Affiliates**       | Publishers operate a network of independent websites owned by third parties that operate collectively as an individual publisher.                                                                                                                                                                   |
-| **Social Media**         | Publishers promote your products or offers via social media sites, online communities or other social portals.                                                                                                                                                                                      |
-
-
+  | Policy Name              | Explanation                                                                                                                                                                                                                                                                                         |
+  | :----------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+  | **Incentivized Traffic** | Publishers offer visitors compensations (cash back, membership points, miles, access to content or software) for purchase or advertiser offer completion.                                                                                                                                           |
+  | **Email**                | Publishers use email marketing to drive links to your website.                                                                                                                                                                                                                                      |
+  | **Software**             | Publishers develop a browser extension for consumers that display alerts via toolbar or popups, and may (depending on the distribution model) provide a link for the consumer to click, or redirects the browser through affiliate links when visiting a site where affiliate offers are available. |
+  | **Sub-Affiliates**       | Publishers operate a network of independent websites owned by third parties that operate collectively as an individual publisher.                                                                                                                                                                   |
+  | **Social Media**         | Publishers promote your products or offers via social media sites, online communities or other social portals.                                                                                                                                                                                      |
 </SectionWhite>
 
-### Miscellaneous
+#### **Miscellaneous**
 
 <SectionWhite>
-  **Non-Commissionable Items**\
-  Products or services that will not qualify for publisher commissions (gift cards, gift wrapping)
+
+| Policy Name                       | Explanation                                                                                      |
+| :-------------------------------- | :----------------------------------------------------------------------------------------------- |
+| **Coupons and Promotional Codes** | Can publishers use coupons and promotional codes and if so, how?                                 |
+| **Non-Commissionable Items**      | Products or services that will not qualify for publisher commissions (gift cards, gift wrapping) |
+| **Special Instructions**          | Additional usage instructions or limitations for publishers                                      |
+
+
 </SectionWhite>
