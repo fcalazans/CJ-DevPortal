@@ -9,7 +9,7 @@ metadata:
 
 This documentation provides technical specifications for CJ's GraphQL Product API, that enables you to access specific product information from an advertiser's product feed (catalog).
 
-This API has 3 parts – Mutations, Query & Subscription.
+This API has 3 parts – **Mutations**, **Query** & **Subscription**.
 
 # Product Feed API
 
