@@ -5,11 +5,7 @@ hidden: true
 metadata:
   robots: index
 ---
-# Troubleshooting & Common Errors: CJ Tracking API
-
-Get quick solutions to common issues when working with CJ's Tracking API for **New Orders**, **Restatements**, and **Cancellations**. This guide is designed to help developers validate requests, isolate errors, and resolve issues efficiently.
-
-***
+<br />
 
 <PreflightNote
   items={[
