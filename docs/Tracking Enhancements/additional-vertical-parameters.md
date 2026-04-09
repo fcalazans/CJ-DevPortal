@@ -2,6 +2,7 @@
 title: Additional Vertical Parameters
 deprecated: false
 hidden: true
+icon: far fa-plus
 link:
   new_tab: false
 metadata:
