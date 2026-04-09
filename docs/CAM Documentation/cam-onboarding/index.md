@@ -65,8 +65,6 @@ next:
   * Technical review and approval
 </SectionWhite>
 
-<br />
-
 ### **Getting Started**
 
 <SectionWhite>
@@ -84,3 +82,5 @@ next:
 
   # [Program Terms](https://docs.cj.com/docs/program-terms)
 </SectionWhite>
+
+<br />
