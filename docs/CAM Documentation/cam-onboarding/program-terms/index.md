@@ -144,9 +144,12 @@ For more info and best practices, please review the video below:
   * **Miscellaneous** -- Notable or custom policies covering coupon usage or non-commissionable items.
 </SectionWhite>
 
-#### **Search Campaign:** Is paid search allowed and, if so, state which tactics are approved.
+#### **Search Campaign:** 
 
 <SectionWhite>
+
+Is paid search allowed and, if so, state which tactics are approved.
+
   | Policy Name                                               | Explanation                                                                                                                                                                                                                                                                                                                    |
   | :-------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
   | **Protected SEM Bidding keywords:**                       | Keywords that publishers are prohibited from bidding on for search marketing campaigns.                                                                                                                                                                                                                                        |
@@ -162,9 +165,12 @@ For more info and best practices, please review the video below:
   <br />
 </SectionWhite>
 
-#### **Website:** Acceptable sites, allowable content, use of trademarks.
+#### **Website:** 
 
 <SectionWhite>
+
+Acceptable sites, allowable content, use of trademarks.
+
   | Policy Name                                             | Explanation                                                                                                       |
   | :------------------------------------------------------ | :---------------------------------------------------------------------------------------------------------------- |
   | **Web Site - Prohibited Web Site Domain Keywords**      | Keywords that publishers are prohibited from using in the top-level domain of their Web site                      |
@@ -177,8 +183,7 @@ For more info and best practices, please review the video below:
 #### **Additional Promotional Methods**
 
 <SectionWhite>
-
-Confirming that you allow or don't allow unique promotional models and tactics in the program.
+  Confirming that you allow or don't allow unique promotional models and tactics in the program.
 
   | Policy Name              | Explanation                                                                                                                                                                                                                                                                                         |
   | :----------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -192,6 +197,9 @@ Confirming that you allow or don't allow unique promotional models and tactics i
 #### **Miscellaneous**
 
 <SectionWhite>
+
+Notable or custom policies covering coupon usage or non-commissionable items.
+
   | Policy Name                       | Explanation                                                                                      |
   | :-------------------------------- | :----------------------------------------------------------------------------------------------- |
   | **Coupons and Promotional Codes** | Can publishers use coupons and promotional codes and if so, how?                                 |
