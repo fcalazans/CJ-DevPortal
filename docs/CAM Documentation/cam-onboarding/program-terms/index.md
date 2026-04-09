@@ -47,7 +47,6 @@ next:
   Program terms serve as the contract between you and each of your publishers. They include details on your commission structure, search, and other marketing policies.
 
   Your default program term is visible to all publishers in the network. If there are publishers and/or publisher groups to whom you'd like to offer special commission structures or policies, you can create additional program terms for those publishers.
-
 </SectionWhite>
 
 For more info and best practices, please review the video below:
@@ -58,14 +57,14 @@ For more info and best practices, please review the video below:
 
 <br />
 
-### Default Commission Rate
+### Default Program Terms
 
 <SectionWhite>
-  **Program Term Name:** Use names that describe whether a term is Default, Custom by Partner, or Custom by Business Model
+  **Program Term Name:** Use a name that shows this is your Default Terms. Example: Brand Name Default X% Terms  
 
   **Default Commission Rate:** Use % based rates or flat $ amount payout models
 
-  **Referral Period (cookie window):** Up to 120 days. The recommended duration is 45 days.
+  **Referral Period (cookie window):** The amount of time after a click occurs, that a commission will still be awarded.  The recommended duration is 45 days but can be as long as 120 days. 
 
   **# of Referrals (within the referral period, per customer):** Can be unlimited, or set to a maximum. For *lead-based* programs, setting this limit to one may be appropriate since commissions are generally only paid once per lead. Programs paying on *sales* generally have this set as unlimited.
 </SectionWhite>
