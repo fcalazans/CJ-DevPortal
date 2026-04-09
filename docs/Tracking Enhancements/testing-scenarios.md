@@ -247,7 +247,7 @@ cj.order = {
 
 ## Travel
 
-Travel implementations have two phases: the initial purchase and — if you're using [Open Ended Lifecycle](https://docs.cj.com) — a second update once the reservation is consumed (trip taken, ticket used). Test both phases.
+Travel implementations have two phases: the initial purchase and — if you're using [Open Ended Lifecycle](https://docs.cj.com) — a second update once the reservation is consumed (trip taken, ticket used). 
 
 ### Scenario 1: Initial Ticket / Reservation Purchase
 
@@ -281,18 +281,16 @@ cj.order = {
 
 After the reservation is consumed, you must send CJ an update using the same `orderId` from the initial purchase. The outcome determines which solution to use:
 
-| Outcome                          | CJ Solution      | What it does                                                     |
-| -------------------------------- | ---------------- | ---------------------------------------------------------------- |
-| Reservation used / accepted      | **Restatement**  | Updates the order to `Accepted` — the commission becomes payable |
-| Reservation cancelled / declined | **Cancellation** | Voids the order — no commission is paid                          |
+| Outcome                          | CJ Solution      | What it does                                                      |
+| -------------------------------- | ---------------- | ----------------------------------------------------------------- |
+| Reservation used / accepted      | **Restatement**  | Updates the status to `Accepted` — the commission becomes payable |
+| Reservation cancelled / declined | **Cancellation** | Updates the status to `Declined` — no commission is paid          |
 
 #### Accepted — Restatement
 
 Use the [Restatement API](../tracking-api/restatements.md) or [Restatement Data File](../offline-datafile/restatements.md) to mark the original order as commissionable.
 
-**Via API (GraphQL):**
-
-```graphql
+```graphql API Accepted !!
 mutation {
   createOrderRestatement(input: {
     companyId: "YOUR_COMPANY_ID"
@@ -308,18 +306,13 @@ mutation {
   }
 }
 ```
-
-**Via Data File (CSV):**
-
-```text
-companyId,enterpriseId,actionTrackerId,orderId,amount,currency,updateTime,itemSku,itemUnitPrice,itemQuantity
-YOUR_COMPANY_ID,YOUR_ENTERPRISE_ID,YOUR_ACTION_TRACKER_ID,TEST-RES-001,450.00,USD,2024-06-15T10:00:00Z,ROUTE-JFK-LAX,225.00,2
+```Text CSV Data File Accepted !!
 ```
 
 **Verify:**
 
 * The `orderId` matches the one from the initial purchase exactly
-* The order status in CJ moves from `Pending` to `Accepted`
+* The status parameter notes `Accepted`
 
 ***
 
@@ -329,7 +322,7 @@ Use the [Cancellation API](../tracking-api/cancellations.md) or [Cancellation Da
 
 **Via API:**
 
-```graphql
+```graphql API Declined !!
 mutation {
   createOrderCancellation(input: {
     companyId: "YOUR_COMPANY_ID"
@@ -340,18 +333,13 @@ mutation {
   }
 }
 ```
-
-**Via Data File (CSV):**
-
-```
-companyId,enterpriseId,actionTrackerId,orderId,correctionReason,updateTime
-YOUR_COMPANY_ID,YOUR_ENTERPRISE_ID,YOUR_ACTION_TRACKER_ID,TEST-RES-001,Cancellation,2024-06-15T10:00:00Z
+```Text CSV Data File Declined
 ```
 
 **Verify:**
 
 * The `orderId` matches the original pending order exactly
-* The order is voided in CJ and no commission is generated
+* The status parameter notes `Declined`
 
 ***
 
