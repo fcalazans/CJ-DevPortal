@@ -70,31 +70,28 @@ When a qualifying conversion happens, your server fires a request to CJ's tracki
 </SectionWhite>
 
 <FeatureGrid>
-<MethodComparisonTable
-  methods={[
-    {
-      title: "Tracking API",
-      timing: "Real-time",
-      protocol: "GraphQL",
-      effort: 3,
-      bestFor: "High-volume, API-first stacks",
-      href: "https://docs.cj.com/docs/neworders-api-overview"
-    },
-    {
-      title: "Data File Import",
-      timing: "Scheduled / batch",
-      protocol: "CSV file upload",
-      effort: 2,
-      bestFor: "Batch reconciliation workflows",
-      href: "https://docs.cj.com/docs/neworders-datafile-overview"
-    },
-    {
-      title: "S2S Post Back",
-      timing: "Real-time",
-      protocol: "HTTP POST",
-      effort: 4,
-      bestFor: "Existing server-side event pipelines",
-      href: "https://docs.cj.com/docs/s2s-overview"
-    }
-  ]}
-  /></FeatureGrid>
+<MethodCard
+    icon="🔗"
+    title="Advertiser Tracking API (GraphQL)"
+    description="Submit referred action events server-side via CJ's GraphQL API in real time."
+    tags={["Real-time", "GraphQL"]}
+    bestFor="High-volume, API-first stacks that need real-time event submission."
+    href="https://docs.cj.com/docs/neworders-api-overview"
+  />
+  <MethodCard
+    icon="📂"
+    title="New Orders Data File Import"
+    description="Batch import order data directly into CJ's platform on a scheduled basis."
+    tags={["Scheduled", "CSV"]}
+    bestFor="Teams that prefer batch reconciliation over real-time processing."
+    href="https://docs.cj.com/docs/neworders-datafile-overview"
+  />
+  <MethodCard
+    icon="🔁"
+    title="Server to Server Post Back"
+    description="Send action event data from your server directly to CJ's servers in real time."
+    tags={["Real-time", "HTTP POST"]}
+    bestFor="Stacks with an existing server-side event pipeline."
+    href="https://docs.cj.com/docs/s2s-overview"
+    />
+</FeatureGrid>
