@@ -61,10 +61,9 @@ For more info and best practices, please review the video below:
 
 ### Default Program Terms
 
-#### **Action Terms:** If you have multiple actions, include them all in the Terms. Each action will need to be added individually
-
 <SectionWhite>
-#### **Action Terms:** If you have multiple actions, include them all in the Terms. Each action will need to be added individually
+  #### **Action Terms:** If you have multiple actions, include them all in the Terms. Each action will need to be added individually
+
   <Table align={["left","left"]}>
     <thead>
       <tr>
