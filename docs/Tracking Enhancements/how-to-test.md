@@ -8,6 +8,8 @@ metadata:
 ---
 This guide walks you through the required test scenarios for your vertical before going live with CJ tracking. Each vertical has different conversion events and discount structures — use the scenarios below to confirm your implementation is firing correctly and that the data CJ receives matches what your platform generates.
 
+> **Note:** The scenarios on this page represent commonly tested situations for each vertical. They are not exhaustive — your account may have additional action trackers, custom parameters, or program-specific requirements that require further testing. Contact your CJ Integration Engineer for a complete list of scenarios specific to your account setup.
+
 ## Getting a Test Link
 
 Before you can test, you need a CJ test link. This generates a unique `cjevent` value that ties your test conversion back to a tracked click.
@@ -106,7 +108,7 @@ cj.order = {
 
 ### Scenario 4: Combination Discount (Whole Orders & Item-Level Discount)
 
-A discount applied to a specific product (e.g. a sale price on one SKU) & a discount applied to the whole order. The discount is passed on the item AND the order. 
+A discount applied to a specific product (e.g. a sale price on one SKU) & a discount applied to the whole order. The discount is passed on the item AND the order.
 
 ```javascript
 cj.order = {
@@ -127,8 +129,8 @@ cj.order = {
 
 **Verify:**
 
-* Order-level `discount` is reflecting the discount applied at the order level. 
-* Item `discount` is returning in the respective product level. 
+* Order-level `discount` is reflecting the discount applied at the order level.
+* Item `discount` is returning in the respective product level.
 * `amount` reflects the full pre-discount product total (item discounts are factored out separately)
 
 ***
@@ -159,13 +161,13 @@ cj.order = {
 * The tag fires on the post-submission confirmation page (not on click of the submit button)
 * `orderId` is unique per application — do not reuse the same ID across test submissions
 * `cjeventOrder` is populated from the cookie set by your test link
-* `applicationStatus` notes the status of the application. 
+* `applicationStatus` notes the status of the application.
 
 ***
 
 ### Scenario 2: Account Approved / Account Declined
 
-If your program tracks account decisions as separate events, you need an action tracker per outcome. Typically, this is handled via a back-end tracking solution since it requires an offline action. 
+If your program tracks account decisions as separate events, you need an action tracker per outcome. Typically, this is handled via a back-end tracking solution since it requires an offline action.
 
 **Account Approved** — fire on the approval confirmation page:
 
