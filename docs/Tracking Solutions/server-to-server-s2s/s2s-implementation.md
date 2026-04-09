@@ -37,7 +37,7 @@ next:
 
 <DynamicCodeBlock
   label="Server-to-Server"
-  snippet={`https://www.emjcd.com/u?CID={{cid}}&TYPE={{type}}&METHOD=S2S&CJEVENT=[cje_cookie_value]&eventTime=[ISO8601_timestamp]&OID=[order_id]&CURRENCY=USD&DISCOUNT=[order_discount]&COUPON=[coupon_code]&ITEM1=[sku_1]&AMT1=[unitPrice_1]&QTY1=[quantity_1]&DCNT1=[itemDiscount_1]&ITEM2=[sku_2]&AMT2=[unitPrice2]&QTY2=[quantity_2]&DCNT2=[itemDiscount_2]`}
+  snippet={`https://www.emjcd.com/u?CID={{cid}}&TYPE={{type}}&METHOD=S2S&CJEVENT=[cje_cookie_value]&eventTime=[ISO8601_timestamp]&OID=[order_id]&CURRENCY=USD&COUPON=[coupon_code]&ITEM1=[sku_1]&AMT1=[unit_price_1]&QTY1=[quantity_1]&DCNT1=[item_discount_1]&DISCOUNT=[order_discount]&CUST_STATUS=[New|Return|Lapsed]`}
   params={[
     { key: "cid",  fallback: "{cid}" },
     { key: "type", fallback: "{type}" },
@@ -50,18 +50,18 @@ next:
   params={[
     {
       name: "CID",
-      description: "Your CJ-assigned Company ID. This value is static and can be hard-coded for all calls from your program.",
+      description: "Your CJ Enterprise ID. This value is static and can be hard-coded for all calls from your program.",
       required: "Required",
       expandable: false,
       details: {
         type: "Integer",
         examples: [{ value: "CID=2539845" }],
-        note: "Provided by your CJ Client Integration Engineer. Found in the Action table in your integration instructions.",
+        note: "Provided by your CJ Client Integration Engineer - please reach out to verify.",
       },
     },
     {
       name: "TYPE",
-      description: "The CJ-assigned Action Tracker ID identifying the specific commissionable action being tracked. Also referred to as the Action ID in CJ Account Manager.",
+      description: "The CJ Action Tracker ID identifying the specific commissionable action being tracked.",
       required: "Required",
       expandable: true,
       details: {
@@ -89,7 +89,7 @@ next:
       details: {
         type: "String",
         format: "Alphanumeric, up to 64 characters",
-        examples: [{ value: "CJEVENT=XBMn0HYfI5Ky3Yt6AU7I" }],
+        examples: [{ value: "CJEVENT=b7f2a9d4c1e836b0f92d4a1c5e7b8a39" }],
         note: "Read from the cje server-side cookie at the time of conversion. Must always reflect the most recent click value — when a new affiliate link is clicked, the cookie value must be overwritten. If CJEVENT is not available at conversion time, the transaction will not be attributed to a publisher.",
       },
     },
@@ -102,8 +102,8 @@ next:
         type: "String",
         format: "ISO 8601 — must be URL encoded",
         examples: [
-          { value: "eventTime=2018-09-15T15%3A53%3A00%2D07%3A00" },
-          { value: "eventTime=2020-10-26T17%3A06%3A50%2E000Z" },
+          { value: "eventTime=2026-08-12T09:45:30Z" },
+          { value: "eventTime=2026-05-22T14:10:15-07:00" },
         ],
         note: "If omitted, CJ uses the time the call is received. If the value is malformed, the transaction errors. If sent as empty, CJ uses receipt time. Timestamps more than 24 hours in the future will cause a transaction error.",
       },
@@ -135,7 +135,7 @@ next:
     {
       name: "COUPON",
       description: "The coupon or promo code applied to the order. Enables coupon-level reporting and lets you control which coupons are commissionable.",
-      required: "Optional",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "String",
@@ -147,27 +147,12 @@ next:
     {
       name: "DISCOUNT",
       description: "Whole order discount amount applied to the transaction.",
-      required: "Optional",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "Decimal",
         examples: [{ value: "DISCOUNT=12.99" }, { value: "DISCOUNT=0" }],
         note: "If no discount applies, use DISCOUNT=0 or omit the parameter. Do not pass DISCOUNT= with an empty value — this will cause a transaction error. For item-level discounts, use DCNTx instead.",
-      },
-    },
-    {
-      name: "CUST_STATUS",
-      description: "Indicates the customer's purchase history status. Enables segmentation-based commissioning and reporting.",
-      required: "Optional",
-      expandable: true,
-      details: {
-        type: "String",
-        allowedValues: [
-          { label: "No purchase in 2+ years", value: "New" },
-          { label: "Purchased within 1 year", value: "Return" },
-          { label: "No purchase in 1 year", value: "Lapsed" },
-        ],
-        examples: [{ value: "CUST_STATUS=Return" }],
       },
     },
   ]}
@@ -270,14 +255,14 @@ Item-level parameters use an indexed naming pattern — `ITEM1`, `AMT1`, `QTY1` 
 
 # S2S Examples
 
-```http Simple Action / Single Order
-https://www.emjcd.com/u?CID={{cid}}&TYPE={{type}}&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-03-15T14%3A30%3A00Z&OID=Order-145683&CURRENCY=USD&COUPON=SAVE20&ITEM1=productA&AMT1=49.99&QTY1=1&DISCOUNT=0&CUST_STATUS=New
+```curl Simple Action / Single Order
+https://www.emjcd.com/u?CID=1234567&TYPE=123456&METHOD=S2S&CJEVENT=5f3ca1b2e4d94826b0a7c1d3e5f7a9b2&eventTime=2026-05-22T14:10:15-07:00&OID=Order145683&CURRENCY=USD&AMOUNT=49.99COUPON=CJ-COUPON
 ```
-```http Multi-Item Order w/ discounts
-https://www.emjcd.com/u?CID={{cid}}&TYPE={{type}}&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2024-03-15T14%3A30%3A00Z&OID=Order-145684&CURRENCY=USD&COUPON=SPRING25&ITEM1=sku-001&AMT1=29.99&QTY1=2&DCNT1=5.00&ITEM2=sku-002&AMT2=14.99&QTY2=1&DCNT2=0&DISCOUNT=10.00&CUST_STATUS=Return
+```text Multi-Item Order w/ discounts
+https://www.emjcd.com/u?CID=1234567&TYPE=123456&METHOD=S2S&CJEVENT=7890abcdef1234567890abcdef123456&AMOUNT=59.97&eventTime=2026-08-12T09:45:30Z&DISCOUNT=10&OID=SA112342&CURRENCY=USD&COUPON=CJ26&ITEM1=sku-001&AMT1=29.99&QTY1=2&DCNT1=5.00&ITEM2=sku-002&AMT2=14.99&QTY2=1&DCNT2=0&CUST_STATUS=Return
 ```
-```http Lead Action (No Item Data)
-https://www.emjcd.com/u?CID={{cid}}&TYPE={{type}}&METHOD=S2S&CJEVENT=XBMn0HYfI5Ky3Yt6AU7I&eventTime=2026-08-12T09:45:30Z&OID=002983&CURRENCY=USD
+```Text Lead Action (No Item Data)
+https://www.emjcd.com/u?CID=1234567&TYPE=123456&METHOD=S2S&CJEVENT=k9R2n7PqW4m1Xj5vZb8Lp3TfH6sV2y9N&eventTime=2026-08-12T09:45:30Z&OID=0002932&CURRENCY=USD
 ```
 
 <br />
