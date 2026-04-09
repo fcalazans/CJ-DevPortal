@@ -62,67 +62,65 @@ For more info and best practices, please review the video below:
 ### Default Program Terms
 
 <SectionWhite>
+  #### **Action Terms:** If you have multiple actions, include them all in the Terms. Each action will need to be added individually
 
-#### **Action Terms:** If you have multiple actions, include them all in the Terms. Each action will need to be added individually
+  <Table align={["left","left"]}>
+    <thead>
+      <tr>
+        <th style={{ textAlign: "left" }}>
+          Field Name
+        </th>
 
-<Table align={["left","left"]}>
-  <thead>
-    <tr>
-      <th>
-        Field Name
-      </th>
+        <th style={{ textAlign: "left" }}>
+          Explanation
+        </th>
+      </tr>
+    </thead>
 
-      <th>
-        Explanation
-      </th>
-    </tr>
-  </thead>
+    <tbody>
+      <tr>
+        <td style={{ textAlign: "left" }}>
+          **Program Term Name**
+        </td>
 
-  <tbody>
-    <tr>
-      <td>
-        **Program Term Name**
-      </td>
+        <td style={{ textAlign: "left" }}>
+          Use a name that shows this is your Default Term. **Example:** *Brand Name Default X% Terms*
+        </td>
+      </tr>
 
-      <td>
-        Use a name that shows this is your Default Term. **Example:** _Brand Name Default X% Terms_
-      </td>
-    </tr>
+      <tr>
+        <td style={{ textAlign: "left" }}>
+          **Default Commission Rate:**
+        </td>
 
-    <tr>
-      <td>
-        **Default Commission Rate:**
-      </td>
+        <td style={{ textAlign: "left" }}>
+          Use % based rates or flat $ amount payout models
+        </td>
+      </tr>
 
-      <td>
-        Use % based rates or flat $ amount payout models
-      </td>
-    </tr>
+      <tr>
+        <td style={{ textAlign: "left" }}>
+          **Referral Period (cookie window):**
+        </td>
 
-    <tr>
-      <td>
-        **Referral Period (cookie window):**
-      </td>
+        <td style={{ textAlign: "left" }}>
+          The amount of time after a click occurs, that a commission will still be awarded.  The recommended duration is 45 days but can be as long as 120 days.
+        </td>
+      </tr>
 
-      <td>
-        The amount of time after a click occurs, that a commission will still be awarded.  The recommended duration is 45 days but can be as long as 120 days.
-      </td>
-    </tr>
+      <tr>
+        <td style={{ textAlign: "left" }}>
+          **# of Referrals (within the referral period, per customer):**
+        </td>
 
-    <tr>
-      <td>
-        **# of Referrals (within the referral period, per customer):**
-      </td>
-
-      <td>
-        Can be unlimited, or set to a maximum.  
-        For _lead-based_ programs, setting this limit to one (1) may be appropriate since commissions are generally only paid once per lead. Programs paying on _sales_ generally have this set as unlimited.
-      </td>
-    </tr>
-  </tbody>
-</Table>
-
-
+        <td style={{ textAlign: "left" }}>
+          Can be unlimited, or set to a maximum.
+          For *lead-based* programs, setting this limit to one (1) may be appropriate since commissions are generally only paid once per lead. Programs paying on *sales* generally have this set as unlimited.
+        </td>
+      </tr>
+    </tbody>
+  </Table>
+<br />
   **Action Lifecycle** *(select 1 of 2 options below. This typically depends on your return policy and frequency of order corrections/returns/cancellations)*
 
   | Lifecycle           | Explanation                                                                                                                                                                                                                |
@@ -131,7 +129,6 @@ For more info and best practices, please review the video below:
   | **Custom Locking:** | Select between 7-60 days, if you would like your actions to automatically lock at an earlier or later date than the "Standard" option. The "Custom" option cannot be extended.                                             |
 
   <br />
-
 </SectionWhite>
 
 <SectionWhite>
