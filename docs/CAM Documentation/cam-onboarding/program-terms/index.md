@@ -137,6 +137,8 @@ For more info and best practices, please review the video below:
 
 #### **Policies:**
 
+##### **Search Campaign:** Is paid search allowed and, if so, state which tactics are approved.
+
 <SectionWhite>
   There are several Policy Sections shown below. Include policies that are unique to your program goals, as well as approved marketing tactics for your partners.
 
@@ -160,6 +162,10 @@ For more info and best practices, please review the video below:
 
   <br />
 </SectionWhite>
+
+<br />
+
+#### Website: Acceptable sites, allowable content, use of trademarks.
 
 <SectionWhite>
   #### Website: Acceptable sites, allowable content, use of trademarks.
