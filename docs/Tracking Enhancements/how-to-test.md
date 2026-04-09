@@ -8,7 +8,9 @@ metadata:
 ---
 This guide walks you through the required test scenarios for your vertical before going live with CJ tracking. Each vertical has different conversion events and discount structures — use the scenarios below to confirm your implementation is firing correctly and that the data CJ receives matches what your platform generates.
 
-> **Note:** The scenarios on this page represent commonly tested situations for each vertical. They are not exhaustive — your account may have additional action trackers, custom parameters, or program-specific requirements that require further testing. Contact your CJ Integration Engineer for a complete list of scenarios specific to your account setup.
+<Callout icon="🚧">
+  The scenarios on this page represent commonly tested situations for each vertical. They are not exhaustive — your account may have additional action trackers, custom parameters, or program-specific requirements that require further testing. Contact your CJ Integration Engineer for a complete list of scenarios specific to your account setup.
+</Callout>
 
 ## Getting a Test Link
 
