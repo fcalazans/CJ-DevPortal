@@ -23,12 +23,11 @@ metadata:
     - cookie-less tracking
   robots: index
 ---
-<SectionWhite anchor="overview">
-  CJ's reverse proxy configuration enables tracking to function properly on websites
+CJ's reverse proxy configuration enables tracking to function properly on websites
   where third-party cookies are blocked by default — including Safari and all iOS devices.
   By routing CJ tag requests through your own domain, tracking appears first-party to the
   browser, ensuring accurate conversion attribution across your entire affiliate program.
-</SectionWhite>
+
 
 <PreflightNote
   items={[
