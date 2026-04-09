@@ -37,13 +37,13 @@ next:
       title: Branded Signup Pages
       type: basic
 ---
-### **Your CJ Onboarding Team**
+### Your CJ Onboarding Team
 
 <SectionWhite>
   When you begin setting up your new Advertiser Account on CJ, you'll be assigned a dedicated Onboarding Team to guide you through the integration and setup process. Your team includes two key specialists:
 </SectionWhite>
 
-### **Client Activation Manager (CAM)**
+### Client Activation Manager (CAM)
 
 <SectionWhite>
   Your CAM serves as your project manager and primary point of contact from onboarding through program launch. They can help with:
@@ -54,7 +54,7 @@ next:
   * Marketing guidelines and support
 </SectionWhite>
 
-### **Client Integration Engineer (CIE)**
+### Client Integration Engineer (CIE)
 
 <SectionWhite>
   Your CIE is your technical specialist throughout the integration process. They provide:
@@ -65,7 +65,7 @@ next:
   * Technical review and approval
 </SectionWhite>
 
-### **Getting Started**
+### Getting Started
 
 <SectionWhite>
   You may begin working on, and uploading, materials to your CJ account. Follow the links below for details, examples, and best practices.
