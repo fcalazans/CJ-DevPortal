@@ -61,6 +61,10 @@ For more info and best practices, please review the video below:
 
 ### Default Program Terms
 
+<br />
+
+#### **Action Terms:**
+
 <SectionWhite>
   #### **Action Terms:** If you have multiple actions, include them all in the Terms. Each action will need to be added individually
 
@@ -134,11 +138,9 @@ For more info and best practices, please review the video below:
 </SectionWhite>
 
 <SectionWhite>
+  #### **Policies:** There are several Policy Sections. Include policies that are unique to your program goals, as well as approved marketing tactics for your partners.
 
-#### **Policies:** Include policies that are unique to your program goals, and approved marketing tactics for your partners
-
-<br />
-
+  <br />
 
   * **Search Campaign** -- Is paid search allowed and, if so, state which tactics are approved.
   * **Website** -- Acceptable sites, allowable content, use of trademarks.
