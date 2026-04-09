@@ -2,6 +2,7 @@
 title: Consent Signal & Loyalty Exemption
 deprecated: false
 hidden: true
+icon: far fa-signal-stream
 metadata:
   title: >-
     CJ Consent Signal & Loyalty Exemption Implementation Guide | CJ Developer
