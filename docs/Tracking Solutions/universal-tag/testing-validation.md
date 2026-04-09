@@ -20,9 +20,9 @@ This guide walks you through validating that the CJ Universal Tag is firing corr
 
 ***
 
-> 📘 Testing 
->
-> For test order instructions and vertical-specific scenarios, see Testing Scenarios.
+<Callout icon="🚧">
+  For test order instructions and vertical-specific scenarios, see <Anchor label="Testing Scenarios" target="_blank" href="https://docs.cj.com/docs/testing-scenarios">Testing Scenarios</Anchor>.
+</Callout>
 
 ## Validation Steps
 
