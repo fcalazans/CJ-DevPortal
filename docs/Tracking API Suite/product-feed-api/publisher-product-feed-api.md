@@ -12,6 +12,6 @@ This feature is allowed for Product feeds of all Advertiser verticals (Shopping/
 
 This query provides a summary view of feed information consisting of advertiser adId, Feed Name, productCount, lastUpdated etc. GraphQL functionality can be utilized to get the exact set of fields you want from the API. For an Advertiser, this query feature allows you to access all your product feeds summary information. For a Publisher, it allows to access all the product feed summary information for one or more advertisers (Joined and non-joined). This is recommended when you want to search for specific feeds before searching for specific products.
 
-# Product Detail Search (products, shoppingProducts, travelExperienceProducts)
+## Product Detail Search (products, shoppingProducts, travelExperienceProducts)
 
 These queries allow you to access specific product information from an advertiser’s product feed. This is recommended when you want to search low volumes of products on a near real-time basis. They allow you to search for all common fields for all products including advertiser id, keywords, name, category, etc. GraphQL functionality can be utilized to get the exact set of fields you want from the API.
