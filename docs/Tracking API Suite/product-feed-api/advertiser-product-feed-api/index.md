@@ -362,3 +362,12 @@ curl 'https://ads.api.cj.com/query' \
   * Any volume of data higher than 1,000 should be broken down in chunks of 1000 products as multiple API requests to get a timely response
   * Call limit: 500 calls per 5 minutes.
 </Callout>
+
+## Errors
+
+* Authentication/Authorization Errors
+  * Please make sure you are including your valid Personal Access Token.
+  * Please make sure you provide the correct CJ Shopping feed AID as an argument in the API request. We use this ad id to verify that the personal access token belongs to a user on the advertiser account and that you are authorized to make updates to the ad id/feed.
+* Query Parsing Errors
+  * Feel free to use the GraphiQL App to test out your queries.
+  * Just go to [https://ads.api.cj.com/](https://ads.api.cj.com/) in your browser. Don't forget your Personal Access Token in the top left corner.
