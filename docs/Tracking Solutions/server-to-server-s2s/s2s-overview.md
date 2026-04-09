@@ -68,3 +68,33 @@ When a qualifying conversion happens, your server fires a request to CJ's tracki
     <TrackingMethod icon="🔗" title="New Orders Data File" description="Send a data file with the required CJ IDs and conversion data." href="https://docs.cj.com/docs/neworders-datafile-overview" />
   </FeatureGrid>
 </SectionWhite>
+
+<FeatureGrid>
+<MethodComparisonTable
+  methods={[
+    {
+      title: "Tracking API",
+      timing: "Real-time",
+      protocol: "GraphQL",
+      effort: 3,
+      bestFor: "High-volume, API-first stacks",
+      href: "https://docs.cj.com/docs/neworders-api-overview"
+    },
+    {
+      title: "Data File Import",
+      timing: "Scheduled / batch",
+      protocol: "CSV file upload",
+      effort: 2,
+      bestFor: "Batch reconciliation workflows",
+      href: "https://docs.cj.com/docs/neworders-datafile-overview"
+    },
+    {
+      title: "S2S Post Back",
+      timing: "Real-time",
+      protocol: "HTTP POST",
+      effort: 4,
+      bestFor: "Existing server-side event pipelines",
+      href: "https://docs.cj.com/docs/s2s-overview"
+    }
+  ]}
+  /></FeatureGrid>
