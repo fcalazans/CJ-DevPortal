@@ -261,7 +261,6 @@ export const CJEventOverview = () => (
         margin: 28px 0;
       }
     `}</style>
-
     {/* Headline */}
     <h2 className="cje-headline">What is <code>cjevent</code>?</h2>
 
