@@ -31,17 +31,6 @@ metadata:
     - CJ developer portal
     - affiliate marketing technology
   robots: index
-next:
-  pages:
-    - slug: neworders-api-testing-and-validation
-      title: New Orders API - Testing & Validation
-      type: basic
-    - slug: s2s-testing-and-validation
-      title: Server-to-Server - Testing & Validation
-      type: basic
-    - slug: neworders-datafile-testing-and-validation
-      title: New Orders Data File - Testing & Validation
-      type: basic
 ---
 # What is Concurrent Tracking
 
