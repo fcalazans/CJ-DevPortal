@@ -50,18 +50,18 @@ next:
   params={[
     {
       name: "CID",
-      description: "Your CJ-assigned Company ID. This value is static and can be hard-coded for all calls from your program.",
+      description: "Your CJ Enterprise ID. This value is static and can be hard-coded for all calls from your program.",
       required: "Required",
       expandable: false,
       details: {
         type: "Integer",
         examples: [{ value: "CID=2539845" }],
-        note: "Provided by your CJ Client Integration Engineer. Found in the Action table in your integration instructions.",
+        note: "Provided by your CJ Client Integration Engineer - please reach out to verify.",
       },
     },
     {
       name: "TYPE",
-      description: "The CJ-assigned Action Tracker ID identifying the specific commissionable action being tracked. Also referred to as the Action ID in CJ Account Manager.",
+      description: "The CJ Action Tracker ID identifying the specific commissionable action being tracked.",
       required: "Required",
       expandable: true,
       details: {
@@ -89,7 +89,7 @@ next:
       details: {
         type: "String",
         format: "Alphanumeric, up to 64 characters",
-        examples: [{ value: "CJEVENT=XBMn0HYfI5Ky3Yt6AU7I" }],
+        examples: [{ value: "CJEVENT=b7f2a9d4c1e836b0f92d4a1c5e7b8a39" }],
         note: "Read from the cje server-side cookie at the time of conversion. Must always reflect the most recent click value — when a new affiliate link is clicked, the cookie value must be overwritten. If CJEVENT is not available at conversion time, the transaction will not be attributed to a publisher.",
       },
     },
@@ -102,8 +102,8 @@ next:
         type: "String",
         format: "ISO 8601 — must be URL encoded",
         examples: [
-          { value: "eventTime=2018-09-15T15%3A53%3A00%2D07%3A00" },
-          { value: "eventTime=2020-10-26T17%3A06%3A50%2E000Z" },
+          { value: "eventTime=2026-08-12T09:45:30Z" },
+          { value: "eventTime=2026-05-22T14:10:15-07:00" },
         ],
         note: "If omitted, CJ uses the time the call is received. If the value is malformed, the transaction errors. If sent as empty, CJ uses receipt time. Timestamps more than 24 hours in the future will cause a transaction error.",
       },
@@ -135,7 +135,7 @@ next:
     {
       name: "COUPON",
       description: "The coupon or promo code applied to the order. Enables coupon-level reporting and lets you control which coupons are commissionable.",
-      required: "Optional",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "String",
@@ -147,27 +147,12 @@ next:
     {
       name: "DISCOUNT",
       description: "Whole order discount amount applied to the transaction.",
-      required: "Optional",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "Decimal",
         examples: [{ value: "DISCOUNT=12.99" }, { value: "DISCOUNT=0" }],
         note: "If no discount applies, use DISCOUNT=0 or omit the parameter. Do not pass DISCOUNT= with an empty value — this will cause a transaction error. For item-level discounts, use DCNTx instead.",
-      },
-    },
-    {
-      name: "CUST_STATUS",
-      description: "Indicates the customer's purchase history status. Enables segmentation-based commissioning and reporting.",
-      required: "Optional",
-      expandable: true,
-      details: {
-        type: "String",
-        allowedValues: [
-          { label: "No purchase in 2+ years", value: "New" },
-          { label: "Purchased within 1 year", value: "Return" },
-          { label: "No purchase in 1 year", value: "Lapsed" },
-        ],
-        examples: [{ value: "CUST_STATUS=Return" }],
       },
     },
   ]}
