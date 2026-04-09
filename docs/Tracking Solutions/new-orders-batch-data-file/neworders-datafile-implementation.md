@@ -157,7 +157,7 @@ The first row of your file must contain the field names you intend to submit. On
     {
       name: "amount",
       description: "The order subtotal of the transaction. Do not include shipping, tax, or fees. Required for standard (non-item-based) actions.",
-      required: "Required",
+      required: "Recommended",
       expandable: true,
       details: {
         type: "Decimal",
@@ -211,8 +211,6 @@ The first row of your file must contain the field names you intend to submit. On
     },
   ]}
 />
-
-
 
 ## Item-Level Fields
 
