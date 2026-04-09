@@ -22,45 +22,7 @@ metadata:
     - affiliate product data feed
   robots: index
 ---
-# Overview
-
-This documentation provides technical specifications for CJ's GraphQL Product API, that enables you to access specific product information from an advertiser's product feed (catalog).
-
-This API has 3 parts – Mutations, Query & Subscription.
-
-# Product Feed API
-
-**Base URL:** `https://ads.api.cj.com/query`
-
-CJ's GraphQL Product Feed API gives advertisers and publishers programmatic access to product catalog data. Use it to import and manage products, search for product details, and subscribe to full product feed streams.
-
-***
-
-## API Overview
-
-The API is organized into three capabilities:
-
-<IntegrationSteps title="API Capabilities at a Glance">
-  <Step title="Product Import (Mutation)" description="Advertisers create, update, and delete products in their CJ product feed. Available for Shopping and Finance feeds only." badge="Advertiser Only" badgeColor="#34d399" href="#product-import" />
-
-  <Step title="Product Search (Query)" description="Advertisers and publishers query product feed summaries and product details across Shopping, Travel, and Finance verticals." badge="All Users" badgeColor="#60a5fa" href="#product-search" />
-
-  <Step title="Product Feed (Subscription)" description="Publishers stream an entire product feed in a single HTTP response. One feed at a time." badge="Publisher" badgeColor="#fbbf24" href="#product-feed-subscription" />
-</IntegrationSteps>
-
-> **Note:** Product feeds designated as private in CJ Account Manager are not accessible through the Product Search API.
-
-***
-
-# Authentication
-
-All requests require a Personal Access Token issued from the <Anchor label="CJ Developer Portal" target="_blank" href="https://developers.cj.com/account/personal-access-tokens">CJ Developer Portal</Anchor>.
-
-Pass the token in the `Authorization` header on every request:
-
-```http API Token
-Authorization: Bearer <your-personal-access-token>
-```
+<br />
 
 ***
 
