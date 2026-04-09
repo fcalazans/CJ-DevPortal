@@ -15,3 +15,7 @@ metadata:
     "Only CSV (Comma Separated Values) format is accepted. Do not include commas within field values, as they will break parsing."
   ]}
 />
+
+## Header Row
+
+The first row of your file must contain the field names you intend to submit. Only include fields you are populating — unused fields do not need to appear in the header. The order of columns in the header determines the order of values in every data row.
