@@ -1,5 +1,5 @@
 ---
-title: Product Feed Subscription Reference
+title: Subscription Reference
 deprecated: false
 hidden: true
 metadata:
