@@ -28,32 +28,6 @@ This documentation provides technical specifications for CJ's GraphQL Product AP
 
 This API has 3 parts – Mutations, Query & Subscription.
 
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
 # Product Feed API
 
 **Base URL:** `https://ads.api.cj.com/query`
