@@ -53,9 +53,9 @@ next:
   **To clone a program term:**
 
   * Navigate to *Account > Program Terms*
-  * Click the arrow to the left of the Program Term that you want to clone (three dots MAKE EDIT)
+  * Click the three dot menu to the left of the Program Term that you want to clone (three dots)
   * Click *Clone*
-  * Adjust the name of the program term
+  * Adjust the name of the program term (will be "Clone of..." be default)
   * Click on the pencil icon to adjust any actions or policies that you want to change
-  * Click *Create Program Term*
+  * Save the updates then click *Create Program Term* in top right to save the new terms
 </SectionWhite>
