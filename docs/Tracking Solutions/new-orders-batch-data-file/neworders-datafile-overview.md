@@ -47,7 +47,7 @@ This is one of three methods in CJ's Data Import System, which also supports <An
   <FeatureGrid>
     <FeatureWhite icon="📁" title="Batch Submission" description="Upload thousands of orders at once on a scheduled basis — ideal for advertisers with existing order pipelines or delayed confirmation workflows." />
 
-    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Use alongside the Universal Tag or GraphQL API for redundant tracking coverage without replacing your existing setup." href="https://docs.cj.com/docs/concurrent-overview" />
+    <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Use alongside the Universal Tag or GraphQL API for redundant tracking coverage without replacing your existing setup." href="https://docs.cj.com/docs/concurrent-tracking-overview" />
 
     <FeatureWhite icon="🎯" title="Situational Commissioning" description="Pass item-level SKU, price, and quantity data to enable dynamic, rules-based commission structures across your product catalog." href="https://cjaffiliate.my.site.com/advertiser/s/article/Advertiser-Situational-Commissioning-Best-Practices" />
 
