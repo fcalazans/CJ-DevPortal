@@ -5,8 +5,15 @@ hidden: true
 metadata:
   robots: index
 ---
+# Building Your New Orders Data File
+
+<PreflightNote
+  items={[
+    "Each order requires a unique combination of actionTrackerId, enterpriseId, subscriptionId, and orderId to be processed.",
+    "Replace all placeholder values with your actual data. Brackets are for illustration only and should not appear in your final file.",
+    "Orders must use past dates — future event times are not accepted.",
+    "Only CSV (Comma Separated Values) format is accepted. Do not include commas within field values, as they will break parsing."
+  ]}
+/>
+
 <br />
-
-The **New Orders Data File** is a batch-based method for submitting affiliate order data to CJ on a scheduled basis. Upload a CSV file containing your order records and CJ will process and attribute them to the correct publishers.
-
-This is one of three methods in CJ's Data Import System, which also supports <Anchor label="**restatements**" target="_blank" href="https://docs.cj.com/docs/datafile-restatements">**restatements**</Anchor> and <Anchor label="**cancellations**" target="_blank" href="https://docs.cj.com/docs/datafile-cancellations">**cancellations**</Anchor>, and can run alongside other tracking methods like the <Anchor label="**Universal Tag**" target="_blank" href="https://docs.cj.com/docs/universal-tag-overview">**Universal Tag**</Anchor>.
