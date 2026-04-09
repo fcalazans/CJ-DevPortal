@@ -75,8 +75,8 @@ CJ offers three methods for submitting referred action events concurrently with 
   <TrackingMethod icon="🔁" title="Server to Server Post Back" description="Send action event data from your server directly to CJ's servers in real time." href="https://docs.cj.com/docs/s2s-overview" />
 </FeatureGrid>
 
-<Callout icon="🟡">
-  **Third-Party Integrations:** Some third parties, such as Tealium EventStream and server-side Google Tag Manager connectors via Stape.io and Addingwell, can offer brands server-side tracking solutions that address tracking risks.
+<Callout icon="🟡" theme="default">
+  **Third-Party Integrations:** Some third parties, such as Tealium EventStream and server-side Google Tag Manager connectors via <Anchor label="Stape.io" target="_blank" href="https://stape.io/blog/cj-server-to-server-tracking-using-sever-google-tag-manager">Stape.io</Anchor> and Addingwell, can offer brands server-side tracking solutions that address tracking risks.
 </Callout>
 
 # Next Steps
