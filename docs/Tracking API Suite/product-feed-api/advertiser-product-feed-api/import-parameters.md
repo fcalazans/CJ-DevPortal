@@ -1,5 +1,5 @@
 ---
-title: Product Feed Mutation Reference
+title: Mutation Reference
 deprecated: false
 hidden: true
 metadata:
