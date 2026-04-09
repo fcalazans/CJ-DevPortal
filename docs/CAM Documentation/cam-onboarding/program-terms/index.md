@@ -47,6 +47,9 @@ next:
   Program terms serve as the contract between you and each of your publishers. They include details on your commission structure, search, and other marketing policies.
 
   Your default program term is visible to all publishers in the network. If there are publishers and/or publisher groups to whom you'd like to offer special commission structures or policies, you can create additional program terms for those publishers.
+
+**Note:** When navigating to the Program Terms page (Account >> Program Terms) and select "Create Programs Terms" you will have 2 choices, Advanced Program Terms and Classic Program Terms. We advise using the Advanced Program Terms when able.  
+
 </SectionWhite>
 
 For more info and best practices, please review the video below:
@@ -109,7 +112,7 @@ For more info and best practices, please review the video below:
       </td>
 
       <td>
-        Can be unlimited, or set to a maximum.   
+        Can be unlimited, or set to a maximum.  
         For _lead-based_ programs, setting this limit to one (1) may be appropriate since commissions are generally only paid once per lead. Programs paying on _sales_ generally have this set as unlimited.
       </td>
     </tr>
