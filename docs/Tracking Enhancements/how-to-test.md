@@ -8,13 +8,11 @@ metadata:
 ---
 This guide walks you through the required test scenarios for your vertical before going live with CJ tracking. Each vertical has different conversion events and discount structures — use the scenarios below to confirm your implementation is firing correctly and that the data CJ receives matches what your platform generates.
 
-# Getting a Test Link
+## Getting a Test Link
 
 Before you can test, you need a CJ test link. This generates a unique `cjevent` value that ties your test conversion back to a tracked click.
 
 <GetTestLink />
-
-# Testing Scenarios
 
 ## Retail
 
@@ -106,6 +104,35 @@ cj.order = {
 
 ***
 
+### Scenario 4: Combination Discount (Whole Orders & Item-Level Discount)
+
+A discount applied to a specific product (e.g. a sale price on one SKU) & a discount applied to the whole order. The discount is passed on the item AND the order. 
+
+```javascript
+cj.order = {
+  enterpriseId: 'YOUR_ENTERPRISE_ID',
+  actionTrackerId: 'YOUR_ACTION_TRACKER_ID',
+  orderId: 'TEST-ORD-003',
+  currency: 'USD',
+  amount: '89.97',
+  discount: '0.00',
+  pageType: 'conversionConfirmation',
+  cjeventOrder: getCookieValue('cje'),
+  items: [
+    { itemId: 'SKU-001', unitPrice: 29.99, quantity: 2, discount: 5.00 },
+    { itemId: 'SKU-002', unitPrice: 14.99, quantity: 2, discount: 0.00 }
+  ]
+};
+```
+
+**Verify:**
+
+* Order-level `discount` is reflecting the discount applied at the order level. 
+* Item `discount` is returning in the respective product level. 
+* `amount` reflects the full pre-discount product total (item discounts are factored out separately)
+
+***
+
 ## Finance
 
 Finance implementations typically track lead events rather than purchases. The conversion tag fires when a user completes a defined milestone — such as submitting an application or receiving an approval decision.
@@ -121,6 +148,7 @@ cj.order = {
   orderId: 'TEST-APP-001',
   currency: 'USD',
   amount: '0.00',
+	applicationStatus: "Pending",
   pageType: 'conversionConfirmation',
   cjeventOrder: getCookieValue('cje')
 };
@@ -131,16 +159,17 @@ cj.order = {
 * The tag fires on the post-submission confirmation page (not on click of the submit button)
 * `orderId` is unique per application — do not reuse the same ID across test submissions
 * `cjeventOrder` is populated from the cookie set by your test link
+* `applicationStatus` notes the status of the application. 
 
 ***
 
 ### Scenario 2: Account Approved / Account Declined
 
-If your program tracks account decisions as separate events, you need an action tracker per outcome.
+If your program tracks account decisions as separate events, you need an action tracker per outcome. Typically, this is handled via a back-end tracking solution since it requires an offline action. 
 
 **Account Approved** — fire on the approval confirmation page:
 
-```javascript
+```javascript New Orders Data File
 cj.order = {
   enterpriseId: 'YOUR_ENTERPRISE_ID',
   actionTrackerId: 'YOUR_APPROVED_ACTION_TRACKER_ID',
@@ -151,10 +180,14 @@ cj.order = {
   cjeventOrder: getCookieValue('cje')
 };
 ```
+```Text API
+```
+```Text S2S
+```
 
 **Account Declined** — fire on the declined confirmation page (if your program commissions declined leads):
 
-```javascript
+```javascript New Orders Data File
 cj.order = {
   enterpriseId: 'YOUR_ENTERPRISE_ID',
   actionTrackerId: 'YOUR_DECLINED_ACTION_TRACKER_ID',
@@ -164,6 +197,10 @@ cj.order = {
   pageType: 'conversionConfirmation',
   cjeventOrder: getCookieValue('cje')
 };
+```
+```Text API
+```
+```Text S2S
 ```
 
 **Verify:**
