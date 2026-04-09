@@ -79,6 +79,4 @@ This is one of three methods in CJ's Data Import System, which also supports <An
   </FeatureGrid>
 </SectionWhite>
 
-# How To Upload
-
-<DataFileUpload />
+<br />
