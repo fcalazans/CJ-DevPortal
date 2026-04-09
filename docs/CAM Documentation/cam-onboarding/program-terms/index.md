@@ -112,10 +112,17 @@ For more info and best practices, please review the video below:
 
 ### Website
 
+|    |    |    |
+| :- | :- | :- |
+|    |    |    |
+|    |    |    |
+
+<br />
+
 <Columns layout="auto">
   <Column>
-      **Web Site - Prohibited Web Site Domain Keywords**\
-  Keywords that publishers are prohibited from using in the top-level domain of their Web site
+    **Web Site - Prohibited Web Site Domain Keywords**\
+    Keywords that publishers are prohibited from using in the top-level domain of their Web site
   </Column>
 
   <Column>
