@@ -61,9 +61,10 @@ For more info and best practices, please review the video below:
 
 ### Default Program Terms
 
-<SectionWhite>
-  #### **Action Terms:** If you have multiple actions, include them all in the Terms. Each action will need to be added individually
+#### **Action Terms:** If you have multiple actions, include them all in the Terms. Each action will need to be added individually
 
+<SectionWhite>
+  
   <Table align={["left","left"]}>
     <thead>
       <tr>
@@ -120,7 +121,9 @@ For more info and best practices, please review the video below:
       </tr>
     </tbody>
   </Table>
-<br />
+
+  <br />
+
   **Action Lifecycle** *(select 1 of 2 options below. This typically depends on your return policy and frequency of order corrections/returns/cancellations)*
 
   | Lifecycle           | Explanation                                                                                                                                                                                                                |
