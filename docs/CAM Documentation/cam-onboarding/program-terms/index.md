@@ -44,7 +44,7 @@ next:
       type: basic
 ---
 <SectionWhite>
-  Program Term and Policies serve as the contract between you and each of your active publishers. They include details on your commission rates, SEM and other marketing policies, as well as any performance incentives you may offer.
+  Program Term and Policies serve as the contract between you and each of your active publishers. The Terms establish your commission structure and marketing policies.
 </SectionWhite>
 
 For more info and best practices, please review the video below:
