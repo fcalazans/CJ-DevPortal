@@ -1,5 +1,5 @@
 ---
-title: Publisher Product Feed API
+title: Product Feed Seach (Query)
 deprecated: false
 hidden: true
 icon: far fa-box
