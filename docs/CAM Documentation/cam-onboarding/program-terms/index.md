@@ -55,7 +55,7 @@ For more info and best practices, please review the video below:
 
 <br />
 
-## Default Commission Rate
+### Default Commission Rate
 
 <SectionWhite>
   **Program Term Name:** Use names that describe whether a term is Default, Custom by Partner, or Custom by Business Model
@@ -84,7 +84,7 @@ For more info and best practices, please review the video below:
   * **Miscellaneous** -- Notable or custom policies covering coupon usage or non-commissionable items.
 </SectionWhite>
 
-## Search Campaign
+### Search Campaign
 
 <SectionWhite>
   **Protected SEM Bidding keywords:** Keywords that publishers are prohibited from bidding on for search marketing campaigns.
@@ -108,7 +108,7 @@ For more info and best practices, please review the video below:
   **Special Instructions for Search Marketing Publishers:** Any additional usage instructions or limitations for search marketing. This includes rules for broad, exact, phrase or negative matching. If there are any sections of the Special Terms and Conditions that you would like publishers to be aware of, you may reference any relevant sections in the content for this policy.
 </SectionWhite>
 
-## Website
+### Website
 
 <SectionWhite>
   **Web Site - Prohibited Web Site Domain Keywords**\
@@ -127,7 +127,7 @@ For more info and best practices, please review the video below:
   Usage guidelines as they relate to the use of advertisers trademarks and/or logos in ad copy and Web site content
 </SectionWhite>
 
-## Additional Promotional Methods
+### Additional Promotional Methods
 
 <SectionWhite>
   **Incentivized Traffic**
@@ -151,9 +151,9 @@ For more info and best practices, please review the video below:
   Publishers promote your products or offers via social media sites, online communities or other social portals.
 </SectionWhite>
 
-## Miscellaneous
+### Miscellaneous
 
 <SectionWhite>
-**Non-Commissionable Items**  
-Products or services that will not qualify for publisher commissions (gift cards, gift wrapping)
+  **Non-Commissionable Items**\
+  Products or services that will not qualify for publisher commissions (gift cards, gift wrapping)
 </SectionWhite>
