@@ -174,7 +174,8 @@ export const MethodCard = ({ icon, title, description, tags = [], bestFor, href 
   );
 };
 
-  <MethodCard
+<FeatureGrid>
+<MethodCard
     icon="🔗"
     title="Advertiser Tracking API (GraphQL)"
     description="Submit referred action events server-side via CJ's GraphQL API in real time."
@@ -197,4 +198,5 @@ export const MethodCard = ({ icon, title, description, tags = [], bestFor, href 
     tags={["Real-time", "HTTP POST"]}
     bestFor="Stacks with an existing server-side event pipeline."
     href="https://docs.cj.com/docs/s2s-overview"
-  />
+    />
+</FeatureGrid>
