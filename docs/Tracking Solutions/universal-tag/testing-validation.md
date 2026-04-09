@@ -20,13 +20,9 @@ This guide walks you through validating that the CJ Universal Tag is firing corr
 
 ***
 
-## Get a Test Link
-
-Before you begin testing, you'll need a CJ test link. Clicking the test link appends a unique `cjevent` parameter to your URL — this simulates an affiliate click and is required to validate the full tracking flow.
-
-<GetTestLink />
-
-***
+> 📘 Testing 
+>
+> For test order instructions and vertical-specific scenarios, see Testing Scenarios.
 
 ## Validation Steps
 
