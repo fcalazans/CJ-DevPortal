@@ -30,26 +30,7 @@ metadata:
 
 Allows advertisers to create, update, and delete products in their CJ product feed without sending full batch files. Available for **Shopping** and **Finance** feeds only.
 
-## Prerequisites
-
-<ExpandableParamTable
-  params={[
-    {
-      name: "Personal Access Token",
-      description: "Required for authentication. Obtain from the CJ Developer Portal. If you already have a token, a new one is not needed.",
-      required: "Required",
-      expandable: false,
-    },
-    {
-      name: "Ad ID (adId)",
-      description: "The identifier for your CJ product feed. Found in CJ Account Manager under Campaigns > Ad Assets > Product Feeds.",
-      required: "Required",
-      expandable: false,
-    },
-  ]}
-/>
-
-## Shopping Products
+#### Shopping Products
 
 ### Create
 
