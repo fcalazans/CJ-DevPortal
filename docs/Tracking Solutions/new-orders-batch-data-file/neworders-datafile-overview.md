@@ -37,11 +37,11 @@ next:
 ---
 # What is the New Orders Data File?
 
-<SectionWhite anchor="what">
+
   The **New Orders Data File** is a batch-based method for submitting affiliate order data to CJ on a scheduled basis. Upload a CSV file containing your order records and CJ will process and attribute them to the correct publishers.
 
   This is one of three methods in CJ's Data Import System, which also supports **restatements** and **cancellations**, and can run alongside other tracking methods like the Universal Tag or the GraphQL Tracking API.
-</SectionWhite>
+
 
 # Why Use the Data File Import?
 
