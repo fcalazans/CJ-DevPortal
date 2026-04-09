@@ -37,6 +37,4 @@ The API is organized into three capabilities:
 
 <ApiSetup />
 
-<APIEndpoints />
-
 <br />
