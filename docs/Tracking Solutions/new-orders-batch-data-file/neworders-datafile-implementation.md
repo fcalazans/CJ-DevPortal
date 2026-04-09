@@ -210,77 +210,8 @@ The first row of your file must contain the field names you intend to submit. On
       },
     },
   ]}
-  />
-
-<ExpandableParamTable
-  params={[
-    {
-      name: "enterpriseId",
-      description: "Your CJ Enterprise ID. A static value provided by CJ and unique to your account.",
-      required: "Required",
-      expandable: false,
-      details: {
-        type: "ID",
-        format: "Numeric string",
-        examples: [
-          { label: "Example", value: "1234567" },
-        ],
-        note: "This value never changes. Locate it under Account > Settings in your CJ Account Manager dashboard.",
-      },
-    },
-    {
-      name: "pageType",
-      description: "The type of page where the tag is deployed. Drives page-level segmentation and cross-channel journey tracking.",
-      required: "Recommended",
-      expandable: true,
-      details: {
-        type: "PageType",
-        allowedValues: [
-          { value: "homepage" },
-          { value: "product" },
-          { value: "category" },
-          { value: "cart" },
-          { value: "confirmation" },
-          { value: "other" },
-        ],
-        note: "See the PageType reference table for the full list of accepted values. Mismatched values will skew funnel attribution reporting.",
-      },
-    },
-    {
-      name: "referringChannel",
-      description: "The marketing channel that referred the user before they arrived at your site. Only populate this on the landing page of the session.",
-      required: "Recommended",
-      expandable: true,
-      details: {
-        type: "String",
-        allowedValues: [
-          { value: "Affiliate" },
-          { value: "Display" },
-          { value: "Social" },
-          { value: "Search" },
-          { value: "Email" },
-          { value: "Direct_Navigation" },
-        ],
-        note: "This field only needs to be populated on the page where the user first arrives. For Cross Channel Journey tracking, use the exact values shown above",
-      },
-    },
-    {
-      name: "cartSubtotal",
-      description: "The subtotal of the shopping cart. Only populate this parameter on cart pages.",
-      required: "Optional",
-      expandable: false,
-      details: {
-        type: "Decimal",
-        format: "Decimal number, max 2 decimal places",
-        examples: [
-          { label: "Example", value: "89.99" },
-          { label: "Example", value: "124.50" },
-        ],
-        note: "Do not include taxes, shipping costs, or fees. Pass the pre-tax, pre-shipping subtotal only to ensure consistent cross-session data.",
-      },
-    },
-  ]}
 />
+
 
 
 ## Item-Level Fields
