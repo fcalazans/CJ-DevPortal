@@ -1,5 +1,6 @@
 ---
 title: 'Program Terms '
+excerpt: Ask your CAM for help if needed
 deprecated: false
 hidden: true
 metadata:
@@ -43,6 +44,8 @@ next:
       title: Clone Terms
       type: basic
 ---
+### What are Program Terms:
+
 <SectionWhite>
   Program terms serve as the contract between you and each of your publishers. They include details on your commission structure, search, and other marketing policies.
 
@@ -140,8 +143,7 @@ For more information and best practices, please review the video below:
 <SectionWhite>
   There are several Policy Sections shown below. Include policies that are unique to your program goals, as well as approved marketing tactics for your partners.
 
-**Note:** It is likely that not all policy sections will be used or needed. If a policy is not relevant or necessary for your needs, feel free to leave blank. 
-
+  **Note:** It is likely that not all policy sections will be used or needed. If a policy is not relevant or necessary for your needs, feel free to leave blank.
 </SectionWhite>
 
 #### **Search Campaign:**
