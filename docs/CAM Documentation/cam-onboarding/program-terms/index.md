@@ -1,6 +1,5 @@
 ---
 title: 'Program Terms '
-excerpt: Create Default Program Terms
 deprecated: false
 hidden: true
 metadata:
