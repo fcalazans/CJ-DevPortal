@@ -26,7 +26,7 @@ Retail implementations must cover three discount scenarios. CJ supports both ord
 
 A standard full-price purchase with no discounts applied.
 
-```javascript
+```javascript Universal Tag Example
 cj.order = {
   enterpriseId: 'YOUR_ENTERPRISE_ID',
   actionTrackerId: 'YOUR_ACTION_TRACKER_ID',
@@ -41,6 +41,12 @@ cj.order = {
   ]
 };
 ```
+```Text API Example !!
+```
+```Text S2S Example !!
+```
+```Text Data File Example !!
+```
 
 **Verify:**
 
@@ -54,7 +60,7 @@ cj.order = {
 
 A discount applied at the order level (e.g. a sitewide promo code). Item prices are unchanged; the discount comes off the total.
 
-```javascript
+```javascript Universal Tag Example
 cj.order = {
   enterpriseId: 'YOUR_ENTERPRISE_ID',
   actionTrackerId: 'YOUR_ACTION_TRACKER_ID',
@@ -70,6 +76,12 @@ cj.order = {
   ]
 };
 ```
+```Text API Example !!
+```
+```Text S2S Example !!
+```
+```Text Data File Example !!
+```
 
 **Verify:**
 
@@ -83,7 +95,7 @@ cj.order = {
 
 A discount applied to a specific product (e.g. a sale price on one SKU). The discount is passed on the item, not the order.
 
-```javascript
+```javascript Universal Tag Example
 cj.order = {
   enterpriseId: 'YOUR_ENTERPRISE_ID',
   actionTrackerId: 'YOUR_ACTION_TRACKER_ID',
@@ -99,6 +111,12 @@ cj.order = {
   ]
 };
 ```
+```Text API Example !!
+```
+```Text S2S Example !!
+```
+```Text Data File Example !!
+```
 
 **Verify:**
 
@@ -112,7 +130,7 @@ cj.order = {
 
 A discount applied to a specific product (e.g. a sale price on one SKU) & a discount applied to the whole order. The discount is passed on the item AND the order.
 
-```javascript
+```javascript Universal Tag Example
 cj.order = {
   enterpriseId: 'YOUR_ENTERPRISE_ID',
   actionTrackerId: 'YOUR_ACTION_TRACKER_ID',
@@ -127,6 +145,12 @@ cj.order = {
     { itemId: 'SKU-002', unitPrice: 14.99, quantity: 2, discount: 0.00 }
   ]
 };
+```
+```Text API Example !!
+```
+```Text S2S Example !!
+```
+```Text Data File Example !!
 ```
 
 **Verify:**
@@ -145,7 +169,7 @@ Finance implementations typically track lead events rather than purchases. The c
 
 Fire the conversion tag when the user submits their application form. The `amount` field is typically `"0.00"` for lead-based action trackers.
 
-```javascript
+```javascript Universal Tag Example
 cj.order = {
   enterpriseId: 'YOUR_ENTERPRISE_ID',
   actionTrackerId: 'YOUR_LEAD_ACTION_TRACKER_ID',
@@ -156,6 +180,12 @@ cj.order = {
   pageType: 'conversionConfirmation',
   cjeventOrder: getCookieValue('cje')
 };
+```
+```Text API Example !!
+```
+```Text S2S Example !!
+```
+```Text Data File Example !!
 ```
 
 **Verify:**
