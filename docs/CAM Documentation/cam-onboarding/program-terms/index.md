@@ -169,29 +169,15 @@ For more info and best practices, please review the video below:
 
 <SectionWhite>
 
-| Policy Name | Explanation |
-| :---------- | :---------- |
-|             |             |
-|             |             |
+| Policy Name                                             | Explanation                                                                                                       |
+| :------------------------------------------------------ | :---------------------------------------------------------------------------------------------------------------- |
+| **Web Site - Prohibited Web Site Domain Keywords**      | Keywords that publishers are prohibited from using in the top-level domain of their Web site                      |
+| **Web Site - Prohibited Web Site URL Keywords**         | Keywords that publishers are prohibited from using in any part of the URLs of their Web site                      |
+| **Web Site - Prohibited Web Site Content**              | Keywords or types of content that publishers are prohibited from using in Web site content or meta data           |
+| **Web Site - Unacceptable Web Sites**                   | Types of Web site content that will not be accepted into the affiliated program                                   |
+| **Web Site - Use of Logos and Trademarks in Web sites** | Usage guidelines as they relate to the use of advertisers trademarks and/or logos in ad copy and Web site content |
 
-<br />
 
-
-
-  **Web Site - Prohibited Web Site Domain Keywords**\
-  Keywords that publishers are prohibited from using in the top-level domain of their Web site
-
-  **Web Site - Prohibited Web Site URL Keywords**\
-  Keywords that publishers are prohibited from using in any part of the URLs of their Web site
-
-  **Web Site - Prohibited Web Site Content**\
-  Keywords or types of content that publishers are prohibited from using in Web site content or meta data
-
-  **Web Site - Unacceptable Web Sites**\
-  Types of Web site content that will not be accepted into the affiliated program
-
-  **Web Site - Use of Logos and Trademarks in Web sites**\
-  Usage guidelines as they relate to the use of advertisers trademarks and/or logos in ad copy and Web site content
 </SectionWhite>
 
 ### Additional Promotional Methods
