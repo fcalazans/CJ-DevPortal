@@ -404,3 +404,7 @@ Item-level data is required for Advanced Sale Actions (item-based commissions). 
     },
   }}
 />
+
+# How to Upload
+
+<DataFileUpload />
