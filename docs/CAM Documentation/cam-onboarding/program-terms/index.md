@@ -64,7 +64,7 @@ For more info and best practices, please review the video below:
 #### **Action Terms:**
 
 <SectionWhite>
-  #### **Action Terms:** If you have multiple actions, include them all in the Terms. Each action will need to be added individually
+  If you have multiple actions, include them all in the Terms. Each action will be added individually.
 
   <Table align={["left","left"]}>
     <thead>
@@ -139,16 +139,12 @@ For more info and best practices, please review the video below:
 
 <SectionWhite>
   There are several Policy Sections shown below. Include policies that are unique to your program goals, as well as approved marketing tactics for your partners.
-
-  * **Additional Promotional Methods** -- Confirming that you allow or don't allow unique promotional models and tactics in the program.
-  * **Miscellaneous** -- Notable or custom policies covering coupon usage or non-commissionable items.
 </SectionWhite>
 
-#### **Search Campaign:** 
+#### **Search Campaign:**
 
 <SectionWhite>
-
-Is paid search allowed and, if so, state which tactics are approved.
+  Is paid search allowed and, if so, which tactics are approved.
 
   | Policy Name                                               | Explanation                                                                                                                                                                                                                                                                                                                    |
   | :-------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -165,11 +161,10 @@ Is paid search allowed and, if so, state which tactics are approved.
   <br />
 </SectionWhite>
 
-#### **Website:** 
+#### **Website:**
 
 <SectionWhite>
-
-Acceptable sites, allowable content, use of trademarks.
+  Acceptable sites, allowable content, and use of trademarks.
 
   | Policy Name                                             | Explanation                                                                                                       |
   | :------------------------------------------------------ | :---------------------------------------------------------------------------------------------------------------- |
@@ -183,7 +178,7 @@ Acceptable sites, allowable content, use of trademarks.
 #### **Additional Promotional Methods**
 
 <SectionWhite>
-  Confirming that you allow or don't allow unique promotional models and tactics in the program.
+  Confirm which promotional methods are allowed in the program and/or what is not allowed. 
 
   | Policy Name              | Explanation                                                                                                                                                                                                                                                                                         |
   | :----------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -197,8 +192,7 @@ Acceptable sites, allowable content, use of trademarks.
 #### **Miscellaneous**
 
 <SectionWhite>
-
-Notable or custom policies covering coupon usage or non-commissionable items.
+  Notable or custom policies covering coupon usage or non-commissionable items.
 
   | Policy Name                       | Explanation                                                                                      |
   | :-------------------------------- | :----------------------------------------------------------------------------------------------- |
