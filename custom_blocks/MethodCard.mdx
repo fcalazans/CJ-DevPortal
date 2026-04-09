@@ -1,0 +1,200 @@
+---
+name: MethodCard
+---
+import React from 'react';
+
+export const MethodCard = ({ icon, title, description, tags = [], bestFor, href }) => {
+  const content = (
+    <div className="mcd-card">
+      <div className="mcd-header">
+        <span className="mcd-icon">{icon}</span>
+        <span className="mcd-title">{title}</span>
+      </div>
+      <div className="mcd-divider" />
+      <div className="mcd-description">{description}</div>
+      {tags.length > 0 && (
+        <div className="mcd-tags">
+          {tags.map((tag, i) => (
+            <span key={i} className="mcd-tag">{tag}</span>
+          ))}
+        </div>
+      )}
+      {bestFor && (
+        <div className="mcd-best-for">
+          <span className="mcd-best-for-label">Best for:</span> {bestFor}
+        </div>
+      )}
+      {href && <div className="mcd-cta">View docs →</div>}
+    </div>
+  );
+
+  return (
+    <>
+      <style>{`
+        .mcd-card {
+          background: #ffffff;
+          border: 1px solid #e2e8f0;
+          border-top: 3px solid #025450;
+          border-radius: 10px;
+          padding: 20px;
+          display: flex;
+          flex-direction: column;
+          transition: all 0.2s ease;
+          height: 100%;
+          box-sizing: border-box;
+        }
+        .mcd-card:hover {
+          border-color: #025450;
+          border-top-color: #025450;
+          box-shadow: 0 4px 16px rgba(2, 84, 80, 0.08);
+        }
+        html[data-color-mode="dark"] .mcd-card {
+          background: #0f172a;
+          border-color: rgba(51, 65, 85, 0.5);
+          border-top-color: #5eead4;
+        }
+        html[data-color-mode="dark"] .mcd-card:hover {
+          border-color: rgba(94, 234, 212, 0.4);
+          border-top-color: #5eead4;
+          box-shadow: 0 4px 16px rgba(94, 234, 212, 0.08);
+        }
+
+        .mcd-link {
+          text-decoration: none !important;
+          display: block;
+          height: 100%;
+        }
+
+        .mcd-header {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          margin-bottom: 12px;
+        }
+
+        .mcd-icon {
+          font-size: 22px;
+          flex-shrink: 0;
+        }
+
+        .mcd-title {
+          font-family: DM Sans, sans-serif;
+          font-size: 14px;
+          font-weight: 600;
+          color: #0f172a;
+          line-height: 1.4;
+        }
+        html[data-color-mode="dark"] .mcd-title {
+          color: #f1f5f9;
+        }
+
+        .mcd-divider {
+          height: 1px;
+          background: #e2e8f0;
+          margin-bottom: 12px;
+        }
+        html[data-color-mode="dark"] .mcd-divider {
+          background: rgba(51, 65, 85, 0.5);
+        }
+
+        .mcd-description {
+          font-family: DM Sans, sans-serif;
+          font-size: 13px;
+          color: #4a5568;
+          line-height: 1.6;
+          margin-bottom: 14px;
+        }
+        html[data-color-mode="dark"] .mcd-description {
+          color: #94a3b8;
+        }
+
+        .mcd-tags {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 6px;
+          margin-bottom: 14px;
+        }
+
+        .mcd-tag {
+          font-family: DM Mono, monospace;
+          font-size: 11px;
+          color: #025450;
+          background: #f0f7f6;
+          border: 1px solid #d1e8e5;
+          border-radius: 4px;
+          padding: 2px 8px;
+        }
+        html[data-color-mode="dark"] .mcd-tag {
+          color: #5eead4;
+          background: rgba(2, 84, 80, 0.15);
+          border-color: rgba(2, 84, 80, 0.3);
+        }
+
+        .mcd-best-for {
+          font-family: DM Sans, sans-serif;
+          font-size: 12px;
+          color: #4a5568;
+          background: #f8fafc;
+          border-radius: 6px;
+          padding: 8px 10px;
+          margin-bottom: 14px;
+          line-height: 1.5;
+        }
+        html[data-color-mode="dark"] .mcd-best-for {
+          background: rgba(15, 23, 42, 0.5);
+          color: #94a3b8;
+        }
+
+        .mcd-best-for-label {
+          font-weight: 600;
+          color: #025450;
+        }
+        html[data-color-mode="dark"] .mcd-best-for-label {
+          color: #5eead4;
+        }
+
+        .mcd-cta {
+          font-family: DM Sans, sans-serif;
+          font-size: 13px;
+          font-weight: 500;
+          color: #025450;
+          margin-top: auto;
+        }
+        html[data-color-mode="dark"] .mcd-cta {
+          color: #5eead4;
+        }
+      `}</style>
+
+      {href ? (
+        <a href={href} target="_blank" rel="noopener noreferrer" className="mcd-link">
+          {content}
+        </a>
+      ) : content}
+    </>
+  );
+};
+
+  <MethodCard
+    icon="🔗"
+    title="Advertiser Tracking API (GraphQL)"
+    description="Submit referred action events server-side via CJ's GraphQL API in real time."
+    tags={["Real-time", "GraphQL"]}
+    bestFor="High-volume, API-first stacks that need real-time event submission."
+    href="https://docs.cj.com/docs/neworders-api-overview"
+  />
+  <MethodCard
+    icon="📂"
+    title="New Orders Data File Import"
+    description="Batch import order data directly into CJ's platform on a scheduled basis."
+    tags={["Scheduled", "CSV"]}
+    bestFor="Teams that prefer batch reconciliation over real-time processing."
+    href="https://docs.cj.com/docs/neworders-datafile-overview"
+  />
+  <MethodCard
+    icon="🔁"
+    title="Server to Server Post Back"
+    description="Send action event data from your server directly to CJ's servers in real time."
+    tags={["Real-time", "HTTP POST"]}
+    bestFor="Stacks with an existing server-side event pipeline."
+    href="https://docs.cj.com/docs/s2s-overview"
+  />
