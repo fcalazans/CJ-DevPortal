@@ -294,8 +294,6 @@ export const APISetup = () => (
         border-color: rgba(94, 234, 212, 0.3);
       }
     `}</style>
-
-    <h3 className="api-headline">Getting started with the CJ API</h3>
     <p className="api-sub">
       Follow the steps below to authenticate and start making API requests. You will need a Personal Access Token before you can access any CJ API endpoints.
     </p>
