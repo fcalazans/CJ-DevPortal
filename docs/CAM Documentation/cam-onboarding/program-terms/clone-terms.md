@@ -47,10 +47,8 @@ next:
 
 <SectionWhite>
   If you need to make a slight change to a program term, the easiest way to do that is to clone an existing program term. This gives you the option to edit certain settings in the program term (commission rate, search policy, etc.) while keeping the rest of the settings as is, so you don't have to start from scratch.
-</SectionWhite>
 
-<SectionWhite>
-  **To clone a program term:**
+  #### **To clone a program term:**
 
   * Navigate to *Account > Program Terms*
   * Click the three dot menu to the left of the Program Term that you want to clone (three dots)
