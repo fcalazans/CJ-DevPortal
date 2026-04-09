@@ -139,6 +139,9 @@ For more information and best practices, please review the video below:
 
 <SectionWhite>
   There are several Policy Sections shown below. Include policies that are unique to your program goals, as well as approved marketing tactics for your partners.
+
+**Note:** It is likely that not all policy sections will be used or needed. If a policy is not relevant or necessary for your needs, feel free to leave blank. 
+
 </SectionWhite>
 
 #### **Search Campaign:**
