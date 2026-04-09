@@ -49,7 +49,7 @@ This is one of three methods in CJ's Data Import System, which also supports <An
 
     <FeatureWhite icon="🔄" title="Concurrent Tracking" description="Use alongside the Universal Tag or GraphQL API for redundant tracking coverage without replacing your existing setup." href="https://docs.cj.com/docs/concurrent-tracking-overview" />
 
-    <FeatureWhite icon="🎯" title="Situational Commissioning" description="Pass item-level SKU, price, and quantity data to enable dynamic, rules-based commission structures across your product catalog." href="https://cjaffiliate.my.site.com/advertiser/s/article/Advertiser-Situational-Commissioning-Best-Practices" />
+    <FeatureWhite icon="🎯" title="Situational Commissioning" description="Pass item-level SKU, price, and quantity data to enable dynamic, rules-based commission structures across your product catalog." href="https://junction.cj.com/article/situational-commissioning-to-create-data-driven-affiliate-strategies" />
 
     <FeatureWhite icon="📊" title="Open-Ended Lifecycle" description="Utilized in conjunction with other tracking solutions to close out (Accepted/Declined) pending transactions for the Travel vertical." href="https://docs.cj.com/docs/open-ended-locking-pending-action" />
   </FeatureGrid>
