@@ -162,31 +162,14 @@ For more info and best practices, please review the video below:
 </SectionWhite>
 
 <SectionWhite>
+  #### Website: Acceptable sites, allowable content, use of trademarks.
 
-#### Website: Acceptable sites, allowable content, use of trademarks.
+  |    |    |    |
+  | :- | :- | :- |
+  |    |    |    |
+  |    |    |    |
 
-|    |    |    |
-| :- | :- | :- |
-|    |    |    |
-|    |    |    |
-
-<br />
-
-<Columns layout="auto">
-  <Column>
-    **Web Site - Prohibited Web Site Domain Keywords**\
-    Keywords that publishers are prohibited from using in the top-level domain of their Web site
-  </Column>
-
-  <Column>
-    *Lorem ipsum dolor sit amet, consectetur adipiscing elit*
-  </Column>
-
-  <Column>
-    > Ut enim ad minim veniam, quis nostrud ullamco
-  </Column>
-</Columns>
-
+  <br />
 
   **Web Site - Prohibited Web Site Domain Keywords**\
   Keywords that publishers are prohibited from using in the top-level domain of their Web site
