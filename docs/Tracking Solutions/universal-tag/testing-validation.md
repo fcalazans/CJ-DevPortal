@@ -14,7 +14,7 @@ This guide walks you through validating that the CJ Universal Tag is firing corr
     "The Universal Tag (Site Page Tag and Conversion Tag) must be implemented on your site before testing.",
     "You will need a browser with developer tools (Chrome, Firefox, Safari, or Edge).",
     "Have your CJ Enterprise ID on hand to verify it appears in network payloads.",
-    "Disable any ad blockers that may suppress requests to mczbf.com."
+    "Disable any ad blockers that may suppress requests."
   ]}
 />
 
