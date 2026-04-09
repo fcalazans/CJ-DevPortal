@@ -137,6 +137,10 @@ For more info and best practices, please review the video below:
   <br />
 </SectionWhite>
 
+
+
+#### **Policies:** There are several Policy Sections. Include policies that are unique to your program goals, as well as approved marketing tactics for your partners.
+
 <SectionWhite>
   #### **Policies:** There are several Policy Sections. Include policies that are unique to your program goals, as well as approved marketing tactics for your partners.
 
