@@ -35,7 +35,7 @@ The API is organized into three capabilities:
 
 ***
 
-## CJ API Token
+## API Token
 
 <ApiSetup />
 
