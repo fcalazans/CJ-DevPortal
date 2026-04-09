@@ -54,3 +54,7 @@ When a qualifying conversion happens, your server fires a request to CJ's tracki
 
   <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that the postback is firing correctly and dynamic values are accurate." href="https://docs.cj.com/docs/validation" />
 </IntegrationSteps>
+
+# Concurrent Tracking
+
+<br />
