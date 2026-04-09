@@ -38,10 +38,10 @@ next:
 
 <PreflightNote
   items={[
-    "Each order requires a unique combination of Order ID, Action Tracker ID, and Enterprise ID to be processed.",
+    "Each order requires a unique combination of actionTrackerId, enterpriseId, subscriptionId, and orderId to be processed.",
     "Replace all placeholder values with your actual data. Brackets are for illustration only and should not appear in your final file.",
     "Orders must use past dates — future event times are not accepted.",
-    "Save your file in CSV (Comma Separated Values) format. Do not include commas within field values, as they will break parsing."
+    "Only CSV (Comma Separated Values) format is accepted. Do not include commas within field values, as they will break parsing."
   ]}
 />
 
