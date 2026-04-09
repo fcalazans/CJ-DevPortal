@@ -34,6 +34,8 @@ next:
       title: New Orders Data File - Testing & Validation
       type: basic
 ---
+# Building Your New Orders File
+
 <PreflightNote
   items={[
     "Each order requires a unique combination of Order ID, Action Tracker ID, and Enterprise ID to be processed.",
@@ -42,8 +44,6 @@ next:
     "Save your file in CSV (Comma Separated Values) format. Do not include commas within field values, as they will break parsing."
   ]}
 />
-
-# Building Your New Orders File
 
 ## Header Row
 
