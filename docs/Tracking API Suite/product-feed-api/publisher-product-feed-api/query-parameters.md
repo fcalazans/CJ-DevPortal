@@ -1,5 +1,5 @@
 ---
-title: Product Feed Query Reference
+title: Query Reference
 deprecated: false
 hidden: true
 metadata:
