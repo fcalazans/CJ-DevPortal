@@ -133,9 +133,13 @@ For more info and best practices, please review the video below:
   <br />
 </SectionWhite>
 
+<SectionWhite>
+
 #### **Policies:** Include policies that are unique to your program goals, and approved marketing tactics for your partners
 
-<SectionWhite>
+<br />
+
+
   * **Search Campaign** -- Is paid search allowed and, if so, state which tactics are approved.
   * **Website** -- Acceptable sites, allowable content, use of trademarks.
   * **Additional Promotional Methods** -- Confirming that you allow or don't allow unique promotional models and tactics in the program.
