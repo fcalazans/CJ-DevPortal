@@ -258,4 +258,10 @@ curl https://ads.api.cj.com/query \
 }
 ```
 
-<br />
+<Callout icon="🚧">
+  The Product Details Search API supports pagination and has the following behavior:
+
+  * Default Record Limit: Returns up to 1,000 records.
+  * Maximum Limit per Query: 10,000 records.
+  * To retrieve more than 10,000 records, use Next Page or Subscription Query (see below).
+</Callout>
