@@ -5,7 +5,7 @@ hidden: true
 metadata:
   robots: index
 ---
-This feature is currently allowed for **Shopping** and **Finance** feeds only. 
+This feature is currently allowed for **Shopping** and **Finance** feeds only.
 
 It allows Advertisers to import product feed data into CJ. Advertisers can perform mutations to create new products, modify existing products, remove products from their CJ Product Feed via the API. This is especially useful for advertisers who make frequent updates to their product catalogs in smaller volumes and can avoid sending full product feeds.
 
@@ -357,4 +357,8 @@ curl 'https://ads.api.cj.com/query' \
 }
 ```
 
-<br />
+<Callout icon="🚧">
+  * Limit the request to max 1,000 products in 1 request to get a good response time of 1-2 seconds.
+  * Any volume of data higher than 1,000 should be broken down in chunks of 1000 products as multiple API requests to get a timely response
+  * Call limit: 500 calls per 5 minutes.
+</Callout>
