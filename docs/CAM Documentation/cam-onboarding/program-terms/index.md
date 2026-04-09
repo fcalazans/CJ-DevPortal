@@ -114,7 +114,8 @@ For more info and best practices, please review the video below:
 
 <Columns layout="auto">
   <Column>
-    Neque porro quisquam est qui dolorem ipsum quia
+      **Web Site - Prohibited Web Site Domain Keywords**\
+  Keywords that publishers are prohibited from using in the top-level domain of their Web site
   </Column>
 
   <Column>
