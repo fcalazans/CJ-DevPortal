@@ -76,7 +76,7 @@ CJ offers three methods for submitting referred action events concurrently with 
 </FeatureGrid>
 
 <Callout icon="🟡" theme="default">
-  **Third-Party Integrations:** Some third parties, such as Tealium EventStream and server-side Google Tag Manager connectors via <Anchor label="Stape.io" target="_blank" href="https://stape.io/blog/cj-server-to-server-tracking-using-sever-google-tag-manager">Stape.io</Anchor> and <Anchor label="Addingwell" target="_blank" href="https://docs.addingwell.com/en/cj-affiliate/import-cj-affiliate-tag-google-tag-manager">Addingwell</Anchor>, can offer brands server-side tracking solutions that address tracking risks.
+  **Third-Party Integrations:** Some third parties, such as <Anchor label="Tealium EventStream" target="_blank" href="https://docs.tealium.com/server-side/getting-started/eventstream-api-hub/introduction/">Tealium EventStream</Anchor> and server-side Google Tag Manager connectors via <Anchor label="Stape.io" target="_blank" href="https://stape.io/blog/cj-server-to-server-tracking-using-sever-google-tag-manager">Stape.io</Anchor> and <Anchor label="Addingwell" target="_blank" href="https://docs.addingwell.com/en/cj-affiliate/import-cj-affiliate-tag-google-tag-manager">Addingwell</Anchor>, can offer brands server-side tracking solutions that address tracking risks.
 </Callout>
 
 # Next Steps
