@@ -5,7 +5,7 @@ hidden: true
 metadata:
   robots: index
 ---
-Publishers and Advertisers. All queries listed on this page are read-only and accessible to both user types.
+**Available for Publishers and Advertisers** All queries listed on this page are read-only and accessible to both user types.
 
 ***
 
