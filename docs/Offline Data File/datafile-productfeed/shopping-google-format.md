@@ -1,5 +1,5 @@
 ---
-title: Shopping (Google Format)
+title: Shopping Feed (Google Format)
 deprecated: false
 hidden: true
 metadata:
