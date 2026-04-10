@@ -5,6 +5,10 @@ hidden: true
 metadata:
   robots: index
 ---
+<Callout icon="🚧">
+  Before validating your data file, complete a test flow for your event type. See <Anchor label="Testing Scenarios" target="_blank" href="https://docs.cj.com/docs/testing-overview">Testing Scenarios</Anchor> for step-by-step instructions.
+</Callout>
+
 # How to Upload
 
 <DataFileUpload />
