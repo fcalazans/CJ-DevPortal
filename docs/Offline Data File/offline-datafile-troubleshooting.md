@@ -2,6 +2,7 @@
 title: Troubleshooting & Error Reports
 deprecated: false
 hidden: true
+icon: far fa-user-xmark
 metadata:
   title: Troubleshooting Cancellation Data File Errors | CJ Integration Docs
   description: >-
