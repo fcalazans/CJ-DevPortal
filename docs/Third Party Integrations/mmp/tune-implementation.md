@@ -5,8 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 # Integrating TUNE with Mobile Measurement Partners (MMPs)
 
 This guide explains how to integrate TUNE with leading Mobile Measurement Partners (MMPs) to track mobile app installs, conversions, and post-install events. These integrations enable you to measure campaign performance while maintaining flexible attribution tracking.
