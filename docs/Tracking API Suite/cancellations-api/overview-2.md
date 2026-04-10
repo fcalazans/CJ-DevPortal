@@ -21,15 +21,15 @@ The cancelOrders mutation allows you to tell CJ that you want to cancel an exist
 
 ### Considerations
 
-**Order modification limits**
-There's no limit to how many times you can modify an individual order. However, each change creates two additional records in Commission Detail reporting and publisher reports—plan accordingly.
-**Submission limits**
-Limit requests to a maximum of 10,000 orders per submission.
+**Order modification limits**: There's no limit to how many times you can modify an individual order. However, each change creates two additional records in Commission Detail reporting and publisher reports—plan accordingly.
+**Submission limits**: Limit requests to a maximum of 10,000 orders per submission.
 
 ## API Endpoints
 
-<br />
+<APIEndpoints />
 
 ## API Tokens
+
+<ApiSetup />
 
 <br />
