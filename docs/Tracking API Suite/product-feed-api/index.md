@@ -1,5 +1,5 @@
 ---
-title: Product Feed API Reference
+title: Product Feed API
 deprecated: false
 hidden: true
 icon: far fa-box
