@@ -140,13 +140,6 @@ metadata:
       },
     },
     {
-      name: "cjEvent",
-      description: "The CJ Event ID (click ID) associated with the original order. Included for reference only — if the value differs from the original, CJ's system will ignore it.",
-      required: "Optional",
-      expandable: false,
-      details: { type: "ID" },
-    },
-    {
       name: "items",
       description: "Array of item objects representing all items in the restated order. Only populate on item-based actions.",
       required: "Optional",
