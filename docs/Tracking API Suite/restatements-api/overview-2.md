@@ -26,10 +26,11 @@ For every restatement that successfully processes, Commission Detail reports wil
 ### Constraints
 
 * Update times cannot be in the future
+* There is no limit to the number of times an advertiser can modify an individual order. Keep in mind that every order change reflects as two additional records tied to that order in Commission Detail reporting and publishers' reporting.
 * **Open-ended locking** orders must include `Status` = `Pending` or `Accepting`
 
 <Callout icon="⚠️" theme="warn">
-   **Failure condition:** If a restatement includes attributes that would make a commissionable order non-commissionable (e.g., an excluded coupon code), the restatement fails and the order remains unchanged.
+  **Failure condition:** If a restatement includes attributes that would make a commissionable order non-commissionable (e.g., an excluded coupon code), the restatement fails and the order remains unchanged.
 </Callout>
 
 ## API Endpoints
