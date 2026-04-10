@@ -5,8 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 # CJ Button Integration Setup Guide
 
 Enable mobile tracking for CJ advertisers via Button redirection — supporting in-app actions and SMS campaigns.
