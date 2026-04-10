@@ -26,3 +26,7 @@ When your Tracking API request is sent successfully, that request is sent to our
   * restatements cannot change the publisher who earns a commission
 * If the order has an open-ended locking cycle, was a Status field passed in the restatement or cancellation request?
   * The Status field required for all orders with open-ended locking cycles
+
+Processing orders can take up to an hour or longer, and you can see all successful requests in our Commission Detail report or API once processing is complete. If any requests you sent erred out, those changes or new orders will not show in the Commission Detail report or API.
+
+If you need more information on requests that were sent successfully but erred during processing, meaning you are unable to see your changes in Commission Detail reporting, a CJ team member can work with you to provide more details.
