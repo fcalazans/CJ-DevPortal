@@ -1,5 +1,5 @@
 ---
-title: Publisher
+title: Publisher Parameters
 deprecated: false
 hidden: true
 metadata:
