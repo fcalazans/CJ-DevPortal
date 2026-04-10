@@ -1,5 +1,5 @@
 ---
-title: Advertiser - Program Terms
+title: Advertiser Parameters
 deprecated: false
 hidden: true
 metadata:
