@@ -93,4 +93,49 @@ metadata:
 
 ### Cancellation Mutation
 
+```graphql
+mutation cancelOrder
+{
+  cancelOrders(cancelledOrders:{
+    enterpriseId:1113122
+  	actionTrackerId:1
+    orderId:"myorderId"
+    updateTime:"2020-10-10T01:01:01.0-07:00"
+    correctionReason:InvalidCreditCard
+    status:Declined
+  })
+  {
+    orders {
+      submissionId
+      status
+    }
+    errors { message, fields }
+  }
+}
+```
+```curl
+curl 'https://tracking.api.cj.com/graphql' \\
+ -X POST \\
+ -H 'Authorization: Bearer <your-personal-access-token>' \\
+ -d '{"query":"mutation { cancelOrders(cancelledOrders:{ enterpriseId: <your-enterprise-id>, actionTrackerId: 22, orderId: \\"33\\", updateTime: \\"2020-10-10T01:01:01.0-07:00\\", correctionReason: InvalidCreditCard, status: Declined }) { orders { submissionId, status } errors { message, fields } } }"}'
+```
+
+### Cancellation Response
+
+```json
+{
+  "data": {
+    "cancelOrders": {
+      "orders": [
+        {
+          "submissionId": "bcae41b7-0ace-11eb-80b2-000c0a0001f8",
+          "status": "Declined"
+        }
+      ],
+      "errors": null
+    }
+  }
+}
+```
+
 <br />
