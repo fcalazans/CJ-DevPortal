@@ -16,7 +16,7 @@ metadata:
 **Check Order Uniqueness**
 
 * Confirm each order has a unique combination of: `orderId` + `actionTrackerId` + `enterpriseId` + `subscriptionId`
-* Scan your file for duplicate Order IDs (only the first instance will process)
+* Scan your file for duplicate `orderId` (only the first instance will process)
 
 **Verify Data Completeness**
 
