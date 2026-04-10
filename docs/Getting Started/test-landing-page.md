@@ -1,5 +1,5 @@
 ---
-title: Test Landing Page
+title: Landing Page
 deprecated: false
 hidden: true
 icon: far fa-face-smiling-hands
