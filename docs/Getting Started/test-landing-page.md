@@ -2,7 +2,7 @@
 title: Test Landing Page
 deprecated: false
 hidden: true
-icon: fad fa-hand-wave
+icon: far fa-face-smiling-hands
 metadata:
   robots: index
 ---
