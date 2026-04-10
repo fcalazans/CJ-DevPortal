@@ -206,8 +206,6 @@ CJ accepts three feed formats. Choose the one that matches your product type:
 
 <DataFileUpload />
 
-<br />
-
 ## Sample Feed Files
 
 Download and reference these sample files when building your feed:
