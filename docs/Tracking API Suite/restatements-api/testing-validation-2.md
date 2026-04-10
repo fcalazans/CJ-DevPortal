@@ -9,7 +9,14 @@ metadata:
 
 All successful new orders, restatements, and cancellations will be available as a new line item for that order in our Commission Detail report. You may access this information using our Commission Detail API or Commission Detail reporting in the CJ Account Manager.
 
-For every order restatement that successfully processes, Commission Detail reports will include two new records with two unique commission IDs for the restatement. One record will appear as a "zero" record, and will be a full reversal of the order. The subsequent record will represent the new state of the order and include all information provided in the order restatement.
+### Verifying Your Request Processed
+
+Successful restatements appear in Commission Detail reporting as two new line items tied to the original order:
+
+* A **zero record** — a full reversal of the prior order state
+* A **restatement record** — the new state of the order with all updated values
+
+You can access this in CJ Account Manager under Commission Detail reporting, or via the Commission Detail API. Processing can take up to an hour. If your restatement does not appear after that window, contact your CJ team member for assistance.
 
 ## Processing requests
 
