@@ -1,0 +1,1103 @@
+---
+title: Travel & Experiences Feed
+deprecated: false
+hidden: true
+metadata:
+  robots: index
+---
+# Product Feed Specifications: Travel and Experiences Feed
+
+The CJ Travel and Experiences Feed allows advertisers to describe the products they sell in the travel and experiences vertical, such as hotel rooms, cruise ships, flights, car rentals, or concert tickets. Your feed should be formatted as a plain text or XML document containing only the column names listed below.
+
+***
+
+## Field Reference
+
+Use the table below to scan all available fields. Click any row to expand full requirements and error details.
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "id",
+      description: "Your product's unique identifier, e.g. property ID, concert ID, package ID, event ID.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Alphanumeric",
+        format: "Max 50 characters. Allowed special characters: - . # _ /",
+        note: "Must be unique within the feed. Products with duplicate IDs will be removed on import. If using item-based pixel or batch, the ID must exactly match the SKU passed in your transaction data.",
+      },
+    },
+    {
+      name: "title",
+      description: "Your product's name, e.g. hotel name, performer name, event name.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Make the name relevant, clear and specific. For example, 'Caesar's Palace Las Vegas' or 'Red Sox at Yankees.'",
+      },
+    },
+    {
+      name: "description",
+      description: "Your product's detailed description.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 5000 characters",
+        note: "Describe your product's features, specifications, and qualities. The more you describe your product, the more useful it is to publishers and customers.",
+      },
+    },
+    {
+      name: "link",
+      description: "Your product's landing page URL.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "URL",
+        format: "Max 2000 characters. Must be a valid URL including http:// or https://",
+        note: "Links with invalid formatting (e.g., without http://) will be rejected. Products with no valid link will be rejected.",
+      },
+    },
+    {
+      name: "image_link",
+      description: "Your product's main image URL.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "URL",
+        format: "Max 2000 characters. Must be a valid URL including http:// or https://",
+        note: "Provide the largest, highest-quality image possible — publishers may resize for various formats. Products with an invalid image link will be accepted without this value.",
+      },
+    },
+    {
+      name: "travel_type",
+      description: "Your product's primary category. Used to classify your product in the CJ system.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Enum",
+        note: "Products without a valid travel_type value will be rejected.",
+        allowedValues: [
+          { value: "air" },
+          { value: "car" },
+          { value: "activity" },
+          { value: "cruise" },
+          { value: "event" },
+          { value: "hotel" },
+          { value: "package" },
+          { value: "restaurant" },
+          { value: "travel_guides" },
+          { value: "vacation_rental" },
+          { value: "other" },
+        ],
+      },
+    },
+    {
+      name: "price",
+      description: "Your product's standard pricing, e.g. the standard room rate or package price. If pricing is dynamic or variable, include your lowest price and set from_price to 'Yes'.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "Numeric",
+        format: "ISO 4217 numeric. May optionally include three-digit currency code, e.g. '199.00 USD'",
+        note: "Products without a valid price will be rejected.",
+        examples: [{ value: "199.00" }, { value: "199.00 USD" }],
+      },
+    },
+    {
+      name: "street_address",
+      description: "Your product's street name and number, e.g. 123 Main Street.",
+      required: "Conditional",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Required for hotels. Recommended for vacation rentals. Hotel products without this value will be rejected.",
+      },
+    },
+    {
+      name: "city",
+      description: "Your product's city location, e.g. Los Angeles or London.",
+      required: "Conditional",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Required for hotels, vacation rentals, or events. Products in these categories without this value will be rejected.",
+      },
+    },
+    {
+      name: "country",
+      description: "Your product's country in two-digit ISO code, e.g. US, AU, FR.",
+      required: "Conditional",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "ISO 3166-1 alpha-2 two-digit country code",
+        note: "Required for hotels, vacation rentals, or events. Products in these categories without a valid country value will be rejected.",
+        examples: [{ value: "US" }, { value: "GB" }, { value: "AU" }],
+      },
+    },
+    {
+      name: "phone_number",
+      description: "Your product's contact phone number, e.g. +61 9801 5462, 1-805-123-1234.",
+      required: "Conditional",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 20 characters",
+        note: "Required for hotels. Recommended for vacation rentals and events.",
+      },
+    },
+    {
+      name: "flight_type",
+      description: "Your flight type, e.g. one-way, return, multi-city.",
+      required: "Conditional",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Required for Air products.",
+      },
+    },
+    {
+      name: "mobile_link",
+      description: "Your product's mobile-optimized landing page when you have a different URL for mobile and desktop traffic.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "URL",
+        format: "Max 2000 characters. Must be a valid URL including http:// or https://",
+        note: "Links with invalid formatting will be rejected. Products with no valid mobile link will be accepted without this value.",
+      },
+    },
+    {
+      name: "additional_image_link",
+      description: "Up to 24 additional image URLs. Show different views of your product, e.g. hotel room, lobby, pool, or event performers and venue.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "URL list",
+        format: "Max 2000 characters. Multiple values separated with commas. Each must be a valid URL.",
+        note: "Provide the largest, highest-quality images possible. Products with an invalid image link will be accepted without this value.",
+      },
+    },
+    {
+      name: "brand",
+      description: "Your product's brand, e.g. the brand of your hotel, airline, or car rental service.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 70 characters",
+        note: "Values over 70 characters will be truncated.",
+      },
+    },
+    {
+      name: "brand_id",
+      description: "Your product's brand ID.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 70 characters",
+        note: "Values over 70 characters will be truncated.",
+      },
+    },
+    {
+      name: "category_name",
+      description: "Your self-assigned category name, e.g. type of hotel or type of cruise.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 750 characters",
+      },
+    },
+    {
+      name: "category_id",
+      description: "Your self-assigned category ID.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 750 characters",
+      },
+    },
+    {
+      name: "custom_identifier_1",
+      description: "Additional self-assigned category or identifier.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 750 characters",
+      },
+    },
+    {
+      name: "custom_identifier_2",
+      description: "Additional self-assigned category or identifier.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 750 characters",
+      },
+    },
+    {
+      name: "location_name",
+      description: "Your product's location name, e.g. the name of your venue or car rental location.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+      },
+    },
+    {
+      name: "location_id",
+      description: "Your product's location ID, e.g. venue or airport ID.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+      },
+    },
+    {
+      name: "province_state",
+      description: "Your product's province or state, e.g. Nebraska or Quebec.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+      },
+    },
+    {
+      name: "zip_code",
+      description: "Your product's location zip or postal code.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 20 characters",
+        examples: [{ value: "93101" }, { value: "SW13 0BY" }],
+      },
+    },
+    {
+      name: "latitude",
+      description: "Your product location's latitude, e.g. the latitude of your hotel or rental car office.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Numeric",
+        format: "ISO 6709 latitude format",
+        note: "Products with an invalid value will be accepted without this value.",
+      },
+    },
+    {
+      name: "longitude",
+      description: "Your product location's longitude, e.g. the longitude of your hotel or rental car office.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Numeric",
+        format: "ISO 6709 longitude format",
+        note: "Products with an invalid value will be accepted without this value.",
+      },
+    },
+    {
+      name: "region_name",
+      description: "Your product's region, e.g. Southern California, Napa Valley, or Caribbean. Useful for search.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+      },
+    },
+    {
+      name: "proximity_city",
+      description: "The closest city or metro area to your property. For example, if your property is just outside Paris, you can use 'Paris' or '15km to Paris city center.'",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+      },
+    },
+    {
+      name: "proximity_airport",
+      description: "The closest airport to your property.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+      },
+    },
+    {
+      name: "origin_name",
+      description: "Your product's origin or departure location name. For products with a departure and arrival location, e.g. flights or cruises.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Recommended for air, cruise, or car.",
+      },
+    },
+    {
+      name: "origin_code",
+      description: "Your product's origin ID or IATA code, e.g. LAX or ORD.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Recommended for air, cruise, or car.",
+      },
+    },
+    {
+      name: "origin_city",
+      description: "Your product's origin city name, e.g. New York or Frankfurt.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Recommended for air, cruise, or car.",
+      },
+    },
+    {
+      name: "origin_country",
+      description: "Your product's origin country code, e.g. FR, AU.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "ISO 3166-1 alpha-2 two-digit country code",
+        note: "Recommended for air, cruise, or car. Values not in valid format will be accepted without this value.",
+      },
+    },
+    {
+      name: "origin_latitude",
+      description: "Your product's origin latitude.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Numeric",
+        format: "ISO 6709 latitude format",
+        note: "Recommended for air, cruise, or car. Values not in valid format will be accepted without this value.",
+      },
+    },
+    {
+      name: "origin_longitude",
+      description: "Your product's origin longitude.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Numeric",
+        format: "ISO 6709 longitude format",
+        note: "Recommended for air, cruise, or car. Values not in valid format will be accepted without this value.",
+      },
+    },
+    {
+      name: "destination_name",
+      description: "Your product's destination or arrival location name.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Recommended for air, cruise, or car.",
+      },
+    },
+    {
+      name: "destination_code",
+      description: "Your product's destination or arrival ID or IATA code, e.g. LAX or ORD.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Recommended for air, cruise, or car.",
+      },
+    },
+    {
+      name: "destination_city",
+      description: "Your product's destination or arrival city name, e.g. New York or Frankfurt.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Recommended for air, cruise, or car.",
+      },
+    },
+    {
+      name: "destination_country",
+      description: "Your product's destination or arrival country code.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "ISO 3166-1 alpha-2 two-digit country code",
+        note: "Recommended for air, cruise, or car. Values not in valid format will be accepted without this value.",
+        examples: [{ value: "FR" }, { value: "AU" }],
+      },
+    },
+    {
+      name: "destination_latitude",
+      description: "Your product's destination or arrival latitude.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Numeric",
+        format: "ISO 6709 latitude format",
+        note: "Recommended for air, cruise, or car. Values not in valid format will be accepted without this value.",
+      },
+    },
+    {
+      name: "destination_longitude",
+      description: "Your product's destination or arrival longitude.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Numeric",
+        format: "ISO 6709 longitude format",
+        note: "Recommended for air, cruise, or car. Values not in valid format will be accepted without this value.",
+      },
+    },
+    {
+      name: "sale_price",
+      description: "Your product's discounted or sale price.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "Numeric",
+        format: "ISO 4217 numeric. May optionally include three-digit currency code.",
+        note: "Products without a valid sale price will be accepted without this value.",
+        examples: [{ value: "149.00" }, { value: "149.00 USD" }],
+      },
+    },
+    {
+      name: "sale_price_effective_date",
+      description: "The date range during which your product's sale price applies.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "Date range",
+        format: "ISO 8601",
+        note: "Products without a valid value will be accepted without this field.",
+      },
+    },
+    {
+      name: "additional_fees",
+      description: "Details about additional fees associated with your product, e.g. baggage fees or resort fees. Compound field with three sub-attributes.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "Compound",
+        note: "Sub-attributes: amount (required, numeric price with optional currency), id (optional, max 50 chars), name (required, max 50 chars, e.g. 'baggage fee'). If using this field, amount and name are required. Products without a valid value will be accepted without this field.",
+      },
+    },
+    {
+      name: "from_price",
+      description: "Indicate if the price field is a starting or best price. For example, if your hotel room price changes dynamically, put the lowest price in the price field and set from_price to 'Yes'.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "Boolean",
+        allowedValues: [{ value: "Yes" }, { value: "No" }],
+        note: "Products without a valid value will be accepted without this field.",
+      },
+    },
+    {
+      name: "fare_type",
+      description: "Your flight fare type, e.g. F, J, Y, W.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 50 characters",
+      },
+    },
+    {
+      name: "free_cancellation",
+      description: "Indicate whether your product can be cancelled without penalty or fees.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "Boolean",
+        allowedValues: [{ value: "Yes" }, { value: "No" }],
+      },
+    },
+    {
+      name: "cancellable_online",
+      description: "Indicate whether your product can be cancelled online.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "Boolean",
+        allowedValues: [{ value: "Yes" }, { value: "No" }],
+      },
+    },
+    {
+      name: "payment_options",
+      description: "Your product's payment options, e.g. 'pay in advance' or 'pay when you arrive.'",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+      },
+    },
+    {
+      name: "loyalty_redeemable",
+      description: "Indicate whether customers can purchase your product with loyalty points.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "Boolean",
+        allowedValues: [{ value: "Yes" }, { value: "No" }],
+      },
+    },
+    {
+      name: "points_price",
+      description: "Your product's price in loyalty points, e.g. '24,000 Air Miles Points.'",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+      },
+    },
+    {
+      name: "tax_fees",
+      description: "The amount of taxes and fees on top of the price of your product, e.g. car rental fees, resort fees, or state or local taxes.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Numeric",
+        format: "ISO 4217 numeric",
+        note: "Products without a valid value will be accepted without this field.",
+      },
+    },
+    {
+      name: "upgrade_price",
+      description: "Information about options for upgrading your product, e.g. '$100 to upgrade to first class.'",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+      },
+    },
+    {
+      name: "margin",
+      description: "Your margin on this product. For reporting purposes only — this value is not passed to publishers.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+      },
+    },
+    {
+      name: "travel_start_date",
+      description: "The date that your travel product starts, e.g. the date a festival starts or a cruise departs. Can also indicate when special pricing applies.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "DateTime",
+        format: "ISO 8601: hh24:mm:ss+/-hh:mm, e.g. 15:53:00+05:00",
+        note: "Products without a valid value will be accepted without this field.",
+      },
+    },
+    {
+      name: "travel_end_date",
+      description: "The date that your travel product ends, e.g. the date a festival ends or a cruise returns. Can also indicate the last date when special pricing applies.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "DateTime",
+        format: "ISO 8601: hh24:mm:ss+/-hh:mm, e.g. 15:53:00+05:00",
+        note: "Products without a valid value will be accepted without this field.",
+      },
+    },
+    {
+      name: "minimum_stay_duration",
+      description: "The minimum number of nights that must be booked at your property, e.g. 'minimum 2 night stay.'",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+      },
+    },
+    {
+      name: "availability_start",
+      description: "Your product's availability start date — the first date when customers can purchase or book your product, such as when tickets are released.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "Date",
+        format: "ISO 8601",
+        note: "Products without a valid value will be accepted without this field.",
+      },
+    },
+    {
+      name: "availability_end",
+      description: "Your product's availability end date — the last date when customers can purchase or book your product, such as when a sale ends.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "Date",
+        format: "ISO 8601",
+        note: "Products without a valid value will be accepted without this field.",
+      },
+    },
+    {
+      name: "star_rating",
+      description: "Your hotel or property star rating, e.g. 5.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Numeric",
+        format: "Number with decimal to one place, e.g. 2.5",
+        note: "Recommended for hotels. Products without a valid value will be accepted without this field.",
+      },
+    },
+    {
+      name: "included_guests_count",
+      description: "The number of guests included in your product, e.g. the number of guests who fit in the hotel room, vacation rental, or rental car.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Integer",
+        note: "Products without a valid value will be accepted without this field.",
+      },
+    },
+    {
+      name: "customer_segment",
+      description: "Indicate if your product is targeted to business or personal travelers.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "Enum",
+        allowedValues: [{ value: "business" }, { value: "personal" }],
+        note: "Products without a valid value will be accepted without this field.",
+      },
+    },
+    {
+      name: "class",
+      description: "The class or type of product. Examples: business class, first class, economy (air); standard, suite, deluxe (hotel); economy, compact, SUV (car rental); interior, ocean view (cruise).",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Recommended for air, cruise, or car.",
+      },
+    },
+    {
+      name: "room_type",
+      description: "Your room type, e.g. deluxe, suite, interior cabin.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Recommended for hotel, vacation rental, or cruise.",
+      },
+    },
+    {
+      name: "age_restrictions",
+      description: "Indicate if your product has age restrictions, e.g. 'over 18' or 'over 21.'",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+      },
+    },
+    {
+      name: "all_inclusive",
+      description: "Indicate whether your product is all inclusive, with food and activities included in the price.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Recommended for resorts, cruises, and events.",
+      },
+    },
+    {
+      name: "amenities",
+      description: "Your property's amenities as a comma-separated list, e.g. 'pool, business facilities, free parking.'",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 750 characters",
+      },
+    },
+    {
+      name: "accessibility",
+      description: "Information about your product's accessibility features as a comma-separated list, e.g. 'wheelchair accessible room, ASL interpreter.'",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+      },
+    },
+    {
+      name: "bedrooms",
+      description: "The number of separate bedrooms your property has. Typically used for vacation rentals or hotel suites.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Integer",
+        note: "Recommended for hotel, vacation rental, or cruise. Products without a valid value will be accepted without this field.",
+      },
+    },
+    {
+      name: "beds",
+      description: "The number of beds your property has.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Integer",
+        note: "Recommended for hotel, vacation rental, or cruise.",
+      },
+    },
+    {
+      name: "beds_description",
+      description: "A description of the types of beds in your property, e.g. 'one king or two queens.'",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Recommended for hotel, vacation rental, or cruise.",
+      },
+    },
+    {
+      name: "baths",
+      description: "The number of bathrooms in your property. Typically used for vacation rentals or hotel suites.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "Integer",
+        note: "Recommended for hotel, vacation rental, or cruise.",
+      },
+    },
+    {
+      name: "dining_options",
+      description: "Your product's dining options, e.g. a list of restaurants on your resort property or cruise ship.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Recommended for hotel, vacation rental, or cruise.",
+      },
+    },
+    {
+      name: "free_breakfast",
+      description: "Indicate whether your product comes with free breakfast.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "Boolean",
+        allowedValues: [{ value: "Yes" }, { value: "No" }],
+      },
+    },
+    {
+      name: "free_internet",
+      description: "Indicate whether your product comes with free internet or wifi access.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "Boolean",
+        allowedValues: [{ value: "Yes" }, { value: "No" }],
+      },
+    },
+    {
+      name: "included_activities",
+      description: "A comma-separated list of activities included with your product, such as on-board cruise activities.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 750 characters",
+      },
+    },
+    {
+      name: "itinerary",
+      description: "Your cruise or tour itinerary, e.g. 'day one in Miami, day two in Bahamas.'",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Recommended for cruises.",
+      },
+    },
+    {
+      name: "mileage",
+      description: "Your rental car mileage options, e.g. 'unlimited miles per day.'",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Recommended for car rentals.",
+      },
+    },
+    {
+      name: "nearby_attractions",
+      description: "A comma-separated list of attractions near your product, e.g. 'Aquarium, Natural History Museum, Sports Stadium.'",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 750 characters",
+      },
+    },
+    {
+      name: "pet_policy",
+      description: "Indicate whether your property allows pets.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "Boolean",
+        allowedValues: [{ value: "Yes" }, { value: "No" }],
+      },
+    },
+    {
+      name: "pet_policy_description",
+      description: "A description of your pet policy, e.g. 'dogs under 25lb acceptable with deposit.'",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Recommended for hotels and vacation rentals.",
+      },
+    },
+    {
+      name: "stops",
+      description: "Number of stops on your flight or cruise.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+        note: "Recommended for cruises.",
+      },
+    },
+    {
+      name: "duration",
+      description: "The duration of your product, e.g. number of days on the cruise, number of nights in a resort package, or number of days for the festival pass.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+      },
+    },
+    {
+      name: "performers",
+      description: "A list of performers for events such as artists, sports teams, celebrities, etc.",
+      required: "Recommended",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 750 characters",
+        note: "Recommended for events.",
+      },
+    },
+    {
+      name: "promotion",
+      description: "Promotional or sale information, e.g. 'Stay three nights get the fourth free.'",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 150 characters",
+      },
+    },
+    {
+      name: "custom_label_0",
+      description: "Custom field for information that doesn't fit into another field.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 2000 characters",
+      },
+    },
+    {
+      name: "custom_label_1",
+      description: "Custom field for information that doesn't fit into another field.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 2000 characters",
+      },
+    },
+    {
+      name: "custom_label_2",
+      description: "Custom field for information that doesn't fit into another field.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 2000 characters",
+      },
+    },
+    {
+      name: "custom_label_3",
+      description: "Custom field for information that doesn't fit into another field.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 2000 characters",
+      },
+    },
+    {
+      name: "custom_label_4",
+      description: "Custom field for information that doesn't fit into another field.",
+      required: "No",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Max 2000 characters",
+      },
+    },
+  ]}
+/>
+
+***
+
+## All Fields
+
+Use the table below to search and filter all Travel and Experiences feed fields.
+
+<FilterableParamTable
+  columns={[
+    { key: "field", label: "Field" },
+    { key: "explanation", label: "Explanation" },
+    { key: "format", label: "Format / Constraints" },
+    { key: "required", label: "Required" },
+  ]}
+  filters={[
+    {
+      key: "required",
+      label: "Requirement",
+      options: ["Required", "Conditional", "Recommended", "No"],
+    },
+  ]}
+  searchKeys={["field", "explanation"]}
+  rows={[
+    { field: "id", explanation: "Your product's unique identifier", format: "Max 50 chars. Alphanumeric + -.#_/", required: "Required" },
+    { field: "title", explanation: "Your product's name", format: "Max 150 chars", required: "Required" },
+    { field: "description", explanation: "Your product's detailed description", format: "Max 5000 chars", required: "Required" },
+    { field: "link", explanation: "Your product's landing page URL", format: "Max 2000 chars. Valid URL", required: "Required" },
+    { field: "image_link", explanation: "Your product's main image URL", format: "Max 2000 chars. Valid URL", required: "Required" },
+    { field: "travel_type", explanation: "Your product's primary category", format: "air | car | activity | cruise | event | hotel | package | restaurant | travel_guides | vacation_rental | other", required: "Required" },
+    { field: "price", explanation: "Your product's standard pricing", format: "Numeric ISO 4217. Optional currency code", required: "Required" },
+    { field: "street_address", explanation: "Your product's street name and number", format: "Max 150 chars", required: "Conditional" },
+    { field: "city", explanation: "Your product's city location", format: "Max 150 chars", required: "Conditional" },
+    { field: "country", explanation: "Your product's country", format: "ISO 3166-1 alpha-2", required: "Conditional" },
+    { field: "phone_number", explanation: "Your product's contact phone number", format: "Max 20 chars", required: "Conditional" },
+    { field: "flight_type", explanation: "Your flight type (one-way, return, multi-city)", format: "Max 150 chars", required: "Conditional" },
+    { field: "mobile_link", explanation: "Your product's mobile-optimized URL", format: "Max 2000 chars. Valid URL", required: "No" },
+    { field: "additional_image_link", explanation: "Up to 24 additional image URLs (comma-separated)", format: "Max 2000 chars. Valid URLs", required: "Recommended" },
+    { field: "brand", explanation: "Your product's brand", format: "Max 70 chars", required: "No" },
+    { field: "brand_id", explanation: "Your product's brand ID", format: "Max 70 chars", required: "No" },
+    { field: "category_name", explanation: "Your self-assigned category name", format: "Max 750 chars", required: "No" },
+    { field: "category_id", explanation: "Your self-assigned category ID", format: "Max 750 chars", required: "No" },
+    { field: "custom_identifier_1", explanation: "Additional self-assigned category or identifier", format: "Max 750 chars", required: "No" },
+    { field: "custom_identifier_2", explanation: "Additional self-assigned category or identifier", format: "Max 750 chars", required: "No" },
+    { field: "location_name", explanation: "Your product's location name", format: "Max 150 chars", required: "No" },
+    { field: "location_id", explanation: "Your product's location ID", format: "Max 150 chars", required: "No" },
+    { field: "province_state", explanation: "Your product's province or state", format: "Max 150 chars", required: "Recommended" },
+    { field: "zip_code", explanation: "Your product's location zip or postal code", format: "Max 20 chars", required: "Recommended" },
+    { field: "latitude", explanation: "Your product location's latitude", format: "ISO 6709", required: "Recommended" },
+    { field: "longitude", explanation: "Your product location's longitude", format: "ISO 6709", required: "Recommended" },
+    { field: "region_name", explanation: "Your product's region", format: "Max 150 chars", required: "Recommended" },
+    { field: "proximity_city", explanation: "The closest city or metro area to your property", format: "Max 150 chars", required: "No" },
+    { field: "proximity_airport", explanation: "The closest airport to your property", format: "Max 150 chars", required: "No" },
+    { field: "origin_name", explanation: "Your product's origin or departure location name", format: "Max 150 chars", required: "Recommended" },
+    { field: "origin_code", explanation: "Your product's origin ID or IATA code (e.g. LAX)", format: "Max 150 chars", required: "Recommended" },
+    { field: "origin_city", explanation: "Your product's origin city name", format: "Max 150 chars", required: "Recommended" },
+    { field: "origin_country", explanation: "Your product's origin country code", format: "ISO 3166-1 alpha-2", required: "Recommended" },
+    { field: "origin_latitude", explanation: "Your product's origin latitude", format: "ISO 6709", required: "Recommended" },
+    { field: "origin_longitude", explanation: "Your product's origin longitude", format: "ISO 6709", required: "Recommended" },
+    { field: "destination_name", explanation: "Your product's destination or arrival location name", format: "Max 150 chars", required: "Recommended" },
+    { field: "destination_code", explanation: "Your product's destination ID or IATA code", format: "Max 150 chars", required: "Recommended" },
+    { field: "destination_city", explanation: "Your product's destination city name", format: "Max 150 chars", required: "Recommended" },
+    { field: "destination_country", explanation: "Your product's destination country code", format: "ISO 3166-1 alpha-2", required: "Recommended" },
+    { field: "destination_latitude", explanation: "Your product's destination latitude", format: "ISO 6709", required: "Recommended" },
+    { field: "destination_longitude", explanation: "Your product's destination longitude", format: "ISO 6709", required: "Recommended" },
+    { field: "sale_price", explanation: "Your product's discounted or sale price", format: "Numeric ISO 4217. Optional currency code", required: "No" },
+    { field: "sale_price_effective_date", explanation: "Date range during which the sale price applies", format: "ISO 8601", required: "No" },
+    { field: "additional_fees", explanation: "Additional fees (baggage, resort fees, etc.)", format: "Compound: amount:id:name", required: "No" },
+    { field: "from_price", explanation: "Indicate if the price field is a starting or best price", format: "Yes | No", required: "No" },
+    { field: "fare_type", explanation: "Your flight fare type (e.g. F, J, Y, W)", format: "Max 50 chars", required: "No" },
+    { field: "free_cancellation", explanation: "Whether your product can be cancelled without penalty", format: "Yes | No", required: "No" },
+    { field: "cancellable_online", explanation: "Whether your product can be cancelled online", format: "Yes | No", required: "No" },
+    { field: "payment_options", explanation: "Your product's payment options", format: "Max 150 chars", required: "Recommended" },
+    { field: "loyalty_redeemable", explanation: "Whether customers can pay with loyalty points", format: "Yes | No", required: "No" },
+    { field: "points_price", explanation: "Your product's price in loyalty points", format: "Max 150 chars", required: "Recommended" },
+    { field: "tax_fees", explanation: "Taxes and fees on top of the product price", format: "Numeric ISO 4217", required: "Recommended" },
+    { field: "upgrade_price", explanation: "Options for upgrading your product", format: "Max 150 chars", required: "Recommended" },
+    { field: "margin", explanation: "Your margin on this product (for reporting only)", format: "Max 150 chars", required: "No" },
+    { field: "travel_start_date", explanation: "The date your travel product starts", format: "ISO 8601 datetime", required: "Recommended" },
+    { field: "travel_end_date", explanation: "The date your travel product ends", format: "ISO 8601 datetime", required: "Recommended" },
+    { field: "minimum_stay_duration", explanation: "Minimum stay required at your property", format: "Max 150 chars", required: "Recommended" },
+    { field: "availability_start", explanation: "First date customers can purchase or book", format: "ISO 8601", required: "No" },
+    { field: "availability_end", explanation: "Last date customers can purchase or book", format: "ISO 8601", required: "No" },
+    { field: "star_rating", explanation: "Your hotel or property star rating", format: "Numeric with one decimal, e.g. 4.5", required: "Recommended" },
+    { field: "included_guests_count", explanation: "Number of guests your product can accommodate", format: "Integer", required: "Recommended" },
+    { field: "customer_segment", explanation: "Whether product targets business or personal travelers", format: "business | personal", required: "No" },
+    { field: "class", explanation: "Your product's class type", format: "Max 150 chars", required: "Recommended" },
+    { field: "room_type", explanation: "Your travel room type", format: "Max 150 chars", required: "Recommended" },
+    { field: "age_restrictions", explanation: "Age restriction information", format: "Max 150 chars", required: "Recommended" },
+    { field: "all_inclusive", explanation: "Whether price includes food and activities", format: "Max 150 chars", required: "Recommended" },
+    { field: "amenities", explanation: "Comma-separated list of property amenities", format: "Max 750 chars", required: "Recommended" },
+    { field: "accessibility", explanation: "Comma-separated list of accessibility features", format: "Max 150 chars", required: "Recommended" },
+    { field: "bedrooms", explanation: "Number of bedrooms in your hotel or vacation property", format: "Integer", required: "Recommended" },
+    { field: "beds", explanation: "Number of beds in your hotel or vacation property", format: "Integer", required: "Recommended" },
+    { field: "beds_description", explanation: "Description of bed types (e.g. one king or two queens)", format: "Max 150 chars", required: "Recommended" },
+    { field: "baths", explanation: "Number of bathrooms in your property", format: "Integer", required: "Recommended" },
+    { field: "dining_options", explanation: "Dining or restaurant options on your property", format: "Max 150 chars", required: "Recommended" },
+    { field: "free_breakfast", explanation: "Whether your product includes free breakfast", format: "Yes | No", required: "No" },
+    { field: "free_internet", explanation: "Whether your product includes free internet", format: "Yes | No", required: "No" },
+    { field: "included_activities", explanation: "Comma-separated list of included activities", format: "Max 750 chars", required: "No" },
+    { field: "itinerary", explanation: "Your cruise or tour itinerary", format: "Max 150 chars", required: "Recommended" },
+    { field: "mileage", explanation: "Your rental car mileage options", format: "Max 150 chars", required: "Recommended" },
+    { field: "nearby_attractions", explanation: "Comma-separated list of nearby attractions", format: "Max 750 chars", required: "No" },
+    { field: "pet_policy", explanation: "Whether your property allows pets", format: "Yes | No", required: "No" },
+    { field: "pet_policy_description", explanation: "Description of your pet policy", format: "Max 150 chars", required: "Recommended" },
+    { field: "stops", explanation: "Number of stops on your flight or cruise", format: "Max 150 chars", required: "Recommended" },
+    { field: "duration", explanation: "Your product's duration", format: "Max 150 chars", required: "No" },
+    { field: "performers", explanation: "List of performers or teams at this event", format: "Max 750 chars", required: "Recommended" },
+    { field: "promotion", explanation: "Promotional or marketing language", format: "Max 150 chars", required: "No" },
+    { field: "custom_label_0", explanation: "Custom field for additional product data", format: "Max 2000 chars", required: "No" },
+    { field: "custom_label_1", explanation: "Custom field for additional product data", format: "Max 2000 chars", required: "No" },
+    { field: "custom_label_2", explanation: "Custom field for additional product data", format: "Max 2000 chars", required: "No" },
+    { field: "custom_label_3", explanation: "Custom field for additional product data", format: "Max 2000 chars", required: "No" },
+    { field: "custom_label_4", explanation: "Custom field for additional product data", format: "Max 2000 chars", required: "No" },
+  ]}
+/>
