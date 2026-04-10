@@ -1,5 +1,5 @@
 ---
-title: Restatements
+title: Restatements API
 deprecated: false
 hidden: true
 icon: far fa-arrows-repeat
