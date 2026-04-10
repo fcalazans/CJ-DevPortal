@@ -1,5 +1,5 @@
 ---
-title: Advertiser
+title: Advertiser Parameters
 deprecated: false
 hidden: true
 metadata:
