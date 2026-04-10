@@ -5,19 +5,9 @@ hidden: true
 metadata:
   robots: index
 ---
-<Callout icon="🚧">
+<Callout icon="🚧" theme="warn">
   Before validating your data file, complete a test flow for your event type. See <Anchor label="Testing Scenarios" target="_blank" href="https://docs.cj.com/docs/testing-overview">Testing Scenarios</Anchor> for step-by-step instructions.
 </Callout>
-
-# How to Upload
-
-<DataFileUpload />
-
-<br />
-
-<br />
-
-<br />
 
 ## Before You Upload: Pre-Validation Checklist
 
@@ -88,6 +78,12 @@ metadata:
 
 * Verify custom columns start with `cp.` prefix
 * Check no prohibited characters in custom values
+
+## How to Upload
+
+<DataFileUpload />
+
+<br />
 
 ### 4. Validate Publisher Program Enrollment
 
