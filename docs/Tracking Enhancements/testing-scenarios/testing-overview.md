@@ -17,7 +17,7 @@ Before you can test, you need a CJ test link. This generates a unique `cjevent` 
 
 <GetTestLink />
 
-### Choose your vertical
+## Choose your vertical
 
 * [Retail](/docs/testing-scenarios-retail) — Product purchases, cart tracking, SKU-level validation
 * [Finance](/docs/testing-scenarios-finance) — Credit card applications, account openings, leads
