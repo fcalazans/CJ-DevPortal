@@ -5,8 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 <PreflightNote
   items={[
     "Ensure you have a valid Personal Access Token from the CJ Developer Portal.",
