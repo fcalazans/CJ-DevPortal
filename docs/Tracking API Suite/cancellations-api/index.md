@@ -1,5 +1,5 @@
 ---
-title: Cancellations
+title: Cancellations API
 deprecated: false
 hidden: true
 icon: far fa-eraser
