@@ -73,8 +73,6 @@ metadata:
 
 <DataFileUpload />
 
-<br />
-
 ### 4. Validate Publisher Program Enrollment
 
 **Publisher-Action Relationship Check**
