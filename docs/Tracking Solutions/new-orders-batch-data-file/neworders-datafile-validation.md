@@ -69,11 +69,6 @@ metadata:
 * Confirm item quantities don't exceed 100 products per order
 * Verify items field is not empty if you're including item-level data
 
-**Custom Parameters**
-
-* Verify custom columns start with `cp.` prefix
-* Check no prohibited characters in custom values
-
 ## How to Upload
 
 <DataFileUpload />
