@@ -6,15 +6,13 @@ icon: far fa-box
 metadata:
   robots: index
 ---
-# Product Feeds
-
 CJ's product feeds functionality allows you to submit feeds of your products and their details to CJ. This enables publishers to find and promote your products on their sites. It also enables you to access rich product-level data about the products you are selling.
 
 ## Eligibility
 
 Almost all CJ advertisers are eligible to create and submit a product feed. The only advertisers who are not eligible are those who have a gateway without redirect style integration. This integration is uncommon. However, if you are integrated via gateway without redirect and would like to submit a product feed, please contact the CJ Client Integration Team about changing your integration settings.
 
----
+***
 
 ## Registering Your Feed
 
@@ -191,31 +189,31 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
   ]}
 />
 
----
+***
 
 ## Choosing the Right Feed Spec
 
 CJ accepts three feed formats. Choose the one that matches your product type:
 
-| Feed | Best For | Examples |
-| --- | --- | --- |
-| **Shopping (Google Format)** | Retail advertisers selling physical products with unique SKUs that ship to a customer | Apparel, electronics, housewares, car parts, cosmetics, software |
-| **CJ Travel and Experiences** | Advertisers selling products that depend on a time and/or location | Hotels, vacations, cruises, concert tickets, restaurants, local events |
-| **Finance** | Finance vertical advertisers | Credit cards, mortgages, deposits |
+| Feed                          | Best For                                                                              | Examples                                                               |
+| ----------------------------- | ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| **Shopping (Google Format)**  | Retail advertisers selling physical products with unique SKUs that ship to a customer | Apparel, electronics, housewares, car parts, cosmetics, software       |
+| **CJ Travel and Experiences** | Advertisers selling products that depend on a time and/or location                    | Hotels, vacations, cruises, concert tickets, restaurants, local events |
+| **Finance**                   | Finance vertical advertisers                                                          | Credit cards, mortgages, deposits                                      |
 
----
+***
 
 ## Sample Feed Files
 
 Download and reference these sample files when building your feed:
 
-| Feed | Download |
-| --- | --- |
-| Shopping Feed (all fields) | [ShoppingFeedSample_csv.csv](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/ShoppingFeedSample_csv.csv) |
+| Feed                                 | Download                                                                                                                                        |
+| ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Shopping Feed (all fields)           | [ShoppingFeedSample_csv.csv](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/ShoppingFeedSample_csv.csv)                                 |
 | Shopping Feed (required fields only) | [Shopping Feed Sample – Required Fields.csv](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/Shopping+Feed+Sample+-+Required+Fields.csv) |
-| Travel Experiences Feed | [TravelExperiencesFeedSample_csv.csv](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/TravelExperiencesFeedSample_csv.csv) |
+| Travel Experiences Feed              | [TravelExperiencesFeedSample_csv.csv](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/TravelExperiencesFeedSample_csv.csv)               |
 
----
+***
 
 ## Managing Your Feeds
 
@@ -223,11 +221,11 @@ To view and manage your product feeds, navigate to **Campaigns > Ad Assets > Pro
 
 Each feed has a split button with the following options:
 
-| Action | Description |
-| --- | --- |
-| **Edit** | Opens the Edit Feed page. Refer to the registration field table above to determine which fields are editable. |
-| **Delete** | Removes all products in that feed from search results and archives the product feed ad. Publishers may continue to host links from the feed — clicks will redirect to the Archive URL. It may take up to 24 hours for products to be removed completely from search results. |
-| **View Performance** | Directs you to a performance report for that feed's link ID. |
-| **Reset Password** | Resets the CJ SFTP password. All registered users on **all** of your SFTP subscriptions will receive an email with the new credentials. |
+| Action               | Description                                                                                                                                                                                                                                                                  |
+| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Edit**             | Opens the Edit Feed page. Refer to the registration field table above to determine which fields are editable.                                                                                                                                                                |
+| **Delete**           | Removes all products in that feed from search results and archives the product feed ad. Publishers may continue to host links from the feed — clicks will redirect to the Archive URL. It may take up to 24 hours for products to be removed completely from search results. |
+| **View Performance** | Directs you to a performance report for that feed's link ID.                                                                                                                                                                                                                 |
+| **Reset Password**   | Resets the CJ SFTP password. All registered users on **all** of your SFTP subscriptions will receive an email with the new credentials.                                                                                                                                      |
 
 > **Warning:** Resetting your SFTP password resets the password for all subscriptions using SFTP — not just product feeds. Review all subscriptions under **Account > ADMIN > Subscriptions** before resetting. Resetting cannot be undone and passwords cannot be retrieved by CJ.
