@@ -15,16 +15,6 @@ The Tech Partner API provides CJ integration partners a variety of capabilities 
 
 ***
 
-## Authorization
-
-Include your Personal Access Token in the `Authorization` header of every request:
-
-```
-Authorization: Bearer <your-personal-access-token>
-```
-
-***
-
 ## Error Codes
 
 Errors are reported using the standard GraphQL error format. The `message` field contains a description of the error; the `extensions.code` field contains an error code for programmatic identification.
