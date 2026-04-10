@@ -2,7 +2,7 @@
 title: Tracking Standards
 deprecated: false
 hidden: true
-icon: fad fa-hand-wave
+icon: far fa-standard-definition
 metadata:
   robots: index
 ---
