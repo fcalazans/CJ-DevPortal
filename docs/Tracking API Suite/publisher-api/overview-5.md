@@ -13,16 +13,6 @@ The Publisher API is a GraphQL API that enables publishers to access data within
 
 ***
 
-## Authorization
-
-Include your Personal Access Token in the `Authorization` header of every request:
-
-```
-Authorization: Bearer <your-personal-access-token>
-```
-
-***
-
 ## Pagination
 
 Queries that return sets of data use page token-based pagination. Results are split into pages that must be retrieved sequentially.
