@@ -5,6 +5,16 @@ hidden: true
 metadata:
   robots: index
 ---
+# How to Upload
+
+<DataFileUpload />
+
+<br />
+
+<br />
+
+<br />
+
 ## Before You Upload: Pre-Validation Checklist
 
 ### 1. Validate Order Data Structure
