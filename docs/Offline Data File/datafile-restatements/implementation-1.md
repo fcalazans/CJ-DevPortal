@@ -34,51 +34,43 @@ The table below lists all body fields (required and optional) supported in your 
 
 > **Note:** Do not include characters in your data that break your import format (e.g., commas inside CSV field values).
 
+Every restatement file must include the following fields:
+
+### Required Fields
+
 <ExpandableParamTable
   params={[
     {
       name: "companyId",
-      description: "Advertiser Company ID (CID) provided by CJ.",
+      description: "Your Company ID (CID) assigned by CJ.",
       required: "Required",
       expandable: true,
       details: {
         type: "String",
         format: "Numeric string",
-        examples: [{ value: "123456" }],
+        note: "Example: 123456",
       },
     },
     {
       name: "enterpriseId",
-      description: "Advertiser account number provided by CJ.",
-      required: "No",
+      description: "Your advertiser account number assigned by CJ.",
+      required: "Required",
       expandable: true,
       details: {
         type: "String",
         format: "Numeric string",
-        examples: [{ value: "2532539845" }],
+        note: "Example: 253253984",
       },
     },
     {
       name: "subscriptionId",
-      description: "The Subscription ID for the order restatements data file. This ID is provided by CJ. Only one Subscription ID and Enterprise ID combination is accepted per file.",
+      description: "The Subscription ID for your data file, provided by CJ. Only one Subscription ID and Enterprise ID combination is accepted per file.",
       required: "Required",
       expandable: true,
       details: {
         type: "String",
         format: "Numeric string",
-        examples: [{ value: "224468" }],
-      },
-    },
-    {
-      name: "orderId",
-      description: "The advertiser-supplied Order ID that identifies the transaction. Truncated after the 96th character. CJ prohibits submission of personally identifiable information — such as a full or partial email address — in this field.",
-      required: "Required",
-      expandable: true,
-      details: {
-        type: "String",
-        format: "Text string, max 96 characters. Use alphanumeric characters only. URL-encode any special characters or extra spaces.",
-        note: "Including non-alphanumeric characters may cause errors. This field cannot be changed from the original order.",
-        examples: [{ value: "Order145683" }],
+        note: "Example: 224468",
       },
     },
     {
@@ -89,148 +81,185 @@ The table below lists all body fields (required and optional) supported in your 
       details: {
         type: "String",
         format: "Numeric string",
-        examples: [{ value: "5634" }],
+        note: "Example: 5634",
+      },
+    },
+    {
+      name: "orderId",
+      description: "Your unique order identifier. Truncated after 96 characters. Use alphanumeric characters only — URL-encode any special characters or spaces. Do not include PII such as email addresses.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "Alphanumeric, max 96 characters. URL-encode special characters.",
+        note: "Example: Order1456",
       },
     },
     {
       name: "updateTime",
-      description: "The timestamp of the restatement update. Future dates are not accepted.",
+      description: "Timestamp of the update in ISO 8601 format. Future dates are not accepted.",
       required: "Required",
       expandable: true,
       details: {
-        type: "DateTime",
-        format: "ISO 8601 — yyyy-mm-ddThh24:mm:ss+/-hh:mm. Use Z as the zone designator for zero UTC offset.",
-        note: "Future-dated timestamps will be rejected.",
-        examples: [
-          { value: "1970-03-27T12:13:14-05:00" },
+        type: "String",
+        format: "ISO 8601 — yyyy-mm-ddThh:mm:ss+/-hh:mm",
+        allowedValues: [
+          { value: "2021-05-12T03:04:05.6-07:00" },
           { value: "1970-03-27T12:18:14Z" },
         ],
+        note: "Use Z as the zone designator for zero UTC offset. Future-dated timestamps will be rejected.",
       },
     },
-    {
-      name: "status",
-      description: "Required for orders with open-ended locking (Pending Actions). Must be Pending or Accepted. Declined status may only be passed in Order Cancellations files, not restatements.",
-      required: "Conditional",
-      expandable: true,
-      details: {
-        type: "Enum",
-        note: "Only include this field when restating orders that use open-ended locking. Do not pass Declined here — use Order Cancellations instead.",
-        allowedValues: [
-          { value: "Pending" },
-          { value: "Accepted" },
-        ],
-      },
-    },
-    {
-      name: "correctionReason",
-      description: "States the reason for restating the order. Used for internal tracking and reporting.",
-      required: "No",
-      expandable: true,
-      details: {
-        type: "Enum",
-        allowedValues: [
-          { value: "InvalidCreditCard" },
-          { value: "UnqualifiedLead" },
-          { value: "CannotShipSoldOut" },
-          { value: "DuplicateOrder" },
-          { value: "ReturnedMerchandise" },
-          { value: "Other" },
-        ],
-      },
-    },
+  ]}
+  />
+
+### Order Amount Fields
+
+#### Simple Sale Actions
+
+For basic transactions, use the `amount` field:
+
+<ExpandableParamTable
+  params={[
     {
       name: "amount",
-      description: "The subtotal of a sale or lead-based action. All values must be in decimal format. No currency symbols, dollar signs, or commas. If not specified, prices default to the advertiser's functional currency.",
-      required: "Conditional",
+      description: "Transaction subtotal in decimal format. No currency symbols, commas, or special characters. Defaults to your account's functional currency.",
+      required: "Conditionally Required",
       expandable: true,
       details: {
         type: "Decimal",
-        format: "Numeric only, decimal format. No currency symbols or commas.",
-        note: "Required if using a Simple Sale or Simple Lead Action Tracker. The value must correspond to the associated Action Tracker ID.",
-        examples: [{ value: "19.99" }],
+        format: "Numeric only. No currency symbols or commas.",
+        note: "Required for Simple Sale and Simple Lead Action Trackers. Example: 19.99",
       },
     },
     {
       name: "currency",
-      description: "Three-character code representing the currency in which the transaction should be processed. Only include this field if you wish to specify a currency other than your account's functional currency.",
-      required: "Required",
+      description: "Three-character ISO 4217 currency code. Only include if the transaction currency differs from your account's functional currency.",
+      required: "Optional",
       expandable: true,
       details: {
         type: "String",
-        format: "ISO 4217 three-character currency code",
-        note: "Refer to the CJ Support Center for the most current list of supported currency codes.",
-        examples: [{ value: "USD" }, { value: "GBP" }, { value: "EUR" }],
+        format: "ISO 4217 three-letter code",
+        allowedValues: [
+          { value: "USD" },
+          { value: "GBP" },
+          { value: "EUR" },
+        ],
+        note: "Refer to the Support Center for the full list of supported currency codes.",
       },
     },
+  ]}
+/>
+
+### Advanced Sale Actions (Item-Based)
+
+For orders with multiple items, use the individual item fields **or** the combined `items` field — not both.
+
+<ExpandableParamTable
+  params={[
     {
       name: "itemSku",
-      description: "Item SKU for each item in the cart, for item-based (Advanced Sale Action) orders. Values must be alphanumeric, max 100 characters each, and must exactly match SKUs in your item lists and product catalog. Multiple values separated by semicolons. Cannot contain semicolons within a value.",
-      required: "Conditional",
+      description: "Product SKU for each item in the cart. Values must be alphanumeric, max 100 characters each, and must exactly match SKUs in your item lists and product catalog. Multiple values separated by semicolons.",
+      required: "Conditionally Required",
       expandable: true,
       details: {
         type: "String",
-        format: "Alphanumeric. Multiple values separated by semicolons. Max 100 characters per value. No semicolons within a value.",
-        note: "For Approved Advanced Actions, use either itemSku + itemUnitPrice + itemQuantity (+ optional itemDiscount) OR the combined items field — not both.",
-        examples: [{ value: "sku123;sku456;sku789" }],
+        format: "Alphanumeric. Multiple values separated by semicolons. No semicolons within a value.",
+        note: "Use itemSku + itemUnitPrice + itemQuantity (+ optional itemDiscount), OR use the combined items field. Example: sku123;sku456",
       },
     },
     {
       name: "itemUnitPrice",
-      description: "Unit price for each item in the cart, for item-based orders. Represents the per-unit price of each item. Multiple values separated by semicolons.",
-      required: "Conditional",
+      description: "Unit price for each item in the cart. Represents the per-unit price of each item. Multiple values separated by semicolons.",
+      required: "Conditionally Required",
       expandable: true,
       details: {
         type: "Decimal",
         format: "Numeric only. Multiple values separated by semicolons.",
-        note: "For Approved Advanced Actions, use either itemSku + itemUnitPrice + itemQuantity OR the combined items field — not both.",
-        examples: [{ value: "10.99;19.99;25.55" }],
+        note: "Example: 10.99;19.99",
       },
     },
     {
       name: "itemQuantity",
-      description: "Quantity for each item in the cart, for item-based orders. Values must be integers greater than or equal to 1. Multiple values separated by semicolons.",
-      required: "Conditional",
+      description: "Quantity for each item. Values must be integers greater than or equal to 1. Multiple values separated by semicolons.",
+      required: "Conditionally Required",
       expandable: true,
       details: {
         type: "Integer",
         format: "Whole numbers >= 1. Multiple values separated by semicolons.",
-        note: "For Approved Advanced Actions, use either itemSku + itemUnitPrice + itemQuantity OR the combined items field — not both.",
-        examples: [{ value: "2;1;4" }],
+        note: "Example: 2;1",
       },
     },
     {
       name: "itemDiscount",
-      description: "Optional item-level discount for item-based orders only. The discount amount applies to the total for each Item SKU — for example, an item with quantity 2 and a discount of 2.56 distributes 1.28 per unit. Multiple values separated by semicolons.",
-      required: "No",
+      description: "Optional discount applied to each item. The discount applies to the total for the SKU — for example, a 2.56 discount on an item with quantity 2 distributes to 1.28 per unit. Multiple values separated by semicolons.",
+      required: "Optional",
       expandable: true,
       details: {
         type: "Decimal",
         format: "Numeric only. Multiple values separated by semicolons.",
-        note: "Can be used in conjunction with a whole order discount field for orders that use both item-level and order-level discounts.",
-        examples: [{ value: "1.50;0;3.25" }],
+        note: "Can be combined with a whole-order discount for orders using both item-level and order-level discounts. Example: 1.50;0",
       },
     },
     {
       name: "items",
-      description: "Combined item field — an alternative to the individual itemSku, itemUnitPrice, and itemQuantity fields. Each item is expressed as SKU;UnitPrice;Quantity with an optional ;Discount. Multiple items are separated by double semicolons (;;).",
-      required: "Conditional",
+      description: "Combined item field — an alternative to the individual itemSku / itemUnitPrice / itemQuantity fields. Each item is expressed as SKU;UnitPrice;Quantity with an optional ;Discount appended. Multiple items separated by double semicolons (;;).",
+      required: "Conditionally Required",
       expandable: true,
       details: {
         type: "String",
-        format: "SKU;unitPrice;quantity[;discount] — multiple items separated by ;;",
-        note: "Use the items field OR the individual itemSku + itemUnitPrice + itemQuantity fields — not both. Item Unit Price represents the unit price after item-level discounts if itemDiscount is not passed separately. Item discount applies to the total for each SKU.",
-        examples: [
-          { value: "sku123;19.99;1  (single item)" },
-          { value: "sku123;19.99;1;1.99  (single item with discount)" },
-          { value: "sku123;19.99;1;;sku456;10.47;3  (multiple items)" },
-          { value: "sku123;19.99;1;1.99;;sku456;10.47;3;2.99  (multiple items with discounts)" },
+        format: "sku;unitPrice;quantity[;discount] — multiple items separated by ;;",
+        allowedValues: [
+          { value: "sku123;19.99;1" },
+          { value: "sku123;19.99;1;1.50  (with discount)" },
+          { value: "sku123;19.99;1;;sku456;10.99;2  (multiple items)" },
+          { value: "sku123;19.99;1;1.50;;sku456;10.99;2;0  (multiple with discounts)" },
         ],
+        note: "Use the items field OR itemSku + itemUnitPrice + itemQuantity — not both.",
       },
     },
   ]}
 />
 
 ***
+
+## Status and Correction Fields
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "status",
+      description: "Required for orders with open-ended locking (Pending Actions). Do not include this field if your orders do not use open-ended locking. Note: Declined status is not valid in restatements — use Order Cancellations files instead.",
+      required: "Conditionally Required",
+      expandable: true,
+      details: {
+        type: "String",
+        allowedValues: [
+          { value: "Pending" },
+          { value: "Accepted" },
+        ],
+        note: "Only include this field when restating orders that use open-ended locking.",
+      },
+    },
+    {
+      name: "correctionReason",
+      description: "The reason for submitting the restatement. Used for internal tracking and reporting purposes.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "String",
+        allowedValues: [
+          { value: "InvalidCreditCard" },
+          { value: "UnderageCustomer" },
+          { value: "Cancellation" },
+          { value: "Return" },
+          { value: "Other" },
+        ],
+        note: "Optional but recommended for audit clarity.",
+      },
+    },
+  ]}
+/>
 
 ## Vertical Parameters
 
@@ -241,3 +270,29 @@ Vertical-specific parameters (e.g. travel, finance, retail) are not included her
 ## CSV File Example
 
 The following is a sample CSV restatement
+
+<br />
+
+***
+
+## Processing Notifications
+
+After submitting your restatement file, you will receive two automated email notifications:
+
+<SectionWhite anchor="notification-1">
+  **Email 1 — Import Receipt Confirmation**
+
+  Sent immediately upon submission. This email confirms that CJ's system has received your file and it is queued for processing. No action is required on your end.
+</SectionWhite>
+
+<SectionWhite anchor="notification-2">
+  **Email 2 — Order Restatements File Processed**
+
+  Sent once processing is complete. The subject line will include a status indicator — **Success**, **Partial Failure**, or **Failure**.
+
+  | Status              | What it means                          | Next step                                                                                                  |
+  | ------------------- | -------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+  | **Success**         | All records processed without errors.  | No action needed.                                                                                          |
+  | **Partial Failure** | Some records succeeded, others failed. | Review the error details in the email body or attached report, correct the affected records, and resubmit. |
+  | **Failure**         | All records failed to process.         | Review the error details, correct your file, and resubmit the full batch.                                  |
+</SectionWhite>
