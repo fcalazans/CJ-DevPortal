@@ -26,6 +26,7 @@ For every restatement that successfully processes, Commission Detail reports wil
 ### Constraints
 
 * Update times cannot be in the future
+* Please limit submissions to a maximum of 10,000 orders at a time.
 * There is no limit to the number of times an advertiser can modify an individual order. Keep in mind that every order change reflects as two additional records tied to that order in Commission Detail reporting and publishers' reporting.
 * **Open-ended locking** orders must include `Status` = `Pending` or `Accepting`
 
