@@ -14,9 +14,17 @@ metadata:
   ]}
 />
 
-## Header Row
+## File Format Requirements
 
-The fields listed in the Body Fields section below must be declared in the header row of your file. Custom Parameters may also be included by prepending `cp.` to the parameter name — for example, `cp.customerType`.
+Create your restatement file as a **CSV (comma-separated values)** file with:
+
+* **Header row** — lists all field names being submitted
+* **Body rows** — corresponding data values for each record
+* **Character encoding** — UTF-8 recommended
+
+<Callout icon="📘">
+  Custom Parameters can be included by prefixing any custom field name with `cp.` — for example, `cp.customerType` or `cp.campaignSource`.
+</Callout>
 
 ***
 
