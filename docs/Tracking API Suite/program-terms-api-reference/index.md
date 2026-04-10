@@ -1,5 +1,5 @@
 ---
-title: Program Terms API Reference
+title: Program Terms API
 deprecated: false
 hidden: true
 metadata:
