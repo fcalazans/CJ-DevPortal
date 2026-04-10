@@ -5,6 +5,15 @@ hidden: true
 metadata:
   robots: index
 ---
+<PreflightNote
+  items={[
+    "Verify that the orders you intend to restate are commissionable and not locked or closed.",
+    "Restatements overwrite all existing order data — always submit the complete, current state of the order, not just the fields you want to change.",
+    "Do not include PII (such as email addresses) in the orderId field, and avoid special characters that may break your file format.",
+    "Contact your Client Integration Engineer if you are unsure about your subscriptionId, actionTrackerId, or file submission method.",
+  ]}
+/>
+
 ## Header Row
 
 The fields listed in the Body Fields section below must be declared in the header row of your file. Custom Parameters may also be included by prepending `cp.` to the parameter name — for example, `cp.customerType`.
