@@ -34,8 +34,8 @@ This section covers the Site Page Tag implementation for all pages on your site,
   items={[
     "Place the cj.sitePage and cj.order object before the CJ script on the respective pages. Both scripts should be placed as high on the page as possible,",
     "Replace all placeholder values with your actual data. Brackets are for illustration only and should not appear in your final code.",
-    "Code examples are provided for reference only and may not be compatible with all shopping carts or platforms. CJ does not guarantee their accuracy for your specific setup.",
-		"If you have a Tag Manager installed on your site please see our Implementation Instructions for Google Tag Manager located here: https://docs.cj.com/docs/google-tag-manager-overview or Tealium located here: https://docs.cj.com/docs/tealium-implementation"
+    "Code examples are provided for reference only and may not be compatible with all shopping carts or platforms. CJ does not guarantee their accuracy for your specific setup."
+		
   ]}
 />
 
