@@ -1,5 +1,5 @@
 ---
-title: Publisher - Program Terms
+title: Publisher Parameters
 deprecated: false
 hidden: true
 metadata:
