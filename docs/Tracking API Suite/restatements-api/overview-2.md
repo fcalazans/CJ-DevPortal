@@ -5,19 +5,11 @@ hidden: true
 metadata:
   robots: index
 ---
-## How Restatements Work
-
-A restatement is not a delta update. Whatever you send in the `restateOrders` mutation becomes the new state of the order. Fields you omit will be removed, fields you include will replace what was previously on the order.
-
-For every restatement that successfully processes, Commission Detail reports will include two new records with two unique commission IDs — one as a full reversal of the prior state, and one representing the new state of the order.
-
-## Rules for Restatements
-
-<br />
-
-### How restatements work
+## How restatements work
 
 Restatements **overwrite** the existing order—CJ does not calculate deltas. Fields you omit will be removed, fields you include will replace what was previously on the order. You can restate orders originally reported through any method (Universal Tag, API, Data File, or S2S).
+
+For every restatement that successfully processes, Commission Detail reports will include two new records with two unique commission IDs — one as a full reversal of the prior state, and one representing the new state of the order.
 
 ### What you can restate
 
@@ -34,9 +26,11 @@ Restatements **overwrite** the existing order—CJ does not calculate deltas. Fi
 ### Constraints
 
 * Update times cannot be in the future
-* Open-ended locking orders must include `Status` = `Pending` or `Accepting`
+* **Open-ended locking** orders must include `Status` = `Pending` or `Accepting`
 
-> ⚠️ **Failure condition:** If a restatement includes attributes that would make a commissionable order non-commissionable (e.g., an excluded coupon code), the restatement fails and the order remains unchanged.
+<Callout icon="⚠️" theme="warn">
+   **Failure condition:** If a restatement includes attributes that would make a commissionable order non-commissionable (e.g., an excluded coupon code), the restatement fails and the order remains unchanged.
+</Callout>
 
 ## API Endpoints
 
