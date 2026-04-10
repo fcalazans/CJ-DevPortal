@@ -22,7 +22,7 @@ Create your restatement file as a **CSV (comma-separated values)** file with:
 * **Body rows** — corresponding data values for each record
 * **Character encoding** — UTF-8 recommended
 
-<Callout icon="📘">
+<Callout icon="📘" theme="info">
   Custom Parameters can be included by prefixing any custom field name with `cp.` — for example, `cp.customerType` or `cp.campaignSource`.
 </Callout>
 
@@ -111,7 +111,7 @@ Every restatement file must include the following fields:
       },
     },
   ]}
-  />
+/>
 
 ### Order Amount Fields
 
@@ -151,7 +151,7 @@ For basic transactions, use the `amount` field:
   ]}
 />
 
-### Advanced Sale Actions (Item-Based)
+#### Advanced Sale Actions (Item-Based)
 
 For orders with multiple items, use the individual item fields **or** the combined `items` field — not both.
 
