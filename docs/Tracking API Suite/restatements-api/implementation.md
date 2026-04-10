@@ -201,6 +201,8 @@ metadata:
 
 ## Restatement Examples
 
+### Restatement Mutation
+
 ```graphql
 mutation {
   restateOrders(restatedOrders: {
@@ -254,4 +256,41 @@ curl 'https://tracking.api.cj.com/graphql' \
   -X POST \
   -H 'Authorization: Bearer <your-personal-access-token>' \
   -d '{"query":"mutation { restateOrders(restatedOrders:{ enterpriseId: <your-enterprise-id>, actionTrackerId: 22, orderId: \"33\", updateTime: \"2020-10-10T01:01:01.0-07:00\", status: Pending, verticalParameters: { advertiserVertical: Travel, confirmationNumber: \"YN25890C\", originCity: \"Los Angeles\", originState: \"California\", destinationCity: \"Seattle\", destinationState: \"Washington\", noCancellation: \"true\" }, items: [ { unitPrice: 100.75, quantity: 1, sku: \"sku1\", discount: \"50.50\" }, { unitPrice: 100, quantity: 1, sku: \"sku2\", discount: \"0.00\" } ], amount: 200.75, discount: 50.50 }) { orders { submissionId orderReceivedTime status updateTime verticalParameters { advertiserVertical confirmationNumber originCity originState destinationCity destinationState noCancellation } advertiser { enterpriseId } actionTracker { id } orderId discount items { unitPrice quantity sku discount } } errors { message fields } } }"}'
+```
+
+### Restatement Response
+
+```json
+{
+  "data": {
+    "restateOrders": {
+      "orders": [
+        {
+          "submissionId": "bcae1c94-0ace-11eb-80b3-00000a00001c",
+          "orderReceivedTime": "2021-05-13T15:49:34.002Z",
+          "status": "Pending",
+          "updateTime": "2020-10-10T08:01:01Z",
+          "orderId": "33",
+          "discount": 50.5,
+          "advertiser": { "enterpriseId": "15058" },
+          "actionTracker": { "id": "22" },
+          "items": [
+            { "unitPrice": 100.75, "quantity": 1, "sku": "sku1", "discount": 50.5 },
+            { "unitPrice": 100, "quantity": 1, "sku": "sku2", "discount": 0 }
+          ],
+          "verticalParameters": {
+            "advertiserVertical": "Travel",
+            "confirmationNumber": "YN25890C",
+            "originCity": "Los Angeles",
+            "originState": "California",
+            "destinationCity": "Seattle",
+            "destinationState": "Washington",
+            "noCancellation": "true"
+          }
+        }
+      ],
+      "errors": null
+    }
+  }
+}
 ```
