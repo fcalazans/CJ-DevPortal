@@ -15,7 +15,7 @@ metadata:
 
 **Check Order Uniqueness**
 
-* Confirm each order has a unique combination of: Order ID + Action Tracker ID + Enterprise ID
+* Confirm each order has a unique combination of: Order ID + Action Tracker ID + Enterprise ID + Subscription ID
 * Scan your file for duplicate Order IDs (only the first instance will process)
 
 **Verify Data Completeness**
@@ -45,11 +45,6 @@ metadata:
 * Verify both `PID` (Publisher ID) and `AID` (Ad ID) are present for each order
 * Confirm PIDs match active publishers in your program
 * Check that AIDs correspond to valid ad placements
-
-**Attribution Failure Test**
-
-* Identify any orders missing all attribution data (Event ID, PID, or AID)
-* Remove or fix these orders before upload (they will fail processing)
 
 ### 3. Validate File Formatting
 
