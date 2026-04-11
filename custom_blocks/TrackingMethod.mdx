@@ -6,64 +6,6 @@ import React, { useState } from 'react';
 export const TrackingMethod = ({ title, description, icon, href }) => {
   return (
     <>
-      <style>{`
-        .tm-card {
-          background: #f8fafc;
-          border-radius: 8px;
-          padding: 20px;
-          border: 1px solid #e2e8f0;
-          transition: all 0.2s ease;
-          text-align: center;
-        }
-        .tm-card:hover {
-          background: #ffffff;
-          border-color: #cbd5e1;
-          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-        }
-        html[data-color-mode="dark"] .tm-card {
-          background: #0f172a;
-          border-color: rgba(51, 65, 85, 0.5);
-        }
-        html[data-color-mode="dark"] .tm-card:hover {
-          background: rgba(30, 41, 59, 0.8);
-          border-color: rgba(56, 189, 248, 0.15);
-          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-        }
-
-        .tm-link {
-          text-decoration: none !important;
-          display: block;
-        }
-
-        .tm-icon {
-          font-size: 28px;
-          margin-bottom: 10px;
-        }
-
-        .tm-title {
-          font-size: 13px;
-          font-weight: 600;
-          color: #0f172a;
-          margin-bottom: 6px;
-          font-family: DM Sans, sans-serif;
-          text-decoration: none !important;
-        }
-        html[data-color-mode="dark"] .tm-title {
-          color: #f1f5f9;
-        }
-
-        .tm-desc {
-          font-size: 12px;
-          color: #64748b;
-          line-height: 1.5;
-          font-family: DM Sans, sans-serif;
-          text-decoration: none !important;
-        }
-        html[data-color-mode="dark"] .tm-desc {
-          color: #94a3b8;
-        }
-      `}</style>
-
       <div className="tm-card">
         {href ? (
           <a href={href} target="_blank" rel="noopener noreferrer" className="tm-link">

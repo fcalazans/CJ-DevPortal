@@ -5,67 +5,7 @@ import React, { useState } from 'react';
 
 export const LandingPage = () => (
   <>
-    <style>{`
-
-      .lp { font-family: DM Sans, sans-serif; max-width: 880px; padding-bottom: 3rem; }
-
-      .lp-intro { padding: 0 0 2rem; border-bottom: 0.5px solid #e2e8f0; margin-bottom: 2.5rem; }
-      html[data-color-mode="dark"] .lp-intro { border-bottom-color: rgba(51,65,85,0.5); }
-
-      .lp-intro p { font-size: 15px; color: #475569; line-height: 1.7; margin: 0; max-width: 580px; }
-      html[data-color-mode="dark"] .lp-intro p { color: #94a3b8; }
-
-      .lp-section { margin-bottom: 2.5rem; }
-
-      .lp-section-header { display: flex; align-items: baseline; gap: 12px; margin-bottom: 1rem; }
-
-      .lp-section-title { font-size: 13px; font-weight: 500; color: #0f172a; margin: 0; }
-      html[data-color-mode="dark"] .lp-section-title { color: #e2e8f0; }
-
-      .lp-section-desc { font-size: 13px; color: #94a3b8; margin: 0; }
-
-      .lp-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-      .lp-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-
-      .lp-card { display: block; text-decoration: none; border: 0.5px solid #e2e8f0; border-radius: 10px; padding: 16px; background: #ffffff; transition: border-color 0.15s, background 0.15s; }
-      .lp-card:hover { border-color: #cbd5e1; background: #f8fafc; }
-      html[data-color-mode="dark"] .lp-card { background: #1e293b; border-color: rgba(51,65,85,0.5); }
-      html[data-color-mode="dark"] .lp-card:hover { background: #273548; border-color: rgba(71,85,105,0.7); }
-
-      .lp-card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
-
-      .lp-card-title { font-size: 13px; font-weight: 500; color: #0f172a; margin: 0; line-height: 1.3; }
-      html[data-color-mode="dark"] .lp-card-title { color: #e2e8f0; }
-
-      .lp-arrow { color: #cbd5e1; font-size: 14px; flex-shrink: 0; margin-top: 1px; transition: color 0.15s; }
-      .lp-card:hover .lp-arrow { color: #94a3b8; }
-      html[data-color-mode="dark"] .lp-arrow { color: #334155; }
-      html[data-color-mode="dark"] .lp-card:hover .lp-arrow { color: #64748b; }
-
-      .lp-card-desc { font-size: 12px; color: #64748b; line-height: 1.5; margin: 0; }
-      html[data-color-mode="dark"] .lp-card-desc { color: #94a3b8; }
-
-      .lp-tag { font-family: DM Mono, monospace; font-size: 10px; padding: 2px 7px; border-radius: 100px; white-space: nowrap; flex-shrink: 0; }
-      .lp-tag.required { background: #dcfce7; color: #166534; }
-      .lp-tag.conditional { background: #f1f5f9; color: #64748b; }
-      html[data-color-mode="dark"] .lp-tag.required { background: rgba(22,101,52,0.2); color: #4ade80; }
-      html[data-color-mode="dark"] .lp-tag.conditional { background: rgba(51,65,85,0.4); color: #94a3b8; }
-
-      .lp-divider { height: 0.5px; background: #e2e8f0; margin: 0 0 2.5rem; }
-      html[data-color-mode="dark"] .lp-divider { background: rgba(51,65,85,0.5); }
-
-      .lp-support { margin-top: 2rem; padding: 14px 16px; border: 0.5px solid #e2e8f0; border-radius: 10px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-      html[data-color-mode="dark"] .lp-support { border-color: rgba(51,65,85,0.5); }
-
-      .lp-support-text { font-size: 13px; color: #475569; }
-      html[data-color-mode="dark"] .lp-support-text { color: #94a3b8; }
-
-      .lp-support-link { font-size: 13px; font-weight: 500; color: #025450; text-decoration: none; white-space: nowrap; }
-      .lp-support-link:hover { text-decoration: underline; }
-      html[data-color-mode="dark"] .lp-support-link { color: #2dd4bf; }
-    `}</style>
-
-    <div className="lp">
+        <div className="lp">
 
       <div className="lp-intro">
         <p>Build, integrate, and scale your CJ affiliate program. Find guides, API references, and integration tools organized by what you need to do.</p>
