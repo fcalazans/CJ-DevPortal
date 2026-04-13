@@ -1,5 +1,5 @@
 ---
-title: 'Action Data File Legacy: Overview'
+title: Overview
 deprecated: false
 hidden: true
 metadata:
@@ -114,4 +114,3 @@ CJ accepts action data files in the following formats. All formats share the sam
 See the Implementation page for field definitions and format-specific requirements, including complete file examples.
 
 ***
-
