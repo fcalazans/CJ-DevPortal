@@ -46,7 +46,7 @@ next:
 ### Client Activation Manager (CAM)
 
 <SectionWhite>
-  Your CAM serves as your project manager and primary point, of contact from onboarding through program launch. They can help with:
+  Your CAM serves as your project manager and primary point of contact from onboarding through program launch. They can help with:
 
   * Network profile setup
   * Link configuration
