@@ -20,6 +20,8 @@ This guide walks you through validating that the CJ Universal Tag is firing corr
 
 ***
 
+## Testing Scenarios
+
 <TestingScenarios />
 
 <br />
