@@ -108,7 +108,19 @@ If your website uses a CMP, review your configuration to understand if it is blo
 
 <MethodCard icon="🛡️" title="CMP Configuration Review" description="Review your Consent Management Platform configuration to understand if it is blocking affiliate tracking through inaccurate classification or failed execution when consent is given. Reviewing CJ's Services Privacy Policy and using proper classification of affiliate cookies ensures tracking remains functional, user consent is honored, regulatory requirements are met, and advertiser commitments to publishers are met." tags={["Compliance", "Privacy"]} bestFor="All brands using a CMP on their site." />
 
-<MethodCard icon="🏆" title="Loyalty Exemption" description="CJ supports a loyalty exemption for certain affiliate activities under PECR (Privacy and Electronic Communications Regulations). Cookies necessary for loyalty or cashback programs do not require explicit user consent, because users knowingly participate to earn rewards. This prevents 20-40% data loss, ensures users receive their rewards and cashback, and protects publisher revenue through correct attribution." tags={["PECR", "Loyalty", "Cashback"]} bestFor="Brands with loyalty or cashback publisher partners operating under PECR." />
+### Loyalty Exemption
+
+CJ supports a loyalty exemption for certain affiliate activities under PECR (Privacy and Electronic Communications Regulations).
+
+Cookies necessary for loyalty or cashback programs do not require explicit user consent, because users knowingly participate to earn rewards.
+
+| Stakeholder    | Benefit                                                    |
+| -------------- | ---------------------------------------------------------- |
+| **Brands**     | Prevents 20–40% data loss and ensures accurate attribution |
+| **Users**      | Ensures rewards and cashback are received                  |
+| **Publishers** | Protects revenue through correct attribution               |
+
+<MethodCard icon="🏆" title="Loyalty Exemption" description="Cookies necessary for loyalty or cashback programs do not require explicit user consent under PECR, because users knowingly participate to earn rewards." tags={["PECR", "Loyalty", "Cashback"]} bestFor="Brands with loyalty or cashback publisher partners operating under PECR." />
 
 ***
 
