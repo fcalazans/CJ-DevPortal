@@ -1,7 +1,7 @@
 ---
 name: TestingScenarios
 ---
-<Accordion title="Retail" icon="fa-info-circle">
+<Accordion title="Retail" icon="fa-shopping-cart">
 
 - **Scenario 1: No Discount Test**  
   Click a CJ Link, proceed with a purchase and do not apply any discount code at checkout.
@@ -18,7 +18,7 @@ name: TestingScenarios
 All tests should include 2 products minimum, with one product having a quantity of 2. Please send a screenshot of the order confirmation page that includes order Id, product prices, discounts, and taxes. 
 </Accordion>
 
-<Accordion title="Travel" icon="fa-info-circle">
+<Accordion title="Travel" icon="fa-plane">
 
 - **Initial Reservation Purchase Test**  
   Click a CJ Link and proceed with a standard purchase of hotel/flight reservation.
@@ -32,7 +32,7 @@ All tests should include 2 products minimum, with one product having a quantity 
 
 </Accordion>
 
-<Accordion title="Finance" icon="fa-info-circle">
+<Accordion title="Finance" icon="fa-credit-card">
 
 - **Scenario 1: Checking/Saving Account application submitted**  
   Click a CJ Link, proceed with submitting an application to open a new account. 
@@ -45,10 +45,15 @@ All tests should include 2 products minimum, with one product having a quantity 
 
 </Accordion>
 
-<Accordion title="Network Services" icon="fa-info-circle">
-  Lorem ipsum dolor sit amet, **consectetur adipiscing elit.** Ut enim
-  ad minim veniam, quis nostrud exercitation ullamco. Excepteur sint
-  occaecat cupidatat non proident!
+<Accordion title="Network Services" icon="fa-globe">
+- **Scenario 1: Checking/Saving Account application submitted**  
+  Click a CJ Link, proceed with submitting an application to open a new account. 
+
+- **Scenario 2: Credit Card application submitted**  
+  Click a CJ Link, proceed with submitting an application to open a new credit card.
+
+- **Scenario 3: Offline approval for pending application**  
+  If the above two scenarios have pending applications status, we will need to test how pending applications that are approved are validated. 
 </Accordion>
 
 <br />
