@@ -2,9 +2,11 @@
 name: TestingScenarios
 ---
 <Accordion title="Retail" icon="fa-info-circle">
-  Lorem ipsum dolor sit amet, **consectetur adipiscing elit.** Ut enim
-  ad minim veniam, quis nostrud exercitation ullamco. Excepteur sint
-  occaecat cupidatat non proident!
+  **Scenario 1:** No Discount Test
+  **Scenario 2:** Whole Order Discount Test
+  **Scenario 3:** Item Level Discount Test
+  **Scenario 4:** Combination Discount Test
+
 </Accordion>
 
 <Accordion title="Travel" icon="fa-info-circle">
