@@ -55,9 +55,11 @@ CJ's Universal Tag (UT) is the foundation of compliant, modern affiliate trackin
 
 UT can be implemented directly on your site or through:
 
-* eCommerce platform apps — Shopify, WooCommerce, Magento, PrestaShop
-* Tag manager templates — Google Tag Manager, Tealium iQ
-* Server-side methods — Store `cjevent` server-side to preserve tracking accuracy even with Apple ITP
+<MethodCard icon="🛒" title="eCommerce Platform Apps" description="Native app integrations that deploy the Universal Tag without custom development." tags={["Shopify", "WooCommerce", "Magento", "PrestaShop"]} bestFor="Brands running on a major eCommerce platform who want a low-code deployment path." />
+
+<MethodCard icon="🏷️" title="Tag Manager Templates" description="Pre-built tag templates that configure and fire the Universal Tag through your existing tag management layer." tags={["Google Tag Manager", "Tealium iQ"]} bestFor="Brands already using a tag manager who want to centralize all tracking deployments." />
+
+<MethodCard icon="🔒" title="Server-Side Methods" description="Store cjevent server-side to preserve tracking accuracy even with Apple ITP and browser-based cookie restrictions." tags={["Server-side", "ITP-resistant"]} bestFor="Brands with engineering resources who need the highest level of tracking durability." />
 
 ***
 
@@ -67,14 +69,11 @@ Even with UT in place, some conversions may still be missed due to ad blockers, 
 
 **Options**
 
-**Advertiser Tracking API (GraphQL)**
-Ideal for real-time, direct data sharing — especially if your team uses an API integration platform or CDP such as Tealium EventStream with CJ's built-in connector.
+<MethodCard icon="🔗" title="Advertiser Tracking API (GraphQL)" description="Submit referred action events server-side via CJ's GraphQL API in real time." tags={["Real-time", "GraphQL"]} bestFor="High-volume, API-first stacks that need real-time event submission — especially teams using an API integration platform or CDP such as Tealium EventStream with CJ's built-in connector." href="https://docs.cj.com/docs/neworders-api-overview" />
 
-**New Orders Data File Import**
-Great for brands that already use data exports or prefer SFTP-based file sharing for order data.
+<MethodCard icon="📂" title="New Orders Data File Import" description="Batch import order data directly into CJ's platform on a scheduled basis." tags={["Scheduled", "CSV", "SFTP"]} bestFor="Brands that already use data exports or prefer SFTP-based file sharing for order data." href="https://docs.cj.com/docs/neworders-datafile-overview" />
 
-**Server-to-Server Postback (S2S)**
-A reliable and widely used method for sending conversion data directly to CJ. If you use Google Tag Manager for web, CJ partners **Stape** and **Addingwell** offer server-side services that greatly simplify the S2S implementation.
+<MethodCard icon="🔁" title="Server-to-Server Postback (S2S)" description="Send conversion data directly from your server to CJ's servers in real time. CJ partners Stape and Addingwell offer server-side services that greatly simplify the S2S implementation for Google Tag Manager users." tags={["Real-time", "HTTP POST"]} bestFor="Stacks with an existing server-side event pipeline." href="https://docs.cj.com/docs/s2s-overview" />
 
 ***
 
@@ -86,9 +85,11 @@ If your customers convert inside a mobile app, those actions must also be tracke
 
 **Integration Options**
 
-* Leverage your existing Mobile Measurement Platform (MMP)
-* Complete a direct integration with CJ using a server-side method
-* Use CJ's partner **Button**
+<MethodCard icon="📱" title="Mobile Measurement Platform (MMP)" description="Leverage your existing MMP to pass mobile conversion events to CJ without a separate integration." tags={["MMP", "Low-lift"]} bestFor="Brands already using an MMP who want to avoid a parallel CJ-specific mobile integration." />
+
+<MethodCard icon="🔧" title="Direct CJ Integration" description="Complete a direct integration with CJ using a server-side method to send app conversion events." tags={["Server-side", "Custom"]} bestFor="Brands without an MMP or who need full control over how app events are sent to CJ." />
+
+<MethodCard icon="🔘" title="Button" description="Use CJ's partner Button to enable mobile app tracking with a managed integration pathway." tags={["Partner", "Managed"]} bestFor="Brands looking for a turnkey mobile tracking solution through a CJ-certified partner." />
 
 ***
 
@@ -105,17 +106,9 @@ Reviewing **CJ's Services Privacy Policy** and using proper classification of af
 
 If your website uses a CMP, review your configuration to understand if it is blocking affiliate tracking through inaccurate classification or failed execution when consent is given.
 
-### Loyalty Exemption
+<MethodCard icon="🛡️" title="CMP Configuration Review" description="Review your Consent Management Platform configuration to understand if it is blocking affiliate tracking through inaccurate classification or failed execution when consent is given. Reviewing CJ's Services Privacy Policy and using proper classification of affiliate cookies ensures tracking remains functional, user consent is honored, regulatory requirements are met, and advertiser commitments to publishers are met." tags={["Compliance", "Privacy"]} bestFor="All brands using a CMP on their site." />
 
-CJ supports a loyalty exemption for certain affiliate activities under PECR (Privacy and Electronic Communications Regulations).
-
-Cookies necessary for loyalty or cashback programs do not require explicit user consent, because users knowingly participate to earn rewards.
-
-| Stakeholder    | Benefit                                                    |
-| -------------- | ---------------------------------------------------------- |
-| **Brands**     | Prevents 20–40% data loss and ensures accurate attribution |
-| **Users**      | Ensures rewards and cashback are received                  |
-| **Publishers** | Protects revenue through correct attribution               |
+<MethodCard icon="🏆" title="Loyalty Exemption" description="CJ supports a loyalty exemption for certain affiliate activities under PECR (Privacy and Electronic Communications Regulations). Cookies necessary for loyalty or cashback programs do not require explicit user consent, because users knowingly participate to earn rewards. This prevents 20-40% data loss, ensures users receive their rewards and cashback, and protects publisher revenue through correct attribution." tags={["PECR", "Loyalty", "Cashback"]} bestFor="Brands with loyalty or cashback publisher partners operating under PECR." />
 
 ***
 
@@ -127,7 +120,13 @@ When customers change orders through cancellations or returns, advertisers may m
 * Increase accuracy of channel spend metrics
 * Avoid costly mistakes from manual processes
 
-CJ offers solutions to cancel and modify orders through GraphQL APIs, data transfer, and in-platform methods.
+CJ offers solutions to cancel and modify orders through the following methods:
+
+<MethodCard icon="🔗" title="GraphQL API" description="Cancel or modify orders in real time via CJ's GraphQL API directly from your order management system." tags={["Real-time", "GraphQL"]} bestFor="Brands with server-side infrastructure who want automated, real-time correction submission." />
+
+<MethodCard icon="📂" title="Data Transfer" description="Submit correction records in bulk via scheduled data file transfers to reconcile returns and cancellations at scale." tags={["Scheduled", "Batch"]} bestFor="Brands with high correction volume or existing batch reconciliation workflows." />
+
+<MethodCard icon="⚙️" title="In-Platform" description="Apply corrections manually through the CJ Account Manager for one-off adjustments that do not require an automated integration." tags={["Manual", "Account Manager"]} bestFor="Brands with low correction volume or occasional one-off order adjustments." />
 
 ***
 
@@ -140,6 +139,10 @@ Advertisers across retail, travel, and finance sectors can leverage API and data
 * Leverage product-level commissioning at scale and in real time
 * Expand partnerships to publishers with feed-based models
 * Gain further insight into product-level performance in CJ's platform
+
+<MethodCard icon="🔗" title="API" description="Automatically sync your product catalog with CJ in real time via API, ensuring publishers always have access to current product data and attributes." tags={["Real-time", "Automated"]} bestFor="Brands with large or frequently changing catalogs who need continuous, automated feed updates." />
+
+<MethodCard icon="📂" title="Data Transfer" description="Submit product catalog updates to CJ on a scheduled basis using a structured data file, covering product attributes such as category, SKU, price, and more." tags={["Scheduled", "File-based"]} bestFor="Brands with stable catalogs or existing data export pipelines who prefer batch feed delivery." />
 
 ***
 
