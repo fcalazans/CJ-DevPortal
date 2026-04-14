@@ -25,14 +25,19 @@ A healthy affiliate program begins with strong tracking. Accurate tracking prote
 
 Below are the key elements every brand should have in place to properly track affiliate conversions.
 
-| Component                    | Required           |
-| ---------------------------- | ------------------ |
-| **Universal Tag**            | Always             |
-| **Concurrent Tracking**      | Always             |
-| **Mobile App Tracking**      | If you have an app |
-| **Proper CMP Configuration** | Always             |
-| **Corrections**              | If applicable      |
-| **Product Feed**             | If applicable      |
+<IntegrationSteps title="Core Components of CJ's Tracking Standards">
+  <Step title="Universal Tag" description="The foundation of compliant, modern affiliate tracking for web events. Gives brands real-time visibility into affiliate performance." badge="Required" />
+
+  <Step title="Concurrent Tracking" description="A backup tracking method that runs alongside the Universal Tag to capture conversions missed by ad blockers, browser limitations, or outages." badge="Required" />
+
+  <Step title="Mobile App Tracking" description="Tracks affiliate-driven conversions that occur inside your mobile app to ensure publishers receive proper credit." badge="If Applicable" />
+
+  <Step title="Proper CMP Configuration" description="Ensures your Consent Management Platform correctly classifies affiliate cookies so tracking remains functional when consent is given." badge="Required" />
+
+  <Step title="Corrections" description="Reconciles order records in CJ when customers cancel or return purchases after the original transaction is recorded." badge="If Applicable" />
+
+  <Step title="Product Feed" description="A structured catalog of your products and attributes that publishers use to research and promote your offerings." badge="If Applicable" />
+</IntegrationSteps>
 
 ***
 
