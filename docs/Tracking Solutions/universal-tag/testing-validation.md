@@ -24,12 +24,6 @@ This guide walks you through validating that the CJ Universal Tag is firing corr
 
 <TestingScenarios />
 
-<br />
-
-<Callout icon="🚧" theme="warn">
-  For test order instructions and vertical-specific scenarios, see <Anchor label="Testing Scenarios" target="_blank" href="https://docs.cj.com/docs/testing-overview">Testing Scenarios</Anchor>.
-</Callout>
-
 ## Validation Steps
 
 Open your browser's developer tools before navigating to your site:
