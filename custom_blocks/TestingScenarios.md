@@ -25,9 +25,11 @@ All tests should include 2 products minimum, with one product having a quantity 
 
   If you are utilizing our Open Ended Lifecycle Solution, we will need to test
   - **Accepted** Reservation
-The initial reservation is completed and the initial transaction updates from pending to accepted.
+  The initial reservation is completed and the initial transaction updates from pending to accepted.
+
   - **Declined** Reservation
-The initial reservation is cancelled and the initial transaction updates from pending to declined.
+  The initial reservation is cancelled and the initial transaction updates from pending to declined.
+
 </Accordion>
 
 <Accordion title="Finance" icon="fa-info-circle">
