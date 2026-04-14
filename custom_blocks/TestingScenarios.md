@@ -33,9 +33,16 @@ All tests should include 2 products minimum, with one product having a quantity 
 </Accordion>
 
 <Accordion title="Finance" icon="fa-info-circle">
-  Lorem ipsum dolor sit amet, **consectetur adipiscing elit.** Ut enim
-  ad minim veniam, quis nostrud exercitation ullamco. Excepteur sint
-  occaecat cupidatat non proident!
+
+- **Scenario 1: Checking/Saving Account application submitted**  
+  Click a CJ Link, proceed with submitting an application to open a new account. 
+
+- **Scenario 2: Credit Card application submitted**  
+  Click a CJ Link, proceed with submitting an application to open a new credit card.
+
+- **Scenario 3: Offline approval for pending application**  
+  If the above two scenarios have pending applications status, we will need to test how pending applications that are approved are validated. 
+
 </Accordion>
 
 <Accordion title="Network Services" icon="fa-info-circle">
