@@ -37,4 +37,4 @@ All tests should include 2 products minimum, with one product having a quantity 
 </Accordion>
 
 
-<br />
+> The scenarios on this page represent commonly tested situations for each vertical. They are not exhaustive —your account may have additional action trackers, custom parameters, or program-specific requirements that require further testing. Contact your CJ Integration Engineer for a complete list of scenarios specific to your account setup.
