@@ -2,11 +2,10 @@
 name: TestingScenarios
 ---
 <Accordion title="Retail" icon="fa-info-circle">
-  **Scenario 1:** No Discount Test
+  **Scenario 1:** No Discount Test<br></br>
   **Scenario 2:** Whole Order Discount Test
   **Scenario 3:** Item Level Discount Test
   **Scenario 4:** Combination Discount Test
-
 </Accordion>
 
 <Accordion title="Travel" icon="fa-info-circle">
