@@ -2,6 +2,7 @@
 title: Finding your Path
 deprecated: false
 hidden: true
+icon: far fa-person-hiking
 metadata:
   robots: index
 ---
