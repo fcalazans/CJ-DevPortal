@@ -2,10 +2,19 @@
 name: TestingScenarios
 ---
 <Accordion title="Retail" icon="fa-info-circle">
-  **Scenario 1:** No Discount Test<br></br>*Click a CJ Link and proceed with a purchase with 2 products, one with a quantity of 2 with no discounts applied. 
-  **Scenario 2:** Whole Order Discount Test<br></br>
-  **Scenario 3:** Item Level Discount Test<br></br>
-  **Scenario 4:** Combination Discount Test<br></br>
+
+- **Scenario 1: No Discount Test**  
+  Click a CJ Link and proceed with a purchase with 2 products, one with a quantity of 2 with no discounts applied.
+
+- **Scenario 2: Whole Order Discount Test**  
+  Click a CJ Link and apply a whole-order discount code at checkout.
+
+- **Scenario 3: Item Level Discount Test**  
+  Click a CJ Link and purchase an item currently on sale or with an item-level discount.
+
+- **Scenario 4: Combination Discount Test**  
+  Click a CJ Link and apply both an item-level and whole-order discount.
+
 </Accordion>
 
 <Accordion title="Travel" icon="fa-info-circle">
