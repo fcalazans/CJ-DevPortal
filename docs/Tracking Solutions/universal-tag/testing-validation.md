@@ -24,7 +24,7 @@ This guide walks you through validating that the CJ Universal Tag is firing corr
 
 <TestingScenarios />
 
-## Validation Steps
+## Universal Tag validation steps
 
 Open your browser's developer tools before navigating to your site:
 
