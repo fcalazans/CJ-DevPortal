@@ -1,5 +1,5 @@
 ---
-name: TrackingScenarios
+name: TestingScenarios
 ---
 <Accordion title="Retail" icon="fa-info-circle">
   Lorem ipsum dolor sit amet, **consectetur adipiscing elit.** Ut enim
