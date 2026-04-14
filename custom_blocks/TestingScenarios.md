@@ -42,4 +42,6 @@ The initial reservation is cancelled and the initial transaction updates from pe
   occaecat cupidatat non proident!
 </Accordion>
 
+<br />
+
 > The scenarios on this page represent commonly tested situations for each vertical. They are not exhaustive —your account may have additional action trackers, custom parameters, or program-specific requirements that require further testing. Contact your CJ Integration Engineer for a complete list of scenarios specific to your account setup.
