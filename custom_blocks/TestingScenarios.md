@@ -34,26 +34,37 @@ All tests should include 2 products minimum, with one product having a quantity 
 
 <Accordion title="Finance" icon="fa-credit-card">
 
-- **Scenario 1: Checking/Saving Account application submitted**  
-  Click a CJ Link, proceed with submitting an application to open a new account. 
+- **Scenario 1: Standard Application Submission**  
+  Click a CJ link and submit a credit card application with all required fields completed.
 
-- **Scenario 2: Credit Card application submitted**  
-  Click a CJ Link, proceed with submitting an application to open a new credit card.
+- **Scenario 2: Pre-Qualified Application**  
+  Click a CJ link, complete a pre-qualification check, then proceed to full application submission.
 
-- **Scenario 3: Offline approval for pending application**  
-  If the above two scenarios have pending applications status, we will need to test how pending applications that are approved are validated. 
-
+- **Scenario 3: Card Approval**  
+  Click a CJ link and submit an application that results in instant approval (validates approval-based commissioning if applicable).
+  
+- **Scenario 4: Checking Account Opening**  
+  Click a CJ link and open a new checking account with initial deposit.
+  
+- **Scenario 5: Savings Account Opening**  
+  Click a CJ link and open a savings or high-yield savings account.
 </Accordion>
 
 <Accordion title="Network Services" icon="fa-globe">
-- **Scenario 1: Checking/Saving Account application submitted**  
-  Click a CJ Link, proceed with submitting an application to open a new account. 
+- **Scenario 1: Basic Signup**  
+  Click a CJ link and complete a new internet/mobile plan signup with standard pricing.
 
-- **Scenario 2: Credit Card application submitted**  
-  Click a CJ Link, proceed with submitting an application to open a new credit card.
+- **Scenario 2: Promotional Rate Signup**  
+  Click a CJ link and complete a signup using a promotional offer or discounted first-month rate.
 
-- **Scenario 3: Offline approval for pending application**  
-  If the above two scenarios have pending applications status, we will need to test how pending applications that are approved are validated. 
+- **Scenario 3: Bundle Signup**  
+  Click a CJ link and sign up for a bundled package (e.g., internet + TV + phone).
+  
+- **Scenario 4: Plan Upgrade**  
+  Click a CJ link as an existing customer and upgrade to a higher-tier plan (e.g., faster internet speed, more data).
+
+
+
 </Accordion>
 
 <br />
