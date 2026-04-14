@@ -1,5 +1,5 @@
 ---
-title: Tracking Standards - New
+title: Tracking Standards
 deprecated: false
 hidden: true
 icon: far fa-standard-definition
