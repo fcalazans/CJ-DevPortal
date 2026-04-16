@@ -46,7 +46,7 @@ next:
 ### New Publisher Email
 
 <SectionWhite>
-  This is an automated welcome email is sent automatically when a publisher joins your program. Use this opportunity to make a strong impression. Introduce your brand, highlight your core offerings, and share key audience insights. Use your Program Description as a source for the New Publisher Email.  
+  This is an automated welcome email that is sent when a publisher joins your program, whether you accepted their application, or they accepted you. Use this opportunity to make a strong impression. Introduce your brand, highlight your core offerings, and share key audience insights. Use your Program Description as a source for the New Publisher Email.
 </SectionWhite>
 
 <Image align="center" border={true} width="700px" src="https://files.readme.io/2c9990f67333a9963cdca4bf4073ab9e49e4a2876900ddf0cadd64f61523ee57-NPE_Location.png" className="border" />
