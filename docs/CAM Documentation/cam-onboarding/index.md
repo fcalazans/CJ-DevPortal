@@ -40,7 +40,7 @@ next:
 ### Your CJ Onboarding Team
 
 <SectionWhite>
-  When you begin setting up your new Advertiser Account on CJ, you'll be assigned a dedicated Onboarding Team to guide you through the integration and setup process. Your team includes two key specialists:
+  When you begin setting up your new advertiser account on CJ, you'll be assigned a dedicated Onboarding Team to guide you through the integration and setup process. Your team includes two key specialists:
 </SectionWhite>
 
 ### Client Activation Manager (CAM)
@@ -48,7 +48,7 @@ next:
 <SectionWhite>
   Your CAM serves as your project manager and primary point of contact from onboarding through program launch. They can help with:
 
-  * Network profile setup
+  * Network Profile setup
   * Link configuration
   * Branding requirements
   * Marketing guidelines and support
@@ -61,7 +61,7 @@ next:
 
   * Technical documentation and implementation guides
   * Testing requirements and procedures
-  * Product Catalog and Correction Feed assistance (If applicable)
+  * Product Catalog and Correction Feed assistance (if applicable)
   * Technical review and approval
 </SectionWhite>
 
