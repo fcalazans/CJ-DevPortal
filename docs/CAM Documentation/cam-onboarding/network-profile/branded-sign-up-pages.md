@@ -43,15 +43,15 @@ next:
       title: Clone Terms
       type: basic
 ---
-### Navigate to _**Gear Icon in Top Right>Branded Signup**_
+### Navigate to _**Gear Icon in Top Right > Branded Signup**_
 
 <SectionWhite>
   Your Branded Signup page is an application page that enables a publisher to sign up with CJ and join your program simultaneously. You can link this page from your Affiliate Information Page (aka Publisher Info Website), which you host on your website to promote your affiliate program. You can customize the look and feel of the form to match your website using the options below.
-  
-Please feel free to view and use the <Anchor label="Example Template" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/Onboarding+Guide+Branded+Sign-Up+Setting.docx">Example Template</Anchor> as needed
+
+  Please feel free to view and use the <Anchor label="Example Template" target="_blank" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/Onboarding+Guide+Branded+Sign-Up+Setting.docx">Example Template</Anchor> as needed
 </SectionWhite>
 
-_**To create the Branded Signup page, you must first have the default program terms created in your CJ account.**_
+_**[To create the Branded Signup page, you must first have the default Program Terms created in your CJ account, which can only be added after technical integration has been approved.]()**_
 
 ### Step 1: Create New Signup Page
 
@@ -64,9 +64,9 @@ _**To create the Branded Signup page, you must first have the default program te
 <SectionWhite>
   **Signup Page Name** - Name for your Branded Signup Page. Example: "Brand Name Default Branded Signup Page"
 
-  **Program Terms** - You are able to assign the Branded Signup page to specific Program Terms. For the first Branded Signup page we reccomend to select the Default Program Terms option in the dropdown. This will funnell all new partners to the default terms. Additional program terms you create will also be available in the dropdown if needed.
+  **Program Terms** - You are able to assign the Branded Signup page to specific Program Terms. For the first Branded Signup page, we recommend that you select the "Use Default Program Terms" option in the dropdown. This will funnel all new partners to the default terms. Additional Program Terms you create will also be available in the dropdown, if needed.
 
-  **Publisher Group** - Simialrly, you will assign a Branded Signup page to a specific Partner Group. CJ automatically creates three default options: Network Recruited Publishers, Your Recruited Publishers, and Your Recruited Influencers. Any additioanl groups you've created will also show in this dropdown. Select which group new partners will be added to when they sign up using your branded Signup Link.
+  **Publisher Group** - Similarly, you will assign a Branded Signup page to a specific Partner Group. CJ automatically creates three default options: Network Recruited Publishers, Your Recruited Publishers, and Your Recruited Influencers. Any additional groups you've created will also show in this dropdown. Select which group new partners will be added to when they sign up using your branded Signup Link.
 </SectionWhite>
 
 ### Step 3: How to Customize the Branded Signup Page Content
@@ -107,5 +107,5 @@ _**To create the Branded Signup page, you must first have the default program te
 
   <Image align="center" src="https://files.readme.io/c307be01af0b15c948adf07a3a585a521b6e8322b033c5a6602d24df46679bfa-BSU_4.png" />
 
-  Using the above process, you can create multiple Branded Signup pages tailored to different partner groups, program terms, or campaigns!
+  Using the above process, you can create multiple Branded Signup pages tailored to different partner groups, Program Terms, or campaigns!
 </SectionWhite>
