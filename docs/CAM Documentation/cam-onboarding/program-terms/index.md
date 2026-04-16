@@ -47,7 +47,7 @@ next:
 ### What are Program Terms:
 
 <SectionWhite>
-  Program terms serve as the contract between you and each of your publishers. They include details on your commission structure, search, and other marketing policies.
+  Program Terms serve as the contract between you and each of your publishers. They include details on your commission structure, search, and other marketing policies.
 
   Your default program term is visible to all publishers in the network. If there are publishers and/or publisher groups to whom you'd like to offer special commission structures or policies, you can create additional program terms for those publishers.
 
