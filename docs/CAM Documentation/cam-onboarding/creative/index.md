@@ -1,5 +1,5 @@
 ---
-title: Creative Assets
+title: Creative Links
 deprecated: false
 hidden: true
 metadata:
