@@ -76,7 +76,7 @@ next:
 
   # [Network Profile](https://docs.cj.com/docs/network-profile)
 
-  # [Creative](https://docs.cj.com/docs/creative)
+  # [Creative Links](https://docs.cj.com/docs/creative)
 
   # [New Publisher Email](https://docs.cj.com/docs/new-publihser-email)
 
