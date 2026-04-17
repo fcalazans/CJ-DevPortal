@@ -5,6 +5,10 @@ hidden: true
 metadata:
   robots: index
 ---
+# CJ Test Link
+
+<GetTestLink />
+
 # Testing Scenarios
 
 <TestingScenarios />
