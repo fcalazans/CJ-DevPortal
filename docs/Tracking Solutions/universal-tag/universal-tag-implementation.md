@@ -462,26 +462,4 @@ cj.order = {
 <!-- CJ script tag here -->
 ```
 
-Write some examples here and it'll show up on the page.
-
-<FilterableParamTable
-  description="All values are supported across verticals. The list below reflects the most common usage per vertical."
-	columns={[
-    { key: "Parameters", label: "Parameters", isCode: true },
-    { key: "whenToUse", label: "When to Use" },
-    { key: "verticals", label: "Business Vertical" },
-    { key: "test", label: "test"},
-  ]}
-  filters={[
-    {
-      key: "verticals",
-      label: "Vertical",
-      options: ["Retail", "Finance", "Travel", "Network Services"],
-    },
-  ]}
-  searchKeys={["parameters", "whenToUse"]}
-  rows={[
-    { Parameters: "homepage", whenToUse: "Homepage and main landing pages", verticals: "All" },
-    { Parameters: "confirmation", whenToUse: "Order and booking confirmation page", verticals: "All" },
-  ]}
-/>
+<br />
