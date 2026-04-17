@@ -15,7 +15,7 @@ metadata:
 
 # New Orders API Processing
 
-After placing a test order using a CJ Test Link, the best way to confirm a successful createOrders API call was sent, is to confirm that a submissionId value is returned on the API response. 
+After placing a test order using a CJ Test Link, the best way to confirm a successful createOrders API call was sent, is to confirm that a submissionId value is returned on the API response.
 
 ```Text createOrders Reponse
 ```
@@ -28,13 +28,16 @@ When CJ receives a successful API request, it passes to the order processing sys
 
 ## Validation Rules
 
-**Order existence**
+When your Tracking API request is sent successfully, that request is sent to our order processing system that will validate whether your new order or order change can be processed. This system validates things like the following:
+
+<SectionWhite>
+	**Order existence**:
 For new orders, the system applies the duplicate order ID logic configured for your program. For restatements and cancellations, the order must already exist in the system and be commissionable.
 
-**Order status**
+**Order status**:
 The order must not be locked or closed. Restatements and cancellations submitted against locked or closed orders will not be processed.
 
-**Action ID ownership**
+**Action ID ownership**:
 The Action ID in the request must belong to the same account as the Enterprise ID. Mismatched IDs will fail validation.
 
 **Change validity**
@@ -42,6 +45,7 @@ Restatements cannot change a commissionable order to non-commissionable, and can
 
 **Open-ended locking cycle**
 If the order has an open-ended locking cycle, a `Status` field is required on every restatement and cancellation request. Requests without it will not be processed.
+</SectionWhite>
 
 ***
 
