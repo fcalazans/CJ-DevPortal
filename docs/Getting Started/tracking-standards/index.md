@@ -2,7 +2,7 @@
 title: Tracking Standards
 deprecated: false
 hidden: true
-icon: far fa-standard-definition
+icon: far fa-ruler-triangle
 metadata:
   robots: index
 ---
