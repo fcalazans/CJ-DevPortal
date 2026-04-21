@@ -162,21 +162,6 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
       },
     },
     {
-      name: "Delivery Method",
-      description: "The method you will use to send your feed to CJ.",
-      required: "Required",
-      expandable: true,
-      details: {
-        allowedValues: [
-          { value: "POST to CJ SFTP" },
-          { value: "Fetch from your FTP" },
-          { value: "Fetch from your SFTP" },
-          { value: "Fetch from HTTP/S" },
-        ],
-        note: "See 'Transferring Your File' in the Errors & Troubleshooting page for details on each method.",
-      },
-    },
-    {
       name: "File Name",
       description: "The exact name of the file you will submit. CJ uses your file name to identify which incoming file belongs to your account.",
       required: "Required",
