@@ -2,6 +2,7 @@
 title: Branch
 deprecated: false
 hidden: true
+icon: far fa-b
 metadata:
   robots: index
 ---
