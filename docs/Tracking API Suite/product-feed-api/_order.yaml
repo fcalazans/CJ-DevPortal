@@ -1,6 +1,6 @@
 - productfeed-api-overview
 - productfeed-api-import
-- publisher-product-feed-api
+- productfeed-api-query
 - product-feed-subscription
 - product-feed-graphql-voyager
 - product-feed-graphiql
