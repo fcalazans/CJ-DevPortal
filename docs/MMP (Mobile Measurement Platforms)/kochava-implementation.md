@@ -2,6 +2,7 @@
 title: Kochava
 deprecated: false
 hidden: true
+icon: fab fa-kaggle
 metadata:
   robots: index
 ---
