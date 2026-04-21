@@ -2,7 +2,7 @@
 title: Cancellations API
 deprecated: false
 hidden: true
-icon: far fa-eraser
+icon: far fa-bolt-lightning
 metadata:
   title: >-
     CJ Order Cancellations API: Automate & Manage Commission Refunds | CJ
