@@ -2,7 +2,7 @@
 title: Restatements Data File
 deprecated: false
 hidden: true
-icon: far fa-arrows-repeat
+icon: far fa-file-csv
 link:
   new_tab: false
 metadata:
