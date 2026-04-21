@@ -21,17 +21,17 @@ CJ's GraphQL Product Feed API gives advertisers and publishers programmatic acce
 
 ## API Overview
 
-The API is organized into three capabilities:
+The API has three capabilities:
 
 <IntegrationSteps title="API Capabilities at a Glance">
-  <Step title="Product Import (Mutation)" description="Advertisers create, update, and delete products in their CJ product feed. Available for Shopping and Finance feeds only." badge="Advertiser Only" badgeColor="#34d399" href="#product-import" />
+  <Step title="Product Import (Mutation)" description="Advertisers can create, update, and delete products in their CJ product feed. This option is available for Shopping and Finance feeds only." badge="Advertiser Only" badgeColor="#34d399" href="#product-import" />
 
   <Step title="Product Search (Query)" description="Advertisers and publishers query product feed summaries and product details across Shopping, Travel, and Finance verticals." badge="All Users" badgeColor="#60a5fa" href="#product-search" />
 
-  <Step title="Product Feed (Subscription)" description="Publishers stream an entire product feed in a single HTTP response. One feed at a time." badge="Publisher" badgeColor="#fbbf24" href="#product-feed-subscription" />
+  <Step title="Product Feed (Subscription)" description="Publishers stream an entire product feed in a single HTTP response. One feed at a time." badge="Publisher Only" badgeColor="#fbbf24" href="#product-feed-subscription" />
 </IntegrationSteps>
 
-> **Note:** Product feeds designated as private in CJ Account Manager are not accessible through the Product Search API.
+> **Note:** Product feeds designated as private in the CJ Account Manager are not accessible through the Product Search API.
 
 ***
 
