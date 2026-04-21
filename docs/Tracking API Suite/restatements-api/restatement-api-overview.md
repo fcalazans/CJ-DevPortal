@@ -11,6 +11,19 @@ Restatements **overwrite** the existing order—CJ does not calculate deltas. Fi
 
 For every restatement that successfully processes, Commission Detail reports will include two new records with two unique commission IDs — one as a full reversal of the prior state, and one representing the new state of the order.
 
+<Callout icon="🚧">
+
+</Callout>
+
+<PreflightNote
+  items={[
+    "Place the Site Tag Data script before the CJ Tag Script, as high on the page as possible and ideally within the <head> tags.",
+    "Replace all placeholder values with your actual data. Brackets are for illustration only and should not appear in your final code.",
+    "Your enterpriseId will be provided by your CJ Client Integration team, who will also verify your final tag configuration.",
+    "Code examples are provided for reference only and may not be compatible with all shopping carts or platforms. CJ does not guarantee their accuracy for your specific setup."
+  ]}
+/>
+
 ### What you can restate
 
 * Commissionable orders only
