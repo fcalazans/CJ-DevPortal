@@ -97,3 +97,17 @@ next:
 If you need a copy of the CJ 2025 W-9 form for your internal accounting, you can access one
 
 <Embed typeOfEmbed="pdf" url="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ%20W9%202025.pdf" html="%3Ciframe%20src%3D%22https%3A%2F%2Fdrive.google.com%2Fviewerng%2Fviewer%3Furl%3Dhttps%253A%2F%2Fimage.hi.cj.com%2Flib%2Ffe2d11747364047f7c1272%2Fm%2F1%2FCJ%252520W9%2525202025.pdf%26embedded%3Dtrue%22%20width%3D%22600%22%20height%3D%22780%22%20style%3D%22border%3A%20none%3B%22%3E%3C%2Fiframe%3E" href="https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/CJ%20W9%202025.pdf" providerUrl="https://image.hi.cj.com" providerName="Cj" />
+
+<br />
+
+<IntegrationSteps>
+  <Step title="Global Deposits" description="How to do deposit" href="https://docs.cj.com/docs/http-cookie" />
+
+  <Step title="Page Visit Tags" description="Add the CJ page visit tag to all pages but the confirmation page to track browsing activity." href="https://docs.cj.com/docs/universal-tag-implementation#site-page-tag" />
+
+  <Step title="Conversion Tag" description="Add the CJ conversion tag to your order confirmation page to report completed transactions." href="https://docs.cj.com/docs/universal-tag-implementation#conversion-page-tag" />
+
+  <Step title="Concurrent Tracking" description="Set up a server-side tracking method (GraphQL API, Data File Import, or S2S Postback) to run alongside the Universal Tag." badge="Required" badgeColor="#fbbf24" href="https://docs.cj.com/docs/concurrent-tracking-overview" />
+
+  <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate." href="https://docs.cj.com/docs/testing-validation" />
+</IntegrationSteps>
