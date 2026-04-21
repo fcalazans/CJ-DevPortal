@@ -2,7 +2,7 @@
 title: Product Feed API
 deprecated: false
 hidden: true
-icon: far fa-box
+icon: far fa-bolt-lightning
 metadata:
   title: Product Feed API Implementation Guide | CJ Developer Portal
   description: >-
