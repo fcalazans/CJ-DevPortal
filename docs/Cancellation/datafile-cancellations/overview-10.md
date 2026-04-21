@@ -5,3 +5,254 @@ hidden: true
 metadata:
   robots: index
 ---
+# Cancellation Data File
+
+## Overview
+
+Order Cancellations allow you to cancel an existing order previously accepted into the CJ system. This concept is similar to what CJ has traditionally called a "full correction" for Advertisers using our batch corrections process.
+
+### Guidelines
+
+* Order Cancellations do not allow you to change any order attributes directly, rather you identify the order you want to cancel and CJ's system processes the cancellation. If you do want to modify an existing order please consult our page related to [Restatements](https://docs.cj.com/update/docs/datafile-restatements)
+* When you request to cancel an order, CJ will process the cancellation and adjust the sale amount, item quantities, publisher commission, and CJ fee to '0'
+* If the order you intend to cancel uses open-ended locking, you must pass an order status of 'Declined' in the file
+* You may pass an optional Correction Reason with an order cancellation request
+* If you need to change any other order attributes before cancelling an order, you must do so by restating the orders first
+* Cancellations cannot be processed for orders that are already in a Locked or Closed status
+
+<br />
+
+> **Important:** For orders with an **open-ended locking cycle**, you must always pass the **Status field** in the Order Cancellation files. If Status is not passed, the request will fail at the point of processing. It will not fail at the point of receipt because our system identifies the locking cycle for an order when we attempt to process a change. Order Cancellation files support a status of **'Declined'**.
+
+# When to Use Bulk File Upload
+
+Use bulk file upload to cancel orders in CJ by submitting a formatted
+CSV file manually through the UI or automatically via SFTP. This method
+is best suited for high-volume, scheduled, or batch cancellation workflows.
+
+Bulk file upload is the right choice when you:
+
+* Process cancellations in high volume or on a recurring schedule
+* Have automated systems that generate cancellation files
+* Run scheduled reconciliation processes (daily, weekly, or monthly)
+* Prefer batch processing over real-time API calls
+
+> **Looking for a different cancellation method?**
+>
+> * [Cancellation API](https://docs.cj.com/docs/api-cancellations)  — Cancel orders
+>   programmatically via GraphQL mutation
+> * [UI Cancellations](/docs/ui-cancellations) — Cancel individual
+>   orders manually in CJ Account Manager
+
+<br />
+
+<PreflightNote
+  items={[
+    "Each file may contain only one subscriptionId and enterpriseId combination. Split orders across multiple files if needed.",
+    "Future dates in the updateTime field are not accepted. Use the current date or a past date only.",
+    "Place your file in the root of the SFTP directory — subdirectories are not supported.",
+    "Replace all placeholder values before uploading. Brackets are for illustration only.",
+    "Your subscriptionId is provided by your CJ Client Integration team and is unique to your cancellations data feed.",
+    "Code and file examples are for reference only. CJ does not guarantee compatibility with all platforms or setups."
+  ]}
+/>
+
+# Example Cancellation Data File
+
+<br />
+
+# File Format Requirements
+
+CJ accepts cancellation files in **CSV format only**. Each file must
+follow the column structure below.
+
+### Field Reference
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "companyId",
+      description: "Advertiser Company ID (CID) assigned by CJ.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "String",
+        format: "Numeric string",
+        examples: [{ value: "123456" }]
+      }
+    },
+    {
+      name: "subscriptionId",
+      description: "The Subscription ID for the Cancellations data file, provided by CJ. Only one subscriptionId and enterpriseId combination is accepted per file.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "String",
+        format: "Numeric string",
+        examples: [{ value: "224468" }]
+      }
+    },
+    {
+      name: "orderId",
+      description: "Advertiser-supplied Order ID identifying the transaction. Maximum 96 alphanumeric characters.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "String",
+        format: "Alphanumeric, max 96 characters. No spaces.",
+        examples: [{ value: "Order1234" }, { value: "ORD-20250618-001" }]
+      }
+    },
+    {
+      name: "actionTrackerId",
+      description: "The CJ-assigned Action Tracker ID for the commissionable sale or lead.",
+      required: "Required",
+      expandable: false,
+      details: {
+        type: "String",
+        format: "Numeric string",
+        examples: [{ value: "56346" }]
+      }
+    },
+    {
+      name: "updateTime",
+      description: "The timestamp of the cancellation event. Must use ISO 8601 format. Future dates are not accepted.",
+      required: "Required",
+      expandable: true,
+      details: {
+        type: "String",
+        format: "ISO 8601: yyyy-mm-ddThh:mm:ss±hh:mm or Z for UTC",
+        examples: [
+          { value: "2025-06-18T14:00:00Z" },
+          { value: "2025-06-18T12:13:14-05:00" },
+          { value: "2025-06-18" }
+        ],
+        note: "Future dates are rejected. Use the current date or a past date only."
+      }
+    },
+    {
+      name: "enterpriseId",
+      description: "Advertiser account number provided by CJ. Include this field when your account uses multiple enterprise IDs.",
+      required: "Optional",
+      expandable: false,
+      details: {
+        type: "String",
+        format: "Numeric string",
+        examples: [{ value: "2532539" }]
+      }
+    },
+    {
+      name: "status",
+      description: "Required when the order uses open-ended commission locking. Set the value to Declined.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "String",
+        allowedValues: [{ value: "Declined" }],
+        note: "Only required for programs with open-ended locking cycles. Omit for standard orders."
+      }
+    },
+    {
+      name: "correctionReason",
+      description: "The reason for cancelling the order. Optional but recommended for accurate reporting and compliance.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        type: "String",
+        allowedValues: [
+          { label: "Credit card declined or invalid", value: "InvalidCreditCard" },
+          { label: "Lead did not meet qualification criteria", value: "UnqualifiedLead" },
+          { label: "Item out of stock at time of order", value: "CannotShipSoldOut" },
+          { label: "Same order submitted more than once", value: "DuplicateOrder" },
+          { label: "Customer returned the item", value: "ReturnedMerchandise" },
+          { label: "Any reason not listed above", value: "Other" }
+        ]
+      }
+    }
+  ]}
+/>
+
+### Sample CSV File
+
+<DynamicCodeBlock
+  label="CSV"
+  language="text"
+  snippet={`companyId,subscriptionId,orderId,actionTrackerId,updateTime
+{{companyId}},34526,Order1234,765432,2025-06-18T14:00:00Z
+{{companyId}},34526,Order1235,765432,2025-06-18T14:05:00Z`}
+  params={[
+    { key: "companyId", fallback: "123456" }
+  ]}
+/>
+
+> **Note:** `orderId` values must not contain spaces. The field supports
+> alphanumeric characters only, up to 96 characters.
+
+<br />
+
+# How to Upload Cancellation Data File
+
+<DataFileUpload />
+
+<br />
+
+# After Processing
+
+Once your cancellation file is processed:
+
+* **Commission reversal** — Any publisher commission associated with
+  cancelled orders is reversed automatically
+* **Reporting** — Cancelled orders appear as updated line items in
+  **Commission Detail** reporting, typically within 2 hours of processing
+* **Error rows** — Rows that fail processing are listed in the error
+  report email. Resubmit only the failed rows in a new file
+
+# Best Practices
+
+* Validate your CSV format locally before uploading — check column
+  names, delimiters, and encoding (UTF-8)
+* Use a consistent file naming convention that includes a timestamp:
+  `cancellations_YYYYMMDD_HHMMSS.csv`
+* Keep backup copies of submitted files until processing is confirmed
+* Always include `correctionReason` — it improves reporting accuracy
+  and supports compliance audits
+* Resubmit only failed rows, not the full file, to avoid duplicate
+  cancellation attempts
+
+# Security and Compliance Considerations
+
+## Data Protection
+
+* Implement secure file transfer protocols for sensitive data
+* Use encryption for API communications (HTTPS/TLS)
+
+## Compliance Requirements
+
+* Document cancellation reasons for compliance
+* Maintain records of processing dates and user actions
+* Regular reconciliation and reporting procedures
+
+# Support and Additional Resources
+
+## Getting Help
+
+* **CJ Developer Portal:** Access technical documentation and submit support tickets, comprehensive API documentation and code examples
+* **Account Management:** Contact your dedicated account manager for process guidance
+
+## Additional Documentation
+
+* CJ Affiliate API Reference Guide
+* Data Import Specifications
+* Transaction Reporting Documentation
+* Account Management Best Practices
+
+## Client Support
+
+**CJ Client Integration team** — Your assigned integration engineer can
+verify your file configuration, review error reports with you, and
+confirm your `subscriptionId`. Reach out through your account contact or
+the [CJ Developer Portal](https://developers.cj.com/).
+
+**CJ Account Manager** — Contact your account manager for guidance on
+reconciliation processes, locking cycle questions, or commission
+reversal timing.
