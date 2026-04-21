@@ -2,6 +2,7 @@
 title: Tune
 deprecated: false
 hidden: true
+icon: far fa-t
 metadata:
   robots: index
 ---
