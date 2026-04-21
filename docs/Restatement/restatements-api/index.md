@@ -2,7 +2,7 @@
 title: Restatements API
 deprecated: false
 hidden: true
-icon: far fa-arrows-repeat
+icon: far fa-bolt-lightning
 metadata:
   title: >-
     CJ Order Restatements: GraphQL API Guide & Best Practices | CJ Developer
