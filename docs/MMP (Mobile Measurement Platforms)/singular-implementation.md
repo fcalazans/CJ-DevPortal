@@ -2,6 +2,7 @@
 title: Singular
 deprecated: false
 hidden: true
+icon: far fa-s
 metadata:
   robots: index
 ---
