@@ -2,7 +2,7 @@
 title: Cancellations Data File
 deprecated: false
 hidden: true
-icon: far fa-eraser
+icon: far fa-file-csv
 link:
   new_tab: false
 metadata:
