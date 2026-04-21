@@ -2,6 +2,7 @@
 title: AppsFlyer
 deprecated: false
 hidden: true
+icon: far fa-a
 metadata:
   title: 'AppsFlyer CJ inegration '
   description: >-
