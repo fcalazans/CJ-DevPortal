@@ -2,6 +2,7 @@
 title: Adjust
 deprecated: false
 hidden: true
+icon: fad fa-a
 metadata:
   robots: index
 ---
