@@ -2,7 +2,7 @@
 title: Additional Vertical Parameters
 deprecated: false
 hidden: true
-icon: far fa-plus
+icon: far fa-file-plus
 metadata:
   robots: index
 ---
