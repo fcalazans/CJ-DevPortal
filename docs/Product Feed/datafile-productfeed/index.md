@@ -2,7 +2,7 @@
 title: Product Feed Data File
 deprecated: false
 hidden: true
-icon: far fa-box
+icon: far fa-file-csv
 metadata:
   title: Product Feed
   description: >-
