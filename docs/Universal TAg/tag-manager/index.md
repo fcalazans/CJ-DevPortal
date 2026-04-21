@@ -1,5 +1,5 @@
 ---
-title: Tag Manager
+title: Tag Managers
 deprecated: false
 hidden: true
 icon: far fa-tag
