@@ -1,7 +1,7 @@
 ---
 title: Error Handling
 deprecated: false
-hidden: true
+hidden: false
 icon: far fa-brake-warning
 metadata:
   robots: index
