@@ -2,6 +2,7 @@
 title: Overview
 deprecated: false
 hidden: true
+icon: far fa-compass
 metadata:
   title: Concurrent Tracking Overview | CJ Developer Documentation
   description: >-
