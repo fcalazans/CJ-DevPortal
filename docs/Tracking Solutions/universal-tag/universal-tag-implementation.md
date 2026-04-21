@@ -1,7 +1,7 @@
 ---
 title: Implementation
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   title: Site Page Tag & Conversion Tag Implementation | CJ Integration Guide
   description: >-
