@@ -2,6 +2,7 @@
 title: GTM Server-Side
 deprecated: false
 hidden: true
+icon: fab fa-google
 metadata:
   robots: index
 ---
