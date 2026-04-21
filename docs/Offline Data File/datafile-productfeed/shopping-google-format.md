@@ -735,3 +735,49 @@ Use the filter below to view fields by required status, or search by field name 
     { field: "tax_category", explanation: "Google Merchant Center setting. CJ accepts but does not store or display.", format: "—", required: "No" },
   ]}
 />
+
+## Languages
+
+The CJ Shopping (Google Format) feed is supported in the following languages. Use the **Content Language** field in the feed setup to indicate the language of the content in your feed. For example, if your product descriptions are written in French, set your feed language to French.
+
+| Language                |
+| ----------------------- |
+| Chinese (Simplified)    |
+| Chinese (Traditional)   |
+| Czech                   |
+| Danish                  |
+| Dutch                   |
+| English (GB)            |
+| English (US)            |
+| French                  |
+| German                  |
+| Indonesian              |
+| Italian                 |
+| Japanese                |
+| Norwegian               |
+| Polish                  |
+| Portuguese (Brazil)     |
+| Russian                 |
+| Spanish                 |
+| Spanish (Latin America) |
+| Swedish                 |
+| Ukrainian               |
+
+You may pass header values and enumerated field values in your feed in any of the supported languages. Fields with enumerated values include:
+
+* Availability
+* Unit pricing measure
+* Google product category
+* Identifier exists
+* Condition
+* Adult
+* Is bundle
+* Age group
+* Shipping
+* Shipping label
+* Shipping weight, length, width and height
+* Tax
+
+Regardless of the language you import in, all enumerated values will be displayed and exported to publishers in English. This ensures consistency for publishers subscribed to multiple advertiser feeds.
+
+> **Note:** The CJ Travel and Experiences feed is only supported in English. All header values and enumerated values must be in English. Product names and descriptions may be in any language.
