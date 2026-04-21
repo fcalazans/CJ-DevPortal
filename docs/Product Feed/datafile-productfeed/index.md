@@ -1,5 +1,5 @@
 ---
-title: Product Feed
+title: Product Feed Data File
 deprecated: false
 hidden: true
 icon: far fa-box
