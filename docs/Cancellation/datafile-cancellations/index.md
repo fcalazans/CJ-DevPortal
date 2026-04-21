@@ -1,5 +1,5 @@
 ---
-title: Cancellations
+title: Cancellations Data File
 deprecated: false
 hidden: true
 icon: far fa-eraser
