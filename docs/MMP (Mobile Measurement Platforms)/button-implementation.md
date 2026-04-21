@@ -2,6 +2,7 @@
 title: Button
 deprecated: false
 hidden: true
+icon: fad fa-bold
 metadata:
   robots: index
 ---
