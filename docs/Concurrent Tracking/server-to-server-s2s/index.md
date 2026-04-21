@@ -2,7 +2,7 @@
 title: Server-to-Server
 deprecated: false
 hidden: true
-icon: far fa-compass
+icon: far fa-server
 metadata:
   robots: index
 ---
