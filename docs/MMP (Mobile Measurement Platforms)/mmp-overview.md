@@ -2,6 +2,7 @@
 title: Overview
 deprecated: false
 hidden: true
+icon: far fa-compass
 metadata:
   title: Mobile Measurement Partner (MMP) Overview | CJ Developer Portal
   description: >-
