@@ -1,5 +1,5 @@
 ---
-title: Enumeration
+title: Enumerations
 deprecated: false
 hidden: true
 metadata:
