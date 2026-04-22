@@ -5,7 +5,7 @@ hidden: true
 metadata:
   robots: index
 ---
-<Callout icon="❗️">
+<Callout icon="❗️" theme="error">
   **Deprecated:** This API has been deprecated and will be removed on June 1, 2019. Please us the GraphQL Commission Detail API instead.
 </Callout>
 
@@ -25,7 +25,7 @@ Advertisers and publishers can use the Commission Detail API to access nearly re
 
 ### Sample Request
 
-This sample request will send you all commissions with a posting date from midnight yesterday up until now. See the [Authentication Overview](https://developers.cj.com/authentication/overview) for information on how to authenticate API calls.
+This sample request will send you all commissions with a posting date from midnight yesterday up until now. See the <Anchor label="Authentication Overview" target="_blank" href="https://developers.cj.com/authentication/overview">Authentication Overview</Anchor> for information on how to authenticate API calls.
 
 ```bash
 curl -s XGET "https://commission-detail.api.cj.com/v3/commissions?requestor-cid=4567&date-type=posting" -H "Authorization: Bearer <your-personal-access-token>"
@@ -85,7 +85,7 @@ Note: All currencies are reporting in your functional currency.
 
 ### Sample Request
 
-See the [Authentication Overview](https://developers.cj.com/authentication/overview) for information on how to authenticate API calls.
+See the <Anchor label="Authentication Overview" target="_blank" href="https://developers.cj.com/authentication/overview">Authentication Overview</Anchor> for information on how to authenticate API calls.
 
 ```bash
 curl -s -XGET "https://commission-detail.api.cj.com/v3/item-detail/12345?requestor-cid=4567" -H "Authorization: Bearer <your-personal-access-token>"
