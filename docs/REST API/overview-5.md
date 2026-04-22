@@ -27,11 +27,11 @@ The <Anchor label="Advertiser Lookup API" target="_blank" href="https://docs.cj.
 
 The <Anchor label="Commission Detail API (Legacy)" target="_blank" href="https://docs.cj.com/docs/commission-detail-legacy">Commission Detail API (Legacy)</Anchor> is a REST API that enables you to access real-time commission and item-detail data.
 
-<div class="deprecation-reason-box">
-  <div><span class="deprecation-reason-label">Deprecated:</span> The REST Commission Detail API has been deprecated and will be removed on June 1, 2019. Please us the <a href="https://developers.cj.com/graphql/reference/Commission%20Detail">GraphQL Commission Detail API</a> instead.</div>
-</div>
+<Callout icon="❗️" theme="error">
+  **Deprecated:** The REST Commission Detail API has been deprecated and will be removed on June 1, 2019. Please us the GraphQL Commission Detail API instead.
+</Callout>
 
-The [Automated Offer Feed](https://developers.cj.com/docs/rest-apis/automated-offer-feed) via our Link Search API is a REST API that enables you to access specific credit card content, links and images from our financial advertisers.
+The <Anchor label="Automated Offer Feed" target="_blank" href="https://docs.cj.com/docs/automated-offer-feed">Automated Offer Feed</Anchor> via our Link Search API is a REST API that enables you to access specific credit card content, links and images from our financial advertisers.
 
 ## REST Errors For All APIs
 
