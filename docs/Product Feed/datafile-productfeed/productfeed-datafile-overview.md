@@ -206,7 +206,7 @@ CJ accepts three feed formats. Choose the one that matches your product type:
 <br />
 
 <FeatureGrid>
-  <TrackingMethod icon="🛍️" title="Shopping (Google Format)" description="Best for retail advertisers selling physical products with unique SKUs that ship to a customer. Examples: apparel, electronics, housewares, car parts, cosmetics, software." />
+  <TrackingMethod icon="🛍️" title="Shopping (Google Format)" href="https://docs.cj.com/docs/shopping-google-format" description="Best for retail advertisers selling physical products with unique SKUs that ship to a customer. Examples: apparel, electronics, housewares, car parts, cosmetics, software." />
 
   <TrackingMethod icon="✈️" title="CJ Travel and Experiences" description="Best for advertisers selling products that depend on a time and/or location. Examples: hotels, vacations, cruises, concert tickets, restaurants, local events." />
 
