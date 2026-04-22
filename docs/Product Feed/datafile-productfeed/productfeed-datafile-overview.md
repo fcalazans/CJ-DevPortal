@@ -229,6 +229,15 @@ Download and reference these sample files when building your feed:
 
 ## Managing Your Feeds
 
+<AdvancedTable
+  data={[
+  { Action: "Edit", Description: "Opens the Edit Feed page. Refer to the registration field table above to determine which fields are editable." },
+  { Action: "Delete", Description: "Removes all products in that feed from search results and archives the product feed ad. Publishers may continue to host links from the feed..." },
+  { Action: "View Performance", Description: "Directs you to a performance report for that feed's link ID." },
+  { Action: "Reset Password", Description: "Resets the CJ SFTP password. All registered users on all of your SFTP subscriptions will receive an email with the new credentials." },
+]}
+/>
+
 To view and manage your product feeds, navigate to **Campaigns > Ad Assets > Product Feeds**. The table displays all of your product feeds including details and the last import date for each.
 
 Each feed has a split button with the following options:
