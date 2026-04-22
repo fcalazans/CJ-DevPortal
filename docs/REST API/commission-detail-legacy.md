@@ -5,10 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<div className="deprecation-reason-box">
-  <div><span className="deprecation-reason-label">Deprecated:</span> This API has been deprecated and will be removed on June 1, 2019. Please us the <a href="https://developers.cj.com/graphql/reference/Commission%20Detail">GraphQL Commission Detail API</a> instead.</div>
-</div>
-
 <Callout icon="❗️">
   **Deprecated:** This API has been deprecated and will be removed on June 1, 2019. Please us the GraphQL Commission Detail API instead.
 </Callout>
