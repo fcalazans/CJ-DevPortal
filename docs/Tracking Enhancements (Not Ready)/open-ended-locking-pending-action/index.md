@@ -5,8 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 # Open-Ended Locked Actions (Pending Actions)
 
 ## Overview
