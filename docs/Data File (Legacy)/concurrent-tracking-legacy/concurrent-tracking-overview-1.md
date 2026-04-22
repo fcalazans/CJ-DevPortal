@@ -5,8 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 The Concluded Action Data file type enables advertisers to notify CJ when a transaction that was originally booked or initiated online has subsequently completed offline. Rather than crediting a publisher at the time of the original booking, this method holds the commission until CJ receives authenticated concluding data that references the original transaction by its Order ID. Publishers are only paid once CJ confirms the concluding event occurred.
 
 This transfer type is most commonly used in the Travel and Network Services verticals, where a customer books travel or initiates a service on the advertiser website but the trip or service activation happens offline at a later date. It is also used to notify CJ when a free trial has converted to a paid subscription.
