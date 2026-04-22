@@ -5,8 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 Correction data files allow advertisers to reconcile transactions recorded in CJ against merchandise returns and order cancellations that occurred after the original transaction was posted. This ensures publishers are only commissioned on amounts that were actually collected from customers.
 
 Rather than manually applying corrections one at a time inside CJ Account Manager, advertisers can submit a structured flat file containing hundreds or thousands of correction records in a single transfer. CJ processes the file and adjusts publisher commissions accordingly.
