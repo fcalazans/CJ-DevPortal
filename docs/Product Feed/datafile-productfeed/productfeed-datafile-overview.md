@@ -221,10 +221,6 @@ CJ accepts three feed formats. Choose the one that matches your product type:
 
 <br />
 
-## Transferring Large Files
-
-If your feed file is larger than 4 GB, zip the file in `.zip` format before submitting. CJ does not accept files over 20 GB.
-
 ## Sample Feed Files
 
 Download and reference these sample files when building your feed:
@@ -249,15 +245,3 @@ Download and reference these sample files when building your feed:
 />
 
 > **Warning:** Resetting your SFTP password resets the password for all subscriptions using SFTP — not just product feeds. Review all subscriptions under **Account > ADMIN > Subscriptions** before resetting. Resetting cannot be undone and passwords cannot be retrieved by CJ.
-
-<br />
-
-## Filename Requirements
-
-No matter which transfer method you select, you must indicate the exact name of your product feed file when registering your feed. CJ uses this filename to identify your file in the data transfer system.
-
-* The filename is **case sensitive** and must include the full file extension (e.g. `myfeed.csv` or `myfeed.xml`).
-* Your filename must remain consistent — do not include changing values such as date stamps.
-* If you are using HTTP/S, the filename does not need to appear in the URL. However, it must match the name of the file available at that URL.
-
-If the filename of the file you submit does not match the filename on your registration, your file will not be recognized and you will receive no import confirmation or results notification.
