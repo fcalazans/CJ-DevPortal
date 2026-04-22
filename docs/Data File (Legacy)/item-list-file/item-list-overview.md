@@ -5,8 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 Item lists enable advertisers to offer different commission rates for different products or SKUs within the same program. For example, an apparel advertiser can pay 15% commission on T-shirts and 20% on Polo Shirts by assigning each product to a separate item list, each with its own commission rate.
 
 Item lists are first created in CJ Account Manager. Once a list exists, SKUs can be added and managed either manually through the Item Lists area of the Account Manager or by submitting an item list data file to CJ's data transfer system. For programs managing a large number of SKUs, the data file approach is strongly recommended.
