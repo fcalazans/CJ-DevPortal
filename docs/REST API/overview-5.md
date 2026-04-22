@@ -13,7 +13,7 @@ Some languages may have built-in utility methods for encoding URIs based on RFC 
 
 The <Anchor label="Publisher Lookup API" target="_blank" href="https://docs.cj.com/docs/publisher-lookup">Publisher Lookup API</Anchor> is a REST API that enables you to get detailed information about the publishers that are joined to your program. Use this API to get detailed information about the publishers you're working with.
 
-The [Commission Detail API (Legacy)](https://developers.cj.com/docs/rest-apis/commission-detail) is a REST API that enables you to access real-time commission and item-detail data.
+The <Anchor label="Commission Detail API (Legacy)" target="_blank" href="https://docs.cj.com/docs/commission-detail-legacy">Commission Detail API (Legacy)</Anchor> is a REST API that enables you to access real-time commission and item-detail data.
 
 <Callout icon="❗️" theme="error">
   **Deprecated:** The REST Commission Detail API has been deprecated and will be removed on June 1, 2019. Please us the GraphQL Commission Detail API instead.
