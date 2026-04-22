@@ -208,9 +208,9 @@ CJ accepts three feed formats. Choose the one that matches your product type:
 <FeatureGrid>
   <TrackingMethod icon="🛍️" title="Shopping (Google Format)" href="https://docs.cj.com/docs/shopping-google-format" description="Best for retail advertisers selling physical products with unique SKUs that ship to a customer. Examples: apparel, electronics, housewares, car parts, cosmetics, software." />
 
-  <TrackingMethod icon="✈️" title="CJ Travel and Experiences" description="Best for advertisers selling products that depend on a time and/or location. Examples: hotels, vacations, cruises, concert tickets, restaurants, local events." />
+  <TrackingMethod icon="✈️" title="CJ Travel and Experiences" href="https://docs.cj.com/docs/travel-experiences-feed" description="Best for advertisers selling products that depend on a time and/or location. Examples: hotels, vacations, cruises, concert tickets, restaurants, local events." />
 
-  <TrackingMethod icon="💳" title="Finance" description="Best for finance vertical advertisers. Examples: credit cards, mortgages, deposits." />
+  <TrackingMethod icon="💳" title="Finance" description="Best for finance vertical advertisers. Examples: credit cards, mortgages, deposits." href="https://docs.cj.com/docs/finance-feed/" />
 </FeatureGrid>
 
 <PreflightNote
