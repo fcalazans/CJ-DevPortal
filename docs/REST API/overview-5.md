@@ -5,7 +5,7 @@ hidden: true
 metadata:
   robots: index
 ---
-CJ's REST APIs use the standard HTTP Authorization header to pass authentication information.  You must provide your Developer Key or [Personal Access Token](https://developers.cj.com/account/personal-access-tokens) to authenticate. See the [Authentication Overview](https://developers.cj.com/authentication/overview) for information on how to authenticate API calls.
+CJ's REST APIs use the standard HTTP Authorization header to pass authentication information.  You must provide your Developer Key or <Anchor label="Personal Access Token" target="_blank" href="https://developers.cj.com/account/personal-access-tokens">Personal Access Token</Anchor> to authenticate. See the <Anchor label="Authentication Overview" target="_blank" href="https://developers.cj.com/authentication/overview">Authentication Overview</Anchor> for information on how to authenticate API calls.
 
 Some languages may have built-in utility methods for encoding URIs based on RFC 1738. Unfortunately, these utility methods may not properly encode white space character and "+" character. Specifically, white space character should be encoded to "+" character, and "+" character should be encoded to "%2B".
 
