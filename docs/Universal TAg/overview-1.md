@@ -14,7 +14,7 @@ The Universal Tag is a lightweight JavaScript tag placed on your website pages. 
 
 **Conversion Tracking** — Placed on your order confirmation page, the conversion tag reports completed transactions back to CJ so that affiliate partners are accurately commissioned.
 
-# Why is the Universal Tag 
+# Why is the Universal Tag our Best in Class solution
 
 <SectionWhite anchor="why">
   <FeatureGrid>
