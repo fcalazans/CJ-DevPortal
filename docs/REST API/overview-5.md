@@ -11,7 +11,7 @@ Some languages may have built-in utility methods for encoding URIs based on RFC 
 
 ## APIs for Advertisers
 
-The [Publisher Lookup API](https://developers.cj.com/docs/rest-apis/publisher-lookup) is a REST API that enables you to get detailed information about the publishers that are joined to your program. Use this API to get detailed information about the publishers you're working with.
+The <Anchor label="Publisher Lookup API" target="_blank" href="https://docs.cj.com/docs/publisher-lookup">Publisher Lookup API</Anchor> is a REST API that enables you to get detailed information about the publishers that are joined to your program. Use this API to get detailed information about the publishers you're working with.
 
 The [Commission Detail API (Legacy)](https://developers.cj.com/docs/rest-apis/commission-detail) is a REST API that enables you to access real-time commission and item-detail data.
 
