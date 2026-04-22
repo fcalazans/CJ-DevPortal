@@ -1,5 +1,5 @@
 ---
-title: Product Feed Seach (Query)
+title: Product Feed Search (Query)
 deprecated: false
 hidden: true
 metadata:
