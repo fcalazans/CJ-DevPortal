@@ -203,6 +203,16 @@ CJ accepts three feed formats. Choose the one that matches your product type:
 
 ***
 
+<br />
+
+<FeatureGrid>
+  <TrackingMethod icon="🛍️" title="Shopping (Google Format)" description="Best for retail advertisers selling physical products with unique SKUs that ship to a customer. Examples: apparel, electronics, housewares, car parts, cosmetics, software." />
+
+  <TrackingMethod icon="✈️" title="CJ Travel and Experiences" description="Best for advertisers selling products that depend on a time and/or location. Examples: hotels, vacations, cruises, concert tickets, restaurants, local events." />
+
+  <TrackingMethod icon="💳" title="Finance" description="Best for finance vertical advertisers. Examples: credit cards, mortgages, deposits." />
+</FeatureGrid>
+
 <PreflightNote
   items={[
    "If your feed file is larger than 4 GB, zip the file in `.zip` format before submitting. CJ does not accept files over 20 GB.",
