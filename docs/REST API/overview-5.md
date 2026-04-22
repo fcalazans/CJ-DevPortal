@@ -21,11 +21,11 @@ The <Anchor label="Commission Detail API (Legacy)" target="_blank" href="https:/
 
 ## APIs For Publishers
 
-The [Link Search API](https://developers.cj.com/docs/rest-apis/link-search) is a REST API that enables you to find links in the CJ network based on desired criteria. Use this API to search for links by keywords, country, category, targeted area, relationship status (with the advertiser) or link type.
+The <Anchor label="Link Search API" target="_blank" href="https://docs.cj.com/docs/link-search">Link Search API</Anchor> is a REST API that enables you to find links in the CJ network based on desired criteria. Use this API to search for links by keywords, country, category, targeted area, relationship status (with the advertiser) or link type.
 
-The [Advertiser Lookup API](https://developers.cj.com/docs/rest-apis/advertiser-lookup) is a REST API that enables you to find detailed information regarding advertisers in the CJ Network. Use this API to find advertisers both joined and not joined with you, and find details about their programs.
+The <Anchor label="Advertiser Lookup API" target="_blank" href="https://docs.cj.com/docs/advertiser-lookup">Advertiser Lookup API</Anchor> is a REST API that enables you to find detailed information regarding advertisers in the CJ Network. Use this API to find advertisers both joined and not joined with you, and find details about their programs.
 
-The [Commission Detail API (Legacy)](https://developers.cj.com/docs/rest-apis/commission-detail) is a REST API that enables you to access real-time commission and item-detail data.
+The <Anchor label="Commission Detail API (Legacy)" target="_blank" href="https://docs.cj.com/docs/commission-detail-legacy">Commission Detail API (Legacy)</Anchor> is a REST API that enables you to access real-time commission and item-detail data.
 
 <div class="deprecation-reason-box">
   <div><span class="deprecation-reason-label">Deprecated:</span> The REST Commission Detail API has been deprecated and will be removed on June 1, 2019. Please us the <a href="https://developers.cj.com/graphql/reference/Commission%20Detail">GraphQL Commission Detail API</a> instead.</div>
