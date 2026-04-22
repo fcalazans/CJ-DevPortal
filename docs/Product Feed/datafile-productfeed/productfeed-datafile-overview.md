@@ -191,7 +191,7 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
   ]}
 />
 
-## Choosing the Right Feed Spec
+## Choosing the Right Feed Spec (TWO CHOICES FOR KEVIN)
 
 CJ accepts three feed formats. Choose the one that matches your product type:
 
