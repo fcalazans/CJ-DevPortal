@@ -5,8 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 This page covers how to build and submit an item list data file to CJ. Follow each step in order.
 
 ***
