@@ -5,8 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 This page walks through every step required to configure your 2-action program and submit a Concluded Action Data file to CJ. Complete each step in order before moving to the next.
 
 ***
