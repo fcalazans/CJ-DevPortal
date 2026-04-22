@@ -10,7 +10,9 @@ CJ's product feeds functionality allows you to submit feeds of your products and
 <PreflightNote
   items={[
     "Almost all CJ advertisers are eligible to create and submit a product feed. The only advertisers who are not eligible are those who have a gateway without redirect style integration. This integration is uncommon. However, if you are integrated via gateway without redirect and would like to submit a product feed, please contact the CJ Client Integration Team about changing your integration settings.",
-"If your feed file is larger than 4 GB, zip the file in `.zip` format before submitting. CJ does not accept files over 20 GB."
+    "If your feed file is larger than 4 GB, zip the file in `.zip` format before submitting. CJ does not accept files over 20 GB.",
+"No matter which transfer method you select, you must indicate the exact name of your product feed file when registering your feed. CJ uses this filename to identify your file in the data transfer system."
+
   ]}
 />
 
