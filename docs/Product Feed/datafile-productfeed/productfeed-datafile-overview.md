@@ -191,16 +191,6 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
   ]}
 />
 
-<IntegrationSteps>
-  <Step title="Case Sensitive & File Extension" description="The filename is case sensitive and must include the full file extension (e.g. myfeed.csv or myfeed.xml)." />
-
-  <Step title="Keep Filename Consistent" description="Your filename must remain consistent — do not include changing values such as date stamps." />
-
-  <Step title="HTTP/S URL Matching" description="If using HTTP/S, the filename doesn't need to appear in the URL, but must match the name of the file available at that URL." />
-
-  <Step title="Filename Mismatch Warning" description="If the submitted filename doesn't match your registration, your file will not be recognized and you will receive no import confirmation or results notification." badge="Warning" badgeColor="#ef4444" />
-</IntegrationSteps>
-
 ## Choosing the Right Feed Spec
 
 CJ accepts three feed formats. Choose the one that matches your product type:
