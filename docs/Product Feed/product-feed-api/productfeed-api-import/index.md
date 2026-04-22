@@ -5,14 +5,14 @@ hidden: true
 metadata:
   robots: index
 ---
-This feature is currently allowed for **Shopping** and **Finance** feeds only.
+This feature is currently available for **Shopping** and **Finance** feeds only, and allows Advertisers to import product feed data into CJ. 
 
-It allows Advertisers to import product feed data into CJ. Advertisers can perform mutations to create new products, modify existing products, remove products from their CJ Product Feed via the API. This is especially useful for advertisers who make frequent updates to their product catalogs in smaller volumes and can avoid sending full product feeds.
+Advertisers can perform mutations to create new products, modify existing products, and remove products from their CJ Product Feeds via the API. This is especially useful for advertisers who make frequent updates to their product catalogs in smaller volumes and can avoid sending full product feeds each time.
 
 <PreflightNote
   items={[
-    "Personal Access Token: You need to get Personal Access Token from CJ Developer Portal. If you already use a CJ personal access token for authentication, a new token need not be created.",
-    "CompanyId: You need CJ generated CompanyId. This will ensure you have the permission to query on behalf of that company."
+    "Personal Access Token: You will need to create a Personal Access Token on the CJ Developer Portal. If you already use a CJ personal access token for authentication, a new token does not need to be created.",
+    "CompanyId: You will need your CJ-provided companyId (CID) to ensure you have the permission to query on behalf of that company account."
   ]}
 />
 
@@ -358,7 +358,7 @@ curl 'https://ads.api.cj.com/query' \
 ```
 
 <Callout icon="🚧" theme="warn">
-  * Limit the request to max 1,000 products in 1 request to get a good response time of 1-2 seconds.
+  * Limit the request to max 1,000 products in 1 request to get a good response time of 1-2 seconds
   * Any volume of data higher than 1,000 should be broken down in chunks of 1000 products as multiple API requests to get a timely response
   * Call limit: 500 calls per 5 minutes.
 </Callout>
@@ -370,40 +370,49 @@ curl 'https://ads.api.cj.com/query' \
 </Accordion>
 
 <Accordion title="Is it mandatory to switch to this API from product feed files?" icon="">
-No. CJ Product Import API provides a faster & modernized way to send product feed data and it is optional for advertisers to utilize this benefit to send product feeds.
+  No. CJ Product Import API provides a faster & modernized way to send product feed data and it is optional for advertisers to utilize this benefit to send product feeds.
 </Accordion>
 
 <Accordion title="What do I need to start using the API to send products?" icon="">
-Personal Access Token and Ad ID
+  Personal Access Token and Ad ID
 </Accordion>
+
 <Accordion title="Should I register a new feed to use the API?" icon="">
-If you have been previously sending in a file and want to either switch to the API or use both file and API, then you don't need to register a new feed to use the API. You can use the existing Ad ID of the CJ Shopping Feed.
+  If you have been previously sending in a file and want to either switch to the API or use both file and API, then you don't need to register a new feed to use the API. You can use the existing Ad ID of the CJ Shopping Feed.
 </Accordion>
+
 <Accordion title="Where can I see my existing feed Ad ID?" icon="">
-CJ Account Campaigns> Ad Assets> Product Feeds
+  CJ Account Campaigns> Ad Assets> Product Feeds
 </Accordion>
+
 <Accordion title="Will my Shopping Product API updates be visible in my product feed within CJ Account Manager?" icon="">
-Updates to your Shopping Products will be visible in CJ Account Manager under Campaigns > Ad Assets >Products within few seconds after you receive a successful API response.
+  Updates to your Shopping Products will be visible in CJ Account Manager under Campaigns > Ad Assets >Products within few seconds after you receive a successful API response.
 </Accordion>
+
 <Accordion title="Will my Finance Product API updates be visible in my product feed within CJ Account Manager?" icon="">
-The information on your Finance Product Feeds will not be visible in the CJ Account Manager.
+  The information on your Finance Product Feeds will not be visible in the CJ Account Manager.
 </Accordion>
+
 <Accordion title="When should I use Product feed file versus Product Import via API?" icon="">
-* APIs and Product feed files are both effective ways to send the product data to CJ depending on your product feed volume.
-* If you have a low volume product feed, you can use the API for the first time import as well as subsequent imports with delta.
-* If you have a high-volume product feed updated frequently, we recommend you import the full product file first time through batch. Subsequent updates for the feed can be sent only via API.
+  * APIs and Product feed files are both effective ways to send the product data to CJ depending on your product feed volume.
+  * If you have a low volume product feed, you can use the API for the first time import as well as subsequent imports with delta.
+  * If you have a high-volume product feed updated frequently, we recommend you import the full product file first time through batch. Subsequent updates for the feed can be sent only via API.
 </Accordion>
+
 <Accordion title="Will my publishers be able to see the newly added products or updates to existing products?" icon="">
-Today, CJ Publishers can view the product feed information through multiple channels. Changes made to a Product Feed are visible on the CJ Account Manager , CJ Product Search API as well as Publisher Product Export feeds.
+  Today, CJ Publishers can view the product feed information through multiple channels. Changes made to a Product Feed are visible on the CJ Account Manager , CJ Product Search API as well as Publisher Product Export feeds.
 </Accordion>
+
 <Accordion title="Can I use the API for building custom applications?" icon="">
-Yes, integrating systems across businesses is a key benefit of any API. You can use the API to integrate with your internal product systems and automate the feed transfer process.
+  Yes, integrating systems across businesses is a key benefit of any API. You can use the API to integrate with your internal product systems and automate the feed transfer process.
 </Accordion>
+
 <Accordion title="What happens if I use both Batch files and APIs?" icon="">
-We do not recommend using both the methods simultaneously as it may overwrite the feed data.
+  We do not recommend using both the methods simultaneously as it may overwrite the feed data.
 </Accordion>
+
 <Accordion title="How many products can I send in one API request?" icon="">
-Please refer to section - Mutation Usage Caps/Limits to get the fastest API response.
+  Please refer to section - Mutation Usage Caps/Limits to get the fastest API response.
 </Accordion>
 
 ## Errors
