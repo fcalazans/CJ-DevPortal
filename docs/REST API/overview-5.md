@@ -19,8 +19,8 @@ The [Publisher Lookup API](https://developers.cj.com/docs/rest-apis/publisher-lo
 
 The [Commission Detail API (Legacy)](https://developers.cj.com/docs/rest-apis/commission-detail) is a REST API that enables you to access real-time commission and item-detail data.
 
-<Callout icon="❗️">
-  Deprecated: The REST Commission Detail API has been deprecated and will be removed on June 1, 2019. Please us the GraphQL Commission Detail API instead.
+<Callout icon="❗️" theme="error">
+  **Deprecated:** The REST Commission Detail API has been deprecated and will be removed on June 1, 2019. Please us the GraphQL Commission Detail API instead.
 </Callout>
 
 ## APIs For Publishers
