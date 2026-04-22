@@ -15,31 +15,21 @@ Advertisers can use this REST API to search for publishers within their program 
 
 ## Limits
 
-<br />
-
 **Call limit:** 25 calls per minute<br />
 **Call restrictions:** Advertisers only
 
-<br />
-
 ## Request
 
-<br />
-
 > `GET https<no-link>://publisher-lookup.api.cj.com/v2/joined-publisher-lookup`
->
-> <br />
 
 ### Sample Request
 
 This URL would be used to view all of your publishers who are located in the United States. Use the criteria below to customize a URL for your needs. See the [Authentication Overview](https://developers.cj.com/authentication/overview)  for information on how to authenticate API calls.
 
-<br />
+```
+curl -s XGET "https://publisher-lookup.api.cj.com/v2/joined-publisher-lookup?requestor-cid=4567&country=US" -H "Authorization: Bearer <your-personal-access-token>"
 
 ```
-```
-
-<br />
 
 ### Request Parameters
 
@@ -50,23 +40,13 @@ Refer to the following table for a list of request parameters. All parameter nam
 | requestor-cid  | Specify the CID of company for which you would like to make this request. You must be a member of the specified company.<br /><br />If you are a member of the specified company, you will be authorized to view data that that company is allowed to access.<br /><br />**THIS PARAMETER IS REQUIRED** |
 | date-accepted  | Date format: YYYY-MM-DD                                                                                                                                                                                                                                                                                 |
 | publisher-name | Searches for the joined publishers' name (spaces allowed).                                                                                                                                                                                                                                              |
-| country        | Searches for the country where the joined publisher is located by ISO country code                                                                                                                                                                                                                      |
-
-<br />
+| country        | Searches for the country where the joined publisher is located by ISO country cod                                                                                                                                                                                                                       |
 
 ## Response
 
-<br />
-
-<br />
-
 ### Sample Response
 
-<br />
-
 Refer to the following sample XML response.
-
-<br />
 
 ```xml
 <cj-api>
@@ -114,11 +94,8 @@ Refer to the following sample XML response.
 </cj-api>
 ```
 
-<br />
-
 ### Response Elements
 
-   
 The following response fields get returned in XML for joined publishers that meet the request parameters.
 
 | Element Name        | Description                                                                                                                                                                                                                                                                                                                                                   |
@@ -172,3 +149,5 @@ The HTTP Response Code for the following errors is **400**.
 | "Only positive value is allowed for pid."                                                                              | Negative PID specified.                                                       |
 | "Only 'yes' is allowed."                                                                                               | Invalid special incentive specified (only "yes" case-insensitive is allowed). |
 | "Publisher Name has to be greater than 3 characters."                                                                  | Less than 3 characters are specified for publisher name.                      |
+
+<br />
