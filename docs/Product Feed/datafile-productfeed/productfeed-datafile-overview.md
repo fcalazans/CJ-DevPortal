@@ -206,6 +206,12 @@ CJ accepts three feed formats. Choose the one that matches your product type:
 
 <DataFileUpload />
 
+<br />
+
+## Transferring Large Files
+
+If your feed file is larger than 4 GB, zip the file in `.zip` format before submitting. CJ does not accept files over 20 GB.
+
 ## Sample Feed Files
 
 Download and reference these sample files when building your feed:
@@ -232,12 +238,6 @@ Each feed has a split button with the following options:
 | **Reset Password**   | Resets the CJ SFTP password. All registered users on **all** of your SFTP subscriptions will receive an email with the new credentials.                                                                                                                                      |
 
 > **Warning:** Resetting your SFTP password resets the password for all subscriptions using SFTP — not just product feeds. Review all subscriptions under **Account > ADMIN > Subscriptions** before resetting. Resetting cannot be undone and passwords cannot be retrieved by CJ.
-
-## Transferring Large Files
-
-If your feed file is larger than 4 GB, zip the file in `.zip` format before submitting. CJ does not accept files over 20 GB.
-
-***
 
 ## Filename Requirements
 
