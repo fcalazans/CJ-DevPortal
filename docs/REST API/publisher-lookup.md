@@ -24,7 +24,7 @@ Advertisers can use this REST API to search for publishers within their program 
 
 ### Sample Request
 
-This URL would be used to view all of your publishers who are located in the United States. Use the criteria below to customize a URL for your needs. See the [Authentication Overview](https://developers.cj.com/authentication/overview)  for information on how to authenticate API calls.
+This URL would be used to view all of your publishers who are located in the United States. Use the criteria below to customize a URL for your needs. See the <Anchor label="Authentication Overview" target="_blank" href="https://developers.cj.com/authentication/overview">Authentication Overview</Anchor>  for information on how to authenticate API calls.
 
 ```
 curl -s XGET "https://publisher-lookup.api.cj.com/v2/joined-publisher-lookup?requestor-cid=4567&country=US" -H "Authorization: Bearer <your-personal-access-token>"
