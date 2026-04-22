@@ -28,6 +28,12 @@ The Universal Tag is a lightweight JavaScript tag placed on your website pages. 
   </FeatureGrid>
 </SectionWhite>
 
+<PreflightNote
+  items={[
+    "only setup one of these solutions",
+  ]}
+/>
+
 # Integration Steps
 
 <IntegrationSteps>
