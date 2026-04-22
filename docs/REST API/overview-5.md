@@ -18,9 +18,10 @@ Some languages may have built-in utility methods for encoding URIs based on RFC 
 The [Publisher Lookup API](https://developers.cj.com/docs/rest-apis/publisher-lookup) is a REST API that enables you to get detailed information about the publishers that are joined to your program. Use this API to get detailed information about the publishers you're working with.
 
 The [Commission Detail API (Legacy)](https://developers.cj.com/docs/rest-apis/commission-detail) is a REST API that enables you to access real-time commission and item-detail data.
-<div class="deprecation-reason-box">
-    <div><span class="deprecation-reason-label">Deprecated:</span> The REST Commission Detail API has been deprecated and will be removed on June 1, 2019. Please us the <a href="https://developers.cj.com/graphql/reference/Commission%20Detail">GraphQL Commission Detail API</a> instead.</div>
-</div>
+
+<Callout icon="❗️">
+  Deprecated: The REST Commission Detail API has been deprecated and will be removed on June 1, 2019. Please us the GraphQL Commission Detail API instead.
+</Callout>
 
 ## APIs For Publishers
 
@@ -29,18 +30,19 @@ The [Link Search API](https://developers.cj.com/docs/rest-apis/link-search) is a
 The [Advertiser Lookup API](https://developers.cj.com/docs/rest-apis/advertiser-lookup) is a REST API that enables you to find detailed information regarding advertisers in the CJ Network. Use this API to find advertisers both joined and not joined with you, and find details about their programs.
 
 The [Commission Detail API (Legacy)](https://developers.cj.com/docs/rest-apis/commission-detail) is a REST API that enables you to access real-time commission and item-detail data.
+
 <div class="deprecation-reason-box">
-    <div><span class="deprecation-reason-label">Deprecated:</span> The REST Commission Detail API has been deprecated and will be removed on June 1, 2019. Please us the <a href="https://developers.cj.com/graphql/reference/Commission%20Detail">GraphQL Commission Detail API</a> instead.</div>
+  <div><span class="deprecation-reason-label">Deprecated:</span> The REST Commission Detail API has been deprecated and will be removed on June 1, 2019. Please us the <a href="https://developers.cj.com/graphql/reference/Commission%20Detail">GraphQL Commission Detail API</a> instead.</div>
 </div>
 
 The [Automated Offer Feed](https://developers.cj.com/docs/rest-apis/automated-offer-feed) via our Link Search API is a REST API that enables you to access specific credit card content, links and images from our financial advertisers.
 
 ## REST Errors For All APIs
 
-The HTTP Response Code for the following errors is __401__.
+The HTTP Response Code for the following errors is **401**.
 
-|Message	|Description |
-|:----|:-----|
-|None	|Incorrect resource URL|
-|"You must specify a developer key."|	No developer key specified
-|"Not Authenticated: xxxxxx" (where xxxxxx is the echo of the developer key used).	| Invalid developer key specified |
+| Message                                                                           | Description                     |
+| :-------------------------------------------------------------------------------- | :------------------------------ |
+| None                                                                              | Incorrect resource URL          |
+| "You must specify a developer key."                                               | No developer key specified      |
+| "Not Authenticated: xxxxxx" (where xxxxxx is the echo of the developer key used). | Invalid developer key specified |
