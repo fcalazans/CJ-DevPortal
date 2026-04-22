@@ -5,8 +5,6 @@ hidden: true
 metadata:
   robots: index
 ---
-<br />
-
 CJ's extension data transfer enables advertisers to extend large numbers of transactions at once, rather than extending them individually inside CJ Account Manager. This is useful when a program's correction window needs to be extended for transactions from a prior month, allowing more time for returns or other reconciliation activity to be processed before publishers are paid.
 
 Extension files must be processed by the **10th of the current month** for transactions that occurred in the prior calendar month. Submit your files as early as possible before this deadline to ensure successful and timely processing.
