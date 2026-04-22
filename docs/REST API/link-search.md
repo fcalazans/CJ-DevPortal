@@ -14,6 +14,7 @@ The Link Search Service is a REST API that enables publishers to find links base
 ## Limits
 
 **Call limit:** 25 calls per minute
+
 **Call restrictions:** Publishers only
 
 ## Request
