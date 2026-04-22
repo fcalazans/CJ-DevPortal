@@ -1,5 +1,5 @@
 ---
-title: Concurrent Tracking (Legacy)
+title: Concluded Action (Legacy)
 deprecated: false
 hidden: true
 metadata:
