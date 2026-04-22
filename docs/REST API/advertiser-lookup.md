@@ -18,11 +18,11 @@ The Advertiser Lookup API does contain some commission rate information for each
 
 **Call limit:** 25 calls per minute<br />
 **Call restrictions:** Publishers only
+# Request
 
-## Request
+> `GET https<no-link>://advertiser-lookup.api.cj.com/v2/advertiser-lookup`
 
-> GET https{'<no-link>'}://advertiser-lookup.api.cj.com/v2/advertiser-lookup
-
+## Sample Request
 ### Sample Request
 This sample request would be used to generate a list of all of your joined advertisers. Use the parameters below to customize a request for your needs. <br /> <br />
 
