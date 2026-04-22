@@ -344,7 +344,7 @@ export const APISetup = () => (
         <div className="api-step-num-col"><span className="api-step-num">03</span></div>
         <div className="api-step-content">
           <div className="api-step-title">Start making API requests</div>
-          <p className="api-step-desc">With your token in place, you can access the full range of CJ API features.</p>
+          <p className="api-step-desc">Using your token, you can access the full range of CJ API features.</p>
           <div className="api-features">
             {["New Orders", "Restatements", "Cancellations", "Product Feed"].map((f) => (
               <span key={f} className="api-feature-pill">{f}</span>
