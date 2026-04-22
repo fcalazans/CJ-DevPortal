@@ -14,8 +14,6 @@ CJ's product feeds functionality allows you to submit feeds of your products and
   ]}
 />
 
-<br />
-
 ***
 
 ## Registering Your Feed
