@@ -236,20 +236,11 @@ Download and reference these sample files when building your feed:
   { Action: "View Performance", Description: "Directs you to a performance report for that feed's link ID." },
   { Action: "Reset Password", Description: "Resets the CJ SFTP password. All registered users on all of your SFTP subscriptions will receive an email with the new credentials." },
 ]}
-/>
-
-To view and manage your product feeds, navigate to **Campaigns > Ad Assets > Product Feeds**. The table displays all of your product feeds including details and the last import date for each.
-
-Each feed has a split button with the following options:
-
-| Action               | Description                                                                                                                                                                                                                                                                  |
-| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Edit**             | Opens the Edit Feed page. Refer to the registration field table above to determine which fields are editable.                                                                                                                                                                |
-| **Delete**           | Removes all products in that feed from search results and archives the product feed ad. Publishers may continue to host links from the feed — clicks will redirect to the Archive URL. It may take up to 24 hours for products to be removed completely from search results. |
-| **View Performance** | Directs you to a performance report for that feed's link ID.                                                                                                                                                                                                                 |
-| **Reset Password**   | Resets the CJ SFTP password. All registered users on **all** of your SFTP subscriptions will receive an email with the new credentials.                                                                                                                                      |
+  />
 
 > **Warning:** Resetting your SFTP password resets the password for all subscriptions using SFTP — not just product feeds. Review all subscriptions under **Account > ADMIN > Subscriptions** before resetting. Resetting cannot be undone and passwords cannot be retrieved by CJ.
+
+<br />
 
 ## Filename Requirements
 
