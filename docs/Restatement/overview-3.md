@@ -25,9 +25,8 @@ For every restatement that successfully processes, Commission Detail reports wil
 
 **What you can restate**:
 
-* Commissionable orders only
-* Orders that are not locked or closed
-* Orders from any original tracking method
+* **CJ Referred Events** - Commissionable events only
+* **Must be in lifecyle** - Orders that are not locked or closed
 
 **What you cannot change**:
 
@@ -45,7 +44,7 @@ For every restatement that successfully processes, Commission Detail reports wil
 
 # Open Ended Lifecycle
 
-<Callout icon="❗️">
+<Callout icon="❗️" theme="error">
   Only applicable for Travel accounts that have Open Ended Lifecycle enabled.
 </Callout>
 
