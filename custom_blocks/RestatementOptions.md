@@ -9,8 +9,6 @@ export const RestatementsOptions = ({
 }) => (
   <>
     <style>{`
-      @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap');
-
       /* ─── Root ──────────────────────────────────────────── */
       .ro-root {
         font-family: DM Sans, sans-serif;
@@ -250,9 +248,10 @@ export const RestatementsOptions = ({
   </>
 );
 
+
 <RestatementsOptions
-  apiHref="/docs/restatements-api"
+apiHref="/docs/restatements-api"
 fileHref="/docs/restatements-data-file"
- />
+/>
 
 <br />
