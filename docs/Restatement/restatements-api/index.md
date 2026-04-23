@@ -30,3 +30,10 @@ metadata:
     - CJ enterprise ID requirements
   robots: index
 ---
+# API Endpoints
+
+<APIEndpoints />
+
+# API Token
+
+<ApiSetup />
