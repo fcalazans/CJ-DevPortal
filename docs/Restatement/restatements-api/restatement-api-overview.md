@@ -11,7 +11,7 @@ Restatements **overwrite** the existing order—CJ does not calculate deltas. Fi
 
 For every restatement that successfully processes, Commission Detail reports will include two new records with two unique commission IDs — one as a full reversal of the prior state, and one representing the new state of the order.
 
-<Callout icon="🚧">
+<Callout icon="🚧" theme="warn">
 
 </Callout>
 
@@ -49,7 +49,9 @@ For every restatement that successfully processes, Commission Detail reports wil
 
 ## Open-Ended Lifecycle
 
-<br />
+<OpenEndedLifecycle />
+
+c
 
 ## API Endpoints
 
