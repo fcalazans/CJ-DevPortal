@@ -34,7 +34,7 @@ The Universal Tag is a lightweight JavaScript tag placed on your website pages. 
   ]}
 />
 
-<Callout icon="🚧" theme="warn">
+<Callout icon="🚧">
   If your website uses a CSP, add the following domains to your allowlist:
 
   <CSPDomains domains={["mczbf.com", "sjwoe.com", "cj.dotomi.com", "emjcd.com", "idsync.rlcdn.com", ".cj.com"]} />
