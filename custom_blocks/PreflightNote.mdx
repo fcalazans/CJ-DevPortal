@@ -1,7 +1,7 @@
 ---
 name: PreflightNote
 ---
-export const PreflightNote = ({ items }) => (
+export const PreflightNote = ({ items, title = "Before You Implement" }) => (
   <>
     <style>{`
       .preflight {
@@ -17,18 +17,15 @@ export const PreflightNote = ({ items }) => (
         border-color: rgba(67, 97, 238, 0.3);
         border-left-color: #4361ee;
       }
-
       .preflight__header {
         display: flex;
         align-items: center;
         gap: 6px;
         margin-bottom: 6px;
       }
-
       .preflight__icon {
         font-size: 12px;
       }
-
       .preflight__title {
         font-size: 11px;
         font-weight: 600;
@@ -40,7 +37,6 @@ export const PreflightNote = ({ items }) => (
       html[data-color-mode="dark"] .preflight__title {
         color: #93c5fd;
       }
-
       .preflight__list {
         margin: 0;
         padding-left: 16px;
@@ -48,7 +44,6 @@ export const PreflightNote = ({ items }) => (
         flex-direction: column;
         gap: 4px;
       }
-
       .preflight__item {
         font-size: 12px;
         color: #555555;
@@ -59,11 +54,10 @@ export const PreflightNote = ({ items }) => (
         color: #94a3b8;
       }
     `}</style>
-
     <div className="preflight">
       <div className="preflight__header">
         <span className="preflight__icon">📋</span>
-        <span className="preflight__title">Before You Implement</span>
+        <span className="preflight__title">{title}</span>
       </div>
       <ul className="preflight__list">
         {items.map((item, index) => (
@@ -75,10 +69,6 @@ export const PreflightNote = ({ items }) => (
 );
 
 <PreflightNote
-  items={[
-    "Place the Site Tag Data script before the CJ Tag Script, as high on the page as possible and ideally within the <head> tags.",
-    "Replace all placeholder values with your actual data. Brackets are for illustration only and should not appear in your final code.",
-    "Your enterpriseId will be provided by your CJ Client Integration team, who will also verify your final tag configuration.",
-    "Code examples are provided for reference only and may not be compatible with all shopping carts or platforms. CJ does not guarantee their accuracy for your specific setup."
-  ]}
+  title="Before You Test"
+  items={["..."]}
 />
