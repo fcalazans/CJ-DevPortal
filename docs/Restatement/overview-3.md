@@ -35,13 +35,6 @@ For every restatement that successfully processes, Commission Detail reports wil
 * **Commissionable status** — A non-commissionable order cannot become commissionable via restatement; submit it as a new order instead
 * **Publisher attribution** — You can include a `cjevent` value, but the system ignores it if changed from the original
 
-Constraints
-
-* <br />
-* Please limit submissions to a maximum of 10,000 orders at a time.
-* <br />
-* **Open-ended locking** orders must include `Status` = `Pended` or `Accepted`
-
 <Callout icon="⚠️" theme="warn">
   **Failure condition:** If a restatement includes attributes that would make a commissionable order non-commissionable (e.g., an excluded coupon code), the restatement fails and the order remains unchanged.
 </Callout>
