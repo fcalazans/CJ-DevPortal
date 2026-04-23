@@ -51,8 +51,6 @@ For every restatement that successfully processes, Commission Detail reports wil
 
 <OpenEndedLifecycle />
 
-c
-
 ## API Endpoints
 
 <APIEndpoints />
