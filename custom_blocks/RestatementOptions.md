@@ -250,4 +250,9 @@ export const RestatementsOptions = ({
   </>
 );
 
-<RestatementOptions />
+<RestatementsOptions
+  apiHref="/docs/restatements-api"
+fileHref="/docs/restatements-data-file"
+ />
+
+<br />
