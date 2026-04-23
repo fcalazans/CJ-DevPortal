@@ -259,7 +259,7 @@ Download and reference these sample files when building your feed:
 
 ```mermaid
 flowchart LR 
- A --- B[fa:fa-spinner B] 
+ Test --- Test1[fa:fa-spinner B] 
  B --> C[fa:fa-check C] 
  B --> D[fa:fa-ban D]
 ```
