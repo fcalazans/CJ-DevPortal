@@ -49,6 +49,4 @@ For every restatement that successfully processes, Commission Detail reports wil
   Only applicable for Travel accounts that have Open Ended Lifecycle enabled.
 </Callout>
 
-<OpenEndedLifecycle />
-
 <br />
