@@ -11,6 +11,7 @@ This guide walks you through validating that the CJ Universal Tag is firing corr
 ***
 
 <PreflightNote
+	title="Before you deploy"
   items={[
     "The Universal Tag (Site Page Tag and Conversion Tag) must be implemented on your site before testing.",
     "You will need a browser with developer tools (Chrome, Firefox, Safari, or Edge).",
