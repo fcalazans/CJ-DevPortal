@@ -8,6 +8,7 @@ metadata:
 CJ's product feeds functionality allows you to submit feeds of your products and their details to CJ. This enables publishers to find and promote your products on their sites. It also enables you to access rich product-level data about the products you are selling.
 
 <PreflightNote
+	title="Testing title"
   items={[
     "Almost all CJ advertisers are eligible to create and submit a product feed. The only advertisers who are not eligible are those who have a gateway without redirect style integration. This integration is uncommon. However, if you are integrated via gateway without redirect and would like to submit a product feed, please contact the CJ Client Integration Team about changing your integration settings.",
 
