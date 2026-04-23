@@ -14,10 +14,6 @@ metadata:
   ]}
 />
 
-## Open-Ended Lifecycle
-
-<OpenEndedLifecycle />
-
 ## API Endpoints
 
 <APIEndpoints />
