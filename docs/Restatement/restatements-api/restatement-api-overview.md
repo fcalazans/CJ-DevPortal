@@ -14,17 +14,13 @@ metadata:
   ]}
 />
 
-## Open-Ended Lifecycle
-
-<OpenEndedLifecycle />
-
-## API Endpoints
-
-<APIEndpoints />
-
-## API Token
+# How to get an API Token
 
 <ApiSetup />
+
+# API Endpoints
+
+<APIEndpoints />
 
 <br />
 
