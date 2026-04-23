@@ -25,7 +25,7 @@ For every restatement that successfully processes, Commission Detail reports wil
 
 **What you can restate**:
 
-* **CJ Referred Events** - Commissionable events only
+* **CJ referred events** - Commissionable events only
 * **Must be in lifecycle** - Orders that are not locked or closed
 
 **What you cannot change**:
