@@ -34,7 +34,7 @@ The Universal Tag is a lightweight JavaScript tag placed on your website pages. 
   ]}
 />
 
-<Callout icon="🚧">
+<Callout icon="🚧" theme="warn">
   If your website uses a CSP, add the following domains to your allowlist:
 
   <CSPDomains domains={["mczbf.com", "sjwoe.com", "cj.dotomi.com", "emjcd.com", "idsync.rlcdn.com", ".cj.com"]} />
@@ -53,14 +53,6 @@ The Universal Tag is a lightweight JavaScript tag placed on your website pages. 
 
   <Step title="Testing & QA" description="Work with your CJ Client Integration Engineer to validate that tags are firing correctly and dynamic values are accurate." href="https://docs.cj.com/docs/testing-validation" />
 </IntegrationSteps>
-
-# CSP Whitelist
-
-<SectionWhite anchor="csp">
-  If your website uses a CSP, add the following domains to your allowlist:
-
-  <CSPDomains domains={["mczbf.com", "sjwoe.com", "cj.dotomi.com", "emjcd.com", "idsync.rlcdn.com", ".cj.com"]} />
-</SectionWhite>
 
 # Concurrent Tracking
 
