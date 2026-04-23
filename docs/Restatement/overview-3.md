@@ -45,6 +45,10 @@ For every restatement that successfully processes, Commission Detail reports wil
 
 # Open Ended Lifecycle
 
+<Callout icon="🚧" theme="warn">
+  Only applicable for Travel accounts that have Open Ended Lifecycle enabled.
+</Callout>
+
 <OpenEndedLifecycle />
 
 <br />
