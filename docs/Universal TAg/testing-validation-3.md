@@ -14,7 +14,7 @@ This guide walks you through validating that the CJ Universal Tag is firing corr
   title="Before you test"
   items={[
     "The Universal Tag (Site Page Tag and Conversion Tag) must be implemented on your site before testing.",
-    "Recommend testing in an Incognito browser/clear all cookies before testing.",
+    "Recommend testing in an Incognito browser or clear all cookies before testing.",
     "Have your CJ Enterprise ID, Action Tracker ID, and Tag ID on hand to verify it appears in network payloads.",
     "Disable any ad blockers that may suppress requests."
   ]}
