@@ -14,8 +14,6 @@ metadata:
   ]}
 />
 
-<br />
-
 ## Open-Ended Lifecycle
 
 <OpenEndedLifecycle />
