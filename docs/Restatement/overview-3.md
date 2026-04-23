@@ -13,11 +13,12 @@ Restatements **overwrite** the existing order—CJ does not calculate deltas. Fi
 For every restatement that successfully processes, Commission Detail reports will include two new records with two unique commission IDs — one as a full reversal of the prior state, and one representing the new state of the order.
 
 <PreflightNote
+	title="Notes for Restatements."
   items={[
     "Update times cannot be in the future",
     "Please limit submissions to a maximum of 10,000 orders at a time.",
     "There is no limit to the number of times an advertiser can modify an individual order. Keep in mind that every order change reflects as two additional records tied to that order in Commission Detail reporting and publishers' reporting.",
-    "Open-ended locking orders must include `Status` = `Pended` or `Accepted`"
+    "**Open-ended locking** orders must include `Status` = `Pended` or `Accepted`"
   ]}
 />
 
@@ -25,8 +26,9 @@ For every restatement that successfully processes, Commission Detail reports wil
 
 **What you can restate**:
 
-* **CJ referred events** - Commissionable events only
-* **Must be in lifecycle** - Orders that are not locked or closed
+* Commissionable orders only
+* Orders that are not locked or closed
+* Orders from any original tracking method
 
 **What you cannot change**:
 
@@ -41,13 +43,5 @@ For every restatement that successfully processes, Commission Detail reports wil
 # How to send restatements
 
 <RestatementOptions />
-
-# Open Ended Lifecycle
-
-<Callout icon="🚧">
-  Only applicable for Travel accounts that have Open Ended Lifecycle enabled.
-</Callout>
-
-<OpenEndedLifecycle />
 
 <br />
