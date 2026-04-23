@@ -23,7 +23,7 @@ For every restatement that successfully processes, Commission Detail reports wil
 
 # Rules for using restatements
 
-**What you can restate**: 
+**What you can restate**:
 
 * Commissionable orders only
 * Orders that are not locked or closed
@@ -38,3 +38,9 @@ For every restatement that successfully processes, Commission Detail reports wil
 <Callout icon="⚠️" theme="warn">
   **Failure condition:** If a restatement includes attributes that would make a commissionable order non-commissionable (e.g., an excluded coupon code), the restatement fails and the order remains unchanged.
 </Callout>
+
+# How to send restatements
+
+<RestatementOptions />
+
+<br />
