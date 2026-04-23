@@ -256,10 +256,3 @@ Download and reference these sample files when building your feed:
 > **Warning:** Resetting your SFTP password resets the password for all subscriptions using SFTP — not just product feeds. Review all subscriptions under **Account > ADMIN > Subscriptions** before resetting. Resetting cannot be undone and passwords cannot be retrieved by CJ.
 
 <br />
-
-```mermaid
-flowchart LR 
- Test --- Test1[fa:fa-spinner B] 
- B --> C[fa:fa-check C] 
- B --> D[fa:fa-ban D]
-```
