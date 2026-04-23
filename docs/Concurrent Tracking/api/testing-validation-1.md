@@ -16,6 +16,30 @@ metadata:
 
 ***
 
+# How to get a CJ Test Link
+
+<GetTestLink />
+
+# Testing Scenarios
+
+<TestingScenarios />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
+<br />
+
 ## Error Validation Order
 
 CJ's Tracking API processes errors in a specific hierarchy. Fix errors in the following order:
