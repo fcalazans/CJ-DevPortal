@@ -24,7 +24,15 @@ metadata:
 
 <TestingScenarios />
 
+# If you are live, use test endpoint, or if onboarding use live end point
+
 <br />
+
+# Check the API Response and ensure valid submissionId is returning at the minimum
+
+<br />
+
+# If there are additional errors, please reach out to a Client Integration Engineer (click here to submit a support ticket)
 
 <br />
 
