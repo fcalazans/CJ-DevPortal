@@ -13,7 +13,7 @@ Restatements **overwrite** the existing order—CJ does not calculate deltas. Fi
 For every restatement that successfully processes, Commission Detail reports will include two new records with two unique commission IDs — one as a full reversal of the prior state, and one representing the new state of the order.
 
 <PreflightNote
-	title="Notes for Restatements."
+  title="Notes for Restatements"
   items={[
     "Update times cannot be in the future",
     "Please limit submissions to a maximum of 10,000 orders at a time.",
