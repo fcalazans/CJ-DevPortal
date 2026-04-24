@@ -80,9 +80,9 @@ export const RestatementsOptions = ({
         align-self: stretch;
       }
       .ro-card:hover {
-        border-color: #b2d8d6;
+        border-color: #dddddd;
         background: #f8fafc;
-        box-shadow: 0 4px 16px rgba(2, 84, 80, 0.07);
+        box-shadow: 0 4px 16px rgba(61, 44, 125, 0.07);
         text-decoration: none !important;
       }
 
@@ -102,8 +102,8 @@ export const RestatementsOptions = ({
         align-items: center;
         justify-content: center;
         flex-shrink: 0;
-        background: #e8f4f3;
-        border: 1px solid #b2d8d6;
+        background: #f2f0f9;
+        border: 1px solid #dddddd;
       }
       .ro-arrow {
         color: #cbd5e1;
@@ -112,7 +112,7 @@ export const RestatementsOptions = ({
         flex-shrink: 0;
       }
       .ro-card:hover .ro-arrow {
-        color: #025450;
+        color: #3d2c7d;
         transform: translateX(2px);
       }
 
@@ -151,9 +151,9 @@ export const RestatementsOptions = ({
         font-family: DM Mono, monospace;
         font-size: 10px;
         font-weight: 500;
-        color: #025450;
-        background: #e8f4f3;
-        border: 1px solid #b2d8d6;
+        color: #3d2c7d;
+        background: #f2f0f9;
+        border: 1px solid #dddddd;
         padding: 2px 8px;
         border-radius: 4px;
         white-space: nowrap;
@@ -165,14 +165,14 @@ export const RestatementsOptions = ({
       html[data-color-mode="dark"] .ro-or-vline      { background: rgba(51, 65, 85, 0.5); }
       html[data-color-mode="dark"] .ro-or-badge      { background: #0f172a; border-color: rgba(51, 65, 85, 0.6); color: #64748b; }
       html[data-color-mode="dark"] .ro-card          { background: #1e293b; border-color: rgba(51, 65, 85, 0.6); }
-      html[data-color-mode="dark"] .ro-card:hover    { background: #273548; border-color: #b2d8d6; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3); }
-      html[data-color-mode="dark"] .ro-icon-ring     { background: rgba(2, 84, 80, 0.2); border-color: rgba(2, 84, 80, 0.4); }
+      html[data-color-mode="dark"] .ro-card:hover    { background: #273548; border-color: #a0bff5; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3); }
+      html[data-color-mode="dark"] .ro-icon-ring     { background: rgba(61, 44, 125, 0.2); border-color: rgba(61, 44, 125, 0.4); }
       html[data-color-mode="dark"] .ro-option-num    { color: #64748b; }
       html[data-color-mode="dark"] .ro-card-title    { color: #e2e8f0; }
       html[data-color-mode="dark"] .ro-card-desc     { color: #94a3b8; }
-      html[data-color-mode="dark"] .ro-tag           { background: rgba(2, 84, 80, 0.2); border-color: rgba(2, 84, 80, 0.35); color: #2dd4bf; }
+      html[data-color-mode="dark"] .ro-tag           { background: rgba(61, 44, 125, 0.2); border-color: rgba(61, 44, 125, 0.35); color: #a0bff5; }
       html[data-color-mode="dark"] .ro-arrow         { color: rgba(51, 65, 85, 0.7); }
-      html[data-color-mode="dark"] .ro-card:hover .ro-arrow { color: #2dd4bf; }
+      html[data-color-mode="dark"] .ro-card:hover .ro-arrow { color: #a0bff5; }
     `}</style>
 
     <div className="ro-root">
@@ -191,10 +191,10 @@ export const RestatementsOptions = ({
           <div className="ro-card-top">
             <div className="ro-icon-ring">
               <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                <rect x="2" y="4" width="16" height="12" rx="2" stroke="#025450" strokeWidth="1.3"/>
-                <path d="M7 8 L5 10 L7 12" stroke="#025450" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round"/>
-                <path d="M13 8 L15 10 L13 12" stroke="#025450" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round"/>
-                <path d="M11 7 L9 13" stroke="#025450" strokeWidth="1.3" strokeLinecap="round"/>
+                <rect x="2" y="4" width="16" height="12" rx="2" stroke="#3d2c7d" strokeWidth="1.3"/>
+                <path d="M7 8 L5 10 L7 12" stroke="#3d2c7d" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round"/>
+                <path d="M13 8 L15 10 L13 12" stroke="#3d2c7d" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round"/>
+                <path d="M11 7 L9 13" stroke="#3d2c7d" strokeWidth="1.3" strokeLinecap="round"/>
               </svg>
             </div>
             <svg className="ro-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none">
@@ -223,9 +223,9 @@ export const RestatementsOptions = ({
           <div className="ro-card-top">
             <div className="ro-icon-ring">
               <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                <path d="M5 3 H12 L16 7 V17 A1 1 0 0 1 15 18 H5 A1 1 0 0 1 4 17 V4 A1 1 0 0 1 5 3 Z" stroke="#025450" strokeWidth="1.3" strokeLinejoin="round"/>
-                <path d="M12 3 V7 H16" stroke="#025450" strokeWidth="1.3" strokeLinejoin="round"/>
-                <path d="M7 11 H13 M7 14 H11" stroke="#025450" strokeWidth="1.2" strokeLinecap="round"/>
+                <path d="M5 3 H12 L16 7 V17 A1 1 0 0 1 15 18 H5 A1 1 0 0 1 4 17 V4 A1 1 0 0 1 5 3 Z" stroke="#3d2c7d" strokeWidth="1.3" strokeLinejoin="round"/>
+                <path d="M12 3 V7 H16" stroke="#3d2c7d" strokeWidth="1.3" strokeLinejoin="round"/>
+                <path d="M7 11 H13 M7 14 H11" stroke="#3d2c7d" strokeWidth="1.2" strokeLinecap="round"/>
               </svg>
             </div>
             <svg className="ro-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none">
@@ -253,5 +253,8 @@ export const RestatementsOptions = ({
 apiHref="/docs/restatements-api"
 fileHref="/docs/restatements-data-file"
 />
+
+<br />
+
 
 <br />
