@@ -23,7 +23,7 @@ export const NeedHelp = ({ ticketUrl = "/docs/submit-a-support-ticket" }) => (
         border-color: rgba(51, 65, 85, 0.6);
       }
       .nh-text {
-        font-size: 13px;
+        font-size: 15px;
         color: #475569;
         margin: 0;
       }
@@ -32,7 +32,7 @@ export const NeedHelp = ({ ticketUrl = "/docs/submit-a-support-ticket" }) => (
       }
       .nh-btn {
         font-family: DM Sans, sans-serif;
-        font-size: 12px;
+        font-size: 14px;
         font-weight: 500;
         color: #1966da;
         text-decoration: none;
