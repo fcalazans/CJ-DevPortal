@@ -84,8 +84,80 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
       },
     },
   ]}
-    />
+  />
 
+
+<Image align="center" src="https://files.readme.io/33aa4518c3e92bf855845cb65134b49e2b0c6f1af455d6e18d4dd15805d1a629-Product_Feed_Screenshot_2.png" />
+
+## Choosing the Right Feed Spec (TWO CHOICES FOR KEVIN)
+
+CJ accepts three feed formats. Choose the one that matches your product type:
+
+| Feed                          | Best For                                                                              | Examples                                                               |
+| ----------------------------- | ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| **Shopping (Google Format)**  | Retail advertisers selling physical products with unique SKUs that ship to a customer | Apparel, electronics, housewares, car parts, cosmetics, software       |
+| **CJ Travel and Experiences** | Advertisers selling products that depend on a time and/or location                    | Hotels, vacations, cruises, concert tickets, restaurants, local events |
+| **Finance**                   | Finance vertical advertisers                                                          | Credit cards, mortgages, deposits                                      |
+
+***
+
+<br />
+
+<FeatureGrid>
+  <TrackingMethod icon="🛍️" title="Shopping (Google Format)" href="https://docs.cj.com/docs/shopping-google-format" description="Best for retail advertisers selling physical products with unique SKUs that ship to a customer. Examples: apparel, electronics, housewares, car parts, cosmetics, software." />
+
+  <TrackingMethod icon="✈️" title="CJ Travel and Experiences" href="https://docs.cj.com/docs/travel-experiences-feed" description="Best for advertisers selling products that depend on a time and/or location. Examples: hotels, vacations, cruises, concert tickets, restaurants, local events." />
+
+  <TrackingMethod icon="💳" title="Finance" description="Best for finance vertical advertisers. Examples: credit cards, mortgages, deposits." href="https://docs.cj.com/docs/finance-feed/" />
+</FeatureGrid>
+
+<PreflightNote
+  items={[
+   "If your feed file is larger than 4 GB, zip the file in `.zip` format before submitting. CJ does not accept files over 20 GB.",
+    "No matter which transfer method you select, you must indicate the exact name of your product feed file when registering your feed. CJ uses this filename to identify your file in the data transfer system.",
+"The filename is **case sensitive** and must include the full file extension (e.g. `myfeed.csv` or `myfeed.xml`).",
+"Your filename must remain consistent — do not include changing values such as date stamps.",
+"If you are using HTTP/S, the filename does not need to appear in the URL. However, it must match the name of the file available at that URL.",
+"If the filename of the file you submit does not match the filename on your registration, your file will not be recognized and you will receive no import confirmation or results notification.",
+  ]}
+/>
+
+## How to Upload
+
+<DataFileUpload />
+
+<br />
+
+## Sample Feed Files
+
+Download and reference these sample files when building your feed:
+
+| Feed                                 | Download                                                                                                                                        |
+| ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Shopping Feed (all fields)           | [ShoppingFeedSample_csv.csv](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/ShoppingFeedSample_csv.csv)                                 |
+| Shopping Feed (required fields only) | [Shopping Feed Sample – Required Fields.csv](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/Shopping+Feed+Sample+-+Required+Fields.csv) |
+| Travel Experiences Feed              | [TravelExperiencesFeedSample_csv.csv](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/TravelExperiencesFeedSample_csv.csv)               |
+
+***
+
+## Managing Your Feeds
+
+<AdvancedTable
+  data={[
+  { Action: "Edit", Description: "Opens the Edit Feed page. Refer to the registration field table above to determine which fields are editable." },
+  { Action: "Delete", Description: "Removes all products in that feed from search results and archives the product feed ad. Publishers may continue to host links from the feed..." },
+  { Action: "View Performance", Description: "Directs you to a performance report for that feed's link ID." },
+  { Action: "Reset Password", Description: "Resets the CJ SFTP password. All registered users on all of your SFTP subscriptions will receive an email with the new credentials." },
+]}
+/>
+
+> **Warning:** Resetting your SFTP password resets the password for all subscriptions using SFTP — not just product feeds. Review all subscriptions under **Account > ADMIN > Subscriptions** before resetting. Resetting cannot be undone and passwords cannot be retrieved by CJ.
+
+<br />
+
+<br />
+
+<br />
 
 <ExpandableParamTable
   params={[
@@ -257,67 +329,3 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
     },
   ]}
 />
-
-## Choosing the Right Feed Spec (TWO CHOICES FOR KEVIN)
-
-CJ accepts three feed formats. Choose the one that matches your product type:
-
-| Feed                          | Best For                                                                              | Examples                                                               |
-| ----------------------------- | ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
-| **Shopping (Google Format)**  | Retail advertisers selling physical products with unique SKUs that ship to a customer | Apparel, electronics, housewares, car parts, cosmetics, software       |
-| **CJ Travel and Experiences** | Advertisers selling products that depend on a time and/or location                    | Hotels, vacations, cruises, concert tickets, restaurants, local events |
-| **Finance**                   | Finance vertical advertisers                                                          | Credit cards, mortgages, deposits                                      |
-
-***
-
-<br />
-
-<FeatureGrid>
-  <TrackingMethod icon="🛍️" title="Shopping (Google Format)" href="https://docs.cj.com/docs/shopping-google-format" description="Best for retail advertisers selling physical products with unique SKUs that ship to a customer. Examples: apparel, electronics, housewares, car parts, cosmetics, software." />
-
-  <TrackingMethod icon="✈️" title="CJ Travel and Experiences" href="https://docs.cj.com/docs/travel-experiences-feed" description="Best for advertisers selling products that depend on a time and/or location. Examples: hotels, vacations, cruises, concert tickets, restaurants, local events." />
-
-  <TrackingMethod icon="💳" title="Finance" description="Best for finance vertical advertisers. Examples: credit cards, mortgages, deposits." href="https://docs.cj.com/docs/finance-feed/" />
-</FeatureGrid>
-
-<PreflightNote
-  items={[
-   "If your feed file is larger than 4 GB, zip the file in `.zip` format before submitting. CJ does not accept files over 20 GB.",
-    "No matter which transfer method you select, you must indicate the exact name of your product feed file when registering your feed. CJ uses this filename to identify your file in the data transfer system.",
-"The filename is **case sensitive** and must include the full file extension (e.g. `myfeed.csv` or `myfeed.xml`).",
-"Your filename must remain consistent — do not include changing values such as date stamps.",
-"If you are using HTTP/S, the filename does not need to appear in the URL. However, it must match the name of the file available at that URL.",
-"If the filename of the file you submit does not match the filename on your registration, your file will not be recognized and you will receive no import confirmation or results notification.",
-  ]}
-/>
-
-## How to Upload
-
-<DataFileUpload />
-
-<br />
-
-## Sample Feed Files
-
-Download and reference these sample files when building your feed:
-
-| Feed                                 | Download                                                                                                                                        |
-| ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Shopping Feed (all fields)           | [ShoppingFeedSample_csv.csv](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/ShoppingFeedSample_csv.csv)                                 |
-| Shopping Feed (required fields only) | [Shopping Feed Sample – Required Fields.csv](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/Shopping+Feed+Sample+-+Required+Fields.csv) |
-| Travel Experiences Feed              | [TravelExperiencesFeedSample_csv.csv](https://image.hi.cj.com/lib/fe2d11747364047f7c1272/m/1/TravelExperiencesFeedSample_csv.csv)               |
-
-***
-
-## Managing Your Feeds
-
-<AdvancedTable
-  data={[
-  { Action: "Edit", Description: "Opens the Edit Feed page. Refer to the registration field table above to determine which fields are editable." },
-  { Action: "Delete", Description: "Removes all products in that feed from search results and archives the product feed ad. Publishers may continue to host links from the feed..." },
-  { Action: "View Performance", Description: "Directs you to a performance report for that feed's link ID." },
-  { Action: "Reset Password", Description: "Resets the CJ SFTP password. All registered users on all of your SFTP subscriptions will receive an email with the new credentials." },
-]}
-/>
-
-> **Warning:** Resetting your SFTP password resets the password for all subscriptions using SFTP — not just product feeds. Review all subscriptions under **Account > ADMIN > Subscriptions** before resetting. Resetting cannot be undone and passwords cannot be retrieved by CJ.
