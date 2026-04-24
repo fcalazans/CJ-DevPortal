@@ -55,7 +55,7 @@ export const DataFileUpload = () => (
         width: 32px;
         height: 32px;
         border-radius: 50%;
-        background: #025450;
+        background: #3d2c7d;
         color: #fff;
         font-family: DM Mono, monospace;
         font-size: 12px;
@@ -66,8 +66,8 @@ export const DataFileUpload = () => (
         flex-shrink: 0;
       }
       html[data-color-mode="dark"] .dfu-num {
-        background: #5eead4;
-        color: #0f172a;
+        background: #a0bff5;
+        color: #ffffff;
       }
 
       .dfu-text {
@@ -97,17 +97,17 @@ export const DataFileUpload = () => (
         font-family: DM Mono, monospace;
         font-size: 10px;
         font-weight: 500;
-        color: #025450;
-        background: #e8f4f3;
-        border: 1px solid #b2d8d6;
+        color: #3d2c7d;
+        background: #f2f0f9;
+        border: 1px solid #dddddd;
         padding: 2px 7px;
         border-radius: 4px;
         white-space: nowrap;
       }
       html[data-color-mode="dark"] .dfu-breadcrumb {
-        color: #5eead4;
-        background: rgba(2, 84, 80, 0.2);
-        border-color: rgba(94, 234, 212, 0.3);
+        color: #a0bff5;
+        background: rgba(61, 44, 125, 0.2);
+        border-color: rgba(160, 191, 245, 0.3);
       }
 
       .dfu-sftp {
@@ -155,17 +155,17 @@ export const DataFileUpload = () => (
         font-family: DM Mono, monospace;
         font-size: 11px;
         font-weight: 600;
-        color: #025450;
-        background: #e8f4f3;
-        border: 1px solid #b2d8d6;
+        color: #3d2c7d;
+        background: #f2f0f9;
+        border: 1px solid #dddddd;
         border-radius: 4px;
         padding: 2px 6px;
         line-height: 1;
       }
       html[data-color-mode="dark"] .dfu-sftp-num {
-        color: #5eead4;
-        background: rgba(2, 84, 80, 0.2);
-        border-color: rgba(94, 234, 212, 0.3);
+        color: #a0bff5;
+        background: rgba(61, 44, 125, 0.2);
+        border-color: rgba(160, 191, 245, 0.3);
       }
 
       .dfu-sftp-content {
@@ -221,9 +221,9 @@ export const DataFileUpload = () => (
         margin-top: 8px;
         font-size: 11px;
         font-weight: 600;
-        color: #025450;
-        background: #e8f4f3;
-        border: 1px solid #b2d8d6;
+        color: #1966da;
+        background: #f4f8ff;
+        border: 1px solid #dddddd;
         padding: 5px 10px;
         border-radius: 5px;
         text-decoration: none !important;
@@ -231,34 +231,34 @@ export const DataFileUpload = () => (
         transition: background 0.15s ease, border-color 0.15s ease;
       }
       .dfu-sftp-link:hover {
-        background: #d1ece9;
-        border-color: #025450;
-        color: #025450;
+        background: #e8f0fd;
+        border-color: #1966da;
+        color: #1966da;
       }
       html[data-color-mode="dark"] .dfu-sftp-link {
-        color: #5eead4;
-        background: rgba(2, 84, 80, 0.2);
-        border-color: rgba(94, 234, 212, 0.3);
+        color: #a0bff5;
+        background: rgba(25, 102, 218, 0.15);
+        border-color: rgba(25, 102, 218, 0.3);
       }
       html[data-color-mode="dark"] .dfu-sftp-link:hover {
-        background: rgba(2, 84, 80, 0.35);
-        border-color: #5eead4;
-        color: #99f6e4;
+        background: rgba(25, 102, 218, 0.25);
+        border-color: #a0bff5;
+        color: #a0bff5;
       }
 
       .dfu-sftp-code {
         font-family: DM Mono, monospace;
         font-size: 11px;
-        color: #025450;
-        background: #e8f4f3;
-        border: 1px solid #b2d8d6;
+        color: #3d2c7d;
+        background: #f2f0f9;
+        border: 1px solid #dddddd;
         padding: 2px 6px;
         border-radius: 3px;
       }
       html[data-color-mode="dark"] .dfu-sftp-code {
-        color: #5eead4;
-        background: rgba(2, 84, 80, 0.2);
-        border-color: rgba(94, 234, 212, 0.3);
+        color: #a0bff5;
+        background: rgba(61, 44, 125, 0.2);
+        border-color: rgba(160, 191, 245, 0.3);
       }
     `}</style>
 
