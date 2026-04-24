@@ -1,7 +1,7 @@
 ---
 name: StepList
 ---
-export const StepList = ({ steps, color = "#92400e" }) => (
+export const StepList = ({ steps, color = "#3d2c7d" }) => (
   <div className="step-list">
     {steps.map(({ n, body }, i, arr) => (
       <div key={n} className="step-list__item">
@@ -21,7 +21,7 @@ export const StepList = ({ steps, color = "#92400e" }) => (
 );
 
 <StepList
-  color="#025450"
+  color="#3d2c7d"
   steps={[
     { n: "1", body: <>Within the <strong>Tags</strong> tab, click <code className="step-list__code">New</code>.</> },
     { n: "2", body: <></> },
