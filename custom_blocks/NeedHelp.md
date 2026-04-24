@@ -12,11 +12,11 @@ export const NeedHelp = ({ ticketUrl = "/docs/how-to-submit-a-support-ticket" })
         border: 1px solid #dddddd;
         border-left: 3px solid #1966da;
         border-radius: 10px;
-        padding: 20px 24px;
+        padding: 12px 16px;
         display: flex;
         align-items: center;
         justify-content: space-between;
-        gap: 24px;
+        gap: 16px;
         flex-wrap: wrap;
         margin-bottom: 24px;
       }
@@ -28,11 +28,11 @@ export const NeedHelp = ({ ticketUrl = "/docs/how-to-submit-a-support-ticket" })
       .nh-left {
         display: flex;
         align-items: center;
-        gap: 14px;
+        gap: 10px;
       }
       .nh-avatar {
-        width: 36px;
-        height: 36px;
+        width: 28px;
+        height: 28px;
         border-radius: 50%;
         background: #f4f8ff;
         border: 1px solid #dddddd;
@@ -46,8 +46,8 @@ export const NeedHelp = ({ ticketUrl = "/docs/how-to-submit-a-support-ticket" })
         border-color: rgba(187, 187, 187, 0.2);
       }
       .nh-title {
-        margin: 0 0 2px;
-        font-size: 14px;
+        margin: 0 0 1px;
+        font-size: 13px;
         font-weight: 600;
         color: #222222;
         font-family: DM Sans, sans-serif;
@@ -57,7 +57,7 @@ export const NeedHelp = ({ ticketUrl = "/docs/how-to-submit-a-support-ticket" })
       }
       .nh-text {
         margin: 0;
-        font-size: 13px;
+        font-size: 12px;
         color: #656565;
         font-family: DM Sans, sans-serif;
       }
@@ -68,9 +68,9 @@ export const NeedHelp = ({ ticketUrl = "/docs/how-to-submit-a-support-ticket" })
         background: #1966da;
         color: #ffffff;
         border: none;
-        border-radius: 8px;
-        padding: 9px 18px;
-        font-size: 13px;
+        border-radius: 6px;
+        padding: 7px 14px;
+        font-size: 12px;
         font-weight: 500;
         text-decoration: none;
         white-space: nowrap;
@@ -91,7 +91,7 @@ export const NeedHelp = ({ ticketUrl = "/docs/how-to-submit-a-support-ticket" })
     <div className="nh-card">
       <div className="nh-left">
         <div className="nh-avatar">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1966da" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#1966da" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
             <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
           </svg>
         </div>
