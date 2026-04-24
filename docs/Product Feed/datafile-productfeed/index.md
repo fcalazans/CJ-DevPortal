@@ -33,6 +33,8 @@ CJ's product feeds functionality allows you to submit feeds of your products and
 
 To register a new product feed, navigate within your CJ account to **Campaigns > AD ASSETS > Product Feeds**. If this is your first product feed, you will see an introduction page. Click **Register Feed** to access the feed registration form. Complete all fields and click **Register Feed** to be taken back to the Feeds page.
 
+<Image align="center" src="https://files.readme.io/86bf91692be1aa32d880ae16f7c86e91f3f8cf23812caee7da4a22df287979f4-Product_Feed_Screenshot_1.png" />
+
 <ExpandableParamTable
   params={[
     {
