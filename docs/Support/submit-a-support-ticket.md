@@ -6,6 +6,81 @@ icon: far fa-money-check-pen
 metadata:
   robots: index
 ---
+---
+title: Submit a Support Ticket
+deprecated: false
+hidden: true
+icon: far fa-money-check-pen
+metadata:
+  robots: index
+---
+
+import React from 'react';
+
+export const AfterSubmit = ({ items }) => (
+  <>
+    <style>{`
+      .as-wrap {
+        font-family: DM Sans, sans-serif;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        border: 1px solid #dddddd;
+        border-radius: 10px;
+        overflow: hidden;
+        margin-bottom: 24px;
+      }
+      html[data-color-mode="dark"] .as-wrap {
+        border-color: rgba(187,187,187,0.2);
+      }
+      .as-item {
+        padding: 18px 20px;
+        background: #ffffff;
+        border-right: 1px solid #dddddd;
+      }
+      .as-item:last-child { border-right: none; }
+      html[data-color-mode="dark"] .as-item {
+        background: #1e293b;
+        border-right-color: rgba(187,187,187,0.15);
+      }
+      .as-icon {
+        font-size: 20px;
+        color: #656565;
+        margin-bottom: 10px !important;
+        display: block;
+      }
+      html[data-color-mode="dark"] .as-icon { color: #bbbbbb; }
+      .as-title {
+        font-size: 13px !important;
+        font-weight: 600 !important;
+        color: #222222 !important;
+        margin: 0 0 5px !important;
+        padding: 0 !important;
+      }
+      html[data-color-mode="dark"] .as-title { color: #f6f6f6 !important; }
+      .as-desc {
+        font-size: 12px !important;
+        color: #656565 !important;
+        line-height: 1.6 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      html[data-color-mode="dark"] .as-desc { color: #bbbbbb !important; }
+    `}</style>
+
+    <div className="as-wrap">
+      {items.map((item, i) => (
+        <div key={i} className="as-item">
+          <i className={`${item.icon} as-icon`} />
+          <p className="as-title">{item.title}</p>
+          <p className="as-desc">{item.description}</p>
+        </div>
+      ))}
+    </div>
+  </>
+);
+
+---
+
 If your issue isn't covered by the documentation, submit a support request through CJ Account Manager. If you have a dedicated CJ contact or agency, you can also reach out to them directly.
 
 <PreflightNote
@@ -27,64 +102,31 @@ If your issue isn't covered by the documentation, submit a support request throu
 
 # Writing a Good Support Request
 
-A well-written request gets resolved faster. Use the guidance below for each field.
+A well-written request gets resolved faster. Fill in each field as follows:
 
-<ExpandableParamTable
-  params={[
-    {
-      name: "Subject Line",
-      description: "A concise, specific description of your issue. Avoid generic phrases.",
-      required: "Required",
-      expandable: true,
-      details: {
-        examples: [
-          { value: "API authentication error on campaign creation" },
-          { value: "Conversion tag not firing on checkout confirmation page" },
-          { value: "Commission report showing incorrect order values" },
-        ],
-        note: "Avoid subject lines like 'Help needed' or 'Issue with CJ' — these slow down routing to the right team.",
-      },
-    },
-    {
-      name: "Description",
-      description: "A full account of the issue including what you were trying to do, what happened, and any error messages.",
-      required: "Required",
-      expandable: true,
-      details: {
-        note: "Include: what you were trying to accomplish, the steps you took before the issue occurred, any error messages or unexpected behavior, and your browser or system information if relevant.",
-      },
-    },
-    {
-      name: "Case Reason",
-      description: "The category that best describes your issue, selected from the dropdown in the support form.",
-      required: "Required",
-      expandable: false,
-    },
-    {
-      name: "Email Address(es) to CC",
-      description: "Additional stakeholders who should receive updates on your case.",
-      required: "Optional",
-      expandable: false,
-    },
-  ]}
-/>
+- **Subject Line** — Write a specific, one-line description of the issue. Good examples: *"API authentication error on campaign creation"* or *"Conversion tag not firing on checkout confirmation page."* Avoid vague phrases like "Help needed" — these slow down routing to the right team.
+- **Description** — Describe what you were trying to accomplish, the steps you took before the issue occurred, any error messages or unexpected behavior you saw, and your browser or system information if relevant.
+- **Case Reason** — Select the category from the dropdown that best matches your issue. This routes your case to the correct support team.
+- **Email Address(es) to CC** — Add any additional stakeholders who should receive updates. This field is optional.
 
 # After You Submit
 
-<FeatureGrid>
-  <FeatureWhite
-    icon={<i className="fa-regular fa-folder-open" style={{fontSize:"26px", color:"#656565"}} />}
-    title="Track Your Case"
-    description="Access My Cases in the CJ Support Center at any time to check the status of your open and resolved requests."
-  />
-  <FeatureWhite
-    icon={<i className="fa-regular fa-envelope" style={{fontSize:"26px", color:"#656565"}} />}
-    title="Email Notifications"
-    description="You will receive email updates when your case status changes or when the support team responds."
-  />
-  <FeatureWhite
-    icon={<i className="fa-regular fa-clock" style={{fontSize:"26px", color:"#656565"}} />}
-    title="Response Times"
-    description="Response times vary based on case priority and complexity. Including detailed information and attachments upfront reduces back-and-forth."
-  />
-</FeatureGrid>
+<AfterSubmit
+  items={[
+    {
+      icon: "fa-regular fa-folder-open",
+      title: "Track your case",
+      description: "Access My Cases in the CJ Support Center at any time to check the status of your open and resolved requests.",
+    },
+    {
+      icon: "fa-regular fa-envelope",
+      title: "Email notifications",
+      description: "You will receive email updates when your case status changes or when the support team responds.",
+    },
+    {
+      icon: "fa-regular fa-clock",
+      title: "Response times",
+      description: "Response times vary by case priority and complexity. Detailed descriptions and attachments reduce back-and-forth.",
+    },
+  ]}
+/>
