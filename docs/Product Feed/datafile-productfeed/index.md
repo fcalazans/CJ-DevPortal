@@ -109,13 +109,12 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
       expandable: false,
     },
   ]}
-  />
-
+/>
 
 <Image align="center" border={true} src="https://files.readme.io/bf4eed9d585a008662310f409d5bf15627b34439e811b4e352db95bf123aaffd-Product_Feed_Screenshot_3.png" className="border" />
 
 <ExpandableParamTable
-params={[
+  params={[
 {
       name: "Delivery Method",
       description: "The method you will use to send your feed to CJ.",
@@ -132,8 +131,95 @@ params={[
       },
     },
   ]}
-
   />
+
+<Image align="center" src="https://files.readme.io/889142327da488ae9acc3628b3659d73a40189d1a7eb612f25bb162745e28bb4-Product_Feed_Screenshot_4.png" />
+
+<ExpandableParamTable
+params={[
+    {
+      name: "Format",
+      description: "The format of the feed you will be submitting.",
+      required: "Required",
+      expandable: true,
+      details: {
+        note: "Not editable after the feed is created. See 'Choosing the Right Feed Spec' below.",
+        allowedValues: [
+          { value: "Shopping (Google Format)" },
+          { value: "CJ Travel and Experiences" },
+          { value: "Finance" },
+        ],
+      },
+    },
+    {
+      name: "Field to Use for Item Level Commissioning",
+      description: "Identifies which column to use to populate product lists for item level commissioning. Only use this field if you already have product lists established in your account.",
+      required: "Optional",
+      expandable: false,
+    },
+    {
+      name: "Target Country",
+      description: "The primary country where your products are available for sale or to be shipped to.",
+      required: "Required",
+      expandable: true,
+      details: {
+        note: "Not editable after the feed is created.",
+      },
+    },
+    {
+      name: "Currency",
+      description: "The currency that the prices in your feed are displayed in.",
+      required: "Required",
+      expandable: true,
+      details: {
+        note: "Not editable after the feed is created.",
+        examples: [{ value: "USD" }, { value: "EUR" }, { value: "GBP" }],
+      },
+    },
+    {
+      name: "Content Language",
+      description: "The language that the content of your file is presented in.",
+      required: "Required",
+      expandable: true,
+      details: {
+        note: "Not editable after the feed is created. See the 'Languages' section in Errors & Troubleshooting for supported values.",
+      },
+    },
+    {
+      name: "Data Format",
+      description: "The format you will use to send your product feed.",
+      required: "Required",
+      expandable: true,
+      details: {
+        allowedValues: [
+          { value: "CSV" },
+          { value: "Pipe delimited" },
+          { value: "Tab delimited" },
+          { value: "XML" },
+        ],
+      },
+    },
+    {
+      name: "Quoted Values (delimited files only)",
+      description: "Selecting 'Yes' treats all quotation marks as field enclosures — separating values or columns. Selecting 'No' treats quotation marks as literal characters in field content.",
+      required: "Optional",
+      expandable: true,
+      details: {
+        note: "Only select 'No' if you use quotation marks only in field content, never to separate values. If you use quotes in content AND to separate values, select 'Yes.' Most files should select 'Yes.'",
+      },
+    },
+    {
+      name: "Price Field Currency Format",
+      description: "The punctuation format used in price fields. Select the format that matches how you use commas and periods to separate thousands and decimals.",
+      required: "Required",
+      expandable: true,
+      details: {
+        note: "If you submit a price in a format other than the one you selected, pricing will be incorrect for publishers.",
+      },
+    },
+  ]}
+
+    />
 
 <br />
 
