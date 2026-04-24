@@ -10,13 +10,13 @@ export const CommissionableSubtotal = () => (
         display: inline-flex;
         align-items: center;
         gap: 6px;
-        background: #e8f4f3;
-        border: 1px solid #b2d8d6;
+        background: #f2f0f9;
+        border: 1px solid #dddddd;
         border-radius: 6px;
         padding: 4px 10px;
         font-size: 11px;
         font-weight: 600;
-        color: #025450;
+        color: #3d2c7d;
         letter-spacing: 0.06em;
         text-transform: uppercase;
         margin-bottom: 14px;
@@ -24,7 +24,7 @@ export const CommissionableSubtotal = () => (
       .cs-badge-dot {
         width: 6px; height: 6px;
         border-radius: 50%;
-        background: #025450;
+        background: #3d2c7d;
         display: inline-block;
       }
       .cs-headline {
@@ -78,9 +78,9 @@ export const CommissionableSubtotal = () => (
         line-height: 1.8;
         margin-bottom: 4px;
       }
-      .cs-formula-result { color: #34d399; font-weight: 500; }
+      .cs-formula-result { color: #007e4d; font-weight: 500; }
       .cs-formula-op { color: #64748b; }
-      .cs-formula-var { color: #7dd3fc; }
+      .cs-formula-var { color: #1966da; }
       .cs-formula-paren { color: #94a3b8; }
       .cs-formula-connector {
         font-family: 'DM Mono', monospace;
@@ -166,16 +166,16 @@ export const CommissionableSubtotal = () => (
         align-items: center;
         padding: 8px 0 0;
         margin-top: 4px;
-        border-top: 2px solid #025450;
+        border-top: 2px solid #3d2c7d;
       }
       .cs-example-total-key {
         font-size: 12px;
-        color: #025450;
+        color: #3d2c7d;
         font-weight: 600;
       }
       .cs-example-total-val {
         font-size: 12px;
-        color: #025450;
+        color: #3d2c7d;
         font-weight: 600;
         font-family: 'DM Mono', monospace;
       }
@@ -192,7 +192,7 @@ export const CommissionableSubtotal = () => (
       .cs-approach-card {
         background: #ffffff;
         border: 1px solid #e2e8f0;
-        border-top: 2px solid #025450;
+        border-top: 2px solid #3d2c7d;
         border-radius: 10px;
         padding: 14px 16px;
       }
@@ -213,12 +213,12 @@ export const CommissionableSubtotal = () => (
         display: flex;
         align-items: flex-start;
         gap: 10px;
-        background: #fffbeb;
-        border: 1px solid #fcd34d;
+        background: #fff8e6;
+        border: 1px solid #ffb121;
         border-radius: 10px;
         padding: 12px 14px;
         font-size: 12px;
-        color: #78350f;
+        color: #735400;
         line-height: 1.65;
       }
       .cs-note code {
@@ -332,8 +332,8 @@ export const CommissionableSubtotal = () => (
     {/* Caveat note */}
     <div className="cs-note">
       <svg style={{ flexShrink: 0, marginTop: "1px" }} width="16" height="16" viewBox="0 0 16 16" fill="none">
-        <circle cx="8" cy="8" r="7" stroke="#d97706" strokeWidth="1.4" />
-        <path d="M8 5v4M8 10.5v.5" stroke="#d97706" strokeWidth="1.5" strokeLinecap="round" />
+        <circle cx="8" cy="8" r="7" stroke="#735400" strokeWidth="1.4" />
+        <path d="M8 5v4M8 10.5v.5" stroke="#735400" strokeWidth="1.5" strokeLinecap="round" />
       </svg>
       <span>
         <strong>SKU-based commissioning caveat:</strong> If commissions differ by SKU, item-level discounts must be split correctly across each product. Consolidating everything into the order-level discount will result in inaccurate per-SKU commission calculations.
@@ -344,5 +344,8 @@ export const CommissionableSubtotal = () => (
 );
 
 <CommissionableSubtotal />
+
+<br />
+
 
 <br />
