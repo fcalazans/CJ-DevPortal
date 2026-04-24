@@ -22,16 +22,6 @@ metadata:
     - affiliate tag setup
   robots: index
 ---
-<PillGroup
-  pills={[
-    { label: "GTM Container Access", color: "#0369a1" },
-    { label: "3 Tags Required",      color: "#047857" },
-    { label: "CJ Credentials",       color: "#92400e" },
-  ]}
-  />
-
-***
-
 CJ Affiliate's integration through Google Tag Manager requires three tags
 hosted within your GTM container. The first is a hardcoded Custom HTML tag
 that calls CJ's tracking server. The second two use CJ's GTM tag template
