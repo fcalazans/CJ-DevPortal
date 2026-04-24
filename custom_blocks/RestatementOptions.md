@@ -12,12 +12,12 @@ export const RestatementsOptions = ({
       /* ─── Root ──────────────────────────────────────────── */
       .ro-root {
         font-family: DM Sans, sans-serif;
-        padding: 0 0 1rem;
+        padding: 0;
       }
 
       /* ─── Header ────────────────────────────────────────── */
       .ro-header {
-        margin-bottom: 20px;
+        margin-bottom: 12px;
       }
       .ro-header-title {
         font-size: 14px;
@@ -73,7 +73,7 @@ export const RestatementsOptions = ({
         text-decoration: none !important;
         border: 1px solid #e2e8f0;
         border-radius: 12px;
-        padding: 20px;
+        padding: 14px;
         background: #ffffff;
         transition: border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
         cursor: pointer;
@@ -92,7 +92,7 @@ export const RestatementsOptions = ({
         align-items: flex-start;
         justify-content: space-between;
         gap: 10px;
-        margin-bottom: 14px;
+        margin-bottom: 8px;
       }
       .ro-icon-ring {
         width: 40px;
@@ -138,7 +138,7 @@ export const RestatementsOptions = ({
         font-size: 12px;
         color: #475569;
         line-height: 1.6;
-        margin: 0 0 14px;
+        margin: 0 0 10px;
       }
 
       /* ─── Tag pills ─────────────────────────────────────── */
@@ -253,8 +253,6 @@ export const RestatementsOptions = ({
 apiHref="/docs/restatements-api"
 fileHref="/docs/restatements-data-file"
 />
-
-<br />
 
 
 <br />
