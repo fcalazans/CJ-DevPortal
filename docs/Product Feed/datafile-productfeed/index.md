@@ -289,10 +289,6 @@ Download and reference these sample files when building your feed:
 
 <br />
 
-<br />
-
-<br />
-
 <ExpandableParamTable
   params={[
     {
