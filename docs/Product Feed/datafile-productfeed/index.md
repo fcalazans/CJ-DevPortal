@@ -33,7 +33,7 @@ CJ's product feeds functionality allows you to submit feeds of your products and
 
 To register a new product feed, navigate within your CJ account to **Campaigns > AD ASSETS > Product Feeds**. If this is your first product feed, you will see an introduction page. Click **Register Feed** to access the feed registration form. Complete all fields and click **Register Feed** to be taken back to the Feeds page.
 
-<Image align="center" src="https://files.readme.io/86bf91692be1aa32d880ae16f7c86e91f3f8cf23812caee7da4a22df287979f4-Product_Feed_Screenshot_1.png" />
+<Image align="center" border={true} src="https://files.readme.io/86bf91692be1aa32d880ae16f7c86e91f3f8cf23812caee7da4a22df287979f4-Product_Feed_Screenshot_1.png" className="border" />
 
 <ExpandableParamTable
   params={[
@@ -86,9 +86,7 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
   ]}
 />
 
-<Image align="center" src="https://files.readme.io/33aa4518c3e92bf855845cb65134b49e2b0c6f1af455d6e18d4dd15805d1a629-Product_Feed_Screenshot_2.png" />
-
-<br />
+<Image align="center" border={true} src="https://files.readme.io/33aa4518c3e92bf855845cb65134b49e2b0c6f1af455d6e18d4dd15805d1a629-Product_Feed_Screenshot_2.png" className="border" />
 
 <br />
 
@@ -111,7 +109,37 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
       expandable: false,
     },
   ]}
-/>
+  />
+
+
+<Image align="center" border={true} src="https://files.readme.io/bf4eed9d585a008662310f409d5bf15627b34439e811b4e352db95bf123aaffd-Product_Feed_Screenshot_3.png" className="border" />
+
+<ExpandableParamTable
+params={[
+{
+      name: "Delivery Method",
+      description: "The method you will use to send your feed to CJ.",
+      required: "Required",
+      expandable: true,
+      details: {
+        allowedValues: [
+          { value: "POST to CJ SFTP" },
+          { value: "Fetch from your FTP" },
+          { value: "Fetch from your SFTP" },
+          { value: "Fetch from HTTP/S" },
+        ],
+        note: "See 'Transferring Your File' in the Errors & Troubleshooting page for details on each method.",
+      },
+    },
+  ]}
+
+  />
+
+<br />
+
+<br />
+
+<br />
 
 <br />
 
