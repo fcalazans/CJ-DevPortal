@@ -15,13 +15,13 @@ export const CJEventOverview = () => (
         display: inline-flex;
         align-items: center;
         gap: 6px;
-        background: #e8f4f3;
-        border: 1px solid #b2d8d6;
+        background: #f2f0f9;
+        border: 1px solid #dddddd;
         border-radius: 6px;
         padding: 4px 10px;
         font-size: 11px;
         font-weight: 600;
-        color: #025450;
+        color: #3d2c7d;
         letter-spacing: 0.06em;
         text-transform: uppercase;
         margin-bottom: 14px;
@@ -30,7 +30,7 @@ export const CJEventOverview = () => (
         width: 6px;
         height: 6px;
         border-radius: 50%;
-        background: #025450;
+        background: #3d2c7d;
         display: inline-block;
       }
       .cje-headline {
@@ -44,8 +44,8 @@ export const CJEventOverview = () => (
       .cje-headline code {
         font-family: 'DM Mono', monospace;
         font-size: 22px;
-        background: #e8f4f3;
-        color: #025450;
+        background: #f2f0f9;
+        color: #3d2c7d;
         padding: 2px 10px;
         border-radius: 5px;
       }
@@ -91,8 +91,8 @@ export const CJEventOverview = () => (
       }
       .cje-url-base { color: #94a3b8; }
       .cje-url-key {
-        background: #e8f4f3;
-        color: #025450;
+        background: #f2f0f9;
+        color: #3d2c7d;
         border-radius: 4px;
         padding: 1px 6px;
         font-weight: 500;
@@ -124,19 +124,19 @@ export const CJEventOverview = () => (
       .cje-card {
         background: #ffffff;
         border: 1px solid #e2e8f0;
-        border-top: 2px solid #025450;
+        border-top: 2px solid #3d2c7d;
         border-radius: 12px;
         padding: 16px;
         transition: box-shadow 0.15s ease, border-color 0.15s ease;
       }
       .cje-card:hover {
-        box-shadow: 0 4px 12px rgba(2, 84, 80, 0.08);
-        border-color: #b2d8d6;
+        box-shadow: 0 4px 12px rgba(61, 44, 125, 0.08);
+        border-color: #dddddd;
       }
       .cje-card-icon {
         width: 32px;
         height: 32px;
-        background: #e8f4f3;
+        background: #f2f0f9;
         border-radius: 8px;
         display: flex;
         align-items: center;
@@ -175,7 +175,7 @@ export const CJEventOverview = () => (
         width: 40px;
         height: 40px;
         border-radius: 50%;
-        background: #025450;
+        background: #3d2c7d;
         color: #fff;
         display: flex;
         align-items: center;
@@ -208,12 +208,12 @@ export const CJEventOverview = () => (
         display: flex;
         align-items: flex-start;
         gap: 10px;
-        background: #fffbeb;
-        border: 1px solid #fcd34d;
+        background: #fff8e6;
+        border: 1px solid #ffb121;
         border-radius: 10px;
         padding: 14px 16px;
         font-size: 13px;
-        color: #78350f;
+        color: #735400;
         line-height: 1.65;
         margin: 0 0 28px;
       }
@@ -245,16 +245,16 @@ export const CJEventOverview = () => (
         transition: background 0.15s ease, border-color 0.15s ease;
       }
       .cje-next-link:hover {
-        background: #e8f4f3;
-        border-color: #b2d8d6;
-        color: #025450;
+        background: #f2f0f9;
+        border-color: #dddddd;
+        color: #3d2c7d;
       }
       .cje-next-link-arrow {
         margin-left: auto;
         color: #94a3b8;
         font-size: 16px;
       }
-      .cje-next-link:hover .cje-next-link-arrow { color: #025450; }
+      .cje-next-link:hover .cje-next-link-arrow { color: #3d2c7d; }
       .cje-divider {
         border: none;
         border-top: 1px solid #e2e8f0;
