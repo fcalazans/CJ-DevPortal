@@ -129,14 +129,24 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
         ],
         note: "See 'Transferring Your File' in the Errors & Troubleshooting page for details on each method.",
       },
+},
+{
+      name: "File Name",
+      description: "The exact name of the file you will submit. CJ uses your file name to identify which incoming file belongs to your account.",
+      required: "Required",
+      expandable: true,
+      details: {
+        note: "Must include the file extension (e.g. filename.csv or filename.xml). Case sensitive. Must remain consistent — do not include changing values like timestamps.",
+      },
     },
-  ]}
-  />
 
-<Image align="center" src="https://files.readme.io/889142327da488ae9acc3628b3659d73a40189d1a7eb612f25bb162745e28bb4-Product_Feed_Screenshot_4.png" />
+  ]}
+/>
+
+<Image align="center" border={true} src="https://files.readme.io/889142327da488ae9acc3628b3659d73a40189d1a7eb612f25bb162745e28bb4-Product_Feed_Screenshot_4.png" className="border" />
 
 <ExpandableParamTable
-params={[
+  params={[
     {
       name: "Format",
       description: "The format of the feed you will be submitting.",
@@ -218,8 +228,7 @@ params={[
       },
     },
   ]}
-
-    />
+/>
 
 <br />
 
