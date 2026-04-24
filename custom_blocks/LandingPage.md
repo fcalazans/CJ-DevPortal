@@ -46,9 +46,9 @@ export const LandingPage = () => (
       html[data-color-mode="dark"] .lp-card-desc { color: #94a3b8; }
 
       .lp-tag { font-family: DM Mono, monospace; font-size: 10px; padding: 2px 7px; border-radius: 100px; white-space: nowrap; flex-shrink: 0; }
-      .lp-tag.required { background: #dcfce7; color: #166534; }
-      .lp-tag.conditional { background: #f1f5f9; color: #64748b; }
-      html[data-color-mode="dark"] .lp-tag.required { background: rgba(22,101,52,0.2); color: #4ade80; }
+      .lp-tag.required { background: #fff7f4; color: #d42617; }
+      .lp-tag.conditional { background: #f6f6f6; color: #656565; }
+      html[data-color-mode="dark"] .lp-tag.required { background: rgba(212,38,23,0.15); color: #f0887f; }
       html[data-color-mode="dark"] .lp-tag.conditional { background: rgba(51,65,85,0.4); color: #94a3b8; }
 
       .lp-divider { height: 0.5px; background: #e2e8f0; margin: 0 0 2.5rem; }
@@ -60,9 +60,9 @@ export const LandingPage = () => (
       .lp-support-text { font-size: 13px; color: #475569; }
       html[data-color-mode="dark"] .lp-support-text { color: #94a3b8; }
 
-      .lp-support-link { font-size: 13px; font-weight: 500; color: #025450; text-decoration: none; white-space: nowrap; }
+      .lp-support-link { font-size: 13px; font-weight: 500; color: #1966da; text-decoration: none; white-space: nowrap; }
       .lp-support-link:hover { text-decoration: underline; }
-      html[data-color-mode="dark"] .lp-support-link { color: #2dd4bf; }
+      html[data-color-mode="dark"] .lp-support-link { color: #6b9ff5; }
     `}</style>
 
     <div className="lp">
