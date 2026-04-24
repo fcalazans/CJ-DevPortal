@@ -61,6 +61,4 @@ name: TestingScenarios
     Click a CJ link as an existing customer and upgrade to a higher-tier plan (e.g., faster internet speed, more data).
 </Accordion>
 
-<br />
-
 > The scenarios on this page represent commonly tested situations for each vertical. They are not exhaustive —your account may have additional action trackers, custom parameters, or program-specific requirements that require further testing. Contact your CJ Integration Engineer for a complete list of scenarios specific to your account setup.
