@@ -32,7 +32,7 @@ export const DataFileExample = ({ verticals, title = "Orders Data File - Sample 
       <style>{`
         .odfp-wrapper {
           font-family: DM Sans, sans-serif;
-          border: 1px solid #e2e8f0;
+          border: 1px solid #dddddd;
           border-radius: 12px;
           overflow: hidden;
           background: #fff;
@@ -46,27 +46,38 @@ export const DataFileExample = ({ verticals, title = "Orders Data File - Sample 
         }
 
         .odfp-header {
-          background: #1966da;
+          background: #ffffff;
           padding: 16px 20px;
+          border-bottom: 1px solid #dddddd;
           display: flex;
           align-items: center;
           justify-content: space-between;
           gap: 12px;
           flex-wrap: wrap;
         }
+        html[data-color-mode="dark"] .odfp-header {
+          background: #1e293b;
+          border-bottom-color: rgba(51, 65, 85, 0.5);
+        }
 
         .odfp-header-title {
-          font-size: 13px;
-          font-weight: 600;
-          color: #fff;
-          letter-spacing: 0.01em;
+          font-size: 15px;
+          font-weight: 700;
+          color: #222222;
+          letter-spacing: -0.01em;
           margin-bottom: 2px;
+        }
+        html[data-color-mode="dark"] .odfp-header-title {
+          color: #f1f5f9;
         }
 
         .odfp-header-meta {
           font-size: 11px;
-          color: rgba(255,255,255,0.70);
+          color: #656565;
           font-family: DM Mono, monospace;
+        }
+        html[data-color-mode="dark"] .odfp-header-meta {
+          color: #94a3b8;
         }
 
         .odfp-tabs {
@@ -77,25 +88,35 @@ export const DataFileExample = ({ verticals, title = "Orders Data File - Sample 
 
         .odfp-tab {
           padding: 7px 18px;
-          border-radius: 6px;
-          font-size: 12px;
+          border-radius: 8px;
+          font-size: 13px;
           font-weight: 600;
           font-family: DM Sans, sans-serif;
           cursor: pointer;
-          border: 1px solid rgba(255,255,255,0.2);
-          background: transparent;
-          color: rgba(255,255,255,0.75);
+          border: 1px solid #dddddd;
+          background: #ffffff;
+          color: #656565;
           transition: all 0.15s ease;
-          letter-spacing: 0.02em;
+          letter-spacing: 0.01em;
         }
         .odfp-tab:hover {
-          border-color: rgba(255,255,255,0.4);
-          color: #fff;
+          border-color: #bbbbbb;
+          color: #222222;
         }
         .odfp-tab.is-active {
           border-color: #1966da;
-          background: #fff;
-          color: #1966da;
+          background: #1966da;
+          color: #ffffff;
+        }
+        html[data-color-mode="dark"] .odfp-tab {
+          background: #1e293b;
+          border-color: rgba(51, 65, 85, 0.5);
+          color: #94a3b8;
+        }
+        html[data-color-mode="dark"] .odfp-tab:hover {
+          background: #334155;
+          border-color: rgba(71, 85, 105, 0.6);
+          color: #e2e8f0;
         }
         html[data-color-mode="dark"] .odfp-tab.is-active {
           background: #6b9ff5;
@@ -105,26 +126,26 @@ export const DataFileExample = ({ verticals, title = "Orders Data File - Sample 
 
         .odfp-desc {
           padding: 10px 20px;
-          background: #f4f8ff;
+          background: #f6f6f6;
           border-bottom: 1px solid #dddddd;
           font-size: 12px;
-          color: #1966da;
+          color: #656565;
           display: flex;
           align-items: center;
           gap: 8px;
         }
         html[data-color-mode="dark"] .odfp-desc {
-          background: rgba(2, 84, 80, 0.15);
-          border-bottom-color: rgba(2, 84, 80, 0.3);
-          color: #6b9ff5;
+          background: rgba(51, 65, 85, 0.2);
+          border-bottom-color: rgba(51, 65, 85, 0.4);
+          color: #94a3b8;
         }
 
         .odfp-desc-icon {
           flex-shrink: 0;
-          stroke: #1966da;
+          stroke: #656565;
         }
         html[data-color-mode="dark"] .odfp-desc-icon {
-          stroke: #6b9ff5;
+          stroke: #94a3b8;
         }
 
         .odfp-fields {
@@ -154,12 +175,12 @@ export const DataFileExample = ({ verticals, title = "Orders Data File - Sample 
 
         .odfp-pill {
           font-family: DM Mono, monospace;
-          font-size: 11px;
-          padding: 3px 8px;
-          border-radius: 4px;
-          background: #f1f5f9;
-          color: #475569;
-          border: 1px solid #e2e8f0;
+          font-size: 12px;
+          padding: 5px 10px;
+          border-radius: 6px;
+          background: #ffffff;
+          color: #222222;
+          border: 1px solid #dddddd;
           cursor: default;
           white-space: nowrap;
           transition: all 0.15s ease;
@@ -167,8 +188,8 @@ export const DataFileExample = ({ verticals, title = "Orders Data File - Sample 
           position: relative;
         }
         .odfp-pill.is-highlighted {
-          background: #f4f8ff;
-          color: #1966da;
+          background: #1966da;
+          color: #ffffff;
           border-color: #1966da;
         }
         html[data-color-mode="dark"] .odfp-pill {
@@ -233,11 +254,11 @@ export const DataFileExample = ({ verticals, title = "Orders Data File - Sample 
           padding: 8px 14px;
           text-align: left;
           background: #f6f6f6;
-          color: #64748b;
-          font-weight: 600;
-          font-size: 11px;
-          border-bottom: 2px solid #e2e8f0;
-          border-right: 1px solid #edf2f7;
+          color: #222222;
+          font-weight: 700;
+          font-size: 12px;
+          border-bottom: 2px solid #dddddd;
+          border-right: 1px solid #dddddd;
           white-space: nowrap;
           cursor: default;
           transition: background 0.15s ease, color 0.15s ease;
@@ -262,7 +283,7 @@ export const DataFileExample = ({ verticals, title = "Orders Data File - Sample 
           background: #fff;
         }
         .odfp-row-odd {
-          background: #fafcfc;
+          background: #fafafa;
         }
         html[data-color-mode="dark"] .odfp-row-even {
           background: #0f172a;
@@ -273,9 +294,9 @@ export const DataFileExample = ({ verticals, title = "Orders Data File - Sample 
 
         .odfp-td {
           padding: 8px 14px;
-          border-bottom: 1px solid #edf2f7;
-          border-right: 1px solid #edf2f7;
-          color: #1e293b;
+          border-bottom: 1px solid #dddddd;
+          border-right: 1px solid #dddddd;
+          color: #222222;
           white-space: nowrap;
           transition: background 0.15s ease;
           font-size: 12px;
@@ -316,8 +337,8 @@ export const DataFileExample = ({ verticals, title = "Orders Data File - Sample 
           padding: 10px 20px;
           font-size: 12px;
           font-weight: 600;
-          color: #475569;
-          background: #f8fafc;
+          color: #656565;
+          background: #f6f6f6;
           cursor: pointer;
           list-style: none;
           display: flex;
