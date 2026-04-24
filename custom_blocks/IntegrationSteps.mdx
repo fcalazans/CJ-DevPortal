@@ -87,10 +87,10 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
           align-items: center;
           gap: 16px;
           padding: 16px 18px;
-          border-radius: 10px;
+          border-radius: 12px;
           background: #f6f6f6;
           border: 1px solid #dddddd;
-          transition: all 0.15s ease;
+          transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
           text-decoration: none !important;
           cursor: default;
         }
@@ -98,54 +98,34 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
           cursor: pointer;
         }
         .is-step:hover {
-          box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
-        }
-
-        /* Required step: Data Light background + Data Base number */
-        .is-step--required {
           background: #f2f0f9;
-          border-color: rgba(61, 44, 125, 0.2);
+          border-color: rgba(61, 44, 125, 0.25);
+          box-shadow: 0 2px 6px rgba(61, 44, 125, 0.06);
         }
-        .is-step--required .is-step-number {
+        .is-step:hover .is-step-number {
           background: #3d2c7d;
           color: #ffffff;
         }
-
-        /* Optional + Recommended: neutral gray background + charcoal number */
-        .is-step--optional,
-        .is-step--recommended {
-          background: #f6f6f6;
-          border-color: #dddddd;
-        }
-        .is-step--optional .is-step-number,
-        .is-step--recommended .is-step-number {
-          background: #374151;
-          color: #ffffff;
-        }
-
         html[data-color-mode="dark"] .is-step {
           background: #0f172a;
           border-color: rgba(51, 65, 85, 0.4);
         }
-        html[data-color-mode="dark"] .is-step--required {
+        html[data-color-mode="dark"] .is-step:hover {
           background: rgba(61, 44, 125, 0.15);
           border-color: rgba(61, 44, 125, 0.3);
         }
-        html[data-color-mode="dark"] .is-step--required .is-step-number {
+        html[data-color-mode="dark"] .is-step:hover .is-step-number {
           background: #5b45a0;
           color: #ffffff;
-        }
-        html[data-color-mode="dark"] .is-step--optional .is-step-number,
-        html[data-color-mode="dark"] .is-step--recommended .is-step-number {
-          background: #4b5563;
-          color: #e2e8f0;
         }
 
         .is-step-number {
           font-size: 12px;
           font-weight: 600;
+          color: #ffffff;
           font-family: DM Mono, monospace;
           text-decoration: none !important;
+          background: #374151;
           width: 36px;
           height: 36px;
           border-radius: 8px;
@@ -153,6 +133,11 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
           align-items: center;
           justify-content: center;
           flex-shrink: 0;
+          transition: background 0.15s ease;
+        }
+        html[data-color-mode="dark"] .is-step-number {
+          background: #4b5563;
+          color: #e2e8f0;
         }
 
         .is-step-content {
@@ -258,13 +243,10 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
             const Tag = step.href ? "a" : "div";
             const badgeLower = step.badge.toLowerCase();
             let badgeClass = "is-badge ";
-            let stepVariant = "is-step--optional";
             if (badgeLower === "required") {
               badgeClass += "is-badge-required";
-              stepVariant = "is-step--required";
             } else if (badgeLower === "recommended") {
               badgeClass += "is-badge-recommended";
-              stepVariant = "is-step--recommended";
             } else {
               badgeClass += "is-badge-optional";
             }
@@ -272,7 +254,7 @@ export const IntegrationSteps = ({ title = "Integration at a Glance", children }
             return (
               <Tag
                 key={step.number}
-                className={`is-step ${stepVariant}`}
+                className="is-step"
                 href={step.href || undefined}
                 target={step.href ? "_blank" : undefined}
                 rel={step.href ? "noopener noreferrer" : undefined}
