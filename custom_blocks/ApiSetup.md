@@ -74,17 +74,17 @@ export const APISetup = () => (
         font-family: DM Mono, monospace;
         font-size: 11px;
         font-weight: 600;
-        color: #025450;
-        background: #e8f4f3;
-        border: 1px solid #b2d8d6;
+        color: #3d2c7d;
+        background: #f2f0f9;
+        border: 1px solid #dddddd;
         border-radius: 4px;
         padding: 2px 6px;
         line-height: 1;
       }
       html[data-color-mode="dark"] .api-step-num {
-        color: #5eead4;
-        background: rgba(2, 84, 80, 0.2);
-        border-color: rgba(94, 234, 212, 0.3);
+        color: #a0bff5;
+        background: rgba(61, 44, 125, 0.2);
+        border-color: rgba(160, 191, 245, 0.3);
       }
 
       .api-step-content {
@@ -117,16 +117,16 @@ export const APISetup = () => (
       .api-step-desc code {
         font-family: DM Mono, monospace;
         font-size: 11px;
-        color: #025450;
-        background: #e8f4f3;
-        border: 1px solid #b2d8d6;
+        color: #3d2c7d;
+        background: #f2f0f9;
+        border: 1px solid #dddddd;
         padding: 1px 5px;
         border-radius: 3px;
       }
       html[data-color-mode="dark"] .api-step-desc code {
-        color: #5eead4;
-        background: rgba(2, 84, 80, 0.2);
-        border-color: rgba(94, 234, 212, 0.3);
+        color: #a0bff5;
+        background: rgba(61, 44, 125, 0.2);
+        border-color: rgba(160, 191, 245, 0.3);
       }
 
       .api-primary-link {
@@ -135,9 +135,9 @@ export const APISetup = () => (
         gap: 5px;
         font-size: 11px;
         font-weight: 600;
-        color: #025450;
-        background: #e8f4f3;
-        border: 1px solid #b2d8d6;
+        color: #1966da;
+        background: #f4f8ff;
+        border: 1px solid #dddddd;
         padding: 5px 10px;
         border-radius: 5px;
         text-decoration: none !important;
@@ -145,19 +145,19 @@ export const APISetup = () => (
         transition: background 0.15s ease, border-color 0.15s ease;
       }
       .api-primary-link:hover {
-        background: #d1ece9;
-        border-color: #025450;
-        color: #025450;
+        background: #e8f0fd;
+        border-color: #1966da;
+        color: #1966da;
       }
       html[data-color-mode="dark"] .api-primary-link {
-        color: #5eead4;
-        background: rgba(2, 84, 80, 0.2);
-        border-color: rgba(94, 234, 212, 0.3);
+        color: #a0bff5;
+        background: rgba(25, 102, 218, 0.15);
+        border-color: rgba(25, 102, 218, 0.3);
       }
       html[data-color-mode="dark"] .api-primary-link:hover {
-        background: rgba(2, 84, 80, 0.35);
-        border-color: #5eead4;
-        color: #99f6e4;
+        background: rgba(25, 102, 218, 0.25);
+        border-color: #a0bff5;
+        color: #a0bff5;
       }
 
       .api-secondary-link {
@@ -226,7 +226,7 @@ export const APISetup = () => (
         width: 8px;
         height: 8px;
         border-radius: 50%;
-        background: #025450;
+        background: #3d2c7d;
       }
 
       .api-code-lang {
@@ -257,18 +257,18 @@ export const APISetup = () => (
         display: flex;
         align-items: flex-start;
         gap: 8px;
-        background: #fffbeb;
-        border: 1px solid #fcd34d;
+        background: #fff8e6;
+        border: 1px solid #ffb121;
         border-radius: 6px;
         padding: 10px 12px;
         font-size: 11px;
-        color: #78350f;
+        color: #735400;
         line-height: 1.6;
       }
       html[data-color-mode="dark"] .api-warning {
-        background: rgba(245, 158, 11, 0.1);
-        border-color: rgba(245, 158, 11, 0.3);
-        color: #fbbf24;
+        background: rgba(255, 177, 33, 0.1);
+        border-color: rgba(255, 177, 33, 0.3);
+        color: #ffb121;
       }
 
       .api-features {
@@ -282,16 +282,16 @@ export const APISetup = () => (
         font-family: DM Mono, monospace;
         font-size: 11px;
         font-weight: 500;
-        color: #025450;
-        background: #e8f4f3;
-        border: 1px solid #b2d8d6;
+        color: #3d2c7d;
+        background: #f2f0f9;
+        border: 1px solid #dddddd;
         padding: 3px 9px;
         border-radius: 4px;
       }
       html[data-color-mode="dark"] .api-feature-pill {
-        color: #5eead4;
-        background: rgba(2, 84, 80, 0.2);
-        border-color: rgba(94, 234, 212, 0.3);
+        color: #a0bff5;
+        background: rgba(61, 44, 125, 0.2);
+        border-color: rgba(160, 191, 245, 0.3);
       }
     `}</style>
     <p className="api-sub">
