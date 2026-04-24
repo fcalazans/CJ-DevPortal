@@ -37,7 +37,7 @@ export const GetTestLink = () => (
         width: 28px;
         height: 28px;
         border-radius: 50%;
-        background: #025450;
+        background: #3d2c7d;
         color: #fff;
         font-family: 'DM Mono', monospace;
         font-size: 11px;
@@ -68,9 +68,9 @@ export const GetTestLink = () => (
         font-family: 'DM Mono', monospace;
         font-size: 10px;
         font-weight: 500;
-        color: #025450;
-        background: #e8f4f3;
-        border: 1px solid #b2d8d6;
+        color: #3d2c7d;
+        background: #f2f0f9;
+        border: 1px solid #dddddd;
         padding: 2px 7px;
         border-radius: 4px;
         white-space: nowrap;
@@ -88,11 +88,11 @@ export const GetTestLink = () => (
       .gtl-note code {
         font-family: 'DM Mono', monospace;
         font-size: 11px;
-        background: #e8f4f3;
-        color: #025450;
+        background: #f2f0f9;
+        color: #3d2c7d;
         padding: 1px 5px;
         border-radius: 3px;
-        border: 1px solid #b2d8d6;
+        border: 1px solid #dddddd;
       }
     `}</style>
 
