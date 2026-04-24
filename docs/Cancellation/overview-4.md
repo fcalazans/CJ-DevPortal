@@ -27,4 +27,8 @@ The `cancelOrders` mutation allows you to tell CJ that you want to cancel an exi
 
 # How to send cancellations
 
+<CancellationOptions />
+
+<br />
+
 # Open Ended Lifecycle
