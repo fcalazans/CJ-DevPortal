@@ -22,8 +22,6 @@ metadata:
     - CJ Network
   robots: index
 ---
-<br />
-
 Install and configure the CJ Network App on Shopify to enable affiliate tracking via a custom pixel — no code required.
 
 <PreflightNote
