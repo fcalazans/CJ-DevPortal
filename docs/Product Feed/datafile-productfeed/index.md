@@ -84,10 +84,36 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
       },
     },
   ]}
-  />
-
+/>
 
 <Image align="center" src="https://files.readme.io/33aa4518c3e92bf855845cb65134b49e2b0c6f1af455d6e18d4dd15805d1a629-Product_Feed_Screenshot_2.png" />
+
+<br />
+
+<br />
+
+<ExpandableParamTable
+  params={[
+    {
+      name: "Product Search Results and API",
+      description: "Select 'Yes' to make your products available to publishers searching in CJ Account Manager or the Product Search API. Select 'No' to make products unsearchable. Joined publishers can still export your full feed regardless of this setting.",
+      required: "Required",
+      expandable: true,
+      details: {
+        note: "Not editable after the feed is created. Selecting 'Yes' makes products visible to both joined and non-joined publishers. Many publishers use product search to discover new advertisers, so 'Yes' is strongly recommended.",
+        allowedValues: [{ value: "Yes" }, { value: "No" }],
+      },
+    },
+    {
+      name: "Publisher Group with Access to Feed Exports",
+      description: "Restrict which publishers can export your feed. Only joined publishers can subscribe to and export your full product feed.",
+      required: "Optional",
+      expandable: false,
+    },
+  ]}
+/>
+
+<br />
 
 ## Choosing the Right Feed Spec (TWO CHOICES FOR KEVIN)
 
