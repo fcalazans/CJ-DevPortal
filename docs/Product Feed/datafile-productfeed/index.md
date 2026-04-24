@@ -169,7 +169,7 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
     },
     {
       name: "Target Country",
-      description: "The primary country where your products are available for sale or to be shipped to.",
+      description: "The primary country where your products are available for sale or to be shipped to. Note if you have multiple target countries you must create a seperate product feed for each country",
       required: "Required",
       expandable: true,
       details: {
