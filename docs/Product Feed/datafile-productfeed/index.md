@@ -255,6 +255,7 @@ CJ accepts three feed formats. Choose the one that matches your product type:
 </FeatureGrid>
 
 <PreflightNote
+	title="Important notes before uploading"
   items={[
    "If your feed file is larger than 4 GB, zip the file in `.zip` format before submitting. CJ does not accept files over 20 GB.",
     "No matter which transfer method you select, you must indicate the exact name of your product feed file when registering your feed. CJ uses this filename to identify your file in the data transfer system.",
