@@ -44,9 +44,9 @@ export const TrackingStandards = () => (
       html[data-color-mode="dark"] .ts-req-name { color: #e2e8f0; }
 
       .ts-req-badge { font-family: DM Mono, monospace; font-size: 10px; padding: 2px 7px; border-radius: 100px; white-space: nowrap; }
-      .ts-req-badge.always { background: #dcfce7; color: #166534; }
-      .ts-req-badge.conditional { background: #f1f5f9; color: #64748b; }
-      html[data-color-mode="dark"] .ts-req-badge.always { background: rgba(22,101,52,0.2); color: #4ade80; }
+      .ts-req-badge.always { background: #fff7f4; color: #d42617; }
+      .ts-req-badge.conditional { background: #f6f6f6; color: #656565; }
+      html[data-color-mode="dark"] .ts-req-badge.always { background: rgba(212,38,23,0.15); color: #f0887f; }
       html[data-color-mode="dark"] .ts-req-badge.conditional { background: rgba(51,65,85,0.4); color: #94a3b8; }
 
       .ts-divider { display: flex; align-items: center; gap: 16px; margin: 2.5rem 0; }
@@ -69,9 +69,9 @@ export const TrackingStandards = () => (
       html[data-color-mode="dark"] .ts-standard-title { color: #f1f5f9; }
 
       .ts-standard-tag { font-family: DM Mono, monospace; font-size: 10px; padding: 3px 9px; border-radius: 100px; white-space: nowrap; flex-shrink: 0; margin-top: 2px; }
-      .ts-standard-tag.always { background: #dcfce7; color: #166534; }
-      .ts-standard-tag.conditional { background: #f1f5f9; color: #64748b; border: 0.5px solid #e2e8f0; }
-      html[data-color-mode="dark"] .ts-standard-tag.always { background: rgba(22,101,52,0.2); color: #4ade80; }
+      .ts-standard-tag.always { background: #fff7f4; color: #d42617; }
+      .ts-standard-tag.conditional { background: #f6f6f6; color: #656565; border: 0.5px solid #dddddd; }
+      html[data-color-mode="dark"] .ts-standard-tag.always { background: rgba(212,38,23,0.15); color: #f0887f; }
       html[data-color-mode="dark"] .ts-standard-tag.conditional { background: rgba(51,65,85,0.3); color: #94a3b8; border-color: rgba(51,65,85,0.5); }
 
       .ts-why { font-size: 14px; color: #475569; line-height: 1.7; margin: 0 0 1rem; }
@@ -83,8 +83,8 @@ export const TrackingStandards = () => (
       html[data-color-mode="dark"] .ts-callout { border-color: rgba(51,65,85,0.5); border-left-color: #475569; background: #1e293b; color: #94a3b8; }
       .ts-callout strong { color: #0f172a; font-weight: 500; }
       html[data-color-mode="dark"] .ts-callout strong { color: #e2e8f0; }
-      .ts-callout.warning { border-left-color: #f59e0b; background: #fffbeb; color: #78350f; }
-      html[data-color-mode="dark"] .ts-callout.warning { background: rgba(245,158,11,0.08); color: #fbbf24; border-left-color: #f59e0b; border-color: rgba(245,158,11,0.2); }
+      .ts-callout.warning { border-left-color: #ffb121; background: #fff8e6; color: #735400; }
+      html[data-color-mode="dark"] .ts-callout.warning { background: rgba(255,177,33,0.08); color: #ffb121; border-left-color: #ffb121; border-color: rgba(255,177,33,0.2); }
 
       .ts-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0.75rem 0 1rem; }
 
@@ -133,7 +133,7 @@ export const TrackingStandards = () => (
       html[data-color-mode="dark"] .ts-summary-item { border-color: rgba(51,65,85,0.5); background: #1e293b; }
 
       .ts-summary-dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; margin-top: 5px; }
-      .ts-summary-dot.always { background: #22c55e; }
+      .ts-summary-dot.always { background: #d42617; }
       .ts-summary-dot.conditional { background: #94a3b8; }
 
       .ts-summary-name { font-size: 13px; font-weight: 500; color: #0f172a; margin: 0 0 2px; }
