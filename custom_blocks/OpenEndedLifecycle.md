@@ -123,7 +123,7 @@ export const OpenEndedLifecycle = ({ href = "/docs/open-ended-locking-pending-ac
       .oel-fork-vline {
         width: 1px;
         height: 18px;
-        background: #cbd5e1;
+        background: #dddddd;
       }
       .oel-fork-pill {
         font-family: DM Mono, monospace;
@@ -131,9 +131,9 @@ export const OpenEndedLifecycle = ({ href = "/docs/open-ended-locking-pending-ac
         font-weight: 600;
         letter-spacing: 0.07em;
         text-transform: uppercase;
-        color: #94a3b8;
-        background: #f8fafc;
-        border: 1px solid #e2e8f0;
+        color: #656565;
+        background: #f6f6f6;
+        border: 1px solid #dddddd;
         padding: 3px 10px;
         border-radius: 100px;
         margin: 6px 0;
@@ -142,7 +142,7 @@ export const OpenEndedLifecycle = ({ href = "/docs/open-ended-locking-pending-ac
       .oel-fork-tbar {
         position: relative;
         width: 100%;
-        height: 24px;
+        height: 36px;
       }
       .oel-fork-tbar-vdrop {
         position: absolute;
@@ -150,16 +150,34 @@ export const OpenEndedLifecycle = ({ href = "/docs/open-ended-locking-pending-ac
         left: 50%;
         transform: translateX(-50%);
         width: 1px;
-        height: 100%;
-        background: #cbd5e1;
+        height: 50%;
+        background: #dddddd;
       }
       .oel-fork-tbar-hline {
         position: absolute;
-        bottom: 0;
+        top: 50%;
         left: 25%;
         right: 25%;
         height: 1px;
-        background: #cbd5e1;
+        background: #dddddd;
+      }
+      .oel-fork-drop-left {
+        position: absolute;
+        top: 50%;
+        left: 25%;
+        transform: translateX(-50%);
+        width: 1px;
+        height: 50%;
+        background: #dddddd;
+      }
+      .oel-fork-drop-right {
+        position: absolute;
+        top: 50%;
+        right: 25%;
+        transform: translateX(50%);
+        width: 1px;
+        height: 50%;
+        background: #dddddd;
       }
 
       /* ─── Branch cards ──────────────────────────────────── */
@@ -263,10 +281,12 @@ export const OpenEndedLifecycle = ({ href = "/docs/open-ended-locking-pending-ac
       html[data-color-mode="dark"] .oel-link:hover    { background: rgba(25,102,218,0.25); border-color: #6b9ff5; color: #6b9ff5; }
       html[data-color-mode="dark"] .oel-node-label    { color: #e2e8f0; }
       html[data-color-mode="dark"] .oel-pended-badge  { background: rgba(255,177,33,0.15); border-color: rgba(255,177,33,0.3); color: #ffb121; }
-      html[data-color-mode="dark"] .oel-fork-vline    { background: #334155; }
-      html[data-color-mode="dark"] .oel-fork-pill     { background: #0f172a; border-color: rgba(51,65,85,0.6); color: #64748b; }
-      html[data-color-mode="dark"] .oel-fork-tbar-vdrop { background: #334155; }
-      html[data-color-mode="dark"] .oel-fork-tbar-hline { background: #334155; }
+      html[data-color-mode="dark"] .oel-fork-vline       { background: rgba(187,187,187,0.25); }
+      html[data-color-mode="dark"] .oel-fork-pill        { background: #1e293b; border-color: rgba(187,187,187,0.2); color: #bbbbbb; }
+      html[data-color-mode="dark"] .oel-fork-tbar-vdrop  { background: rgba(187,187,187,0.25); }
+      html[data-color-mode="dark"] .oel-fork-tbar-hline  { background: rgba(187,187,187,0.25); }
+      html[data-color-mode="dark"] .oel-fork-drop-left   { background: rgba(187,187,187,0.25); }
+      html[data-color-mode="dark"] .oel-fork-drop-right  { background: rgba(187,187,187,0.25); }
       html[data-color-mode="dark"] .oel-branch.ok     { border-color: rgba(0,126,77,0.3); }
       html[data-color-mode="dark"] .oel-branch.no     { border-color: rgba(212,38,23,0.3); }
       html[data-color-mode="dark"] .oel-branch.ok .oel-branch-head  { background: rgba(0,126,77,0.12); border-bottom-color: rgba(0,126,77,0.2); }
@@ -358,6 +378,8 @@ export const OpenEndedLifecycle = ({ href = "/docs/open-ended-locking-pending-ac
         <div className="oel-fork-tbar">
           <div className="oel-fork-tbar-vdrop" />
           <div className="oel-fork-tbar-hline" />
+          <div className="oel-fork-drop-left" />
+          <div className="oel-fork-drop-right" />
         </div>
       </div>
 
@@ -451,6 +473,17 @@ export const OpenEndedLifecycle = ({ href = "/docs/open-ended-locking-pending-ac
 
 */
 
+
+/*
+
+* Usage:
+* <br />
+* <OpenEndedLifecycle />
+* <br />
+* Override the documentation link:
+* <OpenEndedLifecycle href="/docs/your-open-ended-page" />
+
+*/
 
 /*
 
