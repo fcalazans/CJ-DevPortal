@@ -10,13 +10,13 @@ export const APIEndpoints = () => (
         display: inline-flex;
         align-items: center;
         gap: 6px;
-        background: #e8f4f3;
-        border: 1px solid #b2d8d6;
+        background: #f2f0f9;
+        border: 1px solid #dddddd;
         border-radius: 6px;
         padding: 4px 10px;
         font-size: 11px;
         font-weight: 600;
-        color: #025450;
+        color: #3d2c7d;
         letter-spacing: 0.06em;
         text-transform: uppercase;
         margin-bottom: 14px;
@@ -24,7 +24,7 @@ export const APIEndpoints = () => (
       .ae-badge-dot {
         width: 6px; height: 6px;
         border-radius: 50%;
-        background: #025450;
+        background: #3d2c7d;
         display: inline-block;
       }
       .ae-headline {
@@ -152,35 +152,35 @@ export const APIEndpoints = () => (
         display: flex;
         align-items: flex-start;
         gap: 8px;
-        background: #fffbeb;
-        border: 1px solid #fcd34d;
+        background: #fff8e6;
+        border: 1px solid #ffb121;
         border-radius: 6px;
         padding: 8px 10px;
         font-size: 11px;
-        color: #78350f;
+        color: #735400;
         line-height: 1.6;
       }
       html[data-color-mode="dark"] .ae-caveat {
-        background: rgba(245, 158, 11, 0.1);
-        border-color: rgba(245, 158, 11, 0.3);
-        color: #fbbf24;
+        background: rgba(255, 177, 33, 0.1);
+        border-color: rgba(255, 177, 33, 0.3);
+        color: #ffb121;
       }
       .ae-success {
         display: flex;
         align-items: flex-start;
         gap: 8px;
-        background: #f0fdf4;
-        border: 1px solid #86efac;
+        background: #f2fffa;
+        border: 1px solid #007e4d;
         border-radius: 6px;
         padding: 8px 10px;
         font-size: 11px;
-        color: #166534;
+        color: #007e4d;
         line-height: 1.6;
       }
       html[data-color-mode="dark"] .ae-success {
-        background: rgba(34, 197, 94, 0.1);
-        border-color: rgba(34, 197, 94, 0.3);
-        color: #4ade80;
+        background: rgba(0, 126, 77, 0.1);
+        border-color: rgba(0, 126, 77, 0.3);
+        color: #4db88a;
       }
     `}</style>
 
@@ -194,21 +194,21 @@ export const APIEndpoints = () => (
       {/* Test Mode */}
       <div className="ae-card">
         <div className="ae-card-header">
-          <span className="ae-card-dot" style={{ background: "#f59e0b" }}></span>
+          <span className="ae-card-dot" style={{ background: "#ffb121" }}></span>
           <span className="ae-card-title">Test mode</span>
         </div>
         <div className="ae-card-body">
           <p className="ae-card-desc">Use during development to validate requests without impacting production data or reporting.</p>
 
           <div className="ae-endpoint">
-            <span className="ae-endpoint-method" style={{ color: "#f59e0b", background: "rgba(245,158,11,0.08)" }}>POST</span>
-            <span className="ae-endpoint-url" style={{ color: "#f59e0b" }}>tracking.api.cj.com/graphqltest</span>
+            <span className="ae-endpoint-method" style={{ color: "#735400", background: "rgba(255,177,33,0.08)" }}>POST</span>
+            <span className="ae-endpoint-url" style={{ color: "#735400" }}>tracking.api.cj.com/graphqltest</span>
           </div>
 
           <div className="ae-caveat">
             <svg style={{ flexShrink: 0, marginTop: "1px" }} width="13" height="13" viewBox="0 0 16 16" fill="none">
-              <circle cx="8" cy="8" r="7" stroke="#d97706" strokeWidth="1.4" />
-              <path d="M8 5v4M8 10.5v.5" stroke="#d97706" strokeWidth="1.5" strokeLinecap="round" />
+              <circle cx="8" cy="8" r="7" stroke="#735400" strokeWidth="1.4" />
+              <path d="M8 5v4M8 10.5v.5" stroke="#735400" strokeWidth="1.5" strokeLinecap="round" />
             </svg>
             <span>Requests are validated the same as production but are not posted to reporting. Order lock and closure status is not checked — something may pass in Test Mode but fail in production.</span>
           </div>
@@ -218,21 +218,21 @@ export const APIEndpoints = () => (
       {/* Live Mode */}
       <div className="ae-card">
         <div className="ae-card-header">
-          <span className="ae-card-dot" style={{ background: "#22c55e" }}></span>
+          <span className="ae-card-dot" style={{ background: "#007e4d" }}></span>
           <span className="ae-card-title">Live mode</span>
         </div>
         <div className="ae-card-body">
           <p className="ae-card-desc">Use once data has been tested and validated. All valid requests are processed and posted to production reporting.</p>
 
           <div className="ae-endpoint">
-            <span className="ae-endpoint-method" style={{ color: "#34d399", background: "rgba(52,211,153,0.08)" }}>POST</span>
-            <span className="ae-endpoint-url" style={{ color: "#34d399" }}>tracking.api.cj.com/graphql</span>
+            <span className="ae-endpoint-method" style={{ color: "#007e4d", background: "rgba(0,126,77,0.08)" }}>POST</span>
+            <span className="ae-endpoint-url" style={{ color: "#52c99a" }}>tracking.api.cj.com/graphql</span>
           </div>
 
           <div className="ae-success">
             <svg style={{ flexShrink: 0, marginTop: "1px" }} width="13" height="13" viewBox="0 0 16 16" fill="none">
-              <circle cx="8" cy="8" r="7" stroke="#22c55e" strokeWidth="1.4" />
-              <path d="M5 8l2 2 4-4" stroke="#22c55e" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+              <circle cx="8" cy="8" r="7" stroke="#007e4d" strokeWidth="1.4" />
+              <path d="M5 8l2 2 4-4" stroke="#007e4d" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
             <span>All requests run through order processing in production. Valid requests are posted to production reporting and impact your affiliate program data.</span>
           </div>
