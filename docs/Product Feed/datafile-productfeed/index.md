@@ -31,7 +31,7 @@ CJ's product feeds functionality allows you to submit feeds of your products and
 
 ## Choosing the Right Feed Spec
 
-<br />
+CJ accepts three feed formats. Choose the one that matches your product type:
 
 <FeatureGrid>
   <TrackingMethod icon="🛍️" title="Shopping (Google Format)" href="https://docs.cj.com/docs/shopping-google-format" description="Best for retail advertisers selling physical products with unique SKUs that ship to a customer. Examples: apparel, electronics, housewares, car parts, cosmetics, software." />
@@ -255,22 +255,6 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
 />
 
 <br />
-
-## Choosing the Right Feed Spec (TWO CHOICES FOR KEVIN)
-
-CJ accepts three feed formats. Choose the one that matches your product type:
-
-| Feed                          | Best For                                                                              | Examples                                                               |
-| ----------------------------- | ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
-| **Shopping (Google Format)**  | Retail advertisers selling physical products with unique SKUs that ship to a customer | Apparel, electronics, housewares, car parts, cosmetics, software       |
-| **CJ Travel and Experiences** | Advertisers selling products that depend on a time and/or location                    | Hotels, vacations, cruises, concert tickets, restaurants, local events |
-| **Finance**                   | Finance vertical advertisers                                                          | Credit cards, mortgages, deposits                                      |
-
-***
-
-<br />
-
-
 
 ## How to Upload
 
