@@ -2,7 +2,7 @@
 title: Transferring Your Feed
 deprecated: false
 hidden: true
-icon: far fa-file-csv
+icon: far fa-up
 metadata:
   robots: index
 ---
