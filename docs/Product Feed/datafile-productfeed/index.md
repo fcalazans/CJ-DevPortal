@@ -22,7 +22,8 @@ CJ's product feeds functionality allows you to submit feeds of your products and
 
 <PreflightNote
   items={[
-    "Almost all CJ advertisers are eligible to create and submit a product feed. The only advertisers who are not eligible are advertisers who have a gateway without redirect integration. This integration is uncommon. To confirm whether you're elgible, or to change your integration to be eligible to submit a product feed, please contact the CJ Client Integration Team.",
+    "Almost all CJ advertisers are eligible to create and submit a product feed.", 
+"The only advertisers who are not eligible are advertisers who have a gateway without redirect integration. This integration is uncommon.", "To confirm whether you're elgible, or to change your integration to be eligible to submit a product feed, please contact the CJ Client Integration Team.",
 
   ]}
 />
