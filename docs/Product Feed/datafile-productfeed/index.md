@@ -22,7 +22,7 @@ CJ's product feeds functionality allows you to submit feeds of your products and
 
 <PreflightNote
   items={[
-    "Almost all CJ advertisers are eligible to create and submit a product feed. The only advertisers who are not eligible are advertisers who have a <b>gateway without redirect</b> integration. This integration is uncommon. To confirm whether you're elgible, or to change your integration to be eligible to submit a product feed, please contact the CJ Client Integration Team.",
+    "Almost all CJ advertisers are eligible to create and submit a product feed. The only advertisers who are not eligible are advertisers who have a gateway without redirect integration. This integration is uncommon. To confirm whether you're elgible, or to change your integration to be eligible to submit a product feed, please contact the CJ Client Integration Team.",
 
   ]}
 />
@@ -31,7 +31,7 @@ CJ's product feeds functionality allows you to submit feeds of your products and
 
 ## Registering Your Feed
 
-To register a new product feed, navigate within your CJ account to **Campaigns > AD ASSETS > Product Feeds**. If this is your first product feed, you will see an introduction page. Click **Register Feed** to access the feed registration form. Complete all fields and click **Register Feed** to be taken back to the Feeds page.
+To register a new product feed, navigate within your CJ account to **Campaigns > Ad Assets> Product Feeds**. If this is your first product feed, you will see an introduction page. If you have already registered other feeds, you'll see them here. Click **Register Feed** to access the feed registration form. Complete all fields and click **Register Feed** to be taken back to the Feeds page.
 
 <Image align="center" border={true} src="https://files.readme.io/86bf91692be1aa32d880ae16f7c86e91f3f8cf23812caee7da4a22df287979f4-Product_Feed_Screenshot_1.png" className="border" />
 
@@ -48,13 +48,13 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
     },
     {
       name: "Email(s) For Notifications – Registered Users",
-      description: "Email addresses for registered users who will receive both import notification emails and (if applicable) CJ SFTP credentials. Select from the drop-down menu.",
+      description: "Email addresses for registered users who will receive both import notification emails and (if applicable) CJ SFTP credentials. Select available user addresses from the drop-down menu.",
       required: "Required",
       expandable: false,
     },
     {
       name: "Email(s) For Notifications – Non-registered Users",
-      description: "Email addresses for users not registered on the account who will receive only import notification emails. Include anyone from a third-party vendor who needs import information. Separate multiple addresses with commas.",
+      description: "Email addresses for users not registered on the account who will receive only import notification emails. Include your CJ team, or anyone from your third-party feed vendor who needs import information. Separate multiple addresses with commas.",
       required: "Optional",
       expandable: false,
     },
@@ -298,7 +298,7 @@ Download and reference these sample files when building your feed:
       required: "Required",
       expandable: true,
       details: {
-        note: "Not editable after the feed is created. Choose a name that clearly identifies the catalog.",
+        note: "Not editable after the feed is created. Choose a name that clearly identifies the catalog, like 'Widgets -Canada Feed'.",
       },
     },
     {
@@ -350,7 +350,7 @@ Download and reference these sample files when building your feed:
     },
     {
       name: "Publisher Group with Access to Feed Exports",
-      description: "Restrict which publishers can export your feed. Only joined publishers can subscribe to and export your full product feed.",
+      description: "Restrict which publishers can export your feed. Only publishers joined to your program will be able to subscribe to and export your full product feed.",
       required: "Optional",
       expandable: false,
     },
