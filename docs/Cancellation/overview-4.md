@@ -12,10 +12,9 @@ The `cancelOrders` mutation allows you to tell CJ that you want to cancel an exi
 
 <PreflightNote
   items={[
-    "Place the Site Tag Data script before the CJ Tag Script, as high on the page as possible and ideally within the <head> tags.",
-    "Replace all placeholder values with your actual data. Brackets are for illustration only and should not appear in your final code.",
-    "Your enterpriseId will be provided by your CJ Client Integration team, who will also verify your final tag configuration.",
-    "Code examples are provided for reference only and may not be compatible with all shopping carts or platforms. CJ does not guarantee their accuracy for your specific setup."
+    "When you request to cancel an order, CJ will process the cancellation and adjust the sale amount, item quantities, publisher commission, and CJ fee to '0'.",
+    "If the order you intend to cancel uses open-ended locking, you must pass an order status of 'Declined' in the cancelOrders request.",
+    "You may pass an optional Correction Reason with an order cancellation request."
   ]}
 />
 
