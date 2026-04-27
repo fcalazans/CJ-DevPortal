@@ -13,10 +13,7 @@ CJ supports three methods of transferring your Product Feed Data File: **POST**,
 Use the POST method to send your file directly to CJ's SFTP server.
 
 {/* SFTP Upload */}
-
 <p className="dfu-section-label">SFTP upload</p>
-
-<br />
 
 <div className="dfu-sftp">
   <div className="dfu-sftp-step">
@@ -50,6 +47,22 @@ Use the POST method to send your file directly to CJ's SFTP server.
   </div>
 </div>
 
+
+**Passwords**
+
+All CJ SFTP subscriptions on your account share the same password.
+
+* **New password:** If you select this method and have no other SFTP subscriptions in your CJ account, an SFTP account and password will be generated for you. This information will be emailed to the addresses you indicated when you registered your feed.
+* **Forgot password:** CJ cannot retrieve SFTP passwords. To reset, click **Reset Password** on the Feeds page. All registered users on all of your SFTP subscriptions (including non-product-feed subscriptions) will receive the new credentials.
+
+> **Warning:** Resetting your SFTP password resets the password for **all** subscriptions using SFTP — not just product feeds. Review all subscriptions under **Account > ADMIN > Subscriptions** before resetting. Resetting cannot be undone.
+>
+> **Submitting Your Feed**
+>
+> Your product feed will update every time you submit it. Deliver your files to the root directory. Do not create new folders or deliver to a different directory — your file will not process.
+>
+> Publishers who subscribe to receive an export of your feed may receive a new copy each time you submit one.
+
 ### FETCH from Your FTP, SFTP, or HTTP/S
 
 For all FETCH methods, CJ will fetch your file once per day. Fetch jobs are scheduled throughout the day; you can't choose a specific time for your file to be retrieved. If you need your feed to update more than once per day, use POST to CJ SFTP instead.
@@ -63,26 +76,15 @@ CJ recommends that if you use a FETCH method, you only give CJ access to the fil
 
 <br />
 
-**Passwords**
+<br />
 
-All CJ SFTP subscriptions on your account share the same password.
-
-* **New password:** If you select this method and have no other SFTP subscriptions in your CJ account, an SFTP account and password will be generated for you. This information will be emailed to the addresses you indicated when you registered your feed.
-* **Forgot password:** CJ cannot retrieve SFTP passwords. To reset, click **Reset Password** on the Feeds page. All registered users on all of your SFTP subscriptions (including non-product-feed subscriptions) will receive the new credentials.
-
-> **Warning:** Resetting your SFTP password resets the password for **all** subscriptions using SFTP — not just product feeds. Review all subscriptions under **Account > ADMIN > Subscriptions** before resetting. Resetting cannot be undone.
-
-**Submitting Your Feed**
-
-Your product feed will update every time you submit it. Deliver your files to the root directory. Do not create new folders or deliver to a different directory — your file will not process.
-
-Publishers who subscribe to receive an export of your feed may receive a new copy each time you submit one.
+<br />
 
 <br />
 
 <br />
 
-
+<br />
 
 <DataFileUpload />
 
