@@ -8,7 +8,7 @@ metadata:
 ---
 # How cancellations work
 
-The `cancelOrders` mutation allows you to tell CJ that you want to cancel an existing order and do not want to pay a commission or fee for that order. This concept is similar to what we traditionally call a "full correction" for advertisers using our batch corrections process.
+Order Cancellations allow you to cancel an existing order previously accepted into the CJ system. This concept is similar to what CJ has traditionally called a "full correction" for Advertisers using our batch corrections process.
 
 <PreflightNote
   items={[
