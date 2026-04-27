@@ -6,7 +6,7 @@ icon: far fa-up
 metadata:
   robots: index
 ---
-CJ supports three methods of transferring your Product Feed Data File: POST, FETCH and manual upload 
+CJ supports three methods of transferring your Product Feed Data File: <b>POST</b>, FETCH and manual upload
 
 ### POST to CJ SFTP
 
