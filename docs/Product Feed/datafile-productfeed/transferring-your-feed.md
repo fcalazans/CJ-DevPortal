@@ -6,41 +6,20 @@ icon: far fa-up
 metadata:
   robots: index
 ---
-CJ supports multiple methods of transferring your Product Feed Data File.
+CJ supports multiple methods of transferring your Product Feed Data File
 
-<FeedTransferOptions />
+* POST to CJ SFTP
+* FETCH from your FTP/SFTP
+* FETCH from your HTTP/S
+* Upload manually through the CJ Account Manager 
 
 <br />
 
-<ExpandableParamTable
-  params={[
-{
-      name: "Delivery Method",
-      description: "The method you will use to send your feed to CJ.",
-      required: "Required",
-      expandable: true,
-      details: {
-        allowedValues: [
-          { value: "POST to CJ SFTP" },
-          { value: "Fetch from your FTP" },
-          { value: "Fetch from your SFTP" },
-          { value: "Fetch from HTTP/S" },
-        ],
-        note: "See 'Transferring Your File' in the Errors & Troubleshooting page for details on each method.",
-      },
-},
-{
-      name: "File Name",
-      description: "The exact name of the file you will submit. CJ uses your file name to identify which incoming file belongs to your account.",
-      required: "Required",
-      expandable: true,
-      details: {
-        note: "Must include the file extension (e.g. filename.csv or filename.xml). Case sensitive. Must remain consistent — do not include changing values like timestamps.",
-      },
-    },
+<FeedTransferOptions />
 
-  ]}
-/>
+Your product feed will update every time you submit it or CJ fetches it. Publishers who subscribe to receive an export of your feed may receive a new copy each time your feed is updated.
+
+
 
 <PreflightNote
   title="Important notes before uploading"
