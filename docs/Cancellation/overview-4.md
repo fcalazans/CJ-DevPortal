@@ -26,7 +26,7 @@ The `cancelOrders` mutation allows you to tell CJ that you want to cancel an exi
 * Orders that are not locked or closed
 * Orders from any original tracking method
 
-**What you cannot cancel**: 
+**What you cannot cancel**:
 
 * If you need to change any other order attributes before cancelling an order, you must do so by restating the orders first.
 * Order Cancellations do not allow you to change any order attributes directly, rather you identify the order you want to cancel and CJ's system processes the cancellation
@@ -35,6 +35,8 @@ The `cancelOrders` mutation allows you to tell CJ that you want to cancel an exi
 
 <CancellationOptions />
 
-<br />
-
 # Open Ended Lifecycle
+
+<OpenEndedLifecycle />
+
+<br />
