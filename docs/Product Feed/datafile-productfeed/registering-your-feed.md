@@ -86,10 +86,6 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
   ]}
 />
 
-<FeedTransferOptions />
-
-<RegisterFeedThree />
-
 <br />
 
 <ExpandableParamTable
