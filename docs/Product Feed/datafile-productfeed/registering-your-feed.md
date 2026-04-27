@@ -8,7 +8,7 @@ metadata:
 ---
 To register a new product feed, navigate within your CJ account to **Campaigns > Ad Assets> Product Feeds**. If this is your first product feed, you will see an introduction page. If you have already registered other feeds, you'll see them here. Click **Register Feed** to access the feed registration form. Complete all fields and click **Register Feed** to be taken back to the Feeds page.
 
-<RegisterFeedOne />
+<Image align="center" src="https://files.readme.io/e4e560dc6cce22ec2581f70acf56c6c144de1e3ee0c82ee1c378ace037462d10-Product_Feed_Screenshot_1.png" />
 
 <br />
 
