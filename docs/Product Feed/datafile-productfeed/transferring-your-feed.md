@@ -6,6 +6,8 @@ icon: far fa-up
 metadata:
   robots: index
 ---
+<FeedTransferOptions />
+
 <br />
 
 <PreflightNote
