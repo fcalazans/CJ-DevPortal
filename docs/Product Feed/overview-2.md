@@ -25,3 +25,25 @@ For Shopping (Google format) feeds, this must be either in the **google_product_
 For Travel and Experiences feeds, this must be either **brand**, **brand_id**, **category_name**, **city**, **country**, **province_state**, **travel_type**, **custom_identifier_1,** **custom_identifier_2** or one of the **custom_label** fields. 
 
 When setting up your product feed, set the Field to Use for Item Level Commissioning option to the field you will be sending your product list names in. Remember that these values must match exactly, and are case sensitive.
+
+For more assistance with setting up product lists or item level commissioning, please reach out to the CJ Affiliate Customer Support team.
+
+# Troubleshooting
+
+Common Processing Mistakes and Errors 
+
+* Make sure your file contains all the required fields, and that the field names contain no spaces. 
+* Field names should appear in the file exactly as listed in the file specifications. 
+* Make sure you include the 'condition' field, CJ requires this and Google does not. 
+* Make sure "id" values contain only alphanumeric characters, dashes and underscores. Other non-alphanumeric characters in "id" values will prevent item based commissioning from functioning properly. 
+* Make sure you remove or rename fields that we don't accept, but Google does, to avoid warnings. 
+* Make sure the file format matches the format set when you registered your feed. 
+* Make sure your file name is an exact match, including extension, to the name with which you registered your feed.
+
+<Accordion title="I submitted a feed but got no confirmation that it was received or processed." icon="fa-info-circle">
+- Does the filename of the file you submitted match the filename you indicated on your feed registration? CJ uses your filename to identify your file in our data transfer system. See more info in the section on Filename above. This is the most common cause of this problem.
+- Did you submit it via the delivery method you indicated on your feed registration? For example, are you submitting your product feed to the CJ FTP instead of the CJ SFTP?
+- If you selected Fetch from F/SFTP, did you enter your S/FTP credentials correctly? Is the password right? Did you enter the correct directory?
+- If you selected Fetch from HTTP/S, is the URL accurate? Does the link require a password?
+- Is your email address on the notifications setting section of the feed registration page?
+</Accordion>
