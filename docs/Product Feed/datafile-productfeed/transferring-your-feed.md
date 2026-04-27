@@ -6,20 +6,20 @@ icon: far fa-up
 metadata:
   robots: index
 ---
-CJ supports multiple methods of transferring your Product Feed Data File
+CJ supports multiple methods of transferring your Product Feed Data File:
 
 * POST to CJ SFTP
 * FETCH from your FTP/SFTP
 * FETCH from your HTTP/S
-* Upload manually through the CJ Account Manager 
+* Upload manually through the CJ Account Manager
 
 <br />
 
 <FeedTransferOptions />
 
-Your product feed will update every time you submit it or CJ fetches it. Publishers who subscribe to receive an export of your feed may receive a new copy each time your feed is updated.
+<br />
 
-
+<DataFileUpload />
 
 <PreflightNote
   title="Important notes before uploading"
