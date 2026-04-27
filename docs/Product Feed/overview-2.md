@@ -54,3 +54,17 @@ Common Processing Mistakes and Errors
 - For XML files, is your XML formatted correctly?
 - Were all the individual products in your feed rejected? Your file must have at least one acceptable product for the file to process. Refer to the specific field level information above.
 </Accordion>
+<Accordion title="I submitted a feed and got an `unable to parse file` error message." icon="fa-info-circle">
+* Have you submitted a feed in the Google Shopping format? Refer to the feed spec above. Double check that you haven’t sent a feed formatted for a different purpose.
+* For delimited files, did you submit a plain text version of your file? We cannot accept Excel documents, Google Sheets, etc.
+* Did you include an unsupported header? Unlike previous versions of our feed system, the current product feed system does not require a file header with anything other than the column names.
+* Did you include the column names? These are required.
+* Is your file delimited in the format you selected when you registered? For example, did you select “CSV” but are submitting a pipe-delimited file?
+* Did you select the correct option for quoted fields? Most files will need to select “yes.” You should only select “no” if your file has quotes in the content of the feed, and no quotes separating values.
+</Accordion>
+
+<br />
+
+
+
+<br />
