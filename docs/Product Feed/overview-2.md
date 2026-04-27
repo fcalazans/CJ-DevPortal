@@ -63,6 +63,19 @@ Common Processing Mistakes and Errors
   * Is your file delimited in the format you selected when you registered? For example, did you select “CSV” but are submitting a pipe-delimited file?
   * Did you select the correct option for quoted fields? Most files will need to select “yes.” You should only select “no” if your file has quotes in the content of the feed, and no quotes separating values.
 </Accordion>
+<Accordion title="I want to use CJ SFTP but I do not have my SFTP password." icon="fa-info-circle">
+CJ cannot retrieve SFTP passwords. If you do not have your SFTP password you may reset your password by navigating to Links > Feeds and clicking Reset Password. Note: Selecting to reset your SFTP password will reset the SFTP password for all the subscriptions that use SFTP, including those that may not be product feeds. We strongly advise you to review all the subscriptions under Account > ADMIN > Subscriptions before resetting your password to be sure you are not inadvertently resetting the password for other subscription types. Resetting your password cannot be undone.
+</Accordion>
+<Accordion title="I want to pass HTML or other markup." icon="fa-info-circle">
+CJ will accept a feed with markup in content fields such as title and description. These values will be pass escaped, meaning we will not convert them into the formatting you intend. For example, if you pass: <ul><li>Product feature</li><li>Product feature</li></ul>
+
+Publishers will see <ul><li>Product feature</li><li>Product feature</li></ul>
+
+And not
+
+Product feature
+Product feature
+</Accordion>
 
 <br />
 
