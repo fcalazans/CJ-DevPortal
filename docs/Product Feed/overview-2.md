@@ -14,4 +14,4 @@ CJ’s product feeds functionality allows you to submit feeds of your products a
 
 <ProductFeedOptions />
 
-<br />
+# Product Feed
