@@ -58,7 +58,7 @@ CJ accepts three feed formats. Choose the one that matches your product type:
 
 To register a new product feed, navigate within your CJ account to **Campaigns > Ad Assets> Product Feeds**. If this is your first product feed, you will see an introduction page. If you have already registered other feeds, you'll see them here. Click **Register Feed** to access the feed registration form. Complete all fields and click **Register Feed** to be taken back to the Feeds page.
 
-<Image align="center" border={true} src="https://files.readme.io/86bf91692be1aa32d880ae16f7c86e91f3f8cf23812caee7da4a22df287979f4-Product_Feed_Screenshot_1.png" className="border" />
+<RegisterFeedOne />
 
 <ExpandableParamTable
   params={[
@@ -111,7 +111,7 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
   ]}
 />
 
-<Image align="center" border={true} src="https://files.readme.io/33aa4518c3e92bf855845cb65134b49e2b0c6f1af455d6e18d4dd15805d1a629-Product_Feed_Screenshot_2.png" className="border" />
+<RegisterFeedTwo />
 
 <br />
 
@@ -136,39 +136,11 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
   ]}
 />
 
-<ExpandableParamTable
-  params={[
-{
-      name: "Delivery Method",
-      description: "The method you will use to send your feed to CJ.",
-      required: "Required",
-      expandable: true,
-      details: {
-        allowedValues: [
-          { value: "POST to CJ SFTP" },
-          { value: "Fetch from your FTP" },
-          { value: "Fetch from your SFTP" },
-          { value: "Fetch from HTTP/S" },
-        ],
-        note: "See 'Transferring Your File' in the Errors & Troubleshooting page for details on each method.",
-      },
-},
-{
-      name: "File Name",
-      description: "The exact name of the file you will submit. CJ uses your file name to identify which incoming file belongs to your account.",
-      required: "Required",
-      expandable: true,
-      details: {
-        note: "Must include the file extension (e.g. filename.csv or filename.xml). Case sensitive. Must remain consistent — do not include changing values like timestamps.",
-      },
-    },
 
-  ]}
-/>
 
 <FeedTransferOptions />
 
-<Image align="center" border={true} src="https://files.readme.io/889142327da488ae9acc3628b3659d73a40189d1a7eb612f25bb162745e28bb4-Product_Feed_Screenshot_4.png" className="border" />
+<RegisterFeedThree />
 
 <ExpandableParamTable
   params={[
