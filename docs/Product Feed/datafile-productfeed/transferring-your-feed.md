@@ -6,18 +6,26 @@ icon: far fa-up
 metadata:
   robots: index
 ---
-CJ supports multiple methods of transferring your Product Feed Data File:
+CJ supports three methods of transferring your Product Feed Data File: POST, FETCH and manual upload 
 
-* POST to CJ SFTP
-* FETCH from your FTP/SFTP
-* FETCH from your HTTP/S
-* Upload manually through the CJ Account Manager
+### POST to CJ SFTP
 
-<br />
+Use the POST method to send your file directly to CJ's SFTP server.
 
-<FeedTransferOptions />
+**Passwords**
 
-<br />
+All CJ SFTP subscriptions on your account share the same password.
+
+* **New password:** If you select this method and have no other SFTP subscriptions in your CJ account, an SFTP account and password will be generated for you. This information will be emailed to the addresses you indicated when you registered your feed.
+* **Forgot password:** CJ cannot retrieve SFTP passwords. To reset, click **Reset Password** on the Feeds page. All registered users on all of your SFTP subscriptions (including non-product-feed subscriptions) will receive the new credentials.
+
+> **Warning:** Resetting your SFTP password resets the password for **all** subscriptions using SFTP — not just product feeds. Review all subscriptions under **Account > ADMIN > Subscriptions** before resetting. Resetting cannot be undone.
+
+**Submitting Your Feed**
+
+Your product feed will update every time you submit it. Deliver your files to the root directory. Do not create new folders or deliver to a different directory — your file will not process.
+
+Publishers who subscribe to receive an export of your feed may receive a new copy each time you submit one.
 
 <DataFileUpload />
 
