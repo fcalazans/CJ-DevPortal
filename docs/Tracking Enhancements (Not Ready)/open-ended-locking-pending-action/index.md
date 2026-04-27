@@ -11,6 +11,39 @@ metadata:
 
 Open-Ended Locked Actions, also known as Pending Actions, provide a specialized tracking solution for advertisers whose tracking requires extended locking periods. Unlike standard CJ transactions that lock within predetermined timeframes, these actions allow advertisers to maintain control over when orders transition from "New" to "Locked" status—accommodating sales or bookings that require up to a year or more to confirm, and permit advertisers to control when orders are locked and paid to publishers.
 
+## Transaction Lifecycle Flow
+
+The following diagram illustrates how an Open-Ended Locked Action moves from initial tracking through to final resolution:
+
+```mermaid
+flowchart TD
+    A[Booking Tracked via CJ] --> B[Transaction Status: New / Pending]
+    B --> C[Extended Confirmation Period]
+    C --> D[Advertiser Automated System Reviews Booking]
+    D --> E{Booking Status?}
+
+    E -->|Confirmed| F[Restatement Sent via API]
+    E -->|Modified| G[Restatement Sent with Updated Amount]
+    E -->|Cancelled| H[Cancellation Sent via API]
+
+    F --> I[Status: Accepted]
+    G --> I
+    H --> J[Status: Declined]
+
+    I --> K[Transaction Locked]
+    K --> L[Commission Paid to Publisher]
+    L --> M[Invoiced to Advertiser]
+
+    J --> N[No Commission Paid]
+
+    style A fill:#4A90D9,color:#fff
+    style B fill:#F5A623,color:#fff
+    style K fill:#7ED321,color:#fff
+    style J fill:#D0021B,color:#fff
+    style L fill:#7ED321,color:#fff
+    style N fill:#D0021B,color:#fff
+```
+
 ## What Are Open-Ended Locked Actions?
 
 Open-Ended Locked Actions are a flexible transaction management tool that addresses the unique needs of advertisers where:
