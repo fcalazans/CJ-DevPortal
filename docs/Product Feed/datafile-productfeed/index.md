@@ -109,11 +109,12 @@ To register a new product feed, navigate within your CJ account to **Campaigns >
       },
     },
   ]}
-/>
+  />
 
-<RegisterFeedTwo />
 
-<br />
+
+
+<Image align="center" src="https://files.readme.io/00418f2c1942edf0a7c1e3d16f38091b628e74a527d4e7edf3a063de3e2dc52c-Product_Feed_Screenshot_2.png" />
 
 <ExpandableParamTable
   params={[
